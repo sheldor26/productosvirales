@@ -1,50 +1,19 @@
 import type { Coupon } from "@/lib/types";
 
-// Viernes 27/11 (Black Friday): tres cupones del mismo monto, $9.000 desde $90.000.
-// El mensaje solo traia codigos y hora de inicio; monto, minima y vigencia salen de
-// las condiciones de cada cupon en la cuenta de ML (campanias 14815150, 14815268 y
-// 14149841).
-// Restricciones que el badge NO puede mostrar: solo productos seleccionados vendidos
-// por Mercado Libre (1P), solo en la app, no se suman con otras promociones, y cada
-// campania corta al llegar a $5.328.000 en descuentos (pueden agotarse antes de las
-// 23:59).
-// A las 10:00 se sumo BLACKNDN, $12.000 desde $120.000 (campania 14149775, mismas
-// restricciones, corte al llegar a $23.348.000 en descuentos).
-// `getApplicableCoupon` se queda con el que mas descuento da para cada precio:
-//   >= $120.000      -> BLACKNDN ($12.000)
-//   $90k a $120k     -> uno de los tres de $9.000
-//   menos de $90k    -> sin badge
+// Sábado 28/11: un solo cupón, en una ventana corta de la tarde. Se sacan los
+// cupones vencidos del 27/11 (Black Friday).
+//   >= $100.000      -> BLACKFRIDAY ($10.000), solo de 16:30 a 18:30
+//   menos de $100k   -> sin badge
+// El mensaje aclara "todos los medios de pago (masivo)" y no menciona otras
+// restricciones. Fuera de esa franja horaria el sitio no muestra ningún badge:
+// es lo esperado, no un error.
 export const activeCoupons: Coupon[] = [
   {
-    code: "CADAVIERNES",
-    discountAmount: 9000,
-    minPurchase: 90000,
-    validFrom: "2026-11-27T09:00:00-03:00",
-    validUntil: "2026-11-27T23:59:00-03:00",
-    active: true,
-  },
-  {
-    code: "BLACKSHOW",
-    discountAmount: 9000,
-    minPurchase: 90000,
-    validFrom: "2026-11-27T09:00:00-03:00",
-    validUntil: "2026-11-27T23:59:00-03:00",
-    active: true,
-  },
-  {
-    code: "APROVECHA",
-    discountAmount: 9000,
-    minPurchase: 90000,
-    validFrom: "2026-11-27T09:30:00-03:00",
-    validUntil: "2026-11-27T23:59:00-03:00",
-    active: true,
-  },
-  {
-    code: "BLACKNDN",
-    discountAmount: 12000,
-    minPurchase: 120000,
-    validFrom: "2026-11-27T10:00:00-03:00",
-    validUntil: "2026-11-27T23:59:00-03:00",
+    code: "BLACKFRIDAY",
+    discountAmount: 10000,
+    minPurchase: 100000,
+    validFrom: "2026-11-28T16:30:00-03:00",
+    validUntil: "2026-11-28T18:30:00-03:00",
     active: true,
   },
 ];
