@@ -1,19 +1,18 @@
 import type { Coupon } from "@/lib/types";
 
-// Sábado 28/11: un solo cupón, en una ventana corta de la tarde. Se sacan los
-// cupones vencidos del 27/11 (Black Friday).
-//   >= $100.000      -> BLACKFRIDAY ($10.000), solo de 16:30 a 18:30
-//   menos de $100k   -> sin badge
-// El mensaje aclara "todos los medios de pago (masivo)" y no menciona otras
-// restricciones. Fuera de esa franja horaria el sitio no muestra ningún badge:
-// es lo esperado, no un error.
+// Lunes 30/11: un solo cupón nocturno. Se saca el vencido del 28/11.
+//   >= $70.000       -> HAYAMOR ($7.000)
+//   menos de $70k    -> sin badge
+//
+// OJO: la vigencia cruza la medianoche y el cambio de mes: desde el 30/11 a las
+// 19:00 hasta el 1/12 a las 09:00. No tratarlo como vencido a las 23:59 del 30.
 export const activeCoupons: Coupon[] = [
   {
-    code: "BLACKFRIDAY",
-    discountAmount: 10000,
-    minPurchase: 100000,
-    validFrom: "2026-11-28T16:30:00-03:00",
-    validUntil: "2026-11-28T18:30:00-03:00",
+    code: "HAYAMOR",
+    discountAmount: 7000,
+    minPurchase: 70000,
+    validFrom: "2026-11-30T19:00:00-03:00",
+    validUntil: "2026-12-01T09:00:00-03:00",
     active: true,
   },
 ];
