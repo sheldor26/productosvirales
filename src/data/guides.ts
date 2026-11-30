@@ -2822,11 +2822,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogDescription: `Del más vendido y barato al premium inalámbrico. Kotion, Razer, Logitech, HyperX y Redragon comparados por conexión, sonido y precio real de MercadoLibre.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_916852-MLA99954201709_112025-F.jpg`,
     h1: `Auriculares gamer: cuál comprar en Argentina y cuál conviene [2026]`,
+    directAnswer: `Para la mayoría conviene el **[Kotion Each G9000](https://meli.la/21XciT1)** (alrededor de {{precio:MLA9406415:k}}): el más vendido de esta comparativa, con cable, micrófono y el precio más bajo. Si jugás shooters en serio y te importa el sonido, el **[Razer BlackShark V2 X](https://meli.la/1eMqyZ5)** tiene el sonido posicional más limpio para competitivo. Para cortar el cable sin pagar de más, el **[Logitech G435](https://meli.la/1X17nvS)** es el inalámbrico accesible de marca; y si pasás muchas horas jugando, el **[HyperX Cloud](https://meli.la/2E5hHez)** es el más cómodo. Para inalámbrico premium con RGB, el **[Logitech G733](https://meli.la/1erBB4P)**.`,
     publishedDate: "2026-07-02",
-    updatedDate: "2026-10-12",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 9,
-    standfirst: `Unos auriculares gamer van de $41.000 a más de $210.000, y la primera decisión es con cable o inalámbricos. Te mostramos cuál conviene según cómo y en qué jugás, comparando los más vendidos de Argentina (Kotion, Razer, Logitech, HyperX, Redragon) por conexión, sonido y precio real de MercadoLibre.`,
+    standfirst: `Unos auriculares gamer van de $41.000 a más de {{precio:MLA16269737:k}}, y la primera decisión es con cable o inalámbricos. Te mostramos cuál conviene según cómo y en qué jugás, comparando los más vendidos de Argentina (Kotion, Razer, Logitech, HyperX, Redragon) por conexión, sonido y precio real de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA9406415", label: "El más vendido", labelColor: "green", tagline: "Kotion Each G9000: con cable, micrófono y luz LED, {{reviews:MLA9406415}} opiniones" },
       { productMlaId: "MLA16280514", label: "Mejor sonido por el precio", labelColor: "purple", tagline: "Razer BlackShark V2 X: sonido posicional limpio para competitivo" },
@@ -2843,6 +2844,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para empezar gastando poco, el **Kotion Each G9000** (con cable, el más vendido). Si querés **mejor sonido para competitivo**, el **Razer BlackShark V2 X**. Si querés **cortar el cable**, el **Logitech G435** (inalámbrico accesible) o el **Redragon Ire Pro** (más barato). Y el **HyperX Cloud** es el clásico cómodo para muchas horas. Regla: para jugar competitivo, cable; para comodidad y libertad, inalámbrico.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los auriculares gamer con más ventas y opiniones reales en MercadoLibre Argentina, de las marcas más buscadas (Kotion, Razer, Logitech, HyperX, Redragon). Los ordenamos por lo que define la compra: la **conexión** (cable o inalámbrico), el **sonido** y el micrófono, la comodidad y el precio. Las calificaciones son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "h2", title: `¿Cuáles son los mejores auriculares gamer en Argentina?`, id: "mejores-auriculares-gamer" },
+      { type: "p", content: `Por ventas y relación precio, los mejores auriculares gamer de Argentina hoy son el **Kotion Each G9000**: con cable, micrófono y el precio más bajo de esta comparativa, además de la base de reseñas más grande. Si el sonido te importa más que ahorrar, el **Razer BlackShark V2 X** da un salto real en sonido posicional para shooters competitivos. Para cortar el cable sin pagar de más, el **Logitech G435** es el inalámbrico accesible de una marca de primera; si priorizás la comodidad en sesiones largas, el **HyperX Cloud** es el clásico; y si buscás el tope de gama inalámbrico, el **Logitech G733**.` },
 
       { type: "h2", title: `Con cable o inalámbricos: por dónde empezar`, id: "tipos" },
       { type: "p", content: `Los **con cable** son más baratos a igual calidad, no tienen lag (el sonido llega al instante, clave en juegos competitivos) y no dependés de batería: los enchufás y listo. La contra es el cable colgando. Los **inalámbricos** te dan libertad de movimiento y quedan más prolijos, a cambio de costar más, tener que cargarlos y, en los baratos, algo de latencia. Para shooters competitivos, el cable manda; para comodidad, ver series o moverte, el inalámbrico gana.` },
@@ -2874,12 +2878,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h3", title: `5. Redragon Ire Pro H848 — el inalámbrico económico` },
       { type: "product-card", productMlaId: "MLA58836044", label: "Inalámbrico económico", labelColor: "green", ranking: 5, description: `Inalámbrico (Bluetooth, recargable por USB) y con micrófono, de una marca gamer muy elegida. 4.7 estrellas en más de 1.400 calificaciones.` },
-      { type: "p", content: `Si querés inalámbrico gastando lo menos posible, el Redragon Ire Pro es la entrada: **Bluetooth, recargable por USB** y con micrófono, de una marca gamer muy popular en Argentina, a alrededor de $84.000. Casi la mitad que el Logitech G435 inalámbrico.` },
+      { type: "p", content: `Si querés inalámbrico gastando lo menos posible, el Redragon Ire Pro es la entrada: **Bluetooth, recargable por USB** y con micrófono, de una marca gamer muy popular en Argentina, a alrededor de {{precio:MLA58836044:k}}. Bastante menos que el Logitech G435 inalámbrico.` },
       { type: "p", content: `Resignás algo de calidad de sonido y construcción frente al Logitech, pero para tener inalámbrico sin gastar de más, cumple. Es el equivalente inalámbrico del Kotion: la opción de valor para cortar el cable.` },
 
       { type: "h3", title: `6. Logitech G733 — el inalámbrico premium` },
       { type: "product-card", productMlaId: "MLA16269737", label: "Inalámbrico premium", labelColor: "purple", ranking: 6, description: `Inalámbrico 2.4 GHz, con luces RGB, liviano y diseño premium. 4.8 estrellas en {{reviews:MLA16269737}} calificaciones.` },
-      { type: "p", content: `Si querés lo mejor sin cable, el Logitech G733 es el premium inalámbrico: 2.4 GHz de baja latencia, **luces RGB**, diseño liviano y el sonido de Logitech G, a alrededor de $210.000. El tope de gama dentro de lo que se vende fuerte, para quien arma un setup que se vea y suene de primera.` },
+      { type: "p", content: `Si querés lo mejor sin cable, el Logitech G733 es el premium inalámbrico: 2.4 GHz de baja latencia, **luces RGB**, diseño liviano y el sonido de Logitech G, a alrededor de {{precio:MLA16269737:k}}. El tope de gama dentro de lo que se vende fuerte, para quien arma un setup que se vea y suene de primera.` },
       { type: "p", content: `Es el más caro de la guía, así que lo justificás si valorás el inalámbrico premium y la estética. Ojo con dos cosas: el RGB va en la parte frontal (a algunos les molesta, sobre todo con anteojos) y no se puede dejar apagado para siempre sin tener G HUB corriendo. Para la mayoría, el G435 da la experiencia inalámbrica por bastante menos.` },
 
       { type: "h2", title: `Tabla comparativa: por conexión y precio`, id: "tabla-comparativa" },
@@ -2900,11 +2904,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h3", title: `3. ¿Hace falta el 7.1 / sonido posicional?` },
       { type: "p", content: `Para shooters competitivos ayuda escuchar de dónde viene cada sonido. Ojo: el "7.1 surround" de los baratos suele ser un efecto por software que no hace tanta diferencia. El sonido posicional real y limpio de un Razer BlackShark o un HyperX se nota más que un número en la caja. Si no jugás competitivo, no te obsesiones con esto.` },
 
-      { type: "h2", title: `Cuánto cuestan unos auriculares gamer en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuestan unos auriculares gamer en Argentina [2026]`, id: "precios" },
       { type: "list", items: [
         `**{{precio:MLA9406415:k}} a {{precio:MLA8732921:k}}:** los de entrada. El [Kotion G9000](https://meli.la/21XciT1) (el más vendido, con cable), el [HyperX Cloud](https://meli.la/2E5hHez) (cable, cómodo) y el [Redragon Ire Pro](https://meli.la/1EmVgFD) (inalámbrico económico).`,
         `**$100.000 a $150.000:** el salto de calidad. El [Razer BlackShark V2 X](https://meli.la/1eMqyZ5) (mejor sonido, cable) y el [Logitech G435](https://meli.la/1X17nvS) (inalámbrico de marca).`,
-        `**$210.000 o más:** el premium. El [Logitech G733](https://meli.la/1erBB4P), inalámbrico tope de gama con RGB.`,
+        `**{{precio:MLA16269737:k}} o más:** el premium. El [Logitech G733](https://meli.la/1erBB4P), inalámbrico tope de gama con RGB.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuáles auriculares gamer comprar`, id: "veredicto" },
@@ -6719,14 +6723,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogTitle: `Licuadora 2026: cuál comprar de verdad (sin pagar de más)`,
     ogDescription: `De vaso, de mano o portátil; vidrio o plástico; Oster o Atma. La guía honesta de licuadoras en Argentina, con precios reales de MercadoLibre y contras incluidos.`,
     h1: `Mejores licuadoras en Argentina: qué marca comprar y cuánto cuesta [2026]`,
-    directAnswer: `Para la mayoría conviene la **Oster Classic con jarra de vidrio** (alrededor de {{precio:MLA17734241:k}}): encastre de metal, 4.8 estrellas en más de 2.300 opiniones y la durabilidad clásica de la marca. Para gastar menos, hay una de jarra de vidrio muy probada a ~{{precio:MLA19693634:k}}; para más potencia, la Philips de 1.000 W; y para batidos individuales, la Ninja Blast portátil.`,
+    directAnswer: `Para la mayoría conviene la **Oster Classic con jarra de vidrio** (alrededor de {{precio:MLA17734241:k}}): encastre de metal, 4.8 estrellas en {{reviews:MLA17734241}} opiniones y la durabilidad clásica de la marca. Para gastar menos, hay una de jarra de vidrio muy probada a ~{{precio:MLA19693634:k}}; para más potencia, la Philips de 1.000 W; y para batidos individuales, la Ninja Blast portátil.`,
     publishedDate: "2026-06-21",
-    updatedDate: "2026-09-21",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 10,
     standfirst: `Todo para elegir una licuadora en Argentina sin equivocarte: primero el tipo (de vaso, de mano o portátil), después la marca y la jarra. Ranking con precios reales de MercadoLibre, tabla comparativa y cuál conviene según tu caso.`,
     quickPicks: [
-      { productMlaId: "MLA17734241", label: "Mejor elección general", labelColor: "green", tagline: "Vidrio, encastre de metal y la durabilidad Oster — 4.8 estrellas en 5.229 opiniones" },
+      { productMlaId: "MLA17734241", label: "Mejor elección general", labelColor: "green", tagline: "Vidrio, encastre de metal y la durabilidad Oster — 4.8 estrellas y la base de reseñas más grande del grupo" },
       { productMlaId: "MLA19693634", label: "Mejor relación precio", labelColor: "blue", tagline: "Jarra de vidrio y 4.980 opiniones por ~{{precio:MLA19693634:k}}: la value del catálogo" },
       { productMlaId: "MLA50527370", label: "Más potente gama media", labelColor: "purple", tagline: "Philips de 1.000 W, jarra de 2 L y 5 velocidades" },
       { productMlaId: "MLA62801882", label: "Mejor portátil", labelColor: "amber", tagline: "Ninja Blast con batería USB para tu batido individual — 4.9 estrellas" },
@@ -6749,7 +6753,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `El ranking: mejores licuadoras 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Oster Classic BLST4655 — mejor elección general` },
-      { type: "product-card", productMlaId: "MLA17734241", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `Jarra de vidrio grueso, encastre de metal sobre ruleman y cuchilla inoxidable. 4.8 estrellas en 5.229 calificaciones: la durabilidad de "la de tu mamá".` },
+      { type: "product-card", productMlaId: "MLA17734241", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `Jarra de vidrio grueso, encastre de metal sobre ruleman y cuchilla inoxidable. {{rating:MLA17734241}} estrellas en {{reviews:MLA17734241}} calificaciones: la durabilidad de "la de tu mamá".` },
       { type: "p", content: `Es la que recomendamos si querés comprar una vez y olvidarte. Oster domina la categoría por una razón: durabilidad de la vieja escuela. La frase que más se repite en las reviews lo dice todo: "es la licuadora que tenía mi mamá, que tuvo mi abuela y que ahora tengo yo". La jarra es de **vidrio grueso** (no toma olor, pica hielo y fruta congelada), el encastre es de **metal sobre ruleman** —no los dientes de plástico que se desgastan en las baratas— y la cuchilla es inoxidable.` },
       { type: "p", content: `Lo honesto: ronda los {{precio:MLA17734241:k}}, varias veces el precio de una de plástico. Y tiene dos detalles que las reviews marcan: el cable es corto y, por el formato de la jarra, lo licuado se estanca en el fondo y conviene pausar y revolver. Pero si valorás que dure años, es la apuesta más segura del catálogo.` },
       { type: "pull-quote", content: `"¿Es Oster, qué más se puede esperar? Es la licuadora que tenía mi mamá, que tuvo mi abuela y que ahora tengo yo."`, attribution: `Comprador verificado en MercadoLibre, agosto 2022 · 81 personas lo encontraron útil` },
@@ -6805,16 +6809,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Cuánto cuesta una licuadora en Argentina [junio 2026]`, id: "precios" },
       { type: "list", items: [
         `**Hasta {{precio:MLA19693634:k}}:** la franja del mejor valor. Acá viven la [Atma Pro](https://meli.la/1s19WgR) (vidrio, {{precio:MLA19693634:k}}) y la [Liliana AL310](https://meli.la/12cS1LU) con molinillo. La Atma es la compra inteligente.`,
-        `**$100.000 a $150.000:** gama media-alta. La [Oster Classic](https://meli.la/1UhsB6r) de vidrio (durabilidad), la [Philips Pro Blend](https://meli.la/116UsZh) de 1.000 W (potencia) y la [Ninja Blast](https://meli.la/1CTc5Xx) portátil.`,
+        `**{{precio:MLA50527370:k}} a {{precio:MLA62801882:k}}:** gama media-alta. La [Oster Classic](https://meli.la/1UhsB6r) de vidrio (durabilidad), la [Philips Pro Blend](https://meli.la/116UsZh) de 1.000 W (potencia) y la [Ninja Blast](https://meli.la/1CTc5Xx) portátil.`,
         `**{{precio:MLA59377328}} o más:** premium. La [Oster Xtreme](https://meli.la/1f25iob) de 1.500 W. Solo si la potencia máxima es prioridad y aceptás los contras reportados.`,
         `**Ojo con las de plástico muy baratas:** se manchan, toman olor y la jarra se raja. La Liliana AL310 lo muestra: motor bueno, pero reviews con jarras rotas al mes.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, la **Oster Classic BLST4655**: vidrio, encastre de metal y la durabilidad de "la de tu mamá", con 4.8 estrellas en 5.229 opiniones. Si querés lo mejor por tu plata, la **Atma Pro LI8450AP** de vidrio a ~{{precio:MLA19693634:k}}, con 4.980 calificaciones. ¿Potencia de gama media? La **Philips Pro Blend** de 1.000 W. ¿Un batido individual a donde vayas? La **Ninja Blast** portátil (4.9, el rating más alto). Si cocinás mucho, sumá una **de mano Peabody** para la olla. Los errores a evitar: pagar premium por la Oster Xtreme sin necesitar 1.500 W, y comprar plástico barato que se raja como la Liliana.` },
+      { type: "verdict", content: `Para la mayoría, la **Oster Classic BLST4655**: vidrio, encastre de metal y la durabilidad de "la de tu mamá", con {{rating:MLA17734241}} estrellas en {{reviews:MLA17734241}} opiniones. Si querés lo mejor por tu plata, la **Atma Pro LI8450AP** de vidrio a ~{{precio:MLA19693634:k}}, con 4.980 calificaciones. ¿Potencia de gama media? La **Philips Pro Blend** de 1.000 W. ¿Un batido individual a donde vayas? La **Ninja Blast** portátil (4.9, el rating más alto). Si cocinás mucho, sumá una **de mano Peabody** para la olla. Los errores a evitar: pagar premium por la Oster Xtreme sin necesitar 1.500 W, y comprar plástico barato que se raja como la Liliana.` },
     ],
     faq: [
-      { question: `¿Qué licuadora conviene comprar en Argentina en 2026?`, answer: `Por datos, depende del uso. Para la licuadora principal de la casa, la [Oster Classic BLST4655](https://meli.la/1UhsB6r) (vidrio, durabilidad, 4.8★ en 5.229 opiniones). Si priorizás el precio, la [Atma Pro LI8450AP](https://meli.la/1s19WgR) de vidrio a ~{{precio:MLA19693634:k}} con 4.980 calificaciones es la mejor relación precio-calidad. Para un batido individual portátil, la [Ninja Blast](https://meli.la/1CTc5Xx).` },
+      { question: `¿Qué licuadora conviene comprar en Argentina en 2026?`, answer: `Por datos, depende del uso. Para la licuadora principal de la casa, la [Oster Classic BLST4655](https://meli.la/1UhsB6r) (vidrio, durabilidad, {{rating:MLA17734241}}★ en {{reviews:MLA17734241}} opiniones). Si priorizás el precio, la [Atma Pro LI8450AP](https://meli.la/1s19WgR) de vidrio a ~{{precio:MLA19693634:k}} con 4.980 calificaciones es la mejor relación precio-calidad. Para un batido individual portátil, la [Ninja Blast](https://meli.la/1CTc5Xx).` },
       { question: `¿Cuál es la mejor marca de licuadoras?`, answer: `No hay una sola: depende de qué priorices. [Oster](/guias/licuadora-oster) domina por durabilidad y service en el país; [Atma](/guias/licuadora-atma) por relación precio-calidad; [Philips](/guias/licuadora-philips) por potencia (1.000 W); y [Ninja](/guias/licuadora-portatil) es la única con opción portátil a batería. Para la mayoría, Oster es la apuesta más segura.` },
       { question: `¿Qué diferencia hay entre una licuadora de vaso, de mano y portátil?`, answer: `La de vaso es la clásica de la mesada (jarra sobre base con motor), para licuados, jugos y sopas. La de mano (mixer o minipimer, como la [Peabody PE-LMA327B](https://meli.la/2xEshc3)) no tiene jarra: licuás con una varilla directo en la olla, ideal para purés y cremas. La portátil (como la [Ninja Blast](https://meli.la/1CTc5Xx)) es un vaso individual con batería USB, para un batido donde estés. No son lo mismo ni se reemplazan.` },
       { question: `¿Conviene una licuadora de jarra de vidrio o de plástico?`, answer: `El vidrio no toma olor ni gusto y dura más; el plástico es más liviano pero se mancha y, en las económicas, se raja. Las reviews de la [Liliana AL310](https://meli.la/12cS1LU) reportan jarras de plástico rotas al mes. Si podés, priorizá vidrio: la [Atma Pro](https://meli.la/1s19WgR) lo trae por ~{{precio:MLA19693634:k}} y la [Oster Classic](https://meli.la/1UhsB6r) con vidrio grueso.` },
@@ -16369,7 +16373,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "list",
         items: [
           "[Perfumes árabes para mujer](/guias/perfumes-arabes-mujer) si buscás las opciones más femeninas del nicho",
-          "[Los 15 mejores perfumes árabes para hombre](/guias/mejores-perfumes-arabes-hombre) cubre más opciones masculinas",
+          "Nuestra guía de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) cubre más opciones masculinas",
           "[Lattafa: guía de la marca](/guias/lattafa-guia-marca) porque la mayoría de los amaderados top vienen de acá",
           "[Perfumes árabes y sus dupes](/guias/perfumes-arabes-dupes) si querés saber qué europeo caro imita cada uno"
         ]
@@ -16425,11 +16429,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: "Perfumes árabes para mujer: las 11 fragancias más deseadas (2026)",
     directAnswer: "El mejor perfume árabe de mujer en Argentina 2026 es el **Lattafa Yara Elixir** (alrededor de {{precio:MLA60836327:k}}): dulce con cítricos, 8 horas reales de duración y el más viral en TikTok Argentina. Para verano y uso de día conviene el Yara Tous; para empezar sin gastar mucho, el Mayar.",
     publishedDate: "2026-04-17",
-    updatedDate: "2026-09-28",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     quickPicks: [
       { productMlaId: "MLA60836327", label: "Nuestra elección", labelColor: "green", tagline: "Yara Elixir: el árabe femenino más viral. 8h de duración con buen anclaje." },
-      { productMlaId: "MLA40521028", label: "Para verano y día", labelColor: "blue", tagline: "Yara Tous: tropical-frutal con mango, coco y vainilla. Incluye estuche. 4.7⭐ con 471 reseñas." },
+      { productMlaId: "MLA40521028", label: "Para verano y día", labelColor: "blue", tagline: "Yara Tous: tropical-frutal con mango, coco y vainilla. Incluye estuche. {{rating:MLA40521028}}⭐ con {{reviews:MLA40521028}} reseñas." },
       { productMlaId: "MLA41304983", label: "Gourmand premium", labelColor: "amber", tagline: "Her Confession: floral gourmand con canela, jazmín y vainilla." },
       { productMlaId: "MLA25883660", label: "Para empezar", labelColor: "purple", tagline: "Mayar: floral fresco y accesible, la puerta de entrada al nicho." },
     ],
@@ -16473,7 +16477,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "Precio, antes que nada. Un perfume árabe femenino bueno cuesta entre $42.000 y $95.000 según la versión (los Yara, por ejemplo, van de $42.545 el Tous a $95.940 el original importado). Un occidental premium (Dior, Chanel, YSL) cuesta entre $250.000 y $500.000 importado. No es comparable."
+        content: "Precio, antes que nada. Un perfume árabe femenino bueno cuesta entre $42.000 y $95.000 según la versión (los Yara, por ejemplo, van de {{precio:MLA40521028:k}} el Tous a $95.940 el original importado). Un occidental premium (Dior, Chanel, YSL) cuesta entre $250.000 y $500.000 importado. No es comparable."
       },
       {
         type: "p",
@@ -16508,7 +16512,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "product-card",
         productMlaId: "MLA40521028",
-        description: "La versión tropical de la línea Yara. Mango, coco, jazmín y vainilla. Más fresca y diurna que el Yara Elixir. Rating 4.7 con 471 reseñas. Incluye estuche, ideal para regalar.",
+        description: "La versión tropical de la línea Yara. Mango, coco, jazmín y vainilla. Más fresca y diurna que el Yara Elixir. Rating {{rating:MLA40521028}} con {{reviews:MLA40521028}} reseñas. Incluye estuche, ideal para regalar.",
         ranking: 2
       },
       {
@@ -16530,7 +16534,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         productMlaId: "MLA53013853",
         label: "El whisky con vainilla",
         labelColor: "amber",
-        description: "El original de la línea Khamrah, lanzado en 2022. Habatoka, canela, vainilla y ámbar. Conocido como \"el perfume del whisky\" por su perfil dulce-licoroso y su frasco icónico tipo botella de whisky. Concentración Parfum (alta). Rating 4.8 con 749 reseñas. Vegano y libre de crueldad. Solo invierno y noche.",
+        description: "El original de la línea Khamrah, lanzado en 2022. Habatoka, canela, vainilla y ámbar. Conocido como \"el perfume del whisky\" por su perfil dulce-licoroso y su frasco icónico tipo botella de whisky. Concentración Parfum (alta). Rating {{rating:MLA53013853}} con {{reviews:MLA53013853}} reseñas. Vegano y libre de crueldad. Solo invierno y noche.",
         ranking: 4
       },
       {
@@ -16543,11 +16547,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "**Khamrah clásico ($51.484):** concentración **Parfum** (mayor que EDP), lanzamiento 2022, más dulce y gourmand puro sin nota de café, suele percibirse como \"más femenino\". 749 reseñas con rating 4.8. Crítica recurrente entre algunos usuarios: \"huele a aromatizante de auto con canela\"."
+        content: "**Khamrah clásico ({{precio:MLA53013853}}):** concentración **Parfum** (mayor que EDP), lanzamiento 2022, más dulce y gourmand puro sin nota de café, suele percibirse como \"más femenino\". {{reviews:MLA53013853}} reseñas con rating {{rating:MLA53013853}}. Crítica recurrente entre algunos usuarios: \"huele a aromatizante de auto con canela\"."
       },
       {
         type: "p",
-        content: "**Khamrah Qahwa ($47.846):** concentración EDP, lanzamiento 2023, la nota de café cambia todo — más sofisticado, más equilibrado, más versátil para hombres. 7.137 reseñas con rating 4.8 (volumen 10× mayor). La elección preferida cuando alguien busca un Khamrah \"con personalidad\"."
+        content: "**Khamrah Qahwa ({{precio:MLA31178643}}):** concentración EDP, lanzamiento 2023, la nota de café cambia todo — más sofisticado, más equilibrado, más versátil para hombres. {{reviews:MLA31178643}} reseñas con rating {{rating:MLA31178643}} (más del doble de volumen que el clásico). La elección preferida cuando alguien busca un Khamrah \"con personalidad\"."
       },
       {
         type: "p",
@@ -16562,7 +16566,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         productMlaId: "MLA31178643",
         label: "El más viral de TikTok",
         labelColor: "amber",
-        description: "La versión café de la línea Khamrah, lanzada en 2023. Apertura con bergamota, corazón de canela y nuez moscada, base de café oriental, vainilla y dátiles. Rating 4.8 con 7.137 reseñas. Vegano y libre de crueldad. Solo para invierno y noche."
+        description: "La versión café de la línea Khamrah, lanzada en 2023. Apertura con bergamota, corazón de canela y nuez moscada, base de café oriental, vainilla y dátiles. Rating {{rating:MLA31178643}} con {{reviews:MLA31178643}} reseñas. Vegano y libre de crueldad. Solo para invierno y noche."
       },
       {
         type: "h3",
@@ -16649,7 +16653,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         productMlaId: "MLA51612102",
         label: "Set para descubrir",
         labelColor: "purple",
-        description: "4 fragancias Yara × 25ml: original, Moi, Tous y Candy. La mejor inversión para conocer la línea. Rating 4.8 con 720 reseñas. Vegano y libre de crueldad."
+        description: "4 fragancias Yara × 25ml: original, Moi, Tous y Candy. La mejor inversión para conocer la línea. Rating {{rating:MLA51612102}} con {{reviews:MLA51612102}} reseñas. Vegano y libre de crueldad."
       },
       {
         type: "p",
@@ -16742,7 +16746,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         question: "¿Cuánto cuesta un perfume árabe femenino en Argentina?",
         answer:
-          "Un frasco de 100 ml bueno va de $42.000 a $95.000 según la versión. La línea Yara, por ejemplo, arranca cerca de $42.000 el Tous y llega a unos $96.000 el original importado. Los sets de descubrimiento, con varias fragancias en 25 ml, rondan los $64.000 y son la forma más barata de probar antes de comprar un frasco grande.",
+          "Un frasco de 100 ml bueno va de $42.000 a $95.000 según la versión. La línea Yara, por ejemplo, arranca cerca de {{precio:MLA40521028:k}} el Tous y llega a unos $96.000 el original importado. Los sets de descubrimiento, con varias fragancias en 25 ml cada una, como el Set My Yara Collection ({{precio:MLA51612102}}), sirven para probar varios perfiles antes de invertir en un frasco grande — no son la opción más barata, pero reparten el gasto entre más fragancias.",
       },
       {
         question: "¿Qué perfume árabe de mujer es el más vendido?",
@@ -16865,7 +16869,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "product-card", productMlaId: "MLA19053146", label: "El masculino con más reseñas", labelColor: "amber", description: "11.532 calificaciones con rating 4.8 — el más validado del segmento masculino. Marca americana de inspiración árabe-niche. Apertura cítrica con base de vainilla y ámbar. Comparado con YSL Y EDP." },
 
       { type: "h2", title: "Cómo elegir tu primer perfume árabe" },
-      { type: "p", content: "La mayoría de las guías te tiran 'los 10 mejores' y te dejan más confundido que antes. Voy a hacerlo distinto. Tres preguntas en orden, para llegar al perfume correcto. Y si venís con la decisión tomada, andá directo al ranking de [perfume árabe hombre](/guias/mejores-perfumes-arabes-hombre): te ahorra todo el camino." },
+      { type: "p", content: "La mayoría de las guías te tiran 'los 10 mejores' y te dejan más confundido que antes. Voy a hacerlo distinto. Tres preguntas en orden, para llegar al perfume correcto. Y si venís con la decisión tomada, andá directo al ranking de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre): te ahorra todo el camino." },
 
       { type: "h3", title: "Pregunta 1: ¿Para qué uso?" },
       { type: "p", content: "**Daily driver.** Algo que te puedas poner sin pensar a las 8 de la mañana sin invadir el ascensor ni quedar pegado en la oficina. Perfiles versátiles, proyección moderada, base limpia. Acá entran los frescos-aromáticos y los amaderados ligeros." },
@@ -18440,7 +18444,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "Estos cuatro cubren los clones masculinos más pedidos. Si querés el panorama completo de la categoría [perfume árabe hombre](/guias/mejores-perfumes-arabes-hombre) más allá de los dupes, el ranking general ordena todo el segmento."
+        content: "Estos cuatro cubren los clones masculinos más pedidos. Si querés el panorama completo de la categoría de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) más allá de los dupes, el ranking general ordena todo el segmento."
       },
       {
         type: "h2",
@@ -25447,10 +25451,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Ventilador de pie: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene el **[Peabody PE-VP1860N](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856)** (alrededor de {{precio:MLA41606856:k}}): el mejor calificado de esta guía, con altura ajustable y 59 dB de ruido declarado. Si buscás el precio más bajo con el mayor respaldo de compradores, el [Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110), el más vendido de Argentina en esta categoría. Si querés control remoto, el [Kanji Home KJH-FH2012](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448); y si preferís aspas de metal en formato 3 en 1, la [Liliana VP20K](/producto/ventilador-liliana-vp20k-3-en-1-de-pie-turbo-pared-20-3-aspas-metalicas-mla41701462).`,
     publishedDate: "2026-08-03",
-    updatedDate: "2026-09-07",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 8,
-    standfirst: `Un ventilador de pie va de {{precio:MLA19884110:k}} (el más vendido) a {{precio:MLA41701462:k}} (el de aspas de metal con formato 3 en 1). La decisión real pasa por rating, control remoto y ruido declarado, no solo por precio. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
+    standfirst: `Un ventilador de pie va de {{precio:MLA19884110:k}} (el más vendido) a {{precio:MLA29273448:k}} (el de control remoto). La decisión real pasa por rating, control remoto y ruido declarado, no solo por precio. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA41606856", label: "Mejor elección general", labelColor: "green", tagline: "Peabody PE-VP1860N: el mejor calificado, con altura ajustable y 59 dB declarados" },
       { productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", tagline: "Winco W118: 10.551 opiniones reales, el precio más bajo de esta guía" },
@@ -25482,7 +25486,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `2. Winco W118 — el más vendido` },
       { type: "product-card", productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", ranking: 2, description: `3 en 1 (mesa, pared y pie), 5 aspas de aluminio y función turbo. 4.5 estrellas en 10.551 calificaciones, el precio más bajo de la guía.` },
-      { type: "p", content: `Por lejos el más vendido de esta categoría en Argentina: {{reviews:MLA19884110}} calificaciones reales, casi siete veces más que el Peabody ({{reviews:MLA41606856}}). Suma función 3 en 1 (mesa, pared o pie) y modo turbo, a alrededor de {{precio:MLA19884110:k}}, el más barato de esta guía.` },
+      { type: "p", content: `Por lejos el más vendido de esta categoría en Argentina: {{reviews:MLA19884110}} calificaciones reales, más de cinco veces las del Peabody ({{reviews:MLA41606856}}). Suma función 3 en 1 (mesa, pared o pie) y modo turbo, a alrededor de {{precio:MLA19884110:k}}, el más barato de esta guía.` },
       { type: "p", content: `Las contras honestas: la propia ficha técnica lo declara "no silencioso" (aunque varias reseñas lo describen distinto, hay contradicción entre fuentes), sin altura ajustable y con un armado que varias reseñas describen como poco claro.` },
       { type: "pull-quote", content: `"Excelente!!! liviano, tira mucho viento!!! bien piola el viento!!! no es ruidoso!!!"`, attribution: `Opinión verificada en MercadoLibre` },
 
@@ -25506,7 +25510,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cómo elegir tu ventilador de pie`, id: "como-elegir" },
       { type: "h3", title: `¿Rating alto o volumen de reseñas?` },
-      { type: "p", content: `Los cuatro de esta guía tienen entre 4.5 y 4.8 estrellas, una diferencia chica. Lo que más cambia es el volumen: el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) tiene {{reviews:MLA19884110}} opiniones, casi siete veces más que el [Peabody](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856) ({{reviews:MLA41606856}}) y mucho más que las {{reviews:MLA29273448}} del [Kanji](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448). Con más de 300 reseñas ya hay una base sólida para confiar en el rating; por debajo de eso, conviene leer los comentarios de texto antes de decidir.` },
+      { type: "p", content: `Los cuatro de esta guía tienen entre 4.5 y 4.8 estrellas, una diferencia chica. Lo que más cambia es el volumen: el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) tiene {{reviews:MLA19884110}} opiniones, más de cinco veces las del [Peabody](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856) ({{reviews:MLA41606856}}) y mucho más que las {{reviews:MLA29273448}} del [Kanji](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448). Con más de 300 reseñas ya hay una base sólida para confiar en el rating; por debajo de eso, conviene leer los comentarios de texto antes de decidir.` },
       { type: "h3", title: `¿Control remoto o ahorro?` },
       { type: "p", content: `Solo el [Kanji Home](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448) lo incluye entre estos cuatro, a un precio medio. Si el control remoto no es indispensable, el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) cubre lo esencial a un precio bastante menor.` },
       { type: "h3", title: `¿Aspas de plástico, aluminio o metal?` },
@@ -27037,12 +27041,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Alarma para casa: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene el **[Kit PST G30](/producto/kit-alarma-hogar-pst-g30-inalambrico-4-sensores-wifi-y-sirena-externa-mla28261746)** (alrededor de {{precio:MLA28261746:k}}): el más completo y con más reseñas reales de esta guía. Si buscás el kit más económico, el **[i-tob KIT4s](/producto/alarma-inalambrica-i-tob-it-wgp-kit4s-wifi-gsm-casa-con-sensores-y-sirena-mla58030955)**. Si priorizás el respaldo de una marca global con monitoreo por app, el **[Hikvision AXHome](/producto/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor-mla43987591)**. Y si solo necesitás cubrir un punto de exterior sin instalar una central, el **[sensor solar Tuya](/producto/sensor-de-movimiento-inalambrico-tuya-solar-wifi-y-433mhz-alarma-blanco-mla45993557)**.`,
     publishedDate: "2026-08-03",
-    updatedDate: "2026-07-19",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 8,
     standfirst: `Un kit de alarma para casa va de {{precio:MLA58030955:k}} (el más económico) a {{precio:MLA43987591:k}} (el de mayor cobertura). La diferencia real no es solo el precio: es cuántos sensores trae, si tiene respaldo celular además de WiFi, y qué tan bien funciona ese respaldo en la práctica. Comparamos 4 opciones con precios reales de MercadoLibre Argentina y las contras que cuentan los compradores.`,
     quickPicks: [
-      { productMlaId: "MLA28261746", label: "Mejor elección general", labelColor: "green", tagline: "PST G30: el kit más completo, 600 opiniones reales" },
+      { productMlaId: "MLA28261746", label: "Mejor elección general", labelColor: "green", tagline: "PST G30: el kit más completo, {{reviews:MLA28261746}} opiniones reales" },
       { productMlaId: "MLA58030955", label: "La más económica", labelColor: "slate", tagline: "i-tob KIT4s: kit completo al menor precio" },
       { productMlaId: "MLA43987591", label: "Monitoreo por app", labelColor: "blue", tagline: "Hikvision AXHome: marca global, WiFi + 4G" },
       { productMlaId: "MLA45993557", label: "Para exterior sin central", labelColor: "purple", tagline: "Sensor solar Tuya: standalone, carga solar" },
@@ -27060,6 +27064,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "warning", content: `Ninguno de los 4 productos de esta guía —ni sus fichas de MercadoLibre ni las páginas oficiales de fabricante que revisamos— menciona homologación ENACOM de forma explícita. Es un patrón generalizado en esta categoría en MercadoLibre Argentina. No encontramos denuncias de fallas de seguridad graves en las reseñas reales de los 3 kits con historial: las contras reales que reportan los compradores son de conectividad y de instalación (WiFi que no pasa a 4G automático, cable de sirena no incluido, manual confuso), no de seguridad del dispositivo en sí.` },
 
+      { type: "h2", title: `¿Qué alarma para casa conviene en Argentina?`, id: "que-alarma-conviene" },
+      { type: "p", content: `Para la mayoría de los hogares, la alarma para casa que más conviene en Argentina es el **Kit PST G30**: trae central táctil, 4 sensores y sirena interior y exterior, con el respaldo de reseñas más grande de esta comparación. Si el presupuesto manda, el **i-tob KIT4s** cubre lo mismo por menos. Si preferís una marca de seguridad global con monitoreo desde el celular, el **Hikvision AXHome** es la opción. Y si solo necesitás cubrir un patio o un garaje sin instalar una central completa, el **sensor solar Tuya** resuelve eso solo, con carga solar y sin cables.` },
+
       { type: "h2", title: `Qué mirar antes de comprar una alarma para casa`, id: "que-mirar" },
       { type: "p", content: `Primero, **qué incluye el kit**: cuántos sensores de movimiento y de puerta/ventana trae, y si la sirena es interior, exterior, o ambas. Segundo, la **conectividad de respaldo**: si además del WiFi tiene chip celular (GSM/4G) para seguir avisando cuando se corta internet, y si ese paso es automático o hay que activarlo manualmente. Tercero, si necesitás **cubrir toda la casa** con una central, o solo **un punto puntual** (patio, garaje) donde un sensor standalone alcanza.` },
       { type: "p", content: `Un dato importante que se repite en las reseñas de la categoría: la mayoría de los reclamos post-compra son de conectividad de respaldo (el paso a la red celular no siempre es automático) o de instalación (dónde ubicar la central, si el cable de la sirena viene incluido), no de fallas del sensor o la sirena en sí.` },
@@ -27067,13 +27074,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Las mejores alarmas para casa 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Kit PST G30 — mejor elección general` },
-      { type: "product-card", productMlaId: "MLA28261746", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `Central táctil, 4 sensores, sirena interior y exterior, WiFi + GSM. 4.6 estrellas en 600 calificaciones, el más completo de esta guía.` },
+      { type: "product-card", productMlaId: "MLA28261746", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `Central táctil, 4 sensores, sirena interior y exterior, WiFi + GSM. {{rating:MLA28261746}} estrellas en {{reviews:MLA28261746}} calificaciones, el más completo de esta guía.` },
       { type: "p", content: `El kit más completo y con más reseñas reales de esta guía, a alrededor de {{precio:MLA28261746:k}}.` },
       { type: "p", content: `La contra real: la central y el tablero están en la misma unidad, conviene instalarla en un lugar oculto.` },
       { type: "pull-quote", content: `"Tenía desconfianza pero funciona perfectamente... te avisa en el momento al celular. Lo malo que el manual viene en inglés, pero youtube me salvó."`, attribution: `Opinión verificada en MercadoLibre (33 votos útiles)` },
 
       { type: "h3", title: `2. i-tob KIT4s — la más económica` },
-      { type: "product-card", productMlaId: "MLA58030955", label: "La más económica", labelColor: "slate", ranking: 2, description: `Kit completo con WiFi + GSM + PSTN. 4.6 estrellas en 291 calificaciones, el kit completo más barato de esta guía.` },
+      { type: "product-card", productMlaId: "MLA58030955", label: "La más económica", labelColor: "slate", ranking: 2, description: `Kit completo con WiFi + GSM + PSTN. {{rating:MLA58030955}} estrellas en {{reviews:MLA58030955}} calificaciones, el kit completo más barato de esta guía.` },
       { type: "p", content: `El kit completo más económico de esta guía, a alrededor de {{precio:MLA58030955:k}}, con triple conectividad.` },
       { type: "p", content: `La contra real: si comprás la versión con sirena exterior, el cable no viene incluido, según una reseña real.` },
 
@@ -28752,15 +28759,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     silo: "movilidad",
     pillar: true,
     title: `Monopatín eléctrico: cuál comprar en Argentina [2026]`,
-    seoTitle: `Monopatín Eléctrico: Cuál Comprar en Argentina [2026]`,
-    metaDescription: `Comparamos los monopatines eléctricos más vendidos de Argentina: Gadnic, Xiaomi, Daihatsu y Logus. Precios y reseñas reales, y cuál conviene según tu uso.`,
+    seoTitle: `Monopatín Eléctrico en Argentina 2026: Precios y Cuál Conviene`,
+    metaDescription: `Los monopatines eléctricos más vendidos de Argentina (Gadnic, Xiaomi, Daihatsu), con precio real, autonomía y las contras que cuentan los compradores.`,
     ogTitle: `Monopatín eléctrico: cuál comprar en Argentina`,
     ogDescription: `De la más elegida a la de marca internacional: monopatines eléctricos comparados por precio real, respaldo de reseñas y autonomía verificada contra reseñas, con contras honestos incluidos.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_953371-MLA99453599262_112025-O.webp`,
     h1: `Monopatín eléctrico: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene el **[Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952)** (alrededor de {{precio:MLA49998952:k}}): la mayor base de reseñas de esta comparativa y hoy también el más barato entre las opciones para adultos. Para marca internacional, el **[Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626)**. Para mayor autonomía y soporte de peso, el **[Daihatsu V200](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728)** (35 km declarados, 120 kg). Y si querés el mejor rating con buen respaldo, el **[Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780)**.`,
     publishedDate: "2026-08-06",
-    updatedDate: "2026-11-02",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 10,
     standfirst: `Un monopatín eléctrico va de {{precio:MLA49998952:k}} (el más barato entre las opciones para adultos de esta comparativa) a {{precio:MLA57835728:k}} (el más caro). Comparamos monopatines eléctricos reales de MercadoLibre Argentina por precio, respaldo de reseñas y autonomía verificada contra reseñas de compradores (no solo lo que dice el título), con contras honestos incluidos.`,
@@ -32884,38 +32891,40 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Mejor Hidrolavadora en Argentina 2026: 6 Modelos Comparados`,
     seoTitle: `Mejor Hidrolavadora en Argentina 2026: 6 Modelos Comparados`,
-    metaDescription: `6 hidrolavadoras de MercadoLibre comparadas: la más elegida tiene más de 18.000 opiniones, es la más barata y da más presión que dos modelos más caros.`,
+    metaDescription: `6 hidrolavadoras de MercadoLibre comparadas: la más elegida tiene más de 18.000 opiniones y da más presión que una bastante más cara.`,
     ogTitle: `Mejor hidrolavadora en Argentina 2026: 6 modelos comparados`,
     ogDescription: `6 hidrolavadoras comparadas por presión, caudal, peso, manguera y ruedas. Los kilovatios no predicen la presión, y lo demostramos con la ficha de cada una.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_870020-MLA110125632865_042026-O.webp`,
     h1: `Hidrolavadora: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: es la más barata de esta comparativa, acumula más de 18.000 opiniones y declara 110 bar, más presión que dos modelos más caros, uno de ellos casi al doble de precio. Si necesitás alcance sin mover el equipo, la **[Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598)** trae 8 metros de manguera. Si el tema es subirla y guardarla, la **[Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674)** pesa 4 kg.`,
+    directAnswer: `Para la mayoría conviene la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: es la más elegida de esta comparativa, acumula más de 18.000 opiniones y declara 110 bar, más presión que la Kärcher pese a costar bastante menos. Si buscás el precio más bajo, la **[Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544)** es la más económica del grupo. Si necesitás más presión y caudal, la **[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)** declara 150 bar. Si el tema es subirla y guardarla, la **[Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674)** pesa 4 kg.`,
     publishedDate: "2026-08-18",
-    updatedDate: "2026-10-12",
+    updatedDate: "2026-11-30",
     hasDisclosure: true,
     readingTime: 11,
-    standfirst: `Una hidrolavadora va de {{precio:MLA53151118:k}} a {{precio:MLA36781598:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina campo por campo, y apareció algo que rompe la intuición: **la potencia en kilovatios no predice la presión que entrega**.`,
+    standfirst: `Una hidrolavadora va de {{precio:MLA54474544:k}} a {{precio:MLA58515674:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina campo por campo, y apareció algo que rompe la intuición: **la potencia en kilovatios no predice la presión que entrega**.`,
     quickPicks: [
-      { productMlaId: "MLA53151118", label: "La más elegida", labelColor: "green", tagline: "Trent HLT203: más de 18.000 opiniones y la más barata del grupo" },
-      { productMlaId: "MLA36781598", label: "La más potente", labelColor: "purple", tagline: "Trent HLT407: 2 kW, 150 bar y manguera de 8 metros" },
+      { productMlaId: "MLA53151118", label: "La más elegida", labelColor: "green", tagline: "Trent HLT203: más de 18.000 opiniones, la más elegida del grupo" },
+      { productMlaId: "MLA54474544", label: "La más económica", labelColor: "slate", tagline: "Pektra PKT1400: la más barata de esta comparativa" },
       { productMlaId: "MLA58515674", label: "El peso más bajo", labelColor: "blue", tagline: "Kärcher Práctica Black: 4 kg, el más bajo de las cinco que lo declaran" },
-      { productMlaId: "MLA24093230", label: "El caudal más alto", labelColor: "amber", tagline: "Gamma Master Wash 2400: 8 litros por minuto declarados" },
+      { productMlaId: "MLA24093230", label: "El caudal más alto", labelColor: "amber", tagline: "Gamma Master Wash 2400: 150 bar y 8 litros por minuto declarados" },
     ],
     intro: [
       `Elegir una **hidrolavadora** parece una decisión de potencia y no lo es. El número que las publicaciones ponen más grande son los vatios, pero lo que saca el verdín de una vereda es la **presión**, que se mide en bar, y lo que define cuánto tarda en enjuagar es el **caudal**, que se mide en litros por minuto. Son tres datos distintos y no van siempre juntos.`,
-      `Comparamos 6 hidrolavadoras reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **la más barata del grupo declara más presión que dos modelos más caros, y uno de ellos cuesta casi el doble**.`,
+      `Comparamos 6 hidrolavadoras reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **la más elegida del grupo declara más presión que una bastante más cara**.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_870020-MLA110125632865_042026-O.webp", alt: `Hidrolavadora eléctrica de alta presión con lanza y depósito de espuma` },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)** es la más barata y por lejos la más elegida, con **{{reviews:MLA53151118}} opiniones**. Declara 110 bar, más que la Kärcher y que la Pektra, que cuestan más. Su límite real es la manguera de 3 metros y que no trae ruedas.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)** es por lejos la más elegida, con **{{reviews:MLA53151118}} opiniones**. Declara 110 bar, más que la Kärcher, que cuesta bastante más — aunque no es la más barata del grupo: ese lugar es de la **Pektra**. Su límite real es la manguera de 3 metros y que no trae ruedas.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Los kilovatios no predicen la presión", content: `Este es el dato que ordena toda la guía. La **Pektra declara 1,4 kW y 90 bar**. La **Trent HLT203 declara 1,2 kW y 110 bar**: menos potencia y más presión, por menos plata. La **Kärcher declara 1,4 kW y 103 bar**, también por debajo de la Trent barata pese a costar casi el doble. Si comparás solo vatios, vas a elegir mal.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Los kilovatios no predicen la presión", content: `Este es el dato que ordena toda la guía. La **Pektra declara 1,4 kW y 90 bar**. La **Trent HLT203 declara 1,2 kW y 110 bar**: menos potencia y más presión, pese a costar bastante más. La **Kärcher declara 1,4 kW y 103 bar**, también por debajo de la Trent pese a costar bastante más todavía. Si comparás solo vatios, vas a elegir mal.` },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos de la categoría de hidrolavadoras de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-08-18 (precios revisados de nuevo el 2026-10-12): precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos cinco campos que deciden la compra y que casi nadie destaca: **presión máxima en bar**, **caudal en litros por minuto**, **peso**, **largo de manguera** y **si trae ruedas**. Cuando un dato no está en la ficha, lo decimos en vez de estimarlo. Cuando algo sale de una reseña y no de la ficha, también lo aclaramos. Los precios se verifican automáticamente contra MercadoLibre.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos de la categoría de hidrolavadoras de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-08-18 (precios y stock revisados de nuevo el 2026-11-30): precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos cinco campos que deciden la compra y que casi nadie destaca: **presión máxima en bar**, **caudal en litros por minuto**, **peso**, **largo de manguera** y **si trae ruedas**. Cuando un dato no está en la ficha, lo decimos en vez de estimarlo. Cuando algo sale de una reseña y no de la ficha, también lo aclaramos. Los precios se verifican automáticamente contra MercadoLibre.` },
+
+      { type: "warning", content: `La **Trent HLT407** (la de 2 kW y manguera de 8 metros) está sin stock en MercadoLibre al 2026-11-30. La dejamos en la comparativa de más abajo como referencia de specs, pero no la recomendamos para comprar hoy: si volviera a tener stock, es la opción con más alcance de manguera del grupo.` },
 
       { type: "h2", title: `¿Qué hidrolavadora conviene comprar?`, id: "que-conviene" },
-      { type: "p", content: `Para la mayoría, la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: es la más barata de las seis, declara 110 bar (más presión que otros dos modelos más caros) y acumula más de 18.000 opiniones, el respaldo más alto de esta comparativa. Si necesitás manguera larga para no mover el equipo, la [Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598) trae 8 metros. Si la vas a subir y bajar seguido, la [Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674) pesa 4 kg, la más liviana del grupo.` },
+      { type: "p", content: `Para la mayoría, la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: es la más elegida de las seis, declara 110 bar (más presión que la Kärcher, que cuesta bastante más) y acumula más de 18.000 opiniones, el respaldo más alto de esta comparativa. Si buscás el precio más bajo, la [Pektra](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544) es la más económica del grupo. Si necesitás más presión y caudal, la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) declara 150 bar. Si la vas a subir y bajar seguido, la [Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674) pesa 4 kg, la más liviana del grupo.` },
 
       { type: "h2", title: `Los cinco datos que deciden la compra`, id: "que-mirar" },
       { type: "p", content: `**Presión máxima, en bar.** Es la fuerza con la que sale el agua y lo que decide si despega mugre pegada o solo la moja. Acá van de **90 a 150 bar**. Como referencia práctica: para lavar el auto alcanza con 90 a 110, y para verdín, vereda o techo conviene estar de 120 para arriba.` },
@@ -32931,20 +32940,20 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         ["[Tivoli HLT-100](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210)", "{{precio:MLA55764210}}", "125 bar", "No declarado", "6,3 kg", "5 m", "{{reviews:MLA55764210}}"],
         ["[Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674)", "{{precio:MLA58515674}}", "103 bar", "5 l/min", "4 kg", "4 m", "{{reviews:MLA58515674}}"],
         ["[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)", "{{precio:MLA24093230}}", "150 bar", "8 l/min", "8 kg", "5 m", "{{reviews:MLA24093230}}"],
-        ["[Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598)", "{{precio:MLA36781598}}", "150 bar", "7,5 l/min", "9 kg", "8 m", "{{reviews:MLA36781598}}"],
+        ["[Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598) (sin stock)", "{{precio:MLA36781598}}", "150 bar", "7,5 l/min", "9 kg", "8 m", "{{reviews:MLA36781598}}"],
       ] },
 
       { type: "h2", title: `Las 6 hidrolavadoras, una por una`, id: "ranking" },
 
       { type: "h3", title: `1. Trent HLT203` },
-      { type: "product-card", productMlaId: "MLA53151118", label: "La más elegida", labelColor: "green", ranking: 1, description: "La más barata de esta comparativa y la de más respaldo por lejos: {{reviews:MLA53151118}} opiniones con {{rating:MLA53151118}}. Declara 110 bar pese a tener la potencia más baja del grupo." },
+      { type: "product-card", productMlaId: "MLA53151118", label: "La más elegida", labelColor: "green", ranking: 1, description: "La más elegida de esta comparativa y la de más respaldo por lejos: {{reviews:MLA53151118}} opiniones con {{rating:MLA53151118}}. Declara 110 bar pese a tener la potencia más baja del grupo." },
       { type: "p", content: `Es la que compraría la mayoría, y el motivo no es solo el precio. Declara **110 bar** con **1,2 kW**, la potencia más baja de las seis: entrega más presión que la Kärcher y que la Pektra, las dos con 1,4 kW. Trae **depósito de espuma** y **apagado automático**, y declara **bomba de acero**.` },
       { type: "p", content: `Lo que resigna es formato: **manguera de 3 metros**, la más corta de las cinco que la declaran, y **sin ruedas**. Una opinión aporta el dato más útil de todos, que ninguna ficha declara: aguantó unos **25 minutos de uso continuo** sin que se le calentara el motor. Otra aclara algo honesto: a chorro más abierto, limpia menos.` },
 
-      { type: "h3", title: `2. Trent HLT407 Profesional` },
-      { type: "product-card", productMlaId: "MLA36781598", label: "La más potente", labelColor: "purple", ranking: 2, description: "2 kW y 150 bar, la presión más alta del grupo junto con la Gamma. Manguera de 8 metros, la más larga de las cinco que la declaran." },
-      { type: "p", content: `Es **la más potente de esta comparativa** con **2 kW**, y comparte con la Gamma los **150 bar**. Pero su diferencia real no está ahí: está en la **manguera de 8 metros**, la más larga de las cinco que la declaran. Son 5 metros más que la Trent barata, y eso decide si das la vuelta a un auto sin mover el equipo.` },
-      { type: "p", content: `También es **la más cara de las seis** y **la más pesada de las cinco que declaran peso**, con 9 kg, aunque trae ruedas. Y acá va la contra concreta: una opinión con 4 de 5 apunta a **la precariedad de las ruedas plásticas**, que describe como endebles en sus ejes. Otra menciona que hace ruido. Con **{{reviews:MLA36781598}} opiniones** es la segunda más respaldada del grupo.` },
+      { type: "h3", title: `2. Trent HLT407 Profesional (sin stock al 2026-11-30)` },
+      { type: "product-card", productMlaId: "MLA36781598", label: "Sin stock", labelColor: "slate", ranking: 2, description: "2 kW y 150 bar, la presión más alta del grupo junto con la Gamma. Manguera de 8 metros, la más larga de las cinco que la declaran. Sin stock verificado al 2026-11-30." },
+      { type: "p", content: `La dejamos en la comparativa porque es un dato de referencia real, pero **no tiene stock en MercadoLibre al 2026-11-30**. Cuando lo tenía, su diferencial era la **manguera de 8 metros**, la más larga de las cinco que la declaran: 5 metros más que la Trent HLT203, lo suficiente para dar la vuelta a un auto sin mover el equipo. Comparte con la Gamma los **150 bar**, la presión más alta del grupo.` },
+      { type: "p", content: `Era también **la más pesada de las cinco que declaran peso**, con 9 kg, aunque traía ruedas. Contra que quedó documentada en sus reseñas: una opinión con 4 de 5 apuntaba a **la precariedad de las ruedas plásticas**, que describe como endebles en sus ejes. Otra menciona que hacía ruido. Si vuelve a stock, es la opción con más alcance de manguera de esta comparativa.` },
 
       { type: "h3", title: `3. Gamma Master Wash 2400` },
       { type: "product-card", productMlaId: "MLA24093230", label: "El caudal más alto", labelColor: "amber", ranking: 3, description: "150 bar y 8 l/min, el caudal más alto de las cinco que lo declaran. Trae ruedas, espuma, apagado automático y manguera de 5 metros." },
@@ -32954,30 +32963,30 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `4. Kärcher Práctica Black` },
       { type: "product-card", productMlaId: "MLA58515674", label: "El peso más bajo", labelColor: "blue", ranking: 4, description: "4 kg, el peso más bajo de las cinco que lo declaran. De la marca de referencia del rubro, con apagado automático y accesorios que se guardan en el equipo." },
       { type: "p", content: `Es la de la marca de referencia y **la más liviana de las cinco que declaran peso**, con **4 kg**. Guarda los accesorios en el propio cuerpo, así que es la más cómoda de subir a una terraza o de meter en un placard.` },
-      { type: "p", content: `Pero el precio pide claridad: por **{{precio:MLA58515674}}** entrega **menos presión que la Trent más barata del grupo**, que declara 110 bar por casi la mitad de precio. Además **no trae ruedas** y es **la única de esta comparativa que declara no traer depósito de espuma**, así que el jabón va aparte. Lo que se compra acá es respaldo de marca, tamaño y prolijidad, no la mejor presión por peso.` },
+      { type: "p", content: `Pero el precio pide claridad: por **{{precio:MLA58515674}}** entrega **menos presión que la Trent HLT203**, que declara 110 bar costando bastante menos. Además **no trae ruedas** y es **la única de esta comparativa que declara no traer depósito de espuma**, así que el jabón va aparte. Lo que se compra acá es respaldo de marca, tamaño y prolijidad, no la mejor presión por peso.` },
 
       { type: "h3", title: `5. Tivoli HLT-100` },
-      { type: "product-card", productMlaId: "MLA55764210", label: "El medio del grupo", labelColor: "slate", ranking: 5, description: "125 bar y 1,6 kW, con ruedas y manguera de 5 metros. Es la que menos opiniones acumula de esta comparativa." },
-      { type: "p", content: `Ocupa un lugar cómodo del medio: **125 bar** y **1,6 kW**, con dos cosas que las dos más baratas no tienen: **ruedas** y **manguera de 5 metros**. Con 6,3 kg queda justo en el medio de las cinco que declaran peso.` },
+      { type: "product-card", productMlaId: "MLA55764210", label: "Peso intermedio", labelColor: "slate", ranking: 5, description: "125 bar y 1,6 kW, con ruedas y manguera de 5 metros. Es la que menos opiniones acumula de esta comparativa." },
+      { type: "p", content: `Es la segunda más barata del grupo, y suma dos cosas que ni la Trent HLT203 ni la Kärcher (las dos más caras) tienen: **ruedas** y **manguera de 5 metros**. Con 6,3 kg queda justo en el medio de las cinco que declaran peso.` },
       { type: "p", content: `Lo que hay que saber: es **la que menos respaldo tiene de esta comparativa**, con **{{reviews:MLA55764210}} opiniones**, aunque su nota sea {{rating:MLA55764210}}. Y su ficha **no declara caudal**, así que en ese campo no se la puede comparar con el resto. Una opinión cuenta que la usó cuatro o cinco horas seguidas entre pisos y techo.` },
 
       { type: "h3", title: `6. Pektra PKT1400` },
       { type: "product-card", productMlaId: "MLA54474544", label: "La más básica", labelColor: "slate", ranking: 6, description: "90 bar, la presión más baja de esta comparativa. Portátil según su ficha, orientada a auto, patios y exteriores." },
-      { type: "p", content: `Es la del planteo más modesto y conviene decirlo de entrada: **90 bar, la presión más baja de las seis**, aunque declare **1,4 kW**, más potencia que la Trent barata que llega a 110 bar. Es el mejor ejemplo de que los kilovatios no predicen la presión.` },
+      { type: "p", content: `Es la del planteo más modesto y conviene decirlo de entrada: **90 bar, la presión más baja de las seis**, aunque declare **1,4 kW**, más potencia que la Trent HLT203 que llega a 110 bar. Es el mejor ejemplo de que los kilovatios no predicen la presión.` },
       { type: "p", content: `Sirve para auto, moto, bicicleta y pisos, que es a lo que la orienta su propia ficha. No sirve si el plan es techo o vereda con años de mugre. Dos huecos a mirar: **no declara peso ni largo de manguera**, así que en esos dos campos no se la puede comparar de igual a igual. Una opinión rescata el corte de motor al soltar el gatillo, aunque la ficha no lo declara.` },
 
       { type: "h2", title: `Qué hidrolavadora comprar según para qué`, id: "como-elegir" },
-      { type: "p", content: `**Para lavar el auto y poco más.** Con 90 a 110 bar alcanza. La [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118) es la opción obvia por precio y respaldo, y su depósito de espuma ayuda. Si querés algo todavía más simple, la [Pektra](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544).` },
-      { type: "p", content: `**Para vereda, patio o verdín.** Acá conviene estar de 120 bar para arriba: la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) o la [Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598), que declaran 150. La Gamma suma el caudal más alto; la Trent, la manguera más larga.` },
+      { type: "p", content: `**Para lavar el auto y poco más.** Con 90 a 110 bar alcanza. La [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118) es la opción obvia por respaldo de reseñas, y su depósito de espuma ayuda. Si buscás el precio más bajo, la [Pektra](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544).` },
+      { type: "p", content: `**Para vereda, patio o verdín.** Acá conviene estar de 120 bar para arriba: la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) declara 150 bar, la presión más alta de las disponibles hoy, y suma el caudal más alto del grupo (la Trent HLT407 empata en presión, pero está sin stock).` },
       { type: "p", content: `**Si la vas a subir y bajar seguido.** El peso manda sobre todo lo demás. La [Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674) con 4 kg declara el peso más bajo de las cinco que lo publican, y guarda los accesorios encima.` },
-      { type: "p", content: `**Si no querés estar moviendo el equipo.** Mirá la manguera antes que la presión. Con 3 metros vas a arrastrar el aparato cada dos minutos; con los 8 de la [Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598) lavás un frente entero desde un solo lugar.` },
+      { type: "p", content: `**Si no querés estar moviendo el equipo.** Mirá la manguera antes que la presión. Con 3 metros vas a arrastrar el aparato cada dos minutos; entre las disponibles hoy, la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) y la [Tivoli HLT-100](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210) dan 5 metros. La Trent HLT407 tenía 8 metros, la más larga del grupo, pero está sin stock.` },
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "Ninguna de las seis es apta para agua caliente", content: `De las seis, **cinco declaran expresamente que no son aptas para agua caliente** y la restante no declara el campo. Es una limitación del rubro doméstico entero, no de un modelo puntual: conectarlas a agua caliente puede dañar la bomba. Si necesitás agua caliente, estás buscando otra categoría de equipo.` },
 
-      { type: "verdict", content: `Si tuviéramos que elegir una sola, la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: es la más barata, declara más presión que dos equipos más caros, uno de ellos casi al doble de precio, y tiene **{{reviews:MLA53151118}} opiniones** detrás, un respaldo que ninguna otra del grupo se acerca a igualar. Sabiendo que vas a mover el equipo seguido, porque la manguera es corta y no trae ruedas. Si eso te molesta y podés estirar el presupuesto, la **[Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598)** resuelve justo ese problema con 8 metros de manguera.` },
+      { type: "verdict", content: `Si tuviéramos que elegir una sola, la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**: declara más presión que la Kärcher, que cuesta bastante más, y tiene **{{reviews:MLA53151118}} opiniones** detrás, un respaldo que ninguna otra del grupo se acerca a igualar. Sabiendo que vas a mover el equipo seguido, porque la manguera es corta y no trae ruedas. Si eso te molesta, hoy la mejor opción disponible es la **[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)**, con 150 bar y el caudal más alto. Y si el precio manda, la **[Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544)** es la más barata de las seis.` },
     ],
     faq: [
-      { question: `¿Cuál es la mejor hidrolavadora en Argentina?`, answer: `Depende de para qué. Por relación precio y respaldo, la [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118), que es la más barata de esta comparativa y acumula {{reviews:MLA53151118}} opiniones. Por presión, la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) y la [Trent HLT407](/producto/hidrolavadora-trent-hlt407-profesional-2-kw-150-bar-manguera-de-8-m-mla36781598) empatan en 150 bar. Por peso, la [Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674) con 4 kg.` },
+      { question: `¿Cuál es la mejor hidrolavadora en Argentina?`, answer: `Depende de para qué. Por respaldo de reseñas, la [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118), la más elegida de esta comparativa con {{reviews:MLA53151118}} opiniones. Por presión, la [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) con 150 bar (la Trent HLT407 empata en presión, pero está sin stock). Por precio, la [Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544), la más barata del grupo. Por peso, la [Kärcher Práctica Black](/producto/hidrolavadora-karcher-practica-black-103-bar-1-4-kw-4-kilos-mla58515674) con 4 kg.` },
       { question: `¿Cuántos bar necesito para lavar el auto?`, answer: `Con 90 a 110 bar alcanza de sobra. Todas las de esta guía superan ese piso, incluso la más baja, que declara 90 bar. Para el auto conviene más mirar el depósito de espuma y el largo de la manguera que la presión máxima: con mucha presión y la lanza muy cerca podés dañar la pintura.` },
       { question: `¿Más vatios significa más presión?`, answer: `No, y es el error más común. En esta comparativa la Trent HLT203 declara 1,2 kW y 110 bar, mientras que la Pektra declara 1,4 kW y 90 bar: más potencia y menos presión. La Kärcher, también de 1,4 kW, declara 103 bar. Los vatios miden lo que consume el motor, no la fuerza con la que sale el agua. Mirá los bar.` },
       { question: `¿Qué es el caudal y por qué importa?`, answer: `Es cuántos litros de agua mueve por minuto, y define qué tan rápido enjuaga una superficie. De las seis de esta guía, cinco lo declaran y van de 5 a 8 l/min. Dos equipos con la misma presión pero distinto caudal tardan muy distinto en lavar un frente: la presión despega la mugre, el caudal se la lleva.` },

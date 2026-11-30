@@ -4255,3 +4255,34 @@ Re-medir: los 3 fixes ~2026-12-17 (4 semanas). El diagnóstico agregado de CTR, 
 **Con esto, el pool de guías vencidas con ≥1.000 impresiones queda cubierto: 15 de la primera tanda + 25 de esta, 40 en total.** Queda sin revisar el resto del pool por debajo de ese piso de impresiones (candidatas de menor tráfico), si se quiere cobertura más profunda.
 
 **Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 scripts, techos bajados 2 veces durante el lote) en verde, `npm run build` OK.
+
+## Aplicación del reporte SEO 2026-11-30 — 5 puntos del checklist + hallazgo grave en `hidrolavadora` — 2026-11-30
+
+**Origen:** `docs/seo-reports/2026-11-30.md` (GSC 1/11-28/11, estable, sin caídas fuertes; GA4 +27-28%). Relevamiento previo con 3 agentes de solo lectura en paralelo mostró que varios pedidos del reporte ya estaban resueltos (ver abajo).
+
+**Ya resuelto, no hizo falta tocar:** el link "auriculares gamer" desde `silla-gamer` y `joystick-pc` ya existía (doble, inline + internalLinks) — el pedido del reporte estaba desactualizado. La ancla exacta "perfumes árabes de hombre" en `perfumes-arabes-mujer` ya existía. `aire-acondicionado-portatil` (una de las 2 guías de verano a revisar): verificados en vivo sus 5 productos, nada roto, no se tocó `updatedDate`.
+
+**1. `monopatin-electrico`:** título/meta reescritos (su ventana de observación del 2/11 vencía justo hoy). `updatedDate` → hoy.
+
+**2. `auriculares-gamer`:** no tenía `directAnswer` (faltaba del todo) — se agregó uno nuevo, más un H2 en formato pregunta ("¿Cuáles son los mejores auriculares gamer en Argentina?"). Trío: GO.
+
+**3. `alarma-para-casa`:** H2 nuevo ("¿Qué alarma para casa conviene en Argentina?"); corregida una inconsistencia de datos preexistente (`updatedDate` quedaba antes que `publishedDate`). Los 4 productos verificados en vivo en MercadoLibre: todos con stock normal. Trío: GO.
+
+**4. Enlazado "perfumes árabes de hombre"** (3 guías, ajuste de texto de ancla, no links nuevos): `perfumes-arabes-amaderados`, `perfumes-arabes` y `perfumes-arabes-dupes` tenían anclas parecidas pero no exactas ("Los 15 mejores perfumes árabes para hombre", "perfume árabe hombre", etc.) — ajustadas a "perfumes árabes de hombre" exacto, sin tocar `updatedDate` (es solo texto de ancla de un link que ya existía).
+
+**5. Hallazgo grave, corregido — `hidrolavadora`.** La guía venía afirmando en ~8 lugares que la Trent HLT203 "es la más barata de esta comparativa" y "declara más presión que dos modelos más caros". Con los precios de hoy eso es falso: el orden real es Pektra PKT1400 < Tivoli HLT-100 < Gamma Master Wash 2400 < Trent HLT203 < Kärcher Práctica Black (la Trent HLT203 es la 2ª más cara de las 6, no la más barata). Se reescribió el claim a "la más elegida" (sigue siendo cierto: la de más reseñas, 18.000+), y "dos modelos más caros" pasó a referirse solo a la Kärcher (el único que hoy cumple esa comparación). Además, verificado en vivo: la **Trent HLT407 está sin stock** ("Este producto no está disponible"). Se sacó de toda recomendación activa (directAnswer, quickPicks —reemplazada por Pektra como "La más económica"—, callout, h2, cómo elegir, verdict, FAQ), se dejó marcada "(sin stock)" en la tabla comparativa y su propio H3/product-card para referencia, y se marcó `visibility: deprioritized` / `priceStatus: out_of_stock` en `curated-products.ts` + registro en `docs/productos-sin-stock.md`.
+
+**Hallazgo real, corregido — `perfumes-arabes-mujer`.** El párrafo "Khamrah vs Khamrah Qahwa" decía "volumen 10× mayor" (reseñas); la proporción real es ~2,7×. Corregido a "más del doble de volumen" (frase durable) y los precios/reseñas hardcodeados de ambos Khamrah reemplazados por tokens `{{precio/reviews/rating:ID}}`. De paso, un precio del Yara Tous y una claim sobre los sets de descubrimiento (decía que eran "la forma más barata de probar" cuando el único set que menciona la guía cuesta más que un frasco individual) también quedaron desactualizados — corregidos con tokens.
+
+**Hallazgo real, corregido — `licuadora`.** El `directAnswer` decía "más de 2.300 opiniones" (Oster Classic) mientras el resto de la misma guía decía "5.229" — inconsistencia interna, no solo drift. Las 5 menciones (directAnswer, quickPick, product-card, verdict, FAQ) pasaron a usar `{{reviews:MLA17734241}}`. De paso, el bracket de precio "$100.000 a $150.000" (que ya no cubría ni a la Oster Classic ni a la Ninja Blast, ambas por encima) pasó a usar tokens de piso/techo reales.
+
+**Ajuste menor, sin trío — `ventilador-de-pie`.** "Casi siete veces más" (Winco vs. Peabody, reseñas) hoy es ~5,4×, corregido a "más de cinco veces". El rango de precio del standfirst no cubría a la Kanji (hoy la más cara real, no la Liliana) — corregido.
+
+**Trío AI-OS (Codex + Gemini) sobre las 4 guías con contenido sustancial** (`auriculares-gamer`, `alarma-para-casa`, `hidrolavadora`, `perfumes-arabes-mujer`), 3 pasadas hasta GO/GO:
+- **Pasada 1:** Codex GO CON CAMBIOS / Gemini NO-GO global por 3 bloqueantes reales en `hidrolavadora` (un product-card que seguía diciendo "la más barata", una comparación de precio invertida en el callout de kilovatios, y el párrafo de la Tivoli describiéndose a sí misma como si no tuviera lo que ella misma tiene) + hallazgos reales menores en `perfumes-arabes-mujer` (product-cards de Khamrah con reseñas hardcodeadas contradiciendo los tokens nuevos, precio del Yara Tous desactualizado, claim de precio de los sets de descubrimiento invertida) y mejoras opcionales en `auriculares-gamer`/`alarma-para-casa` (fecha vieja en un H2, precios hardcodeados del Redragon/G733, conteos de reseñas del PST/i-tob). Todo corregido.
+- **Pasada 2:** `auriculares-gamer`, `alarma-para-casa` y `perfumes-arabes-mujer` GO de los dos. `hidrolavadora` NO-GO de Codex por un residuo: el párrafo de la Tivoli seguía abriendo con "ocupa el medio de precio" pese a ser en realidad la 2ª más barata. Corregido, más el label "El medio del grupo" (ambiguo con precio) renombrado a "Peso intermedio" (preciso: sus 6,3kg sí son el peso intermedio).
+- **Pasada 3 (acotada a `hidrolavadora`):** GO/GO limpio de los dos.
+
+**Registrado en `docs/productos-sin-stock.md`:** Trent HLT407 (hidrolavadora), con el detalle completo del manejo (sin reemplazo, marcada en tabla/H3, sacada de recomendaciones activas).
+
+**Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` en verde (techos bajados 2 veces durante la sesión), `npm run build` OK.
