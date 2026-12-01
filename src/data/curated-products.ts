@@ -5401,42 +5401,57 @@ No es para vos si preferís decidir con mucha evidencia de otros compradores det
     title: "Guitarra Eléctrica Fender Standard Telecaster",
     canonicalName: "Fender Standard Telecaster",
     brand: "Fender",
-    price: 1895941,
+    price: 1962356,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_887928-MLA99509432648_112025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_716726-MLA91722037664_092025-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_716726-MLA91722037664_092025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_897352-MLA91722037668_092025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_971247-MLA91722037666_092025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_714200-MLA91722037670_092025-F.webp",
+    ],
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA47298027",
-    affiliateUrl: "https://meli.la/1Cb9C2x",
+    // Swap de vendedor, 2026-12-01: el catálogo /p/MLA47298027 quedó sin stock
+    // ("Este producto no está disponible", sin precio ni botón de compra).
+    // Reemplazo: MLAU3996829149, modelo STDTLMNBPGBTB (butterscotch blonde,
+    // diapasón de arce, pickguard negro), USPRIME STORE (MercadoLíder, +10 mil
+    // ventas), +10 disponibles, $1.962.356 (antes $1.895.941). OJO: es compra
+    // internacional desde EE.UU.; el precio publicado NO incluye impuestos y la
+    // publicación no tiene opiniones propias: `rating`/`reviewCount` son los
+    // del catálogo anterior y la prosa lo aclara. Aplicado a pedido de Juan.
+    // permalink viejo: "https://www.mercadolibre.com.ar/p/MLA47298027" (meli.la/1Cb9C2x)
+    permalink: "https://www.mercadolibre.com.ar/guitarra-electrica-telecaster-standard-fender-butterscotch/up/MLAU3996829149",
+    affiliateUrl: "https://meli.la/1kQdsov",
     condition: "new",
-    freeShipping: false,
+    freeShipping: true,
     rating: 4.6,
     reviewCount: 11,
     reviewsSampledAt: "2026-09-03",
     visibility: "normal",
-    priceUpdated: "2026-11-25",
-    priceLastChecked: "2026-11-25",
-    priceVerifiedAt: "2026-08-27",
+    priceUpdated: "2026-12-01",
+    priceLastChecked: "2026-12-01",
+    priceVerifiedAt: "2026-12-01",
     priceStatus: "fresh",
     seoTitle: "Fender Standard Telecaster: qué es la línea Standard",
-    metaDescription: "Guitarra Fender Standard Telecaster a {{precio:MLA47298027}}. La línea Standard va entre Squier y Player: Fender de fábrica, hecha en Indonesia.",
+    metaDescription: "Fender Standard Telecaster a {{precio:MLA47298027}} más impuestos, hoy como compra internacional. La línea Standard va entre Squier y Player.",
     pros: [
       "Es un escalón real arriba de Squier dentro de la propia Fender: la línea Standard se ubica entre Squier y Player en el catálogo oficial de la marca",
       "Forma Telecaster, la silueta de un solo corte que definió el sonido country y twang desde los años 50",
       "Diapasón de arce, distinto del palo de rosa que suele verse en guitarras de entrada",
-      "Stock disponible al momento de verificarla, algo que no todas las de esta comparativa tienen",
+      "Más de 10 unidades disponibles al verificarla el 1/12, como compra internacional",
     ],
     cons: [
-      "Tiene apenas {{reviews:MLA47298027}} calificaciones, de las bases más chicas de esta comparativa",
-      "Su ficha no especifica el tipo de micrófono, así que no podemos confirmar si son simple coil (lo tradicional en una Telecaster) o humbucker",
+      "La publicación actual todavía no tiene calificaciones propias; la anterior juntaba apenas {{reviews:MLA47298027}}, de las bases más chicas de esta comparativa",
+      "Hoy es compra internacional: se despacha desde Estados Unidos, el precio publicado no incluye impuestos y MercadoLibre muestra el total antes de pagar",
       "Sale {{preciodif:MLA47298027:MLA23305108}} más que la Squier, y todavía no es la línea hecha en Estados Unidos",
       "Es fabricada en Indonesia, no en Estados Unidos: para eso hay que subir a la línea American Professional",
     ],
-    verdict: "Es el escalón intermedio real dentro de la propia Fender: más cara que Squier, todavía hecha fuera de Estados Unidos, con la forma Telecaster clásica. Tiene sentido para el que ya sabe que Squier le queda corto pero no está listo para pagar una fabricada en Estados Unidos. La base de opiniones es chica, así que conviene tomar el rating con cautela.",
+    verdict: "Es el escalón intermedio real dentro de la propia Fender: más cara que Squier, todavía hecha fuera de Estados Unidos, con la forma Telecaster clásica. Tiene sentido para el que ya sabe que Squier le queda corto pero no está listo para pagar una fabricada en Estados Unidos. Hoy se consigue como compra internacional, con impuestos aparte del precio publicado. La base de opiniones es chica y de la publicación anterior, así que conviene tomar el rating con cautela.",
     specs: [
       { label: "Forma del cuerpo", value: "Telecaster" },
       { label: "Cantidad de cuerdas", value: "6" },
-      { label: "Cantidad de micrófonos", value: "2. Su ficha no especifica el tipo" },
+      { label: "Cantidad de micrófonos", value: "2 de bobina simple, según la descripción del vendedor actual" },
       { label: "Madera del cuerpo", value: "Álamo" },
       { label: "Material del diapasón", value: "Arce" },
       { label: "Madera del mástil", value: "Arce" },
@@ -5444,12 +5459,13 @@ No es para vos si preferís decidir con mucha evidencia de otros compradores det
       { label: "Color", value: "Butterscotch blonde" },
       { label: "Origen", value: "Indonesia, línea Standard" },
       { label: "Marca", value: "Fender, línea Standard" },
-      { label: "Modelo", value: "Telecaster" },
+      { label: "Modelo", value: "Telecaster (STDTLMNBPGBTB)" },
+      { label: "Envío", value: "Compra internacional desde Estados Unidos" },
     ],
     relatedProducts: ["MLA23305108", "MLA18258523", "MLA46518777"],
     articleBody: `## Qué es el Fender Standard Telecaster
 
-Es el escalón intermedio real dentro de la propia Fender: la línea Standard se ubica entre Squier y Player en el catálogo oficial de la marca. Cuesta {{precio:MLA47298027}} y tiene {{reviews:MLA47298027}} calificaciones con {{rating:MLA47298027}} estrellas en MercadoLibre Argentina, en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio).
+Es el escalón intermedio real dentro de la propia Fender: la línea Standard se ubica entre Squier y Player en el catálogo oficial de la marca. Cuesta {{precio:MLA47298027}} más impuestos, porque hoy se compra como envío internacional. Su publicación anterior en MercadoLibre Argentina juntaba {{reviews:MLA47298027}} calificaciones con {{rating:MLA47298027}} estrellas. Está en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio).
 
 ## Un escalón real, no solo un cambio de nombre
 
@@ -5463,13 +5479,13 @@ Tiene la silueta de un solo corte que Fender definió en los años 50, asociada 
 
 El diapasón es de arce, distinto del palo de rosa que suele verse en guitarras de entrada. No es solo un detalle estético: el arce da un sonido más brillante y definido que el palo de rosa, algo característico de varias Telecaster clásicas.
 
-## Lo que la ficha no confirma: el tipo de micrófono
+## Los micrófonos
 
-Declara 2 micrófonos, pero no especifica el tipo. En una Telecaster, lo tradicional son dos simple coil, pero no podemos confirmarlo con certeza para esta publicación puntual: si te importa ese dato específico, preguntale al vendedor antes de comprar.
+La descripción del vendedor actual declara dos micrófonos de bobina simple con imanes cerámicos de alta salida, que es la configuración tradicional de una Telecaster. La publicación anterior no especificaba el tipo, así que es un dato que sale del vendedor y no de la ficha técnica.
 
-## Buen stock, algo que no todas tienen en esta comparativa
+## Cómo se compra hoy
 
-Al momento de verificar esta ficha, tenía varias unidades disponibles, algo que no todas las guitarras de esta comparativa pueden decir: tanto la Gretsch como el Ibanez de nuestra otra comparativa avisan última unidad de forma recurrente.
+La publicación anterior se quedó sin stock. La actual es de USPRIME STORE, un vendedor MercadoLíder, con más de 10 unidades disponibles al 1/12 y envío desde Estados Unidos, así que tarda más que una compra local. **El precio publicado no incluye impuestos**: MercadoLibre muestra el total antes de pagar. El vendedor declara 30 días de garantía.
 
 ## Contra las otras guitarras de la comparativa
 
@@ -5487,11 +5503,11 @@ No es para vos si el origen de fabricación es tu prioridad número uno: para un
     faq: [
       { question: "¿Dónde se ubica la línea Standard dentro de Fender?", answer: "Entre Squier y Player en el catálogo oficial de la marca. Es un escalón real: más cara que Squier, pero todavía fabricada fuera de Estados Unidos, a diferencia de la línea American Professional." },
       { question: "¿Es fabricada en Estados Unidos?", answer: "No, es fabricada en Indonesia, la línea Standard. Para una Fender hecha en Estados Unidos, hay que subir a la línea American Professional, que implica otro salto de precio." },
-      { question: "¿Qué tipo de micrófonos tiene?", answer: "Su ficha declara 2 micrófonos pero no especifica el tipo. En una Telecaster tradicional suelen ser dos simple coil, pero no podemos confirmarlo con certeza para esta publicación puntual." },
+      { question: "¿Qué tipo de micrófonos tiene?", answer: "Según la descripción del vendedor actual, dos micrófonos de bobina simple con imanes cerámicos de alta salida, la configuración tradicional de una Telecaster." },
       { question: "¿Por qué el diapasón de arce es distinto al palo de rosa?", answer: "El arce da un sonido más brillante y definido que el palo de rosa, algo característico de varias Telecaster clásicas. Es un detalle de sonido, no solo estético." },
-      { question: "¿Tiene buen stock?", answer: "Sí, al momento de verificar esta ficha tenía varias unidades disponibles, a diferencia de otras guitarras de esta comparativa (como la Gretsch) que avisan última unidad de forma recurrente." },
+      { question: "¿Es una compra internacional?", answer: "Sí. Hoy se despacha desde Estados Unidos. El precio publicado no incluye impuestos y MercadoLibre muestra el total antes de pagar. La publicación avisa además que la Aduana permite hasta 5 envíos internacionales por año." },
       { question: "¿Vale la pena pagar más por la American Professional II?", answer: "Si el origen de fabricación te importa, sí: la American Professional II cuesta {{preciodif:MLA18258523:MLA47298027}} más y está hecha en Estados Unidos. Si te alcanza con un escalón real de Fender sin ese salto de precio final, esta Standard cumple." },
-      { question: "¿Tiene mucho respaldo de opiniones?", answer: "No, tiene apenas {{reviews:MLA47298027}} calificaciones, una de las bases más chicas de esta comparativa. Conviene tomar su rating con cautela por la poca evidencia disponible." },
+      { question: "¿Tiene mucho respaldo de opiniones?", answer: "No. La publicación actual no tiene calificaciones propias y la anterior juntaba apenas {{reviews:MLA47298027}}, una de las bases más chicas de esta comparativa. Conviene tomar su rating con cautela por la poca evidencia disponible." },
       { question: "¿Para qué estilo de música sirve mejor?", answer: "La forma Telecaster está asociada históricamente al sonido country y al twang, aunque es una guitarra versátil que se usa en muchos géneros de rock también." },
     ],
   },
@@ -94832,99 +94848,101 @@ Con 95 cm es la más alta de la comparativa y con 51 cm de ancho es de las más 
   },
   {
     id: "MLA61348769",
-    title: "Cocina Siam Essential CSI-CN50P — 49 cm, Multigas, 4 Hornallas",
+    title: "Cocina Siam Essential CSI-CN50B Blanca — 49 cm, Multigas, 4 Hornallas",
     canonicalName: "Siam Essential 50",
-    price: 452000,
+    price: 448999,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_666673-MLA96078560832_102025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_956294-MLA96668803168_112025-F.webp",
     images: [
-      "https://http2.mlstatic.com/D_NQ_NP_666673-MLA96078560832_102025-O.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_622303-MLA96522361571_102025-O.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_956294-MLA96668803168_112025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_994147-MLA96669007990_112025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_863673-MLA96668793394_112025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_878712-MLA96668803200_112025-F.webp",
     ],
     category: "Electrodomésticos",
     categorySlug: "cocina",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA61348769",
-    affiliateUrl: "https://meli.la/1Csosp4",
+    // Swap, 2026-12-01: el catálogo /p/MLA61348769 (CSI-CN50P, plata) quedó sin
+    // stock ("Este producto no está disponible", sin precio ni botón de compra).
+    // Reemplazo: misma línea en BLANCO, CSI-CN50B, /p/MLA61658013, tienda oficial
+    // NOVOGAR, +100 vendidos, +50 disponibles, con valoraciones propias, $448.999
+    // (antes $452.000). OJO: cambia el color y la publicación nueva declara
+    // rejillas de hierro (la anterior decía acero) y no declara la capacidad del
+    // horno. Aplicado a pedido de Juan.
+    // permalink viejo: "https://www.mercadolibre.com.ar/p/MLA61348769" (meli.la/1Csosp4)
+    permalink: "https://www.mercadolibre.com.ar/p/MLA61658013",
+    affiliateUrl: "https://meli.la/1yzSDYp",
     condition: "new",
-    freeShipping: false,
-    rating: 4.6,
-    reviewCount: 391,
-    soldQuantity: 1000,
+    freeShipping: true,
+    rating: 4.5,
+    reviewCount: 66,
+    soldQuantity: 100,
     pastelColor: "var(--pastel-blue)",
     specs: [
       { label: "Marca", value: "Siam" },
-      { label: "Modelo", value: "CSI-CN50P" },
+      { label: "Modelo", value: "CSI-CN50B" },
+      { label: "Color", value: "Blanco" },
       { label: "Tipo de gas", value: "Multigas" },
       { label: "Convertible a garrafa (GLP)", value: "Sí" },
       { label: "Hornallas", value: "4" },
-      { label: "Capacidad del horno", value: "La ficha declara 573 litros, que es imposible en una cocina de 49 cm. Ver más abajo" },
+      { label: "Capacidad del horno", value: "La publicación actual no la declara" },
       { label: "Tipo de encendido", value: "Manual" },
       { label: "Válvulas de seguridad", value: "Sí" },
       { label: "Medidas (alto x ancho x profundidad)", value: "85 x 49,3 x 55,6 cm" },
       { label: "Peso", value: "25 kg, la más liviana de las cinco que declaran peso" },
-      { label: "Material de las rejillas", value: "Acero" },
+      { label: "Material de las rejillas", value: "Hierro" },
       { label: "Luz en el horno", value: "No" },
-      { label: "Envío", value: "Gratis solo por ser tu primera compra en MercadoLibre" },
+      { label: "Envío", value: "Gratis al momento de verificar" },
     ],
     relatedProducts: ["MLA6056509", "MLA8791802", "MLA63018001", "MLA48950671"],
-    priceUpdated: "2026-11-25", priceLastChecked: "2026-08-16", priceVerifiedAt: "2026-08-16",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-16",
-    description: "La cocina más angosta y más liviana de la comparativa, multigas de verdad. Su ficha declara un horno de 573 litros, que es un error de carga evidente.",
+    priceUpdated: "2026-12-01", priceLastChecked: "2026-12-01", priceVerifiedAt: "2026-12-01",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-01",
+    description: "La cocina más angosta y más liviana de la comparativa, multigas de verdad, en color blanco.",
     seoTitle: "Siam Essential 50: la más angosta, y multigas",
-    metaDescription: "Cocina Siam Essential de 49,3 cm, multigas y 25 kg, la más angosta de la comparativa. Por qué el horno de 573 litros que declara su ficha no puede ser real.",
-    verdict: "Con 49,3 cm de ancho y 25 kg es la más angosta y la más liviana de las seis, así que resuelve el caso concreto de un hueco de cocina apretado. Y a diferencia de la más vendida del rubro, esta sí declara ser convertible a garrafa. La contra no es del equipo sino de la publicación: su ficha declara un horno de 573 litros, que en una cocina de este ancho es imposible, así que ese dato no se puede usar para comparar.",
+    metaDescription: "Cocina Siam Essential de 49,3 cm, multigas y 25 kg, la más angosta de la comparativa. Qué declara su ficha y qué dato le falta.",
+    verdict: "Con 49,3 cm de ancho y 25 kg es la más angosta y la más liviana de las seis, así que resuelve el caso concreto de un hueco de cocina apretado. Y a diferencia de la más vendida del rubro, esta sí declara ser convertible a garrafa. Las contras: la publicación actual no declara la capacidad del horno y es la que menos opiniones junta del grupo.",
     pros: [
       "49,3 cm de ancho: la más angosta de la comparativa",
       "25 kg, la más liviana de las seis",
       "Multigas real: su ficha declara convertible a GN y a GLP",
       "Válvulas de seguridad declaradas",
-      "Rejillas de acero",
-      "Varias reseñas destacan lo fácil que fue el armado y la instalación",
+      "Rejillas de hierro",
+      "Quienes la compraron la describen como práctica y fácil de limpiar",
     ],
     cons: [
-      "Su ficha declara un horno de 573 litros, un dato imposible que no sirve para comparar",
-      "{{reviews:MLA61348769}} opiniones: solo la Escorial y la Florencia tienen respaldo mucho mayor, pero las dos Drean tienen menos",
+      "La publicación actual no declara la capacidad del horno, así que no se puede comparar por ese dato",
+      "{{reviews:MLA61348769}} opiniones: es la base más chica de la comparativa",
       "Encendido manual, sin chispero",
       "Sin luz en el horno",
-      "\"El horno un poco justo\", según una compradora",
-      "Cambiar los picos para pasar a garrafa requiere herramientas propias, según un comprador",
+      "\"El horno un poco justo\", según una compradora de la versión plata",
+      "Cambiar los picos para pasar a garrafa requiere herramientas propias, según un comprador de la versión plata",
     ],
     customerReviews: [
-      { rating: 5, country: "Argentina", text: "Muy bonita. Si vas a cambiar los picos, hay que tener las herramientas adecuadas. Para nivelarla es muy cómodo sacar la tapa del fondo del horno para poder roscar con la mano las patas." },
-      { rating: 5, country: "Argentina", text: "Muy linda cocina y conforme tras haber tenido con otra una mala experiencia. Tiene buenas terminaciones, se ve que es fácil de limpiar. Lindas llamas, el horno un poco justo pero promete ser muy buena." },
-      { rating: 5, country: "Argentina", text: "Excelente producto, fácil armado e instalación." },
-      { rating: 5, country: "Argentina", text: "Funciona muy bien, las hornallas y el horno. Estoy conforme con la cocina." },
+      { rating: 5, text: "Fácil de limpiar. Práctica. Buena calidad y funcional." },
+      { rating: 5, text: "Buen producto ya instalado y funcionando. Lo recomiendo." },
+      { rating: 4, text: "Recien, llego se ve bien. Muy buenos comentarios." },
     ],
     articleBody: `Con **49,3 cm de ancho y 25 kg**, es la cocina más angosta y más liviana de esta comparativa. Si el hueco entre muebles es el problema, esa es toda la conversación: las de 56 cm no entran donde entra esta.
 
 ## Multigas de verdad
 
-Su ficha declara **"Tipo de conexión: Multigas"**, con convertible a GN en Sí y convertible a GLP en Sí. O sea que sirve tanto con gas natural de red como con garrafa.
+Su ficha declara **"Tipo de gas: Multigas"**, con convertible a GN en Sí y convertible a GLP en Sí. O sea que sirve tanto con gas natural de red como con garrafa.
 
 Es la diferencia concreta contra la [Escorial Candor S2](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509), que es la más vendida del rubro y declara "Es convertible a GLP: No".
 
-Ahora, convertible no significa que la conversión sea gratis ni cómoda. Un comprador de esta cocina lo dice sin vueltas: "si vas a cambiar los picos, hay que tener las herramientas adecuadas".
+Ahora, convertible no significa que la conversión sea gratis ni cómoda. Un comprador de la versión plata de esta cocina lo dijo sin vueltas: "si vas a cambiar los picos, hay que tener las herramientas adecuadas".
 
-## Los 573 litros que no existen
+## El dato que falta: la capacidad del horno
 
-La ficha declara **"Capacidad en volumen del horno: 573 L"**.
-
-Una cocina de 49,3 cm de ancho, 55,6 de profundidad y 85 de alto no puede tener un horno de 573 litros: es más volumen que el de la cocina entera. Es un error de carga, casi con seguridad un 57,3 mal escrito.
-
-Lo decimos porque el dato está publicado y alguien puede tomarlo en serio al comparar. Para dimensionar: la Escorial declara 52,6 litros, la Usman 50 y la Drean CD5603AN0, 74.
-
-Como no podemos saber cuál es el número real, no lo usamos para rankear. Una compradora aporta la única referencia práctica que tenemos: "el horno un poco justo".
+La publicación actual no declara cuántos litros tiene el horno, así que no lo usamos para rankear. La única referencia práctica que tenemos es de una compradora de la versión plata: "el horno un poco justo".
 
 ## Lo que dicen los compradores
 
-Con {{reviews:MLA61348769}} opiniones y {{rating:MLA61348769}} de promedio, el respaldo es chico al lado de las {{reviews:MLA6056509}} de la Escorial, aunque mayor que el de las dos Drean de esta guía. El tono es parejo. Lo que más se repite es la facilidad de armado e instalación, y las terminaciones.
-
-Un comprador deja además un consejo práctico que no está en ningún manual: "para nivelarla es muy cómodo sacar la tapa del fondo del horno para poder roscar con la mano las patas".`,
+La versión blanca junta {{reviews:MLA61348769}} opiniones con {{rating:MLA61348769}} de promedio, la base más chica de esta comparativa, muy lejos de las {{reviews:MLA6056509}} de la Escorial. Entre las que verificamos, la describen como práctica, fácil de limpiar y de buena calidad.`,
     faq: [
       { question: "¿Cuánto mide la cocina Siam Essential de 50 cm?", answer: "85 cm de alto, 49,3 de ancho y 55,6 de profundidad, con 25 kg. Es la más angosta y la más liviana de esta comparativa, así que entra en huecos donde no entran las cocinas de 56 cm." },
-      { question: "¿La Siam Essential funciona con garrafa?", answer: "Sí. Su ficha declara tipo de conexión multigas, convertible a GN y a GLP. Eso sí, un comprador advierte que para cambiar los picos hay que tener las herramientas adecuadas: convertible no quiere decir que se haga sin trabajo." },
-      { question: "¿Es cierto que tiene un horno de 573 litros?", answer: "No puede serlo. Ese número está publicado en su ficha de MercadoLibre, pero en una cocina de 49,3 x 55,6 x 85 cm es físicamente imposible, y es casi con seguridad un 57,3 mal cargado. Como no podemos confirmar el valor real, no lo usamos para comparar." },
-      { question: "¿Tiene encendido automático?", answer: "No, la ficha declara encendido manual. Tampoco declara luz en el horno. Sí declara válvulas de seguridad y rejillas de acero." },
+      { question: "¿La Siam Essential funciona con garrafa?", answer: "Sí. Su ficha declara tipo de conexión multigas, convertible a GN y a GLP. Eso sí, un comprador de la versión plata advierte que para cambiar los picos hay que tener las herramientas adecuadas: convertible no quiere decir que se haga sin trabajo." },
+      { question: "¿Qué capacidad tiene el horno?", answer: "La publicación actual no la declara, así que no la usamos para comparar. Una compradora de la versión plata de esta cocina lo describió como un poco justo." },
+      { question: "¿Tiene encendido automático?", answer: "No, la ficha declara encendido manual. Tampoco declara luz en el horno. Sí declara válvulas de seguridad y rejillas de hierro." },
     ],
   },
   {
@@ -95104,7 +95122,7 @@ Es la mejor referencia de toda esta guía sobre el tema que más define la compr
 
 "Me vino con pico para gas natural pero trae picos para gas envasado, **los cambié y de 10 me anduvo**."
 
-Vale contrastarlo con lo que reportan compradores de las otras: en la [Usman](/producto/cocina-industrial-usman-compact-52-cm-4-hornallas-sin-valvulas-de-seguridad-mla36486302) el pico del horno resultó imposible de cambiar, en la [Siam](/producto/cocina-siam-essential-csi-cn50p-49-cm-multigas-4-hornallas-mla61348769) hicieron falta herramientas específicas, y la [Escorial](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509) directamente no convierte.
+Vale contrastarlo con lo que reportan compradores de las otras: en la [Usman](/producto/cocina-industrial-usman-compact-52-cm-4-hornallas-sin-valvulas-de-seguridad-mla36486302) el pico del horno resultó imposible de cambiar, en la [Siam](/producto/cocina-siam-essential-csi-cn50b-blanca-49-cm-multigas-4-hornallas-mla61348769) (versión plata) hicieron falta herramientas específicas, y la [Escorial](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509) directamente no convierte.
 
 La palabra "convertible" en la ficha significa cosas distintas según el modelo, y esta es la que mejor sale parada.
 
@@ -95223,7 +95241,7 @@ Dos centímetros. Antes de comprarla conviene mirar dónde está la toma respect
 
 Drean vende una versión de 56 cm con air fryer integrada que cuesta **{{preciodif:MLA48950671:MLA63018001}} más**, bastante más cara. Esta declara **más horno** (74 litros contra 65,5), aunque la otra suma grill eléctrico y declara 2 parrillas, un campo que esta no publica. Si la función de aire no te mueve la aguja, acá está la mayor parte de lo bueno por bastante menos plata.`,
     faq: [
-      { question: "¿Cuál es la cocina a gas con el horno más grande?", answer: "De las seis comparadas, la Drean CD5603AN0 con 74 litros declarados. Le siguen la Drean con air fryer con 65,5 y la Florencia 5518F con 65. Dejamos afuera el dato de la Siam, que declara 573 litros y es un error de carga evidente." },
+      { question: "¿Cuál es la cocina a gas con el horno más grande?", answer: "De las seis comparadas, la Drean CD5603AN0 con 74 litros declarados. Le siguen la Drean con air fryer con 65,5 y la Florencia 5518F con 65. Dejamos afuera a la Siam porque su publicación actual no declara la capacidad." },
       { question: "¿La Drean CD5603AN0 necesita enchufe?", answer: "Sí. Tiene encendido electrónico, así que necesita conexión eléctrica además de la de gas. Un comprador cuenta que al cambiar de cocina el cable le quedó 2 centímetros corto para llegar al tomacorriente, así que conviene revisar dónde está la toma antes de comprarla." },
       { question: "¿Conviene la Drean con air fryer o la común?", answer: "La versión con air fryer cuesta {{preciodif:MLA48950671:MLA63018001}} más, bastante más cara. La común declara más horno, 74 litros contra 65,5, y no declara grill eléctrico. Si la función de aire no te importa, la común concentra casi todas las ventajas a bastante menos precio. La con air fryer suma grill eléctrico y declara 2 parrillas, campo que la común no publica." },
       { question: "¿Tiene válvulas de seguridad?", answer: "Sí, en hornallas y en horno, y es de lo que más destacan sus compradores. Un comprador señala que la termocupla de seguridad suele ser requisito de los gasistas matriculados para habilitar una instalación." },
