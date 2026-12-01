@@ -6,6 +6,72 @@
 > chequearlos en MercadoLibre. Si son reales, avisar para aplicarlos a mano.
 > Entradas nuevas arriba.
 
+## 2026-12-01
+
+- **MLA23305108** — Guitarra Eléctrica Fender Squier Stratocaster Sonic HSS: $609.899 → $1.431.000 (+135%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA23305108
+  - Sitio: https://productosvirales.com.ar/producto/MLA23305108
+- **MLA16132352** — Cámara Deportiva Akaso V50X: $176.899 → $599.999 (+239%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA16132352
+  - Sitio: https://productosvirales.com.ar/producto/MLA16132352
+- **MLA8732921** — Auriculares Gamer Con Cable HyperX Cloud HX-HSCA Black y Red: $91.379 → $883.844 (+867%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA8732921
+  - Sitio: https://productosvirales.com.ar/producto/MLA8732921
+- **MLA14259153** — Horno Eléctrico Smartlife Conveccion Spiedo 50L 6 Funciones: $599.999 → $183.749 (-69%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA14259153
+  - Sitio: https://productosvirales.com.ar/producto/MLA14259153
+- **MLA24518712** — Kit Masajeador Facial Jade Rodillo +piedra Guasha-natural Color Verde: $19.990 → $6.599 (-67%)
+  - ML: https://www.mercadolibre.com.ar/kit-masajeador-facial-jade-rodillo-piedra-guasha-natural-color-verde/p/MLA24518712
+  - Sitio: https://productosvirales.com.ar/producto/MLA24518712
+- **MLA23486209** — Lámpara Cristal LED Decorativa — Efecto Diamante, Recargable USB-C: $11.191 → $28.512 (+155%)
+  - ML: https://www.mercadolibre.com.ar/lampara-velador-led-recargable-usb-cristal-dimmer-tactil-bar-color-de-la-estructura-transparente/p/MLA23486209
+  - Sitio: https://productosvirales.com.ar/producto/MLA23486209
+- **MLA2729985625** — Proyector Oso Astronauta MTI 730 — Galaxia y Estrellas BT: $48.970 → $22.309 (-54%)
+  - ML: https://www.mercadolibre.com.ar/proyector-astronauta--galaxia-estrellas-bluetooth-parlante/up/MLAU2729985625
+  - Sitio: https://productosvirales.com.ar/producto/MLA2729985625
+- **MLA15705813** — Cafetera de cápsulas Moulinex Dolce Gusto Piccolo XS: $114.436 → $299.000 (+161%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA15705813
+  - Sitio: https://productosvirales.com.ar/producto/MLA15705813
+- **MLA37729066** — Cafetera Espresso Delonghi Specialista Arte Evo Ec9255.m Color Gris: $1.584.157 → $3.414.950 (+116%)
+  - ML: https://www.mercadolibre.com.ar/cafetera-espresso-delonghi-specialista-arte-evo-ec9255m-color-gris/p/MLA37729066
+  - Sitio: https://productosvirales.com.ar/producto/MLA37729066
+- **MLA54728380** — Freidora De Aire Peabody Regulable XL 9 Litros Pe-afdb910n Negro: $231.999 → $899.999 (+288%)
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-peabody-regulable-xl-9lts-pe-afdb910n-negro-negro/p/MLA54728380
+  - Sitio: https://productosvirales.com.ar/producto/MLA54728380
+- **MLA12384031** — Joystick Inalambrico EX600001 Microsoft XBox Negro: $483.998 → $145.000 (-70%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA12384031
+  - Sitio: https://productosvirales.com.ar/producto/MLA12384031
+- **MLA15244160** — Multiprocesadora Ultracomb 600w Pc-6800 Negro Bold de Vidrio Capacidad 1,2Lts: $299.999 → $59.999 (-80%)
+  - ML: https://www.mercadolibre.com.ar/multiprocesadora-ultracomb-600w-pc-6800-negro-bold-de-vidrio-capacidad-12lts/p/MLA15244160
+  - Sitio: https://productosvirales.com.ar/producto/MLA15244160
+- **MLA29597823** — Bombilla Mate El Santo Mate Hexagonal Acero Inoxidable Bronce Filtro Plano: $3.883 → $50.491 (+1200%)
+  - ML: https://www.mercadolibre.com.ar/bombilla-mate-el-santo-mate-hexagonal-acero-inoxidable-bronce-filtro-plano/p/MLA29597823
+  - Sitio: https://productosvirales.com.ar/producto/MLA29597823
+- **MLA42113760** — Freidora De Aire Kanji Home 8 Litros +10 Funciones Canasta Antiadherente Kjh-1700dc 1700w Lh Color Negro: $299.999 → $106.562 (-64%)
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-kanji-home-8-litros-10-funciones-canasta-antiadherente-kjh-1700dc-1700w-lh-color-negro/p/MLA42113760
+  - Sitio: https://productosvirales.com.ar/producto/MLA42113760
+- **MLA69809119** — Zapateros Mueble Zapatos Organizador Zapatero De Metal Plateado De 8 Pisos: $59.999 → $22.998 (-62%)
+  - ML: https://www.mercadolibre.com.ar/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos/p/MLA69809119
+  - Sitio: https://productosvirales.com.ar/producto/MLA69809119
+- **MLA2622288430** — Set De 10 Tupers Hermeticos Plasticos 2650cc Linea Clasica: $13.270 → $37.013 (+179%)
+  - ML: https://www.mercadolibre.com.ar/set-de-10-tupers-hermeticos-plasticos-2650cc-linea-clasica/up/MLAU3651895618
+  - Sitio: https://productosvirales.com.ar/producto/MLA2622288430
+- **MLAU4289905657** — Puff Redondo De Gran Estilo Y En Pana Premium Modelo Soho 05 Negro: $45.655 → $109.802 (+141%)
+  - ML: https://www.mercadolibre.com.ar/puff-redondo-de-gran-estilo-y-en-pana-premium-modelo-soho-05/up/MLAU4289905657
+  - Sitio: https://productosvirales.com.ar/producto/MLAU4289905657
+- **MLA41479634** — Freidora de Aire Westinghouse AFR-1802 — 10 Litros, 1,8 kW, 12 Funciones: $377.820 → $152.842 (-60%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA41479634
+  - Sitio: https://productosvirales.com.ar/producto/MLA41479634
+- **MLA18781059** — Aspiradora Vertical Electrolux STKs VERTICAIS STK12 1.2L negra 50Hz/60Hz 3015AKBR401: $101.199 → $399.999 (+295%)
+  - ML: https://www.mercadolibre.com.ar/aspiradora-vertical-electrolux-stks-verticais-stk12-12l-negra-50hz60hz-3015akbr401/p/MLA18781059
+  - Sitio: https://productosvirales.com.ar/producto/MLA18781059
+- **MLA42252800** — Colchón Sueño Dorado Box Prime 2 Plazas — 140x190x25, Espuma Firme: $384.335 → $1.434.300 (+273%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA42252800
+  - Sitio: https://productosvirales.com.ar/producto/MLA42252800
+- **MLA50578777** — Botas de Presoterapia Gadnic 9 Intensidades Temporizador Automático 15 Min Controlador Plantillas: $348.549 → $150.599 (-57%)
+  - ML: https://www.mercadolibre.com.ar/botas-de-presoterapia-gadnic-9-intensidades-temporizador-automatico-15-min-controlador-plantillas/p/MLA50578777
+  - Sitio: https://productosvirales.com.ar/producto/MLA50578777
+
 ## 2026-11-27
 
 - **MLA23305108** — Guitarra Eléctrica Fender Squier Stratocaster Sonic HSS: $609.899 → $1.431.000 (+135%)

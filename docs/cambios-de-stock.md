@@ -7,6 +7,12 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-01
+
+- 🟢 VOLVIO EL STOCK — **MLA36781598** Hidrolavadora Trent HLT407 Profesional — 2 kW, 150 Bar, Manguera de 8 m
+  - ML: https://www.mercadolibre.com.ar/hidrolavadora-electrica-alta-presion-profesional-trent-2000w-2175-psi-amarillo-y-negro/p/MLA36781598
+  - Sitio: https://productosvirales.com.ar/producto/MLA36781598
+
 ## 2026-11-18
 
 - 🟢 VOLVIO EL STOCK — **MLA14428767** Mouse Gamer Logitech G Pro Wireless Black
