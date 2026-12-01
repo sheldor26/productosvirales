@@ -1,18 +1,27 @@
 import type { Coupon } from "@/lib/types";
 
-// Lunes 30/11: un solo cupón nocturno. Se saca el vencido del 28/11.
-//   >= $70.000       -> HAYAMOR ($7.000)
-//   menos de $70k    -> sin badge
-//
-// OJO: la vigencia cruza la medianoche y el cambio de mes: desde el 30/11 a las
-// 19:00 hasta el 1/12 a las 09:00. No tratarlo como vencido a las 23:59 del 30.
+// Martes 1/12: dos escalones de ticket alto. Se saca HAYAMOR, que venció hoy a
+// las 09:00.
+// `getApplicableCoupon` se queda con el que más descuento da para cada precio:
+//   >= $500.000      -> BLACKAFF50K ($50.000)
+//   $250k a $500k    -> BFMELI25K ($25.000)
+//   menos de $250k   -> sin badge
+// Vigencia declarada en el mensaje: hoy de 9:00 a 23:59, o hasta agotar stock.
 export const activeCoupons: Coupon[] = [
   {
-    code: "HAYAMOR",
-    discountAmount: 7000,
-    minPurchase: 70000,
-    validFrom: "2026-11-30T19:00:00-03:00",
-    validUntil: "2026-12-01T09:00:00-03:00",
+    code: "BFMELI25K",
+    discountAmount: 25000,
+    minPurchase: 250000,
+    validFrom: "2026-12-01T09:00:00-03:00",
+    validUntil: "2026-12-01T23:59:00-03:00",
+    active: true,
+  },
+  {
+    code: "BLACKAFF50K",
+    discountAmount: 50000,
+    minPurchase: 500000,
+    validFrom: "2026-12-01T09:00:00-03:00",
+    validUntil: "2026-12-01T23:59:00-03:00",
     active: true,
   },
 ];
