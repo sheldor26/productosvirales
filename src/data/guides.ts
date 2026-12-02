@@ -1734,8 +1734,8 @@ export const guides: Guide[] = [
     h1: `Microondas: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría, el mejor microondas es el **BGH Quick Chef 20L** (alrededor de {{precio:MLA18193159:k}}): el más vendido de Argentina, a perilla y con más de 4.100 opiniones. Si preferís control digital, el BGH Quick Chef Eco; para dorar y gratinar, el Samsung 23L con grill; y para una familia, el BGH de 28 litros.`,
     publishedDate: "2026-07-14",
-    updatedDate: "2026-10-05",
-    sitemapLastmod: "2026-10-05",
+    updatedDate: "2026-12-02",
+    sitemapLastmod: "2026-12-02",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Un microondas para calentar la comida lo resolvés con {{precio:MLA18193159:k}}; uno con grill o 28 litros sale más. Te mostramos cuál conviene según para qué lo querés, comparando los más vendidos de Argentina (BGH, Samsung, Atma) por litros, potencia, grill y precio real de MercadoLibre.`,
@@ -1773,7 +1773,7 @@ export const guides: Guide[] = [
       { type: "pull-quote", content: `"Muy bueno el microondas. Tal vez lo único para mencionar es que el panel es espejado y se dificulta un poco la lectura de los comandos."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `3. Samsung 23L con grill (MG23F3K3TAK) — para dorar y gratinar` },
-      { type: "product-card", productMlaId: "MLA10531383", label: "Con grill", labelColor: "purple", ranking: 3, description: `23 litros con grill e interior cerámico (más fácil de limpiar). 4.7 estrellas en más de 3.600 calificaciones. Para los que además quieren dorar.` },
+      { type: "product-card", productMlaId: "MLA10531383", label: "Con grill", labelColor: "purple", ranking: 3, description: `23 litros con grill e interior cerámico (más fácil de limpiar). 4.7 estrellas en {{reviews:MLA10531383}} calificaciones. Para los que además quieren dorar.` },
       { type: "p", content: `Si querés que el microondas **además dore o gratine** (no solo caliente), el Samsung con grill es la opción más vendida. Suma 23 litros, 800 W e **interior cerámico** (más resistente y fácil de limpiar que el esmaltado común), a alrededor de {{precio:MLA10531383:k}}. Con el grill hacés tostadas, gratinás una pasta o dorás pollo, cosa que un microondas pelado no hace.` },
       { type: "p", content: `**Ojo con un detalle importante:** necesita un **toma de 20 amperes**, así que es muy probable que tengas que cambiar el enchufe de la pared (varias reseñas lo marcan). Tenelo en cuenta antes de comprarlo. Salvado eso, es un equipo que cumple de sobra y la marca respalda.` },
 
@@ -1784,7 +1784,7 @@ export const guides: Guide[] = [
 
       { type: "h3", title: `5. Atma 20L (MATDB20UAP) — la alternativa de marca` },
       { type: "product-card", productMlaId: "MLA41009857", label: "Alternativa de marca", labelColor: "blue", ranking: 5, description: `20 litros, 700 W, digital, de una marca conocida y confiable. 4.8 estrellas en más de 2.300 calificaciones. La opción a BGH.` },
-      { type: "p", content: `Si preferís Atma antes que BGH, el de 20 litros cumple igual: 700 W, control digital y el respaldo de una marca con service local, a alrededor de {{precio:MLA41009857:k}}. Más de 2.300 opiniones lo avalan. Hoy cuesta un poco más que el BGH digital equivalente, así que ya no es la opción más barata del tamaño: la elegís por marca, no por precio.` },
+      { type: "p", content: `Si preferís Atma antes que BGH, el de 20 litros cumple igual: 700 W, control digital y el respaldo de una marca con service local, a alrededor de {{precio:MLA41009857:k}}. Más de 2.300 opiniones lo avalan. Hoy cuesta un poco menos que el BGH digital equivalente, así que si vas por marca Atma no estás pagando de más por eso.` },
       { type: "p", content: `Contra honesta de las reseñas: la **luz interior es floja** (cuesta ver la comida adentro) y hace varios pitidos al terminar. Detalles menores, pero por algo el BGH digital sigue siendo el más elegido de los dos.` },
 
       { type: "h2", title: `Tabla comparativa: por tamaño, grill y precio`, id: "tabla-comparativa" },
@@ -1809,7 +1809,7 @@ export const guides: Guide[] = [
       { type: "h2", title: `Cuánto cuesta un microondas en Argentina [julio 2026]`, id: "precios" },
       { type: "list", items: [
         `**{{precio:MLA18193159:k}} a {{precio:MLA17695389:k}}:** los BGH de 20 litros. El [BGH Quick Chef](https://meli.la/27RQQKV) a perilla (el más vendido) y el [BGH Eco digital](https://meli.la/2jy5EDC). La franja que resuelve para la mayoría.`,
-        `**Alrededor de {{precio:MLA41009857:k}}:** el [Atma de 20 litros](https://meli.la/2Gh5aGU), hoy más caro que el BGH digital equivalente: se elige por marca, no por precio.`,
+        `**Alrededor de {{precio:MLA41009857:k}}:** el [Atma de 20 litros](https://meli.la/2Gh5aGU), hoy incluso un poco más barato que el BGH digital equivalente.`,
         `**{{precio:MLA10531383:k}} a {{precio:MLA17484012:k}}:** los de 23-28 litros con grill. El [Samsung 23L](https://meli.la/2TU2ytf) (dorar y gratinar) y el [BGH 28L](https://meli.la/322XwMY) (grande para familia).`,
       ] },
 
@@ -4323,17 +4323,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogTitle: `Parlantes bluetooth: cuál comprar en Argentina`,
     ogDescription: `Del mini para llevar al de fiesta. JBL, Xiaomi y torres de sonido comparados por tamaño, potencia y precio real de MercadoLibre. La guía honesta de parlantes.`,
     h1: `Parlantes bluetooth: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Depende del uso: para llevar a todos lados, el **Xiaomi Sound Pocket** (alrededor de {{precio:MLA44740757:k}}) es el más vendido y el más barato. El mejor equilibrio entre sonido, tamaño y resistencia es el **JBL Flip 7**; para más potencia y batería, el JBL Charge 5; y para el hogar, la torre Noblex MNT290.`,
+    directAnswer: `Depende del uso: para llevar a todos lados, el **Xiaomi Sound Pocket** (alrededor de {{precio:MLA44740757:k}}) es el más vendido y el más barato. El mejor equilibrio entre sonido, tamaño y resistencia es el **JBL Flip 7**; para más potencia y batería, el JBL Charge 5 (aunque ya hay un Charge 6 más nuevo); y para el hogar, la torre Noblex MNT290.`,
     publishedDate: "2026-07-05",
-    updatedDate: "2026-07-05",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Un parlante bluetooth puede ser un mini para la mochila o un equipo de fiesta de medio metro. Te mostramos cuál conviene según para qué lo querés, comparando los más vendidos de Argentina (JBL, Xiaomi, Noblex) por tamaño, potencia y precio real de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA44740757", label: "El más vendido", labelColor: "green", tagline: "Xiaomi Sound Pocket: mini bluetooth barato, más de 6.200 opiniones, para llevar" },
+      { productMlaId: "MLA44740757", label: "El más vendido", labelColor: "green", tagline: "Xiaomi Sound Pocket: mini bluetooth barato, {{reviews:MLA44740757}} opiniones, para llevar" },
       { productMlaId: "MLA48958711", label: "El todoterreno", labelColor: "blue", tagline: "JBL Flip 7: el portátil mediano que mejor equilibra sonido, tamaño y resistencia" },
       { productMlaId: "MLA44709426", label: "Potencia + batería", labelColor: "purple", tagline: "JBL Charge 5: sonido fuerte, mucha batería y carga tu celular" },
-      { productMlaId: "MLA15733030", label: "Torre para el hogar", labelColor: "amber", tagline: "Noblex MNT290: equipo de sonido fijo con luces, más de 3.000 opiniones" },
+      { productMlaId: "MLA15733030", label: "Torre para el hogar", labelColor: "amber", tagline: "Noblex MNT290: equipo de sonido fijo con luces, {{reviews:MLA15733030}} opiniones" },
     ],
     intro: [
       `"Parlante bluetooth" abarca cosas muy distintas: desde un mini de 5 W que entra en el bolsillo hasta una torre de sonido para la casa o un equipo de fiesta que se escucha a media cuadra. Comprar el tamaño equivocado es el error más común, así que la primera pregunta no es la marca, es **para qué lo querés**.`,
@@ -4342,7 +4342,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_929987-MLA88350056799_072025-F.jpg", alt: `Parlante JBL Flip 7, uno de los parlantes bluetooth portátiles más vendidos de Argentina`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los parlantes con más ventas y opiniones reales en MercadoLibre Argentina, de las marcas más buscadas (JBL, Xiaomi, Noblex). Los ordenamos por lo que define la compra: el **tamaño y uso** (de bolsillo, portátil, de fiesta, torre de hogar), la **potencia**, la **resistencia al agua** y las calificaciones públicas. Los precios son de junio 2026 y los revisamos periódicamente.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los parlantes con más ventas y opiniones reales en MercadoLibre Argentina, de las marcas más buscadas (JBL, Xiaomi, Noblex). Los ordenamos por lo que define la compra: el **tamaño y uso** (de bolsillo, portátil, de fiesta, torre de hogar), la **potencia**, la **resistencia al agua** y las calificaciones públicas. Los precios se actualizan solos; verificá siempre el valor del link antes de comprar.` },
 
       { type: "h2", title: `Qué parlante necesitás según el uso`, id: "tipos" },
       { type: "p", content: `Antes de marca o potencia, definí el uso. Para **llevar a todos lados** (mochila, viaje, ducha), un mini bluetooth alcanza y es barato. Para **escuchar en casa o juntadas chicas**, un portátil mediano da buen sonido sin ocupar lugar. Para **previas y fiestas** o exteriores, necesitás potencia y batería grande. Y si querés un **equipo fijo en casa** con más volumen, una torre de sonido.` },
@@ -4351,41 +4351,42 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Los mejores parlantes bluetooth 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Xiaomi Sound Pocket — el más vendido` },
-      { type: "product-card", productMlaId: "MLA44740757", label: "El más vendido", labelColor: "green", ranking: 1, description: `Mini bluetooth de 5 W, ultraportátil y el más barato de la guía. 4.8 estrellas en más de 6.200 calificaciones: el parlante más vendido del catálogo.` },
-      { type: "p", content: `Si querés un parlante para llevar a cualquier lado sin gastar mucho, es este. El Xiaomi Sound Pocket es **mini, liviano y barato** (alrededor de $37.200), con la mayor base de opiniones de todos (más de 6.200). No va a llenar una fiesta, pero para la mochila, el viaje, el baño o el escritorio cumple de sobra y suena mejor de lo que su tamaño sugiere.` },
+      { type: "product-card", productMlaId: "MLA44740757", label: "El más vendido", labelColor: "green", ranking: 1, description: `Mini bluetooth de 5 W, ultraportátil y el más barato de la guía. 4.8 estrellas en {{reviews:MLA44740757}} calificaciones: el parlante más vendido del catálogo.` },
+      { type: "p", content: `Si querés un parlante para llevar a cualquier lado sin gastar mucho, es este. El Xiaomi Sound Pocket es **mini, liviano y barato** (alrededor de {{precio:MLA44740757:k}}), con la mayor base de opiniones de todos ({{reviews:MLA44740757}}). No va a llenar una fiesta, pero para la mochila, el viaje, el baño o el escritorio cumple de sobra y suena mejor de lo que su tamaño sugiere.` },
       { type: "p", content: `Lo honesto: son 5 W, así que es sonido personal, no para ambientar un patio. Para eso mirá los de abajo. Pero trae IP67 (lo bancás bajo agua un rato), batería de unas 10 horas y Bluetooth 5.4: como primer parlante o como el "para llevar", por precio, prestaciones y ventas no tiene con qué competir.` },
 
       { type: "pull-quote", content: `"Probé la JBL Go 4 y la Soundcore Pyro Mini y me quedo con esta por lejos: en materiales, sonido y prestaciones es el mejor parlante de la categoría por su precio."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `2. JBL Flip 7 — el todoterreno` },
-      { type: "product-card", productMlaId: "MLA48958711", label: "El todoterreno", labelColor: "blue", ranking: 2, description: `Portátil mediano de 35 W, 14 horas de batería (16 con Playtime Boost) e IP68 (resiste agua y polvo, sumergible). Bluetooth 5.4. 4.8 estrellas en 482 calificaciones. El equilibrio de la gama JBL.` },
+      { type: "product-card", productMlaId: "MLA48958711", label: "El todoterreno", labelColor: "blue", ranking: 2, description: `Portátil mediano de 35 W, 14 horas de batería (16 con Playtime Boost) e IP68 (resiste agua y polvo, sumergible). Bluetooth 5.4. 4.9 estrellas en {{reviews:MLA48958711}} calificaciones. El equilibrio de la gama JBL.` },
       { type: "p", content: `Si querés calidad JBL en un tamaño que sirve para casi todo, el Flip 7 es la elección. Es el **todoterreno**: lo bastante chico para llevar, lo bastante potente para una juntada, y resistente al agua y al polvo para usarlo afuera o en la pileta. Es el punto justo de la gama JBL entre los mini y los grandes, y por eso el más recomendado para la mayoría que quiere un solo parlante para todo.` },
-      { type: "p", content: `Cuesta bastante más que el Xiaomi (alrededor de $154.000), así que la diferencia la pagás en sonido, marca y resistencia. Si tu uso es solo personal, el Xiaomi alcanza; si querés un parlante que rinda en más situaciones y dure, el Flip 7 los justifica.` },
+      { type: "p", content: `Cuesta bastante más que el Xiaomi (alrededor de {{precio:MLA48958711:k}}), así que la diferencia la pagás en sonido, marca y resistencia. Si tu uso es solo personal, el Xiaomi alcanza; si querés un parlante que rinda en más situaciones y dure, el Flip 7 los justifica.` },
 
       { type: "pull-quote", content: `"El sonido es excelente, no tiene comparación con otros parlantes. La batería podría durar un poco más: si lo usás a un volumen no tan alto dura bastante, de lo contrario no aguanta tanto."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `3. JBL Go Essential — el JBL chico` },
-      { type: "product-card", productMlaId: "MLA44711946", label: "JBL económico", labelColor: "blue", ranking: 3, description: `El JBL más accesible: chico (180 g), waterproof (IPX7) y con la firma de sonido de la marca. 4.8 estrellas en más de 2.100 calificaciones.` },
-      { type: "p", content: `Es la puerta de entrada a JBL. El Go Essential es **chico (180 g) y waterproof (IPX7, lo bancás sumergido, aunque no es antipolvo)**, con el sonido de la marca por mucho menos que el Flip (alrededor de $63.000). Lo honesto: son 3,1 W y unas 5 horas de batería con Bluetooth 4.2, así que es sonido personal. Compite en tamaño con el Xiaomi Pocket: el Xiaomi es más barato y con más opiniones; el Go Essential suma la marca JBL. Para quien quiere un JBL sin gastar tanto, es la opción.` },
+      { type: "product-card", productMlaId: "MLA44711946", label: "JBL económico", labelColor: "blue", ranking: 3, description: `El JBL más accesible: chico (180 g), waterproof (IPX7) y con la firma de sonido de la marca. 4.8 estrellas en {{reviews:MLA44711946}} calificaciones.` },
+      { type: "p", content: `Es la puerta de entrada a JBL. El Go Essential es **chico (180 g) y waterproof (IPX7, lo bancás sumergido, aunque no es antipolvo)**, con el sonido de la marca por mucho menos que el Flip (alrededor de {{precio:MLA44711946:k}}). Lo honesto: son 3,1 W y unas 5 horas de batería con Bluetooth 4.2, así que es sonido personal. Compite en tamaño con el Xiaomi Pocket: el Xiaomi es bastante más barato y con muchas más opiniones; el Go Essential suma la marca JBL. Para quien quiere un JBL sin gastar tanto, es la opción.` },
 
       { type: "h3", title: `4. JBL Charge 5 — potencia y batería` },
-      { type: "product-card", productMlaId: "MLA44709426", label: "Potencia + batería", labelColor: "purple", ranking: 4, description: `Parlante grande de 30 W con 20 horas de batería que además carga el celular (power bank). IP67, Bluetooth 5.1. 4.9 estrellas en 216 calificaciones.` },
-      { type: "p", content: `Cuando querés sonido fuerte y autonomía, el Charge 5 es el salto. Suena más alto y con más graves que el Flip, tiene **batería grande** (aguanta una previa entera) y un extra útil: **carga el celular** como un power bank. Es resistente al agua y pensado para exteriores y juntadas más grandes, a cambio de más tamaño y precio (alrededor de $300.000).` },
+      { type: "product-card", productMlaId: "MLA44709426", label: "Potencia + batería", labelColor: "purple", ranking: 4, description: `Parlante grande de 30 W con 20 horas de batería que además carga el celular (power bank). IP67, Bluetooth 5.1. 4.9 estrellas en {{reviews:MLA44709426}} calificaciones.` },
+      { type: "p", content: `Cuando querés sonido fuerte y autonomía, el Charge 5 es el salto. Suena más alto y con más graves que el Flip, tiene **batería grande** (aguanta una previa entera) y un extra útil: **carga el celular** como un power bank. Es resistente al agua y pensado para exteriores y juntadas más grandes, a cambio de más tamaño y precio (alrededor de {{precio:MLA44709426:k}}).` },
+      { type: "p", content: `Un dato que conviene saber antes de pagarlo: ya salió el JBL Charge 6, así que el 5 es la generación anterior. Sigue siendo muy bueno, pero si la diferencia de precio con el 6 es chica, conviene mirar el modelo nuevo antes de decidir.` },
 
       { type: "h3", title: `5. JBL Boombox 3 — el de fiesta` },
-      { type: "product-card", productMlaId: "MLA45498184", label: "El de fiesta", labelColor: "purple", ranking: 5, description: `El más potente de la gama portátil: 180 W enchufado (136 W a batería), 24 horas de autonomía y graves de fiesta. IP67, pesa 6,7 kg. 4.9 estrellas en 232 calificaciones.` },
-      { type: "p", content: `Es el JBL más grande de la gama. El Boombox 3 tiene **volumen y graves de fiesta** (180 W enchufado), se escucha en un patio o una terraza sin esfuerzo, y la batería aguanta hasta 24 horas. Pesa 6,7 kg y es caro (alrededor de $745.000), así que lo elegís solo si de verdad vas a ambientar reuniones o exteriores. Para uso doméstico es más de lo que necesitás; para fiestas, es el rey portátil.` },
+      { type: "product-card", productMlaId: "MLA45498184", label: "El de fiesta", labelColor: "purple", ranking: 5, description: `El más potente de la gama portátil: 180 W enchufado (136 W a batería), 24 horas de autonomía y graves de fiesta. IP67, pesa 6,7 kg. 4.8 estrellas en {{reviews:MLA45498184}} calificaciones.` },
+      { type: "p", content: `Es el JBL más grande de la gama. El Boombox 3 tiene **volumen y graves de fiesta** (180 W enchufado), se escucha en un patio o una terraza sin esfuerzo, y la batería aguanta hasta 24 horas. Pesa 6,7 kg y es caro (alrededor de {{precio:MLA45498184:k}}), así que lo elegís solo si de verdad vas a ambientar reuniones o exteriores. Para uso doméstico es más de lo que necesitás; para fiestas, es el rey portátil.` },
 
       { type: "h3", title: `6. Noblex MNT290 — torre para el hogar` },
-      { type: "product-card", productMlaId: "MLA15733030", label: "Torre para el hogar", labelColor: "amber", ranking: 6, description: `Torre de sonido fija para casa, con bluetooth, luces LED y efectos. 4.6 estrellas en más de 3.000 calificaciones.` },
-      { type: "p", content: `Si lo que querés es un **equipo de sonido fijo en casa** y no un portátil, la torre Noblex es la opción más vendida. Da volumen potente para ambientar el living o una reunión, suma luces LED y efectos, y cuesta menos que un JBL grande (alrededor de $232.000). No es para llevar (es un mueble), pero como equipo de hogar con bluetooth y mucho respaldo de opiniones, es difícil de igualar por el precio. Y si la idea es armar un cine en casa completo, la combinación clásica es una torre o un portátil grande más un [proyector portátil](/guias/tech/proyector-portatil).` },
+      { type: "product-card", productMlaId: "MLA15733030", label: "Torre para el hogar", labelColor: "amber", ranking: 6, description: `Torre de sonido fija para casa, con bluetooth, luces LED y efectos. 4.7 estrellas en {{reviews:MLA15733030}} calificaciones.` },
+      { type: "p", content: `Si lo que querés es un **equipo de sonido fijo en casa** y no un portátil, la torre Noblex es la opción más vendida. Da volumen potente para ambientar el living o una reunión, suma luces LED y efectos, y cuesta menos que un JBL grande (alrededor de {{precio:MLA15733030:k}}). No es para llevar (es un mueble), pero como equipo de hogar con bluetooth y mucho respaldo de opiniones, es difícil de igualar por el precio. Y si la idea es armar un cine en casa completo, la combinación clásica es una torre o un portátil grande más un [proyector portátil](/guias/tech/proyector-portatil).` },
 
       { type: "h2", title: `Tabla comparativa: por tamaño y uso`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tamaño`, `Ideal para`], rows: [
         [`[Xiaomi Sound Pocket](https://meli.la/2aD2P7V)`, `{{precio:MLA44740757}}`, `Mini`, `Llevar a todos lados, el más barato`],
         [`[JBL Go Essential](https://meli.la/1M5XMiQ)`, `{{precio:MLA44711946}}`, `Chico`, `JBL económico, waterproof`],
         [`[JBL Flip 7](https://meli.la/1NBXkt8)`, `{{precio:MLA48958711}}`, `Mediano`, `El todoterreno para casi todo`],
-        [`[JBL Charge 5](https://meli.la/2rdrXGv)`, `{{precio:MLA44709426}}`, `Grande`, `Potencia, batería y carga celular`],
+        [`[JBL Charge 5](https://meli.la/2wzqeGq)`, `{{precio:MLA44709426}}`, `Grande`, `Potencia, batería y carga celular`],
         [`[JBL Boombox 3](https://meli.la/2wwPi19)`, `{{precio:MLA45498184}}`, `Fiesta`, `Previas y exteriores`],
         [`[Noblex MNT290](https://meli.la/2XUcqza)`, `{{precio:MLA15733030}}`, `Torre`, `Equipo fijo de hogar`],
       ] },
@@ -4398,11 +4399,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h3", title: `3. Batería y, si querés, marca` },
       { type: "p", content: `Para uso fuera de casa, mirá la batería: los grandes JBL aguantan horas y algunos cargan el celular. La marca también pesa en sonido y durabilidad: JBL es referencia en portátiles, Xiaomi imbatible en relación precio, Noblex fuerte en torres de hogar. Elegí según cuánto valorás cada cosa.` },
 
-      { type: "h2", title: `Cuánto cuesta un parlante bluetooth en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta un parlante bluetooth en Argentina`, id: "precios" },
       { type: "list", items: [
-        `**$37.000 a $63.000:** los chicos. El [Xiaomi Sound Pocket](https://meli.la/2aD2P7V) (el más vendido) y el [JBL Go Essential](https://meli.la/1M5XMiQ).`,
-        `**$150.000 a $300.000:** los medianos y grandes. El [JBL Flip 7](https://meli.la/1NBXkt8) (todoterreno), el [JBL Charge 5](https://meli.la/2rdrXGv) (potencia) y la torre [Noblex MNT290](https://meli.la/2XUcqza) para el hogar.`,
-        `**{{precio:MLA45498184}} o más:** el de fiesta. El [JBL Boombox 3](https://meli.la/2wwPi19), solo si vas a ambientar reuniones o exteriores.`,
+        `**{{precio:MLA44740757:k}} a {{precio:MLA44711946:k}}:** los chicos. El [Xiaomi Sound Pocket](https://meli.la/2aD2P7V) (el más vendido) y el [JBL Go Essential](https://meli.la/1M5XMiQ).`,
+        `**{{precio:MLA15733030:k}} a {{precio:MLA44709426:k}}:** los medianos y grandes. La torre [Noblex MNT290](https://meli.la/2XUcqza) para el hogar, el [JBL Flip 7](https://meli.la/1NBXkt8) (todoterreno) y el [JBL Charge 5](https://meli.la/2wzqeGq) (potencia).`,
+        `**{{precio:MLA45498184:k}} o más:** el de fiesta. El [JBL Boombox 3](https://meli.la/2wwPi19), solo si vas a ambientar reuniones o exteriores.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál parlante comprar`, id: "veredicto" },
@@ -4410,11 +4411,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     faq: [
       { question: `¿Cuál es el mejor parlante bluetooth en Argentina?`, answer: `Depende del uso. El más vendido y barato es el [Xiaomi Sound Pocket](https://meli.la/2aD2P7V), ideal para llevar. Si querés un solo parlante para todo con calidad, el [JBL Flip 7](https://meli.la/1NBXkt8) es el todoterreno más recomendado. Para fiestas, el [JBL Boombox 3](https://meli.la/2wwPi19); para el hogar fijo, la torre [Noblex MNT290](https://meli.la/2XUcqza).` },
-      { question: `¿Qué parlante bluetooth conviene para fiestas?`, answer: `Para previas y exteriores, el [JBL Boombox 3](https://meli.la/2wwPi19): es el más potente de la gama portátil, con graves fuertes y batería para horas. Un escalón abajo, el [JBL Charge 5](https://meli.la/2rdrXGv) ya da buen volumen para una juntada y cuesta bastante menos. Para casa fija, una torre como la Noblex.` },
+      { question: `¿Qué parlante bluetooth conviene para fiestas?`, answer: `Para previas y exteriores, el [JBL Boombox 3](https://meli.la/2wwPi19): es el más potente de la gama portátil, con graves fuertes y batería para horas. Un escalón abajo, el [JBL Charge 5](https://meli.la/2wzqeGq) ya da buen volumen para una juntada y cuesta bastante menos. Para casa fija, una torre como la Noblex.` },
       { question: `¿Vale la pena un JBL o conviene uno más barato?`, answer: `Si tu uso es personal (escritorio, mochila), un [Xiaomi Sound Pocket](https://meli.la/2aD2P7V) te da lo necesario por mucho menos. JBL se justifica si querés mejor sonido, resistencia al agua para exteriores y la durabilidad de la marca: ahí el [Flip 7](https://meli.la/1NBXkt8) es el equilibrio. Pagás más, pero rinde en más situaciones.` },
       { question: `¿Qué significa que un parlante sea waterproof?`, answer: `Que resiste el agua (salpicaduras, lluvia y, según el modelo, sumergirse un rato). Es importante si lo usás en la pileta, la playa o afuera. Los JBL de esta guía (Go Essential, Flip 7, Charge 5, Boombox 3) son resistentes al agua. Para uso solo en casa o escritorio no es imprescindible.` },
       { question: `¿Conviene un parlante portátil o una torre de sonido?`, answer: `Si lo vas a mover (llevar, exteriores), un portátil bluetooth. Si querés un equipo fijo en casa con más volumen para ambientar el living, una torre como la [Noblex MNT290](https://meli.la/2XUcqza) da más sonido por el precio, a cambio de no ser transportable. Mucha gente termina con un portátil chico para llevar y una torre para casa.` },
-      { question: `¿Cuántas horas de batería tiene cada uno?`, answer: `Varía mucho por tamaño. El Go Essential dura unas 5 horas; el [Flip 7](https://meli.la/1NBXkt8), 14 (hasta 16 con Playtime Boost); el [Charge 5](https://meli.la/2rdrXGv), 20; y el [Boombox 3](https://meli.la/2wwPi19), hasta 24. Los chicos alcanzan para un rato; los grandes, para una jornada entera. La torre Noblex va enchufada, así que no depende de batería.` },
+      { question: `¿Cuántas horas de batería tiene cada uno?`, answer: `Varía mucho por tamaño. El Go Essential dura unas 5 horas; el [Flip 7](https://meli.la/1NBXkt8), 14 (hasta 16 con Playtime Boost); el [Charge 5](https://meli.la/2wzqeGq), 20; el [Boombox 3](https://meli.la/2wwPi19), hasta 24; y la torre Noblex MNT290, unas 9 horas a volumen medio, aunque al ser un equipo de hogar lo normal es usarla enchufada.` },
       { question: `¿Puedo usar un parlante bluetooth para la tele?`, answer: `Sí, pero ojo con el retraso: por Bluetooth el sonido puede llegar un toque después de la imagen y desincronizarse. Para música no importa; para series o películas puede molestar. Si tu tele y el parlante soportan baja latencia anda mejor; si no, para la tele conviene una conexión por cable o una barra de sonido.` },
     ],
     internalLinks: [
@@ -4487,7 +4488,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "table", headers: [`Modelo`, `Precio`, `Tamaño`, `Ideal para`], rows: [
         [`[JBL Go Essential](https://meli.la/1M5XMiQ)`, `{{precio:MLA44711946}}`, `Chico`, `Llevar siempre, el más barato`],
         [`[JBL Flip 7](https://meli.la/1NBXkt8)`, `{{precio:MLA48958711}}`, `Mediano`, `El todoterreno para la mayoría`],
-        [`[JBL Charge 5](https://meli.la/2rdrXGv)`, `{{precio:MLA44709426}}`, `Grande`, `Potencia, batería y carga celular`],
+        [`[JBL Charge 5](https://meli.la/2wzqeGq)`, `{{precio:MLA44709426}}`, `Grande`, `Potencia, batería y carga celular`],
         [`[JBL Boombox 3](https://meli.la/2wwPi19)`, `{{precio:MLA45498184}}`, `Fiesta`, `Previas y exteriores`],
       ] },
 
@@ -4502,7 +4503,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Cuánto cuesta un parlante JBL en Argentina [junio 2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA44711946:k}}:** el [JBL Go Essential](https://meli.la/1M5XMiQ), la entrada a la marca.`,
-        `**$154.000 a $300.000:** el [Flip 7](https://meli.la/1NBXkt8) (todoterreno) y el [Charge 5](https://meli.la/2rdrXGv) (potencia y batería). La franja que conviene para la mayoría.`,
+        `**$154.000 a $300.000:** el [Flip 7](https://meli.la/1NBXkt8) (todoterreno) y el [Charge 5](https://meli.la/2wzqeGq) (potencia y batería). La franja que conviene para la mayoría.`,
         `**{{precio:MLA45498184}} o más:** el [Boombox 3](https://meli.la/2wwPi19), solo si vas a ambientar fiestas o exteriores.`,
       ] },
 
@@ -4510,14 +4511,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "verdict", content: `Para la mayoría, el **JBL Flip 7**: el todoterreno que equilibra sonido, tamaño y resistencia, y rinde en casi cualquier situación. Si querés gastar menos y es para llevar, el **Go Essential** es la entrada a la marca al mejor precio. Si buscás **sonido fuerte y batería** (y cargar el celular), el **Charge 5**. Y para **fiestas**, el **Boombox 3**. La gama entera resiste el agua, así que para exteriores cualquiera sirve. El error a evitar: comprar más tamaño del que vas a usar. Si querés ver otras marcas, mirá la [guía general de parlantes](/guias/audio/parlantes).` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor parlante JBL?`, answer: `Para la mayoría, el [JBL Flip 7](https://meli.la/1NBXkt8): es el todoterreno que mejor equilibra sonido, tamaño y resistencia. Si querés el más barato para llevar, el [Go Essential](https://meli.la/1M5XMiQ); para potencia y batería, el [Charge 5](https://meli.la/2rdrXGv); para fiestas, el [Boombox 3](https://meli.la/2wwPi19).` },
+      { question: `¿Cuál es el mejor parlante JBL?`, answer: `Para la mayoría, el [JBL Flip 7](https://meli.la/1NBXkt8): es el todoterreno que mejor equilibra sonido, tamaño y resistencia. Si querés el más barato para llevar, el [Go Essential](https://meli.la/1M5XMiQ); para potencia y batería, el [Charge 5](https://meli.la/2wzqeGq); para fiestas, el [Boombox 3](https://meli.la/2wwPi19).` },
       { question: `¿Cuál es el parlante JBL más chico?`, answer: `El [JBL Go Essential](https://meli.la/1M5XMiQ): 180 gramos, el más chico y liviano de toda la gama portátil. Es resistente al agua (IPX7) y mantiene la firma de sonido JBL, pero son solo 3,1 W y unas 5 horas de batería, así que es para sonido personal (escritorio, mochila), no para llenar un ambiente. Es también el más barato de la marca, alrededor de {{precio:MLA44711946:k}}.` },
       { question: `¿Qué diferencia hay entre JBL Go, Flip, Charge y Boombox?`, answer: `Básicamente el tamaño y la potencia. El Go es el chico de bolsillo; el Flip, el portátil mediano todoterreno; el Charge, el grande con batería que carga el celular; el Boombox, el de fiesta. Todos comparten la firma de sonido JBL y la resistencia al agua. Elegí por el uso: cuanto más grande, más potencia y batería, pero menos portátil y más caro.` },
-      { question: `¿Vale la pena el JBL Charge 5 sobre el Flip 7?`, answer: `Si querés más volumen, más graves y más batería (y cargar el celular), sí: el [Charge 5](https://meli.la/2rdrXGv) es un escalón de potencia sobre el [Flip 7](https://meli.la/1NBXkt8). Pero es más grande, pesado y caro. Si tu uso es mixto (casa y salidas) y no necesitás tanto volumen, el Flip 7 es más práctico y más barato.` },
+      { question: `¿Vale la pena el JBL Charge 5 sobre el Flip 7?`, answer: `Si querés más volumen, más graves y más batería (y cargar el celular), sí: el [Charge 5](https://meli.la/2wzqeGq) es un escalón de potencia sobre el [Flip 7](https://meli.la/1NBXkt8). Pero es más grande, pesado y caro. Si tu uso es mixto (casa y salidas) y no necesitás tanto volumen, el Flip 7 es más práctico y más barato.` },
       { question: `¿Los parlantes JBL son resistentes al agua?`, answer: `Sí, toda la gama portátil de esta guía (Go Essential, Flip 7, Charge 5, Boombox 3) es resistente al agua, así que los podés usar en la pileta, la playa o bajo lluvia. Es una de las ventajas de JBL frente a opciones baratas sin protección, y un motivo por el que se elige tanto para exteriores.` },
-      { question: `¿Cuál JBL conviene para una fiesta?`, answer: `El [JBL Boombox 3](https://meli.la/2wwPi19): es el más potente de la gama portátil, con graves fuertes y batería para horas, ideal para previas y exteriores. Si la fiesta es más chica o el presupuesto ajusta, el [Charge 5](https://meli.la/2rdrXGv) ya da buen volumen por bastante menos.` },
+      { question: `¿Cuál JBL conviene para una fiesta?`, answer: `El [JBL Boombox 3](https://meli.la/2wwPi19): es el más potente de la gama portátil, con graves fuertes y batería para horas, ideal para previas y exteriores. Si la fiesta es más chica o el presupuesto ajusta, el [Charge 5](https://meli.la/2wzqeGq) ya da buen volumen por bastante menos.` },
       { question: `¿Cómo sé si el JBL es original y no una réplica?`, answer: `Comprá de vendedores oficiales o con muchas ventas y reputación verde, y desconfiá del precio demasiado bajo: un Flip 7 a mitad de lo que figura acá casi seguro es réplica. El original trae caja sellada, código para registrar la garantía en JBL y la app JBL Portable lo reconoce. Si el sonido distorsiona a volumen medio o la batería dura mucho menos de lo que dice, es señal de copia.` },
-      { question: `¿Puedo conectar dos JBL al mismo tiempo?`, answer: `Sí. Los JBL modernos ([Flip 7](https://meli.la/1NBXkt8), [Charge 5](https://meli.la/2rdrXGv), [Boombox 3](https://meli.la/2wwPi19)) se enlazan entre sí por PartyBoost o Auracast para sonar juntos y llenar más un ambiente. Tienen que ser compatibles entre sí (mismo sistema). Es una forma barata de sumar volumen: empezás con uno y agregás otro después.` },
+      { question: `¿Puedo conectar dos JBL al mismo tiempo?`, answer: `Sí. Los JBL modernos ([Flip 7](https://meli.la/1NBXkt8), [Charge 5](https://meli.la/2wzqeGq), [Boombox 3](https://meli.la/2wwPi19)) se enlazan entre sí por PartyBoost o Auracast para sonar juntos y llenar más un ambiente. Tienen que ser compatibles entre sí (mismo sistema). Es una forma barata de sumar volumen: empezás con uno y agregás otro después.` },
     ],
     internalLinks: [
       { label: "Parlantes bluetooth: la guía completa", href: "/guias/audio/parlantes" },
@@ -10181,17 +10182,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Motor brushless, RPM, cabezales y batería. Comparamos dos opciones reales del mercado argentino y te decimos para quién sirve cada una.",
     h1: "Pistola masajeadora: cuál vale la pena y cuál no",
     publishedDate: "2026-06-08",
-    updatedDate: "2026-06-08",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     standfirst:
       "Hay decenas de pistolas masajeadoras en Mercado Libre y casi todas prometen lo mismo. Acá separamos lo que importa (motor, potencia, cabezales) de lo que es relleno, y comparamos dos opciones concretas que se consiguen hoy en Argentina.",
     intro: [
-      "Una pistola masajeadora buena cuesta entre $45.000 y $70.000 en Argentina. Una mala cuesta lo mismo. La diferencia no está en la foto ni en la cantidad de cabezales que prometen: está en el motor, en cuánta presión aguanta sin frenarse y en si el ruido te deja usarla mirando la tele o no.",
+      "Una pistola masajeadora buena cuesta entre $45.000 y $75.000 en Argentina. Una mala cuesta lo mismo. La diferencia no está en la foto ni en la cantidad de cabezales que prometen: está en el motor, en cuánta presión aguanta sin frenarse y en si el ruido te deja usarla mirando la tele o no.",
       "El boom de las massage guns vino del deporte. Las usaban para recuperación muscular después de entrenar, y de ahí pasaron a cualquiera que tenga contracturas de estar sentado ocho horas. El problema es que el mercado se llenó de modelos genéricos que parecen iguales en la publicación y se sienten muy distintos en la mano. Una percute fuerte y parejo; otra hace ruido y se traba apenas apoyás.",
       "Acá no vas a encontrar quince modelos para confundirte. Comparamos dos que se consiguen hoy con stock real y buen historial: una pistola de percusión a batería y un percutor de mano con cable e infrarrojo. Te decimos qué hace bien cada uno, dónde se queda corto y para qué caso conviene cada uno.",
     ],
     quickPicks: [
-      { productMlaId: "MLA37908577", label: "La más sólida", labelColor: "green", tagline: "Motor brushless, 6.679 calificaciones y 4.8 de rating" },
+      { productMlaId: "MLA37908577", label: "La más sólida", labelColor: "green", tagline: "Motor brushless, {{reviews:MLA37908577}} calificaciones y 4.8 de rating" },
       { productMlaId: "MLA25263767", label: "Con calor infrarrojo", labelColor: "amber", tagline: "De mano, con cable y certificación argentina IQC" },
       { productMlaId: "MLA24127896", label: "Alternativa para el cuello", labelColor: "blue", tagline: "No es pistola, pero es lo más vendido y cuesta menos" },
     ],
@@ -10213,14 +10214,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: "Son aparatos distintos que la gente busca con la misma palabra. La Femmto MP es una pistola de percusión clásica: a batería, portátil, percute fuerte. El Caliber es un percutor de mano con cable, más parecido a un wand, que suma calor infrarrojo. No compiten de igual a igual; conviene uno u otro según para qué lo quieras." },
 
       { type: "h3", title: "Femmto MP: la pistola de percusión" },
-      { type: "p", content: "Es el producto más sólido de esta categoría en el catálogo, y los números lo respaldan: 4.8 de rating con 6.679 calificaciones. Trae motor brushless, seis velocidades, cuatro cabezales de silicona, batería de litio con carga USB-C y un display con sensor de presión que avisa cuando estás apretando de más. Pesa 560 gramos con el maletín y los accesorios." },
+      { type: "p", content: "Es el producto más sólido de esta categoría en el catálogo, y los números lo respaldan: 4.8 de rating con {{reviews:MLA37908577}} calificaciones. Trae motor brushless, seis velocidades, cuatro cabezales de silicona, batería de litio con carga USB-C y un display con sensor de presión que avisa cuando estás apretando de más. Pesa 560 gramos con el maletín y los accesorios." },
       { type: "product-card", productMlaId: "MLA37908577", label: "Mejor pistola", labelColor: "green" },
       { type: "p", content: "Qué hace bien: el motor brushless cumple lo que promete. Percute parejo a 3.000 RPM y el ruido (unos 65 dB declarados) te deja usarla en el sillón sin molestar a nadie. Los cuatro cabezales cubren desde grupos grandes (cuádriceps, glúteos, espalda) hasta puntos finos con el cabezal en Y para la zona cervical. El sensor de presión es de verdad útil para el que nunca usó una." },
       { type: "p", content: "Dónde se queda corta: no tiene calor. Si buscás el efecto del infrarrojo sobre una contractura fría, esta no es. Y como toda pistola, llegar solo a la espalda media es incómodo: vas a tener que hacer maniobras con el brazo o pedir ayuda. La ficha de Mercado Libre tiene algún dato cruzado (mezcla cantidades de velocidades y cabezales según la variante), así que conviene confirmarle al vendedor la versión exacta." },
       {
         type: "pull-quote",
         content: "Tiene buena potencia y el motor casi no se escucha. La uso después de entrenar y para los nudos de la espalda. El sensor de presión te ayuda a no pasarte.",
-        attribution: "— Compra verificada en Argentina · 4.8 de rating sobre 6.679 calificaciones",
+        attribution: "— Compra verificada en Argentina · 4.8 de rating sobre {{reviews:MLA37908577}} calificaciones",
       },
 
       { type: "h3", title: "Caliber Percussion: el percutor con infrarrojo" },
@@ -10240,17 +10241,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           ["Calor infrarrojo", "No", "Sí (3 emisores)"],
           ["Portátil", "Sí, inalámbrica", "No, requiere enchufe"],
           ["Cabezales", "4 de silicona", "2 accesorios"],
-          ["Rating", "4.8 (6.679)", "4.6 (+1.000 vendidos)"],
+          ["Rating", "4.8 ({{reviews:MLA37908577}})", "4.6 (+1.000 vendidos)"],
           ["Certificación AR", "No declarada", "IQC T8354/3"],
-          ["Precio aprox.", "$54.805", "$45.579"],
+          ["Precio aprox.", "{{precio:MLA37908577}}", "{{precio:MLA25263767}}"],
         ],
       },
-      { type: "p", content: "Resumido: si querés una pistola masajeadora de verdad, portátil y para músculo, la Femmto MP. Si tu prioridad es el calor sobre una contractura y no te molesta el cable, el Caliber sale un poco menos y suma infrarrojo." },
+      { type: "p", content: "Resumido: si querés una pistola masajeadora de verdad, portátil y para músculo, la Femmto MP. Si tu prioridad es el calor sobre una contractura y no te molesta el cable, el Caliber cuesta más pero suma infrarrojo real." },
 
       { type: "h2", title: "Si no necesitás tanta potencia" },
-      { type: "p", content: "Mucha gente busca pistola masajeadora cuando en realidad lo que le duele es el cuello de estar frente a la computadora. Para ese caso puntual, una pistola es exagerada y un masajeador cervical específico funciona mejor y cuesta menos. El Femmto cervical inalámbrico ronda los $32.999, tiene shiatsu con calor y es el masajeador más vendido del catálogo: 4.8 de rating con más de 13.000 calificaciones." },
+      { type: "p", content: "Mucha gente busca pistola masajeadora cuando en realidad lo que le duele es el cuello de estar frente a la computadora. Para ese caso puntual, una pistola es exagerada y un masajeador cervical específico funciona mejor y cuesta menos. El Femmto cervical inalámbrico ronda los {{precio:MLA24127896:k}}, tiene shiatsu con calor y es el masajeador más vendido del catálogo: 4.8 de rating con {{reviews:MLA24127896}} calificaciones." },
       { type: "product-card", productMlaId: "MLA24127896", label: "Para el cuello", labelColor: "blue" },
-      { type: "p", content: "No es una pistola y no reemplaza la percusión en músculos grandes, pero si tu único problema son las cervicales y los trapecios, te va a servir más. La diferencia de precio también juega: por menos de la mitad resolvés el caso más común. Más detalle en la guía de [masajeador cervical](/guias/masajeador-cervical)." },
+      { type: "p", content: "No es una pistola y no reemplaza la percusión en músculos grandes, pero si tu único problema son las cervicales y los trapecios, te va a servir más. La diferencia de precio también juega: sale bastante menos que una pistola de percusión. Más detalle en la guía de [masajeador cervical](/guias/masajeador-cervical)." },
 
       { type: "h2", title: "Cómo usar una pistola masajeadora" },
       { type: "p", content: "La idea no es apretar con fuerza, es dejar que el peso del aparato haga el trabajo. Pasá la pistola lento sobre el músculo, de 30 a 60 segundos por zona, sin quedarte clavado en un punto. Empezá en la velocidad más baja y subí si lo necesitás. Sobre un nudo concreto podés frenar unos segundos, pero sin forzar: si duele de verdad, estás yendo muy fuerte o muy cerca de un hueso." },
@@ -10274,7 +10275,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "trust-block",
         trustVariant: "pricing",
-        content: "Precios verificados manualmente en Mercado Libre Argentina en junio 2026. En esta categoría los precios se mueven mucho con las ofertas, así que tomalos como referencia y confirmá en el link antes de comprar. Para ver el rango completo de masajeadores y dónde conviene comprarlos, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
+        content: "Los precios se actualizan solos contra Mercado Libre Argentina. En esta categoría se mueven mucho con las ofertas, así que tomalos como referencia y confirmá en el link antes de comprar. Para ver el rango completo de masajeadores y dónde conviene comprarlos, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
       },
 
       { type: "h2", title: "Por dónde seguir explorando" },
@@ -10289,12 +10290,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         ],
       },
 
-      { type: "verdict", content: "Para la mayoría, la Femmto MP es la pistola masajeadora que conviene: motor brushless, percusión pareja, silenciosa y con el respaldo de casi 7.000 calificaciones. El Caliber tiene sentido si lo que buscás es el calor infrarrojo y no te molesta usarlo enchufado. Y si en el fondo lo único que te duele es el cuello, ahorrá plata y comprá un masajeador cervical en vez de una pistola." },
+      { type: "verdict", content: "Para la mayoría, la Femmto MP es la pistola masajeadora que conviene: motor brushless, percusión pareja, silenciosa y con el respaldo de {{reviews:MLA37908577}} calificaciones. El Caliber tiene sentido si lo que buscás es el calor infrarrojo y no te molesta usarlo enchufado. Y si en el fondo lo único que te duele es el cuello, ahorrá plata y comprá un masajeador cervical en vez de una pistola." },
     ],
     faq: [
       { question: "¿Qué es mejor, motor brushless o normal?", answer: "El brushless es mejor: hace menos ruido, dura más y mantiene la potencia cuando apoyás con fuerza, porque no tiene carbones que rocen. El brushed es más barato y lo usan casi todos los modelos económicos. Si la publicación no aclara el tipo de motor, asumí que es brushed." },
       { question: "¿La pistola masajeadora sirve para contracturas?", answer: "Sí, para contracturas y nudos en músculos grandes (espalda, piernas, glúteos) funciona bien porque aplica presión profunda y concentrada. No sirve para dolor articular, óseo ni para la columna. Si el dolor es agudo o no sabés la causa, primero consultá." },
-      { question: "¿Cuánto cuesta una pistola masajeadora buena en Argentina?", answer: "Entre $45.000 y $70.000 en junio 2026. La Femmto MP ronda los $54.805 y el Caliber los $45.579. Por debajo de $40.000 suelen ser modelos con motor brushed de poca potencia que se quedan cortos en músculos grandes." },
+      { question: "¿Cuánto cuesta una pistola masajeadora buena en Argentina?", answer: "Entre $45.000 y $75.000. La Femmto MP ronda los {{precio:MLA37908577}} y el Caliber los {{precio:MLA25263767}}. Por debajo de $40.000 suelen ser modelos con motor brushed de poca potencia que se quedan cortos en músculos grandes." },
       { question: "¿La Femmto MP tiene calor?", answer: "No. La Femmto MP no tiene calor infrarrojo. Si querés calor, el Caliber Percussion lo trae con tres emisores infrarrojos, aunque funciona con cable y no a batería." },
       { question: "¿Cómo se usa una pistola masajeadora?", answer: "Pasala lento sobre el músculo, 30 a 60 segundos por zona, sin apretar fuerte: dejá que el peso del aparato trabaje. Empezá en velocidad baja. No la uses más de 10 a 15 minutos por zona ni sobre huesos, articulaciones o la columna." },
       { question: "¿Sirve para el cuello?", answer: "Con cuidado y el cabezal fino (en Y), sí, sobre los músculos a los costados de las cervicales. Nunca sobre la garganta ni sobre la columna directamente. Para tensión de cuello frecuente, un masajeador cervical específico es más cómodo y más barato." },
@@ -11466,9 +11467,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "product-card", productMlaId: "MLA44703897", label: "Mejor diseño y funciones", labelColor: "blue", ranking: 2, description: `6.5 litros, visor 360° para ver la cocción sin abrir, pantalla táctil, 7 programas. 4.8 estrellas en 2.808 calificaciones.` },
       { type: "p", content: `La FR246AWP tiene algo más de potencia (1.750 W contra los 1.500 W de la Peabody) y ventana propia, y con Atma conseguís service en casi cualquier ciudad del interior. La PE-AFD650N tiene medio litro más de capacidad y suma visor 360°, un ángulo de vista más amplio que la ventana frontal de la Atma.` },
 
-      { type: "h3", title: `Atma FR901DP vs Peabody PE-AFG01IX — con grill` },
+      { type: "h3", title: `Atma FR901DP vs Peabody PE-AFG01IX (sin stock) — con grill` },
       { type: "product-card", productMlaId: "MLA37004216", label: "Mejor grill", labelColor: "amber", ranking: 3, description: `6.3 litros con placa grill integrada, 1800W, canasta de acero. 4.9 estrellas en 3.385 calificaciones.` },
-      { type: "product-card", productMlaId: "MLA23318618", label: "Grill con pantalla táctil", labelColor: "blue", ranking: 4, description: `6 litros con grill, acabado plateado, pantalla táctil. 4.9 estrellas en 2.902 calificaciones.` },
+      { type: "product-card", productMlaId: "MLA23318618", label: "Sin stock", labelColor: "slate", ranking: 4, description: `6 litros con grill, acabado plateado, pantalla táctil. 4.9 estrellas en 2.902 calificaciones.` },
       { type: "p", content: `La Atma tiene más potencia (1800W vs 1500W), lo que se nota en tiempo de cocción. La Peabody suma pantalla táctil. Ninguna de las dos reemplaza una parrilla de verdad — el grill acá es una placa que calienta desde arriba, útil para marcar carnes magras o vegetales, no para un asado.` },
 
       { type: "h3", title: `Atma FRD248AP vs Peabody PE-AFDL102N — doble canasta` },
@@ -11557,7 +11558,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     standfirst: `Las freidoras con grill integrado suenan a "todo en uno", pero la mayoría de quienes las compran casi no usan el grill. Comparamos la Atma FR901DP y la Peabody PE-AFG01IX y te contamos cuándo vale la pena y cuándo es solo marketing.`,
     quickPicks: [
       { productMlaId: "MLA37004216", label: "Mejor grill", labelColor: "green", tagline: "Placa térmica extraíble, más potencia" },
-      { productMlaId: "MLA23318618", label: "Grill sin accesorios", labelColor: "blue", tagline: "Resistencia superior automatizada" },
+      { productMlaId: "MLA23318618", label: "Sin stock", labelColor: "slate", tagline: "Peabody PE-AFG01IX: sin stock el 1/12, resistencia superior automatizada" },
       { productMlaId: "MLA39932833", label: "Si no necesitás grill", labelColor: "amber", tagline: "Freidora simple con ventana, más barata" },
     ],
     intro: [
@@ -11569,7 +11570,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Resumen rápido: ¿vale la pena el grill?`, id: "resumen-rapido" },
       { type: "list", items: [
         `**Mejor grill:** [Atma FR901DP](https://meli.la/1gGXWsc) — placa térmica extraíble, más potencia (1800W) y temperatura máxima (200°C).`,
-        `**Grill sin accesorios:** [Peabody PE-AFG01IX](https://meli.la/1afZm1r) — resistencia superior, automatizado, sin placa que limpiar aparte.`,
+        `**Grill sin accesorios:** [Peabody PE-AFG01IX](https://meli.la/1afZm1r), hoy sin stock (verificado el 1/12): resistencia superior, automatizado, sin placa que limpiar aparte.`,
         `**Si no necesitás grill:** [Atma FR246AWP](https://meli.la/33RaeXc) — freidora simple con ventana, sin pagar el extra por una función que la mayoría casi no usa.`,
       ] },
 
@@ -11603,8 +11604,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Realidad: Funciona para lo que promete. Carnes magras se marcan. Verduras quedan con rayas. No es parrilla, pero no está mal.` },
       { type: "pull-quote", content: `Es realmente increibleeeee!!!!. Me sorprendió muchísimo el tamaño, pensé que era mucho más chica. Las papas fritas en 18 minutos están listas! y el pollo lo hice en 30 minutos. La verdad es de esas compras qué van en la lista de las mejores compras que hice.`, attribution: `— Comprador verificado en MercadoLibre, hace 1 año · 182 personas lo encontraron útil` },
 
-      { type: "h3", title: `2. Peabody PE-AFG01IX — grill integrado superior` },
-      { type: "product-card", productMlaId: "MLA23318618", label: "Grill sin accesorios", labelColor: "blue", ranking: 2, description: `6 litros, 1500W, resistencia superior integrada, sin accesorios que limpiar aparte. 4.9 estrellas en 2.902 calificaciones.` },
+      { type: "h3", title: `2. Peabody PE-AFG01IX — grill integrado superior (sin stock)` },
+      { type: "product-card", productMlaId: "MLA23318618", label: "Sin stock", labelColor: "slate", ranking: 2, description: `6 litros, 1500W, resistencia superior integrada, sin accesorios que limpiar aparte. 4.9 estrellas en 2.902 calificaciones.` },
       { type: "p", content: `Peabody integró una resistencia superior que calienta el aire y la cámara desde arriba. Idea: doble función sin accesorios, todo automatizado.` },
       { type: "p", content: `Ventajas:` },
       { type: "list", items: [
@@ -11657,7 +11658,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `Prefieres placa térmica a resistencia superior`,
         `Valoras que la placa sea extraíble y versátil`,
       ]},
-      { type: "h2", title: `¿A quién le recomiendo Peabody PE-AFG01IX?` },
+      { type: "h2", title: `¿A quién le recomiendo Peabody PE-AFG01IX (cuando vuelva a stock)?` },
       { type: "list", items: [
         `Querés grill pero no querés accesorios extras que limpiar`,
         `No te importa que las marcas sean más tenues`,
@@ -11679,7 +11680,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       ]},
 
       { type: "h2", title: `Veredicto: ¿vale la pena el grill?`, id: "veredicto" },
-      { type: "verdict", content: `Si cocinás carnes magras seguido y querés marcarlas sin comprar otro aparato, la [Atma FR901DP](https://meli.la/1gGXWsc) es la mejor opción: más potencia y una placa extraíble versátil. Si preferís algo automatizado sin accesorios, la [Peabody PE-AFG01IX](https://meli.la/1afZm1r). Pero si tu uso principal es papas, pollo y vegetales, ahorrate el extra y comprá una freidora simple como la [Atma FR246AWP](https://meli.la/33RaeXc).` },
+      { type: "verdict", content: `Si cocinás carnes magras seguido y querés marcarlas sin comprar otro aparato, la [Atma FR901DP](https://meli.la/1gGXWsc) es la mejor opción: más potencia y una placa extraíble versátil. Si preferís algo automatizado sin accesorios, la [Peabody PE-AFG01IX](https://meli.la/1afZm1r) es la indicada, aunque hoy está sin stock (verificado el 1/12) y conviene esperar a que reponga. Pero si tu uso principal es papas, pollo y vegetales, ahorrate el extra y comprá una freidora simple como la [Atma FR246AWP](https://meli.la/33RaeXc).` },
     ],
     faq: [
       {
@@ -12029,13 +12030,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     metaDescription: `Vale la pena si cocinás para 5 o más o querés dos platos a la vez; para 2-3 personas alcanza una simple. Atma, Peabody, Philips y Oster comparadas.`,
     h1: `Freidoras con doble canasta: ¿Vale la pena o es marketing?`,
     publishedDate: "2026-05-30",
-    updatedDate: "2026-07-08",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     standfirst: `Las freidoras con doble canasta prometen cocinar dos platos a la vez. Comparamos las 3 de doble canasta lateral y la de doble piso disponibles en Argentina para que sepas si realmente la necesitás.`,
     quickPicks: [
-      { productMlaId: "MLA28709303", label: "Doble canasta económica", labelColor: "green", tagline: "7.6L, la más accesible del segmento doble" },
-      { productMlaId: "MLA40161710", label: "Doble canasta nacional", labelColor: "blue", tagline: "8.5L, más potencia, service en todo el país" },
-      { productMlaId: "MLA55779230", label: "Máxima capacidad disponible", labelColor: "purple", tagline: "9L, regulación de aire independiente por cesta" },
+      { productMlaId: "MLA40161710", label: "La más elegida", labelColor: "green", tagline: "8.5L, más potencia, service en todo el país, hoy al mismo precio que la Oster" },
+      { productMlaId: "MLA28709303", label: "Si sale más barata", labelColor: "blue", tagline: "7.6L, la opción más simple cuando realmente cuesta menos que la Atma" },
+      { productMlaId: "MLA55779230", label: "Máxima capacidad disponible", labelColor: "purple", tagline: "9L, app HomeID y canastas aptas para lavavajillas" },
     ],
     intro: [
       `Cuando empezaron a salir freidoras con doble canasta, la propaganda fue obvia: "Cocina dos cosas a la vez". Suena genial. Carne en una, papas en la otra. Pero la realidad es un poco más complicada. Hay doble canasta y hay doble piso, y no es lo mismo. Y no siempre necesitás una.`,
@@ -12045,34 +12046,34 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Resumen rápido: ¿vale la pena la doble canasta?`, id: "resumen-rapido" },
       { type: "list", items: [
-        `**Doble canasta económica:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, la más accesible del segmento.`,
-        `**Doble canasta nacional:** [Atma FRD248AP](https://meli.la/2aw3uVJ) — 8.5L, más potencia, service en todo el país.`,
-        `**Premium y mayor capacidad disponible:** [Philips PHNA35100](https://meli.la/15VAU5a) — 9L, regulación de aire independiente por cesta (la Peabody PE-AFDL102N de 10L en doble piso está sin stock).`,
+        `**La más elegida:** [Atma FRD248AP](https://meli.la/2aw3uVJ) — 8.5L, más potencia, service en todo el país, hoy al mismo precio que la Oster.`,
+        `**Si sale más barata:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, la opción más simple cuando realmente cuesta menos que la Atma.`,
+        `**Premium y mayor capacidad disponible:** [Philips PHNA35100](https://meli.la/15VAU5a) — 9L, app HomeID y canastas aptas para lavavajillas, aunque pide circuito de 20A (la Peabody PE-AFDL102N de 10L en doble piso está sin stock).`,
       ] },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las freidoras de doble canasta y doble piso disponibles hoy en MercadoLibre Argentina, mirando si la distribución de aire es realmente independiente entre compartimentos o si es marketing, y comparando el costo extra contra comprar dos freidoras simples. Los precios se revisan periódicamente.` },
 
       { type: "h2", title: `Diferencia crucial: doble canasta vs doble piso` },
-      { type: "p", content: `Doble canasta (Atma, Oster, Philips): dos cestas colocadas una al lado de la otra, lateralmente. Ocupan espacio horizontal. Cada una recibe aire directo del ventilador, pero compiten por distribución. Los modelos mejores tienen dos sistemas de aire independientes.` },
-      { type: "p", content: `Doble piso (Peabody): una canasta encima de otra, apiladas verticalmente. El aire circula de abajo hacia arriba. La inferior recibe aire mejor que la superior. Ocupa menos espacio horizontal pero más vertical.` },
-      { type: "p", content: `La diferencia en la cocción es real. Con doble canasta, si ponés papas en una y pollo en la otra, el aire no se distribuye igual a ambas. Con doble piso, el piso de abajo queda más crujiente y el de arriba más suave (porque el aire ya circuló).` },
+      { type: "p", content: `Doble canasta (Atma, Oster, Philips): dos cestas colocadas una al lado de la otra, lateralmente. Ocupan espacio horizontal. Las tres de esta comparativa tienen control de temperatura y tiempo independiente por canasta, aunque con distinta cantidad de funciones extra arriba de eso.` },
+      { type: "p", content: `Doble piso (Peabody): una canasta encima de otra, apiladas verticalmente. Ocupa menos espacio horizontal pero más vertical. Cada piso tiene su propio control de temperatura y tiempo (modo Independiente), igual que las de doble canasta lateral.` },
+      { type: "p", content: `La diferencia real entre los dos formatos es de espacio y de cómo se accede a cada compartimento, no de si podés cocinar dos cosas distintas: eso ya lo resuelven las cuatro freidoras de esta guía con control independiente por canasta o por piso.` },
 
       { type: "h2", title: `El ranking: mejores freidoras de doble canasta`, id: "ranking" },
 
-      { type: "h3", title: `1. Oster Dual DiamondForce — doble canasta económica` },
-      { type: "product-card", productMlaId: "MLA28709303", label: "Doble canasta económica", labelColor: "green", ranking: 1, description: `7.6 litros en dos canastas, recubrimiento DiamondForce. 4.7 estrellas en 410 calificaciones.` },
-      { type: "p", content: `Es la más accesible de las cuatro. Potencia más baja (1800W) que las demás, así que los tiempos de cocción son un poco más largos, y la distribución de aire es simple, sin regulación independiente entre cestas. Para quien quiere lo básico de doble canasta sin pagar de más.` },
+      { type: "h3", title: `1. Atma FRD248AP — la más elegida` },
+      { type: "product-card", productMlaId: "MLA40161710", label: "La más elegida", labelColor: "green", ranking: 1, description: `8.5 litros en dos cestas de 4.2L cada una, 2200W. 4.9 estrellas en {{reviews:MLA40161710}} calificaciones.` },
+      { type: "p", content: `Hoy cuesta igual o parecido a la Oster, y suma más potencia, la red de service de Atma en todo el país y dos cosas que la Oster no tiene: ventanas con luz en ambas canastas y el modo SYNC, que retrasa el arranque de la canasta más rápida para que las dos terminen juntas. El modo DUAL le da temperatura y tiempo totalmente independientes a cada cesta, igual que la Oster y la Philips. A precio parecido, da más que la Oster.` },
 
-      { type: "h3", title: `2. Atma FRD248AP — doble canasta nacional` },
-      { type: "product-card", productMlaId: "MLA40161710", label: "Doble canasta nacional", labelColor: "blue", ranking: 2, description: `8.5 litros en dos cestas de 4.2L cada una, 2200W. 4.9 estrellas en 730 calificaciones.` },
-      { type: "p", content: `Cuesta {{preciodif:MLA28709303:MLA40161710}} más que la Oster, pero suma más potencia y la red de service de Atma en todo el país. Las cestas no tienen divisores de aire independientes, así que la distribución no siempre es perfectamente pareja.` },
+      { type: "h3", title: `2. Oster Dual DiamondForce — si sale más barata` },
+      { type: "product-card", productMlaId: "MLA28709303", label: "Si sale más barata", labelColor: "blue", ranking: 2, description: `7.6 litros en dos canastas, recubrimiento DiamondForce. 4.7 estrellas en {{reviews:MLA28709303}} calificaciones.` },
+      { type: "p", content: `Suele ser la más accesible de las cuatro, aunque hoy su precio está prácticamente empatado con el de la Atma — conviene comparar los dos antes de decidir, porque si están igualados la Atma da más por la misma plata. Potencia más baja que las demás, así que los tiempos de cocción son un poco más largos. Sí tiene temperatura y tiempo independientes por canasta (cocinás dos cosas distintas en paralelo), pero sin las funciones extra de las otras dos: no sincroniza los finales ni tiene ventanas para ver la cocción. Tiene sentido cuando realmente sale más barata.` },
 
       { type: "h3", title: `3. Peabody PE-AFDL102N — máxima capacidad (sin stock)` },
-      { type: "p", content: `10 litros en doble piso, la freidora que más comida lleva en Argentina, 4.9 estrellas. Está sin stock en Mercado Libre por el momento — la dejamos documentada porque suele reponerse. Si cocinás para 6-8 personas y aparece disponible, funciona bien. La contra real: el piso de arriba nunca queda tan crocante como el de abajo, y si querés dos cosas con tiempos distintos (una cruda, otra más hecha), es complicado — el tiempo es el mismo para ambos pisos. Mejor para cocinar grandes cantidades de lo mismo, no platos distintos. [Ver ficha](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810) para chequear disponibilidad.` },
+      { type: "p", content: `10 litros en doble piso, la freidora que más comida lleva en Argentina, 4.9 estrellas. Está sin stock en Mercado Libre por el momento — la dejamos documentada porque suele reponerse. Tiene 3 modos: Independiente (cada piso con su propia temperatura y tiempo), Match (replica el mismo programa en los dos) y Sync (sincroniza para que terminen juntos), así que si aparece disponible, también sirve para cocinar dos platos distintos, no solo para hacer más cantidad de lo mismo. [Ver ficha](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810) para chequear disponibilidad.` },
 
       { type: "h3", title: `4. Philips PHNA35100 — premium` },
-      { type: "product-card", productMlaId: "MLA55779230", label: "Premium", labelColor: "amber", ranking: 4, description: `9 litros en dos cestas de 4.5L, regulación de aire independiente, pantalla táctil + app. 4.9 estrellas en 597 calificaciones.` },
-      { type: "p", content: `Es la única con regulación de aire realmente independiente entre cestas: podés cocinar dos cosas distintas y ajustar cada una por separado. Cuesta {{preciodif:MLA55779230:MLA28709303}} más que la Oster — se justifica si de verdad vas a cocinar platos distintos seguido, no si solo querés más volumen.` },
+      { type: "product-card", productMlaId: "MLA55779230", label: "Premium", labelColor: "amber", ranking: 4, description: `9 litros en dos cestas asimétricas, RapidAir Plus, app HomeID y canastas aptas para lavavajillas. 4.9 estrellas en {{reviews:MLA55779230}} calificaciones.` },
+      { type: "p", content: `Las tres freidoras de esta lista tienen temperatura y tiempo independientes por canasta, así que eso ya no es lo que diferencia a la Philips. Lo que sí suma es RapidAir Plus (el aire atraviesa la comida, no solo la rodea), la app HomeID con recetas calibradas para el modelo y canastas que van al lavavajillas, algo que ninguna otra de esta lista confirma. La contra real: pide un circuito de 20A, y la mayoría de las casas en Argentina tiene 10A — revisá tu instalación antes de comprar. Cuesta {{preciodif:MLA55779230:MLA28709303}} más que la Oster, y se justifica por esas funciones extra, no por ser la única con control independiente.` },
 
       { type: "h2", title: `¿Cuándo necesitás realmente doble canasta?` },
       { type: "p", content: `Aquí va la verdad sin filtro.` },
@@ -12091,26 +12092,21 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `El espacio en la mesada es problema`,
         `Presupuesto apretado`,
       ]},
-      { type: "h2", title: `El verdadero problema de doble canasta: El resultado` },
-      { type: "p", content: `Aunque duela decirlo, cocinar dos cosas a la vez en freidora de aire es un compromiso. Nunca queda tan bien como hacerlas por separado.` },
-      { type: "p", content: `Carne jugosa quiere 180°C en ciertos momentos. Papas crujientes quieren 200°C todo el tiempo. Intentas cocinar ambas: carne queda blanda, papas no crocantes.` },
-      { type: "p", content: `Lo que funciona mejor: Platos que se cocinan igual. Dos cosas distintas a la misma temperatura, mismo tiempo.` },
-      { type: "p", content: `Cocinar papas en ambas cestas de una FRD248AP Atma funciona perfecto. Porque son lo mismo, misma temperatura, mismo tiempo.` },
       { type: "h2", title: `Comparación: ¿mejor gastar más en doble o comprar dos simples?` },
       { type: "p", content: `Opción A: [Atma FRD248AP](https://meli.la/2aw3uVJ) doble ({{precio:MLA40161710}}). Dos cestas, un motor. Opción B: dos [Atma FR246AWP](https://meli.la/33RaeXc) simples (6L cada una).` },
-      { type: "p", content: `Con opción B, tenés independencia total de cocción, mejor distribución de aire en cada una, y si una se daña la otra sigue andando. Con opción A, una sola máquina, menos desorden y menos energía consumida — y hoy sale bastante menos que comprar dos simples.` },
-      { type: "p", content: `¿Qué recomiendo? Depende. Si cocinás mucho y tenés espacio, dos simples ganan en resultado. Si espacio y presupuesto son el límite, la doble canasta es la solución.` },
+      { type: "p", content: `Con opción B, si una se daña la otra sigue andando, y cada una es una máquina completa e independiente. Con opción A, el modo DUAL ya te da temperatura y tiempo independientes por canasta, así que en resultado de cocción la diferencia es chica: la ventaja real de la opción A es una sola máquina, menos desorden y menos energía consumida — y hoy sale bastante menos que comprar dos simples.` },
+      { type: "p", content: `¿Qué recomiendo? Depende. Si cocinás mucho y tenés espacio, dos simples te dan más litros totales y la redundancia de que si una se rompe la otra sigue andando. Si espacio y presupuesto son el límite, la doble canasta es la solución.` },
 
       { type: "h2", title: `Tabla comparativa`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Capacidad`, `Ideal para`], rows: [
-        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `Doble canasta`, `7.6 L`, `Doble a precio más bajo`],
-        [`[Atma FRD248AP](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `Doble canasta`, `8.5 L`, `Más potencia, service nacional`],
+        [`[Atma FRD248AP](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `Doble canasta`, `8.5 L`, `La más elegida: más potencia y service nacional`],
+        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `Doble canasta`, `7.6 L`, `La más simple, si sale más barata`],
         [`[Peabody PE-AFDL102N (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `—`, `Doble piso`, `10 L`, `Máxima capacidad, cuando repongan`],
-        [`[Philips PHNA35100](https://meli.la/15VAU5a)`, `{{precio:MLA55779230}}`, `Doble canasta`, `9 L`, `Regulación de aire independiente`],
+        [`[Philips PHNA35100](https://meli.la/15VAU5a)`, `{{precio:MLA55779230}}`, `Doble canasta`, `9 L`, `RapidAir Plus, app y canastas al lavavajillas (pide 20A)`],
       ]},
 
       { type: "h2", title: `Veredicto: ¿vale la pena la doble canasta?`, id: "veredicto" },
-      { type: "verdict", content: `Vale la pena si cocinás para 5 o más personas o necesitás dos platos listos al mismo tiempo con frecuencia. La [Oster Dual DiamondForce](https://meli.la/1rwaoYB) es la entrada más accesible; la [Atma FRD248AP](https://meli.la/2aw3uVJ) suma potencia y service nacional; la [Philips PHNA35100](https://meli.la/15VAU5a) es la de mayor capacidad disponible ahora y la única con regulación de aire realmente independiente entre cestas (la Peabody PE-AFDL102N de 10L está sin stock). Para 2-3 personas, una freidora simple alcanza y sobra.` },
+      { type: "verdict", content: `Vale la pena si cocinás para 5 o más personas o necesitás dos platos listos al mismo tiempo con frecuencia. Las tres de doble canasta (Oster, Atma y Philips) tienen temperatura y tiempo independientes por cesta, así que ese ya no es el criterio para elegir. La [Atma FRD248AP](https://meli.la/2aw3uVJ) es la más elegida: hoy cuesta igual que la Oster y suma potencia, service nacional y el modo SYNC; la [Oster Dual DiamondForce](https://meli.la/1rwaoYB) tiene sentido si en el momento de comprar sale realmente más barata; la [Philips PHNA35100](https://meli.la/15VAU5a) es la de mayor capacidad disponible ahora y suma app y canastas al lavavajillas, a cambio de pedir circuito de 20A (la Peabody PE-AFDL102N de 10L está sin stock). Para 2-3 personas, una freidora simple alcanza y sobra.` },
       { type: "h2", title: `Alternativas: Pensar fuera de la caja` },
       { type: "p", content: `Si realmente necesitás capacidad pero no doble canasta, revisá nuestro artículo sobre [freidoras gran capacidad](/guias/freidoras-de-aire-gran-capacidad). Una Philco FR259PH de 9 litros simple a veces es mejor que una doble más cara.` },
       { type: "p", content: `Y si buscas comparar con otras opciones, revisá [mejores freidoras Argentina](/guias/mejores-freidoras-de-aire-argentina) y [Atma vs Peabody](/guias/atma-vs-peabody-freidora-de-aire).` },
@@ -12118,11 +12114,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     faq: [
       {
         question: `¿Las dos canastas cocinan al mismo tiempo?`,
-        answer: `Sí, ambas reciben aire simultaneamente. Pero distribución nunca es perfecta igual. Una siempre queda un poco mejor.`,
+        answer: `Sí, ambas reciben aire al mismo tiempo. En las cuatro de esta guía cada canasta (o piso) tiene su propio control de temperatura y tiempo, así que podés ajustar cada una por separado si una necesita más o menos que la otra.`,
       },
       {
         question: `¿Puedo cocinar cosas con temperaturas distintas en cada cesta?`,
-        answer: `No. La temperatura es única para toda la máquina. Si regulás, regulás para ambas.`,
+        answer: `Sí, en las cuatro de esta guía: cada canasta tiene su propio control de temperatura y tiempo (en la Atma y la Peabody se llama modo DUAL/Independiente). Lo que varía es si además suman funciones extra, como el modo SYNC de la Atma (sincroniza cuándo termina cada canasta) y los modos Match (replica el mismo programa en los dos pisos) y Sync de la Peabody, o el app y las canastas al lavavajillas de la Philips.`,
       },
       {
         question: `¿Cuánto más consume de energía una doble?`,
@@ -12134,7 +12130,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: `¿Recomendás doble o mejor dos simples?`,
-        answer: `Dos simples si tenés espacio y presupuesto. Doble canasta si espacio es escaso. Doble piso si cocinas para muchas personas siempre lo mismo.`,
+        answer: `Dos simples si tenés espacio y presupuesto. Doble canasta (lateral o de doble piso como la Peabody) si espacio es escaso: las cuatro de esta guía tienen control independiente y sirven igual para cocinar dos platos distintos o más cantidad de lo mismo.`,
       },
     ],
     internalLinks: [
@@ -16187,7 +16183,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogDescription: "Los mejores perfumes árabes amaderados 2026 en Argentina. Fragancias con oud, sándalo y maderas nobles, con notas y veredicto honesto.",
     h1: "Perfumes árabes amaderados: los 10 mejores con oud y madera",
     publishedDate: "2026-04-17",
-    updatedDate: "2026-06-26",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     quickPicks: [
       { productMlaId: "MLAU3798337289", label: "Nuestra elección", labelColor: "green", tagline: "Bourbon + tabaco + maderas nobles. Versátil de día y de noche." },
@@ -16307,7 +16303,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "product-card",
         productMlaId: "MLA41178086",
-        description: "Amaderado clásico masculino. Oud suave, ámbar, maderas nobles. Serio, adulto, no te va a impresionar a los 20 años pero a los 40 lo vas a entender.",
+        description: "Entra en esta lista por peso en el catálogo Lattafa, aunque conviene la aclaración: su perfil real es aromático ambarado (salvia, tabaco y vainilla), no amaderado con oud como decía una versión vieja de la ficha. Serio, adulto, cómodo todo el año.",
         ranking: 8
       },
       {
@@ -16339,7 +16335,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         ["[Lattafa Maahir Legacy](https://meli.la/25mgKqX)", "Oud real, ámbar gris", "Premium, noche e invierno", "Alto"],
         ["[Lattafa Qaed Al Fursan](https://meli.la/2TnKuGC)", "Cuero, sándalo, especias", "Oficina, ámbito formal", "Bajo-medio"],
         ["[Maison Alhambra Sceptre Malachite](https://meli.la/2x5L5Ei)", "Mandarina verde, pimienta rosa, ámbar y vetiver", "Oficina y salida", "Bajo"],
-        ["[Rasasi Hawas Black](https://meli.la/2T9ofP2)", "Oud, pachulí, ámbar", "Noche e invierno", "Medio-alto"],
+        ["[Rasasi Hawas Black](https://meli.la/12K2goY)", "Oud, pachulí, ámbar", "Noche e invierno", "Medio-alto"],
       ]},
       {
         type: "p",
@@ -16363,7 +16359,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "Para primavera y verano: Sceptre Malachite o Kingdom Man. Más livianos dentro del perfil amaderado."
+        content: "Para primavera y verano: el Sceptre Malachite, el más liviano del perfil amaderado de esta lista. El Kingdom Man también va bien en esta época, aunque su perfil real es aromático ambarado (tabaco y vainilla), no amaderado con oud."
       },
       {
         type: "h2",
@@ -16402,7 +16398,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: "¿En qué época del año conviene usar un amaderado?",
-        answer: "Rinden mejor en otoño e invierno: el frío potencia las maderas y las resinas. En primavera y verano conviene ir a los más livianos del perfil, como el Sceptre Malachite o el Kingdom Man. Un Hawas Black o un Maahir en pleno enero puede volverse pesado.",
+        answer: "Rinden mejor en otoño e invierno: el frío potencia las maderas y las resinas. En primavera y verano conviene ir al Sceptre Malachite, el más liviano del perfil amaderado de esta lista. Un Hawas Black o un Maahir en pleno enero puede volverse pesado.",
       },
       {
         question: "¿Por qué un amaderado árabe cuesta tanto menos que un nicho europeo?",
@@ -16792,8 +16788,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: "Perfumes árabes en Argentina: la guía honesta para empezar (2026)",
     directAnswer: `Para empezar con perfumes árabes en Argentina conviene arrancar por las marcas grandes (Lattafa, Armaf, Al Haramain) compradas a vendedores con buena reputación en MercadoLibre: son la vía más barata a fragancias intensas y duraderas. Desconfiá de precios demasiado bajos, porque en el nicho circulan falsificaciones. En esta guía: marcas, precios reales y las trampas más comunes.`,
     publishedDate: "2026-04-27",
-    updatedDate: "2026-09-07",
-    sitemapLastmod: "2026-09-07",
+    updatedDate: "2026-12-02",
+    sitemapLastmod: "2026-12-02",
     hasDisclosure: true,
     standfirst: "Después de dos años explorando el nicho, esto es lo que me hubiera gustado saber al principio. Marcas, precios reales, dupes legítimos y las trampas que te pueden hacer perder dinero.",
     quickPicks: [
@@ -16801,7 +16797,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         productMlaId: "MLA19715215",
         label: "Nuestra elección masculino",
         labelColor: "green",
-        tagline: "Oriental amaderado-especiado con 7.245 reseñas y rating 4.6. La alternativa accesible al Dior Sauvage Elixir. Para hombres que buscan el primer árabe sin equivocarse."
+        tagline: "Oriental amaderado-especiado con {{reviews:MLA19715215}} reseñas y rating {{rating:MLA19715215}}. La alternativa accesible al Dior Sauvage Elixir. Para hombres que buscan el primer árabe sin equivocarse."
       },
       {
         productMlaId: "MLA60836327",
@@ -16813,7 +16809,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         productMlaId: "MLA31178643",
         label: "Mejor unisex gourmand",
         labelColor: "amber",
-        tagline: "Café oriental, canela y vainilla. 7.137 reseñas con rating 4.8. Vegano y libre de crueldad. Solo para invierno y noche."
+        tagline: "Café oriental, canela y vainilla. {{reviews:MLA31178643}} reseñas con rating {{rating:MLA31178643}}. Vegano y libre de crueldad. Solo para invierno y noche."
       },
       {
         productMlaId: "MLA29780185",
@@ -16860,13 +16856,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: "Existe desde 1979, mucho antes de la moda actual. Hace perfumes en serio desde la época en que el nicho árabe era para árabes. Su línea Hawas (Original, Ice y Black) compite directo con Paco Rabanne en frescura masculina. Cuestan más que un Lattafa promedio, pero la diferencia se nota: la composición es más estable, el secado más prolijo, y la duración real más cercana a lo que indica la marca." },
 
       { type: "h3", title: "Armaf — el rey del top tier" },
-      { type: "p", content: "Técnicamente india con producción en Emiratos, así que es híbrida. Importa por una razón: Club de Nuit Intense Man es el dupe más conseguido de Creed Aventus que vas a encontrar en Argentina, y a una décima del precio del original. La versión 200ml es el ticket más alto del catálogo árabe local (~$139.000) pero te lleva el doble de mililitros que el estándar." },
+      { type: "p", content: "Técnicamente india con producción en Emiratos, así que es híbrida. Importa por una razón: Club de Nuit Intense Man es el dupe más conseguido de Creed Aventus que vas a encontrar en Argentina, y a una décima del precio del original. La versión 200ml es el ticket más alto del catálogo árabe local ({{precio:MLA16122300:k}}) pero te lleva el doble de mililitros que el estándar." },
 
       { type: "h3", title: "Maison Alhambra — el confiable" },
       { type: "p", content: "La casa más nueva del grupo. No esconde que hace perfumes inspirados — los presenta abiertamente como tales. Sceptre Malachite, Vintage Radio Pride y otros son productos de calidad media a precio medio, sin la magia narrativa de las otras casas pero con consistencia. Si buscás 'el dupe de X' y no querés rebuscar, Maison Alhambra suele tener una opción decente." },
 
-      { type: "callout", calloutVariant: "note", content: "**Una aclaración sobre Bharara.** Vas a ver mucho recomendado el Bharara King y no es técnicamente árabe. Es marca americana con orientación al estilo árabe-niche. Lo incluyo en estas guías porque compite en el mismo segmento, comparte público y supera en métricas a varios árabes (11.532 reseñas en Mercado Libre, más que cualquier Lattafa). Pero conviene saber que no es Emiratos." },
-      { type: "product-card", productMlaId: "MLA19053146", label: "El masculino con más reseñas", labelColor: "amber", description: "11.532 calificaciones con rating 4.8 — el más validado del segmento masculino. Marca americana de inspiración árabe-niche. Apertura cítrica con base de vainilla y ámbar. Comparado con YSL Y EDP." },
+      { type: "callout", calloutVariant: "note", content: "**Una aclaración sobre Bharara.** Vas a ver mucho recomendado el Bharara King y no es técnicamente árabe. Es marca americana con orientación al estilo árabe-niche. Lo incluyo en estas guías porque compite en el mismo segmento, comparte público y tiene un volumen de reseñas altísimo en Mercado Libre ({{reviews:MLA19053146}}, de los más altos del nicho, aunque hoy el Asad Intense y el Khamrah Qahwa lo superan). Pero conviene saber que no es Emiratos." },
+      { type: "product-card", productMlaId: "MLA19053146", label: "El americano de inspiración árabe", labelColor: "amber", description: "{{reviews:MLA19053146}} calificaciones con rating {{rating:MLA19053146}} — uno de los más validados del catálogo. Marca americana de inspiración árabe-niche. Apertura cítrica con base de vainilla y ámbar. Comparado con YSL Y EDP." },
 
       { type: "h2", title: "Cómo elegir tu primer perfume árabe" },
       { type: "p", content: "La mayoría de las guías te tiran 'los 10 mejores' y te dejan más confundido que antes. Voy a hacerlo distinto. Tres preguntas en orden, para llegar al perfume correcto. Y si venís con la decisión tomada, andá directo al ranking de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre): te ahorra todo el camino." },
@@ -16881,17 +16877,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "table",
         headers: ["Rango (ARS)", "Qué encontrás", "Ejemplo"],
         rows: [
-          ["$16.000-35.000", "Sets de descubrimiento, básicos accesibles", "Set 4 perfumes unisex, Qaed Al Fursan"],
-          ["$35.000-50.000", "Núcleo del catálogo — punto justo principiantes", "Asad Intense, Yara Tous, Khamrah Qahwa"],
-          ["$50.000-70.000", "Línea media-alta", "Yara Elixir, Her Confession, Habik"],
-          ["$70.000-100.000", "Premium", "Hawas Ice, Bharara King, Hawas Black"],
-          ["$100.000+", "Top tier", "Club de Nuit Intense 200ml, Armaf Odyssey"]
+          ["Hasta $35.000", "Sets de descubrimiento, básicos accesibles", "Set 4 perfumes unisex"],
+          ["$35.000-50.000", "Núcleo del catálogo — punto justo principiantes", "Asad Intense, Yara Elixir, Qaed Al Fursan"],
+          ["$50.000-70.000", "Línea media-alta", "Yara Tous, Khamrah Qahwa, Bharara King, Hawas Ice"],
+          ["$70.000-100.000", "Premium", "Habik, Her Confession, Hawas Black"],
+          ["$100.000+", "Top tier", "Club de Nuit Intense 200ml"]
         ]
       },
       { type: "p", content: "Si nunca probaste un árabe, el punto justo está en el rango **$35.000-50.000**. Productos validados con miles de reseñas, perfiles representativos del nicho, y si no te gusta perdiste menos que en una salida a comer. Pagar $100.000+ en tu primer árabe es apostar fuerte sin información." },
       { type: "p", content: "Para profundizar en precios reales de cada marca, [acá está el desglose completo](/guias/perfumes-arabes-precio-argentina)." },
-      { type: "product-card", productMlaId: "MLA22234109", variant: "compact", label: "Entry-level masculino", labelColor: "blue", description: "El árabe más barato decente del catálogo: {{precio:MLA22234109}}. Aromatic-fougère versátil para hombres que arrancan." },
-      { type: "product-card", productMlaId: "MLA40521028", variant: "compact", label: "Entry-level femenino", labelColor: "blue", description: "El Yara para verano: {{precio:MLA40521028}}. Mango, coco, jazmín y vainilla cremosa. Más fresco y accesible que Yara Elixir." },
+      { type: "product-card", productMlaId: "MLA22234109", variant: "compact", label: "Entry-level masculino", labelColor: "blue", description: "Entry-level masculino decente: {{precio:MLA22234109}}. Aromatic-fougère versátil para hombres que arrancan." },
+      { type: "product-card", productMlaId: "MLA40521028", variant: "compact", label: "Entry-level femenino", labelColor: "blue", description: "El Yara para verano: {{precio:MLA40521028}}. Mango, coco, jazmín y vainilla cremosa. Más fresco que Yara Elixir, aunque hoy no más barato." },
 
       { type: "h3", title: "Pregunta 3: ¿Qué perfil olfativo?" },
       { type: "p", content: "**Amaderado-especiado** es el territorio masculino clásico: oud, sándalo, cedro, pachulí y especias. Perfil sobrio, formal, funciona para reuniones y noches. Acá entran Maahir Legacy, Qaed Al Fursan, The Kingdom Man y Bade'e Al Oud. Para profundizar, [esta es la guía dedicada a amaderados](/guias/perfumes-arabes-amaderados)." },
@@ -16941,10 +16937,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           "[Lattafa Khamrah clásico](https://meli.la/139RJXC) — **{{precio:MLA53013853}}** (gourmand whisky-vainilla)",
           "[Lattafa Yara Elixir](https://meli.la/2NrY6fF) — **{{precio:MLA60836327}}** (femenino premium viral)",
           "[Rasasi Hawas Ice](https://meli.la/24kQeRc) — **{{precio:MLA29780185}}** (fresco-frutal masculino)",
-          "[Bharara King](https://meli.la/2DTqjeW) — **{{precio:MLA19053146}}** (masculino con más reseñas)"
+          "[Bharara King](https://meli.la/2DTqjeW) — **{{precio:MLA19053146}}** (americano de inspiración árabe)"
         ]
       },
-      { type: "trust-block", trustVariant: "pricing", content: "Precios verificados manualmente en Mercado Libre el 20 de abril de 2026. Los productos del nicho árabe argentino tienen movimiento de precio promedio de ±5-10% mensual. Para el mapa completo de precios por marca y rango, [esta guía cubre el desglose detallado](/guias/perfumes-arabes-precio-argentina)." },
+      { type: "trust-block", trustVariant: "pricing", content: "Los precios de esta lista se actualizan solos contra Mercado Libre; verificá siempre el valor del link antes de comprar. Los productos del nicho árabe argentino tienen movimiento de precio promedio de ±5-10% mensual. Para el mapa completo de precios por marca y rango, [esta guía cubre el desglose detallado](/guias/perfumes-arabes-precio-argentina)." },
 
       { type: "h2", title: "Por dónde seguir explorando" },
       { type: "p", content: "Cada uno de los siguientes artículos cubre un ángulo específico que esta guía solo toca por encima. Si después de leer hasta acá tenés clara la dirección, andá al que corresponda." },
@@ -16981,7 +16977,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: "¿Cuál comprar primero si nunca probé ninguno?",
-        answer: "Para hombre: Asad Intense ($45.160) — el primer árabe correcto por excelencia, oriental amaderado-especiado, duración real de 8 horas. Para mujer: Yara Tous ($42.545) si preferís fresco-frutal, o Yara Elixir ($68.000) si querés el viral de TikTok. Para alguien que quiere algo distinto del primer día: Khamrah Qahwa ($47.846) — gourmand café que polariza menos de lo que parece. Cualquiera de los tres es una compra segura validada por miles de reseñas."
+        answer: "Para hombre: Asad Intense ({{precio:MLA19715215}}) — el primer árabe correcto por excelencia, oriental amaderado-especiado, duración real de 8 horas. Para mujer: Yara Elixir ({{precio:MLA60836327}}) si querés el viral de TikTok, o Yara Tous ({{precio:MLA40521028}}) si preferís fresco-frutal. Para alguien que quiere algo distinto del primer día: Khamrah Qahwa ({{precio:MLA31178643}}) — gourmand café que polariza menos de lo que parece. Cualquiera de los tres es una compra segura validada por miles de reseñas."
       },
       {
         question: "¿Qué pasa si no me gusta el perfume cuando me llega?",
@@ -16989,7 +16985,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: "¿Vale la pena pagar más de $100.000 por un árabe?",
-        answer: "Solo si ya probaste varios y sabés exactamente qué perfil querés. El punto justo del nicho está en el rango $35.000-70.000: ahí están los productos más validados con mejor relación calidad/precio. Pagar $100.000+ en tu primer árabe es apostar fuerte sin información. Productos como Club de Nuit Intense Man 200ml ($139.000) tienen sentido cuando ya conocés el segmento, no cuando arrancás."
+        answer: "Solo si ya probaste varios y sabés exactamente qué perfil querés. El punto justo del nicho está en el rango $35.000-70.000: ahí están los productos más validados con mejor relación calidad/precio. Pagar $100.000+ en tu primer árabe es apostar fuerte sin información. Productos como Club de Nuit Intense Man 200ml ({{precio:MLA16122300:k}}) tienen sentido cuando ya conocés el segmento, no cuando arrancás."
       },
       {
         question: "¿Qué es un perfume árabe y por qué es más barato que uno occidental?",
@@ -17399,7 +17395,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "MercadoLibre, perfumerías físicas, importadores en redes o free shop. Comparamos los 4 canales reales del mercado argentino con precios, riesgos y a quién le conviene cada uno.",
     h1: "Dónde comprar perfumes árabes en Argentina: opciones reales y vendedores confiables (2026)",
     publishedDate: "2026-05-26",
-    updatedDate: "2026-05-26",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     intro: [
       "Cuando los perfumes árabes explotaron en TikTok argentino, la pregunta dejó de ser cuál comprar y pasó a ser dónde comprar uno sin pagar de más ni recibir una imitación. En 2024 había tres importadores serios; en 2026 hay decenas, más todo MercadoLibre, más perfumerías físicas que finalmente entendieron el negocio. La variedad creció. La confusión también.",
@@ -17532,9 +17528,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         headers: ["Marca / Producto", "MercadoLibre", "Perfumería física", "Importador IG"],
         rows: [
           ["Lattafa Yara Elixir 100ml", "$42.000 - $52.000", "$58.000 - $68.000", "$38.000 - $48.000"],
-          ["Lattafa Asad Intense 100ml", "$48.000 - $62.000", "$70.000 - $85.000", "$42.000 - $55.000"],
+          ["Lattafa Asad Intense 100ml", "$37.000 - $50.000", "$70.000 - $85.000", "$42.000 - $55.000"],
           ["Lattafa Khamrah Qahwa 100ml", "$55.000 - $72.000", "$78.000 - $95.000", "$50.000 - $65.000"],
-          ["Afnan 9PM 100ml", "$45.000 - $58.000", "$65.000 - $80.000", "$40.000 - $52.000"],
+          ["Afnan 9PM 100ml", "$38.000 - $50.000", "$65.000 - $80.000", "$40.000 - $52.000"],
           ["Armaf Club de Nuit Intense Man 200ml", "$120.000 - $145.000", "$160.000 - $190.000", "$110.000 - $135.000"]
         ]
       },
@@ -17562,7 +17558,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "product-card",
         productMlaId: "MLA19715215",
         variant: "compact",
-        description: "El masculino más validado del catálogo (7.245 reseñas, 4.6⭐). Especiado-amaderado con vainilla. Si tenés que elegir uno solo para hombre, este.",
+        description: "El masculino más validado del catálogo ({{reviews:MLA19715215}} reseñas, {{rating:MLA19715215}}⭐). Especiado-amaderado con vainilla. Si tenés que elegir uno solo para hombre, este.",
         label: "Para hombre — primera compra",
         labelColor: "blue"
       },
@@ -20503,7 +20499,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `Mapeo láser, sensores anticaída, cepillos que se enredan: te explicamos en criollo cómo funciona un robot aspiradora antes de que gastes plata.`,
     h1: `Cómo funciona un robot aspiradora [2026]`,
     publishedDate: "2026-06-06",
-    updatedDate: "2026-06-06",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     standfirst: `Qué hace por dentro, cómo se mueve, cómo aspira y trapea, y qué mantenimiento real necesita. Sin tecnicismos, para que entiendas qué estás comprando antes de poner la plata.`,
     intro: [
@@ -20572,7 +20568,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**Cambiar la batería:** a los 2-3 años, según marca y uso.`,
         `**Limpiar los sensores:** un paño seco sobre los sensores anticaída cada tanto, porque el polvo los engaña.`,
       ] },
-      { type: "trust-block", trustVariant: "methodology", content: `Cómo armamos esta guía: cruzamos las especificaciones reales de los 18 robots que se venden hoy en MercadoLibre Argentina con reseñas de compradores locales y con un dato de mercado clave de 2024-2025: tanto el mapeo láser (LIDAR) como el autovaciado dejaron de ser exclusivos de la gama premium y bajaron a la gama media. No probamos cada unidad en laboratorio; explicamos cómo funciona la tecnología y qué esperar de cada nivel de precio, marcando los trade-offs reales de cada uno.` },
+      { type: "trust-block", trustVariant: "methodology", content: `Cómo armamos esta guía: cruzamos las especificaciones reales de los 17 robots que se venden hoy en MercadoLibre Argentina con reseñas de compradores locales y con un dato de mercado clave de 2024-2025: tanto el mapeo láser (LIDAR) como el autovaciado dejaron de ser exclusivos de la gama premium y bajaron a la gama media. No probamos cada unidad en laboratorio; explicamos cómo funciona la tecnología y qué esperar de cada nivel de precio, marcando los trade-offs reales de cada uno.` },
   
       { type: "h2", id: "garantia", title: `Garantía oficial vs importación gris: por qué importa` },
       { type: "p", content: `Como vimos, un robot tiene consumibles (cepillos, filtros, paños, batería) y software (app, firmware). Por eso la **distribución oficial en Argentina** pesa más que en otros electrodomésticos. Con producto oficial tenés service técnico local, repuestos disponibles y app/firmware en español que se actualiza. Con una importación gris, si se rompe algo o la app deja de andar, quedás a la deriva.` },
@@ -32371,16 +32367,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `6 cortadoras comparadas por ancho de corte, capacidad de bolsa, potencia y peso. La más potente es la que peor terminación tiene, y lo dicen sus propios compradores.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_945377-MLA110419596733_042026-O.webp`,
     h1: `Cortadora de césped: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)** (alrededor de {{precio:MLA15257170:k}}): combina 40 cm de ancho de corte con la bolsa más grande de esta comparativa, 40 litros, que son las dos cosas que hacen que termines antes. Si el jardín es chico, la **[Gamma G4950](/producto/cortadora-de-cesped-electrica-gamma-g4950-1200-w-corte-de-32-cm-8-kg-mla46949841)**, la más barata y de 8 kg. Si hay pasto salvaje, la **[Dibra R60](/producto/cortadora-de-cesped-electrica-dibra-r60-2100-w-corte-de-44-cm-carcasa-de-acero-mla28534744)** de 2.100 W, asumiendo que sus plásticos son el punto flojo.`,
+    directAnswer: `Para la mayoría conviene la **[Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853)** (alrededor de {{precio:MLA40438853:k}}): es la más barata de esta comparativa y la de mejor respaldo entre las que tienen stock hoy. Si hay pasto salvaje, la **[Dibra R60](/producto/cortadora-de-cesped-electrica-dibra-r60-2100-w-corte-de-44-cm-carcasa-de-acero-mla28534744)** de 2.100 W, asumiendo que sus plásticos son el punto flojo. La **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)**, que combinaba 40 cm de corte con la bolsa más grande de todas, está sin stock al momento de esta actualización.`,
     publishedDate: "2026-08-18",
-    updatedDate: "2026-10-12",
-    sitemapLastmod: "2026-08-25",
+    updatedDate: "2026-12-02",
+    sitemapLastmod: "2026-12-02",
     hasDisclosure: true,
     readingTime: 11,
-    standfirst: `Una cortadora de césped eléctrica va de {{precio:MLA46949841:k}} a {{precio:MLA28534744:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina por **ancho de corte, capacidad de la bolsa, potencia, peso y material de la carcasa**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
+    standfirst: `Una cortadora de césped eléctrica va de {{precio:MLA40438853:k}} a {{precio:MLA28534744:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina por **ancho de corte, capacidad de la bolsa, potencia, peso y material de la carcasa**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
     quickPicks: [
-      { productMlaId: "MLA15257170", label: "La más elegida", labelColor: "green", tagline: "Lüsqtoff LCO-1640B: 40 cm de corte y la bolsa más grande del grupo, 40 litros" },
-      { productMlaId: "MLA46949841", label: "La más barata", labelColor: "slate", tagline: "Gamma G4950: 8 kg y el precio más bajo de la comparativa" },
+      { productMlaId: "MLA40438853", label: "La más elegida", labelColor: "green", tagline: "Wadfow WEN32014: la más barata de la comparativa y la de mejor respaldo con stock hoy" },
+      { productMlaId: "MLA46949841", label: "Jardín chico", labelColor: "slate", tagline: "Gamma G4950: 8 kg, de las más livianas de la comparativa" },
       { productMlaId: "MLA28534744", label: "Para pasto salvaje", labelColor: "purple", tagline: "Dibra R60: 2.100 W, 44 cm de corte y la única carcasa de acero" },
       { productMlaId: "MLA45600416", label: "Para corte alto", labelColor: "amber", tagline: "Nebraska NEMECP1200: llega a 6,8 cm, el máximo más alto de las que lo declaran" },
     ],
@@ -32391,11 +32387,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_945377-MLA110419596733_042026-O.webp", alt: `Cortadora de césped eléctrica con bolsa recolectora sobre pasto recién cortado`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)** es la más elegida de las seis y la que junta la bolsa más grande de las seis con uno de los cortes más anchos: **40 cm y 40 litros**. La contra a saber antes de comprar: **varios compradores avisan que el producto que reciben no es el de la foto** de la publicación, aunque coinciden en que funciona bien.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853)** es la más barata de las seis y la de mejor respaldo entre las que tienen stock hoy. La **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)**, que combinaba 40 cm de corte con la bolsa más grande (40 litros), está **sin stock** al momento de esta actualización — la dejamos en la comparativa como referencia.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "La bolsa importa tanto como el ancho de corte", content: `Es el dato que casi nadie mira y el que más define cuánto tardás. La **[Lüsqtoff](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)** trae **40 litros**. La **[Dibra R60](/producto/cortadora-de-cesped-electrica-dibra-r60-2100-w-corte-de-44-cm-carcasa-de-acero-mla28534744)**, que es la más cara del grupo y la de corte más ancho entre las cinco que lo declaran, trae **20 litros**: la mitad. O sea que la máquina que más pasto levanta por pasada es también la que más seguido te obliga a parar a vaciarla. Si el jardín es grande, ese detalle te cambia la tarde.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La bolsa importa tanto como el ancho de corte", content: `Es el dato que casi nadie mira y el que más define cuánto tardás. La **[Lüsqtoff](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)** (hoy sin stock) trae **40 litros**. La **[Dibra R60](/producto/cortadora-de-cesped-electrica-dibra-r60-2100-w-corte-de-44-cm-carcasa-de-acero-mla28534744)**, que es la más cara del grupo y la de corte más ancho entre las cinco que lo declaran, trae **20 litros**: la mitad. O sea que la máquina que más pasto levanta por pasada es también la que más seguido te obliga a parar a vaciarla. Si el jardín es grande, ese detalle te cambia la tarde.` },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos del rubro de cortadoras de césped de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-08-17: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos especialmente cinco campos que deciden la compra: **ancho de corte**, **capacidad de la bolsa recolectora**, **potencia**, **peso** y **material de la carcasa**. Cuando un dato no está en la ficha, o está cargado mal, lo decimos en vez de repetirlo: tres de estas seis publicaciones tienen algún campo mal etiquetado, y lo aclaramos en cada caso. Los precios se verifican automáticamente contra MercadoLibre.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos del rubro de cortadoras de césped de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-12-01: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos especialmente cinco campos que deciden la compra: **ancho de corte**, **capacidad de la bolsa recolectora**, **potencia**, **peso** y **material de la carcasa**. Cuando un dato no está en la ficha, o está cargado mal, lo decimos en vez de repetirlo: tres de estas seis publicaciones tienen algún campo mal etiquetado, y lo aclaramos en cada caso. Los precios se verifican automáticamente contra MercadoLibre.` },
 
       { type: "h2", title: `Los cinco datos que deciden la compra`, id: "que-mirar" },
       { type: "p", content: `**Ancho de corte.** Define cuántas pasadas hacés. Acá va de 32 cm a 44 cm entre las cinco que lo declaran: no parece mucho, pero sobre 300 metros cuadrados esa diferencia son varias vueltas menos.` },
@@ -32406,34 +32402,34 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Comparativa rápida: las 6 frente a frente`, id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Potencia", "Corte", "Bolsa", "Peso", "Ideal para"], rows: [
-        ["[Lüsqtoff LCO-1640B](https://meli.la/2pgPkhe)", "1.600 W", "40 cm", "40 L", "12 kg", "La mayoría: ancho y bolsa grande juntos"],
-        ["[Wadfow WEN32014](https://meli.la/1onuQn3)", "1.200 W", "32 cm", "30 L", "No lo publica bien", "Quien busca precio y jardín mediano"],
+        ["[Wadfow WEN32014](https://meli.la/1onuQn3)", "1.200 W", "32 cm", "30 L", "No lo publica bien", "La más elegida: precio más bajo con stock hoy"],
+        ["[Lüsqtoff LCO-1640B](https://meli.la/2pgPkhe) (sin stock)", "1.600 W", "40 cm", "40 L", "12 kg", "Ancho y bolsa grande juntos, cuando vuelva a stock"],
         ["[Dibra R60](https://meli.la/1xjZgfc)", "2.100 W", "44 cm", "20 L", "19 kg", "Pasto salvaje, y la única de acero"],
         ["[Nebraska NEMECP1200](https://meli.la/1hsP3Gd)", "1.200 W", "No lo publica bien", "30 L", "8 kg", "Corte alto, hasta 6,8 cm"],
-        ["[Gamma G4950](https://meli.la/2WXgKE2)", "1.200 W", "32 cm", "25 L", "8 kg", "Jardín chico y el precio más bajo"],
+        ["[Gamma G4950](https://meli.la/2WXgKE2)", "1.200 W", "32 cm", "25 L", "8 kg", "Jardín chico y liviana"],
         ["[Philco MJPCD116P](https://meli.la/2VqjEpu)", "1.300 W", "32 cm", "30 L", "12 kg", "Quien prefiere marca conocida"],
       ] },
       { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre. Abajo está el detalle de las seis, en el mismo orden: qué hace bien cada una y dónde se queda corta.` },
 
       { type: "h2", title: `El ranking`, id: "ranking" },
 
-      { type: "h3", title: `1. Lüsqtoff LCO-1640B` },
-      { type: "product-card", productMlaId: "MLA15257170", label: "La más elegida", labelColor: "green", ranking: 1, description: "1.600 W, corte de 40 cm y bolsa de 40 litros, la más grande de esta comparativa. Es la más elegida de las seis, con {{rating:MLA15257170}} de promedio." },
-      { type: "p", content: `Es la que más compradores eligen de esta comparativa, con **{{reviews:MLA15257170}} opiniones**, y la razón se entiende mirando dos números juntos: **40 cm de ancho de corte** y **40 litros de bolsa**. Menos pasadas y menos paradas a vaciar. Suma **5 posiciones de corte**, de 2,5 a 6,5 cm, la regulación más fina después de la Dibra.` },
-      { type: "pull-quote", content: `"Lo primero es que no es la máquina de la foto ya que no tiene doble gatillo para encenderla. Por lo demás muy conforme, el motor tiene mucha fuerza."`, attribution: `Comprador de la Lüsqtoff LCO-1640B, calificación 4/5` },
-      { type: "p", content: `Esa es la contra concreta y no la dice uno solo: **al menos dos compradores distintos avisan que la máquina que reciben no coincide con la foto de la publicación**, que le falta el doble gatillo. Los dos aclaran que funciona perfecto igual, pero conviene comprarla sabiéndolo. Un tercero suma un detalle de uso real: es **liviana adelante**, así que con la bolsa cargada se le levanta el frente.` },
-
-      { type: "h3", title: `2. Wadfow WEN32014` },
-      { type: "product-card", productMlaId: "MLA40438853", label: "Precio y rendimiento", labelColor: "blue", ranking: 2, description: "1.200 W con corte de 32 cm y bolsa de 30 litros. Más de 400 opiniones con {{rating:MLA40438853}}: el segundo respaldo más grande del grupo." },
-      { type: "p", content: `Es la opción de precio con respaldo real, y las reseñas repiten todas la misma sorpresa: **rinde más de lo que su carcasa de plástico haría suponer**. Un comprador lo dice sin vueltas, que la eligió por barata y corta bárbaro. Otro la probó en pasto alto y duro en un jardín de 10 por 10 y confirma que la cuchilla viene filosa de fábrica.` },
+      { type: "h3", title: `1. Wadfow WEN32014` },
+      { type: "product-card", productMlaId: "MLA40438853", label: "La más elegida", labelColor: "green", ranking: 1, description: "1.200 W con corte de 32 cm y bolsa de 30 litros. La más barata de la comparativa, con {{reviews:MLA40438853}} opiniones y {{rating:MLA40438853}} de promedio: el mejor respaldo entre las que tienen stock hoy." },
+      { type: "p", content: `Con la Lüsqtoff sin stock, es la opción que más conviene a la mayoría: **la más barata de esta comparativa** y la de mejor respaldo entre las disponibles hoy. Las reseñas repiten todas la misma sorpresa: **rinde más de lo que su carcasa de plástico haría suponer**. Un comprador lo dice sin vueltas, que la eligió por barata y corta bárbaro. Otro la probó en pasto alto y duro en un jardín de 10 por 10 y confirma que la cuchilla viene filosa de fábrica.` },
       { type: "pull-quote", content: `"Bien en líneas generales cumple. Solo la bolsa recolectora no se mantiene en su lugar. Podría tener un sistema de acople o sujeción mejor."`, attribution: `Comprador de la Wadfow WEN32014, calificación 4/5` },
       { type: "p", content: `Esa queja de la bolsa que se sale es la más repetida de su ficha. Y hay un dato de transparencia: **su ficha técnica de ML declara un peso de 2 kg**, un valor imposible para una cortadora de 1.200 W, así que no lo damos por bueno ni lo usamos para compararla.` },
+
+      { type: "h3", title: `2. Lüsqtoff LCO-1640B (sin stock)` },
+      { type: "product-card", productMlaId: "MLA15257170", label: "Sin stock", labelColor: "slate", ranking: 2, description: "1.600 W, corte de 40 cm y bolsa de 40 litros, la más grande de esta comparativa. Sin stock verificado al 2026-12-01." },
+      { type: "p", content: `La dejamos en la comparativa porque combinaba dos datos que ninguna otra de esta lista junta: **40 cm de ancho de corte** y **40 litros de bolsa**, menos pasadas y menos paradas a vaciar. Pero **no tiene stock en MercadoLibre al 2026-12-01**. Si vuelve a aparecer, sigue siendo la opción más completa para jardines grandes.` },
+      { type: "pull-quote", content: `"Lo primero es que no es la máquina de la foto ya que no tiene doble gatillo para encenderla. Por lo demás muy conforme, el motor tiene mucha fuerza."`, attribution: `Comprador de la Lüsqtoff LCO-1640B, calificación 4/5` },
+      { type: "p", content: `Esa contra ya quedó documentada en sus reseñas: **al menos dos compradores distintos avisaban que la máquina que recibían no coincidía con la foto de la publicación**, que le faltaba el doble gatillo. Los dos aclaraban que funcionaba perfecto igual. Si reaparece el stock, conviene confirmar precio y specs antes de comprar.` },
 
       { type: "h3", title: `3. Dibra R60` },
       { type: "product-card", productMlaId: "MLA28534744", label: "Para pasto salvaje", labelColor: "purple", ranking: 3, description: "2.100 W, la potencia más alta del grupo, y 44 cm de corte, el más ancho de las cinco que lo declaran. Única con carcasa de acero y 6 posiciones de altura." },
       { type: "p", content: `En papel es la máquina más seria de esta comparativa: **2.100 W**, **44 cm de ancho de corte**, **6 posiciones** de altura y **la única carcasa de acero** de las seis. Los compradores son unánimes con el motor y hablan de potencia excelente y chasis firme. Su ficha declara además un **número de certificado de seguridad eléctrica**.` },
       { type: "pull-quote", content: `"La máquina es muy buena. Como dicen todos, la palanca de plástico es demasiado berreta. La potencia del motor es excelente, se la re banca."`, attribution: `Comprador de la Dibra R60, calificación 4/5` },
-      { type: "p", content: `El "como dicen todos" de esa reseña resume el problema. **Los caños del manubrio y el pulsador son el punto flojo**, y aparece en reseña tras reseña: uno cuenta que en menos de un año se perdieron las contratuercas y el pulsador quedó flojo. Suma que **la cuchilla viene con muy poco filo**. Y es **la más cara del grupo por amplio margen**, más del doble que la Gamma. Con 20 litros tiene además la bolsa más chica de las seis, justo la que menos le conviene a la de corte más ancho.` },
+      { type: "p", content: `El "como dicen todos" de esa reseña resume el problema. **Los caños del manubrio y el pulsador son el punto flojo**, y aparece en reseña tras reseña: uno cuenta que en menos de un año se perdieron las contratuercas y el pulsador quedó flojo. Suma que **la cuchilla viene con muy poco filo**. Y es **la más cara del grupo por amplio margen**, más del doble que la Wadfow, la más barata de la comparativa. Con 20 litros tiene además la bolsa más chica de las seis, justo la que menos le conviene a la de corte más ancho.` },
 
       { type: "h3", title: `4. Nebraska NEMECP1200` },
       { type: "product-card", productMlaId: "MLA45600416", label: "Para corte alto", labelColor: "amber", ranking: 4, description: "1.200 W y 8 kg, con altura de corte de hasta 6,8 cm: el máximo más alto de las tres que declaran ese dato. Bolsa de 30 litros." },
@@ -32442,8 +32438,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Las reseñas coinciden en que el armado es fácil incluso sin abrir el manual. La salvedad de transparencia: **su ficha de ML no publica bien el ancho de corte** —repite el valor de la altura mínima, 2,8 cm— así que ese número no lo damos por bueno y no la comparamos por ancho.` },
 
       { type: "h3", title: `5. Gamma G4950` },
-      { type: "product-card", productMlaId: "MLA46949841", label: "La más barata", labelColor: "slate", ranking: 5, description: "La más barata de esta comparativa: 1.200 W, corte de 32 cm y 8 kg. Bolsa de 25 litros, pensada para jardines chicos y medianos." },
-      { type: "p", content: `Es **la más barata del grupo** y la que mejor resuelve el caso más común: un jardín chico o mediano, sin pasto salvaje. Con **8 kg** empata como la más liviana de las cinco que declaran peso, y eso se nota, varias reseñas destacan lo fácil que es armarla y maniobrarla.` },
+      { type: "product-card", productMlaId: "MLA46949841", label: "Jardín chico", labelColor: "slate", ranking: 5, description: "1.200 W, corte de 32 cm y 8 kg. Bolsa de 25 litros, pensada para jardines chicos y medianos." },
+      { type: "p", content: `Resuelve bien el caso más común: un jardín chico o mediano, sin pasto salvaje. Con **8 kg** empata como la más liviana de las cinco que declaran peso, y eso se nota, varias reseñas destacan lo fácil que es armarla y maniobrarla.` },
       { type: "pull-quote", content: `"Se la súper banca! 350 m2 de corte cada semana, relajado, despacio, deja una alfombra. Gran compra."`, attribution: `Comprador de la Gamma G4950, calificación 5/5` },
       { type: "p", content: `Los peros son chicos pero reales y se repiten: **las ruedas son chicas**, y a veces **tira algo de pasto por arriba antes de que entre al canasto**. Con 25 litros la bolsa es de las más chicas de esta comparativa, así que en superficies grandes vas a parar más seguido.` },
 
@@ -32465,18 +32461,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cuánto cuesta una cortadora de césped en Argentina`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA46949841:k}}:** la [Gamma G4950](https://meli.la/2WXgKE2), la más barata de la comparativa, para jardín chico.`,
-        `**Entre {{precio:MLA40438853:k}} y {{precio:MLA15257170:k}}:** la [Wadfow](https://meli.la/1onuQn3), la [Nebraska](https://meli.la/1hsP3Gd) y la [Lüsqtoff](https://meli.la/2pgPkhe), que es donde está la mejor relación entre corte, bolsa y respaldo.`,
+        `**Alrededor de {{precio:MLA40438853:k}}:** la [Wadfow](https://meli.la/1onuQn3), la más barata de la comparativa y la de mejor respaldo entre las que tienen stock hoy.`,
+        `**Entre {{precio:MLA45600416:k}} y {{precio:MLA46949841:k}}:** la [Nebraska](https://meli.la/1hsP3Gd) y la [Gamma](https://meli.la/2WXgKE2), para jardín chico o corte alto.`,
         `**Alrededor de {{precio:MLA20727421:k}}:** la [Philco](https://meli.la/2VqjEpu), la de marca conocida.`,
-        `**Arriba de {{precio:MLA28534744:k}}:** la [Dibra R60](https://meli.la/1xjZgfc), la más potente y la única de acero.`,
+        `**Alrededor de {{precio:MLA28534744:k}}:** la [Dibra R60](https://meli.la/1xjZgfc), la más potente y la única de acero.`,
+        `**La [Lüsqtoff](https://meli.la/2pgPkhe)** (40 cm de corte y la bolsa más grande) está sin stock al 2026-12-01, por eso no entra en este orden de precios.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, la **Lüsqtoff LCO-1640B**: es la más elegida de la comparativa y la única que combina un corte ancho de 40 cm con la bolsa más grande del grupo. Compralá sabiendo que **varios compradores reportan que no llega igual a la foto**. Si el jardín es chico, la **Gamma G4950** por precio y peso. Si buscás precio con más respaldo, la **Wadfow**, asumiendo que la bolsa no queda bien sujeta. Si hay pasto salvaje y valorás el acero, la **Dibra R60**, sabiendo que los caños y el pulsador son su punto flojo. Si te importa dejar el pasto alto, la **Nebraska**. Y si preferís marca conocida, la **Philco**, con el respaldo de reseñas más chico de las seis.` },
+      { type: "verdict", content: `Para la mayoría, la **Wadfow WEN32014**: es la más barata de la comparativa y la de mejor respaldo entre las que tienen stock hoy, asumiendo que la bolsa no queda bien sujeta. Si el jardín es chico, la **Gamma G4950** por peso. Si hay pasto salvaje y valorás el acero, la **Dibra R60**, sabiendo que los caños y el pulsador son su punto flojo. Si te importa dejar el pasto alto, la **Nebraska**. Si preferís marca conocida, la **Philco**, con el respaldo de reseñas más chico de las seis. Y si lo que buscás es la bolsa más grande junto con un corte ancho (40 cm), la **Lüsqtoff LCO-1640B** era la opción, pero está sin stock al 2026-12-01 — revisá si volvió antes de descartarla.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
     faq: [
-      { question: `¿Cuál es la mejor cortadora de césped en Argentina?`, answer: `Por respaldo de compradores, la [Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170): tiene {{reviews:MLA15257170}} opiniones con {{rating:MLA15257170}} de promedio, el mayor respaldo de esta comparativa. Combina 40 cm de ancho de corte con la bolsa más grande del grupo, 40 litros. Su contra es que varios compradores avisan que el producto recibido no coincide con la foto de la publicación, aunque coinciden en que funciona bien.` },
+      { question: `¿Cuál es la mejor cortadora de césped en Argentina?`, answer: `Por precio y respaldo entre las que tienen stock hoy, la [Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853): es la más barata de esta comparativa, con {{reviews:MLA40438853}} opiniones. La [Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170), que combinaba 40 cm de corte con la bolsa más grande (40 litros) y el mayor respaldo del grupo, está sin stock al 2026-12-01 — si vuelve a aparecer, sigue siendo la opción más completa para jardines grandes.` },
       { question: `¿Cuántos watts necesita una cortadora de césped?`, answer: `Depende de cada cuánto cortás, no del catálogo. Para un patio de casa que mantenés cada una o dos semanas, 1.200 W alcanzan de sobra. Si dejás pasar más tiempo y el pasto se te crece, o si hay maleza, conviene ir hacia 1.600 W o más. En esta comparativa el rango va de 1.200 W a 2.100 W.` },
       { question: `¿Qué tamaño de bolsa recolectora conviene?`, answer: `Cuanto más grande, menos veces parás a vaciarla, y esa es la parte que hace largo el trabajo. En esta comparativa van de 20 a 40 litros. Para un jardín chico, 25 a 30 litros alcanzan. Para superficies grandes conviene apuntar a 40, sobre todo si el pasto está alto: varias reseñas mencionan que con pasto crecido el cesto se llena mucho más rápido de lo esperado.` },
       { question: `¿A qué altura conviene cortar el césped?`, answer: `Dejarlo muy al ras expone la raíz al sol y lo hace sufrir más en verano. Por eso conviene tener posiciones altas disponibles. De las tres que declaran altura de corte en esta guía, la Nebraska llega a 6,8 cm, la Lüsqtoff a 6,5 cm y la Dibra a 5 cm. Una compradora de la Nebraska lo confirma desde el uso: en la altura más baja el pasto queda muy corto y el cesto se llena rápido.` },
@@ -36987,7 +36984,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `Freidoras de aire: la línea más completa de la marca` },
       { type: "product-card", productMlaId: "MLA41829394", label: "Mejor en freidoras de aire", labelColor: "blue", ranking: 2, description: `7.2 litros, visor 360° y 11 programas. {{rating:MLA41829394}} estrellas en {{reviews:MLA41829394}} calificaciones. La elección de nuestra guía dedicada de freidoras Peabody.` },
-      { type: "p", content: `Peabody tiene 4 freidoras de aire vigentes en el catálogo (más una doble piso de 10 litros que quedó sin stock), de 6 a 9 litros, y el nivel se sostiene en 4.8 estrellas o más en casi toda la línea. La **[PE-AFD720N de 7.2 litros](https://meli.la/1tZqZqD)** es la que más recomendamos en nuestra [guía dedicada de freidoras Peabody](/guias/peabody-freidoras-de-aire-review): visor 360° para controlar la cocción sin abrir, 11 programas y {{reviews:MLA41829394}} calificaciones. La versión con grill, la **[PE-AFG01IX](https://meli.la/1afZm1r)**, comparte el rating más alto de la línea: {{rating:MLA23318618}} estrellas en {{reviews:MLA23318618}} opiniones. Frente a Atma, su competencia directa en esta categoría, la diferencia real está en dónde vivís: Peabody suma pantalla táctil y visor 360°, pero Atma tiene mejor cobertura de service fuera de AMBA.` },
+      { type: "p", content: `Peabody tiene 3 freidoras de aire con stock en el catálogo (más una doble piso de 10 litros y la versión con grill que quedaron sin stock), de 6 a 9 litros, y el nivel se sostiene en 4.8 estrellas o más en casi toda la línea. La **[PE-AFD720N de 7.2 litros](https://meli.la/1tZqZqD)** es la que más recomendamos en nuestra [guía dedicada de freidoras Peabody](/guias/peabody-freidoras-de-aire-review): visor 360° para controlar la cocción sin abrir, 11 programas y {{reviews:MLA41829394}} calificaciones. La versión con grill, la **[PE-AFG01IX](https://meli.la/1afZm1r)**, tiene el rating más alto de la línea ({{rating:MLA23318618}} estrellas en {{reviews:MLA23318618}} opiniones), pero hoy está sin stock (verificado el 1/12). Frente a Atma, su competencia directa en esta categoría, la diferencia real está en dónde vivís: Peabody suma pantalla táctil y visor 360°, pero Atma tiene mejor cobertura de service fuera de AMBA.` },
 
       { type: "h3", title: `Pavas eléctricas: de la vintage a la digital` },
       { type: "product-card", productMlaId: "MLA15276005", label: "Mejor en pavas eléctricas", labelColor: "purple", ranking: 3, description: `2200W, diseño vintage, interior de acero inoxidable. {{rating:MLA15276005}} estrellas en {{reviews:MLA15276005}} calificaciones, la pava Peabody más probada del catálogo.` },

@@ -97266,7 +97266,6 @@ Es la más cara de esta comparativa, y conviene mirar bien qué compra esa difer
     freeShipping: false,
     rating: 4.7,
     reviewCount: 798,
-    badge: "bestseller",
     pastelColor: "var(--pastel-green)",
     specs: [
       { label: "Marca", value: "Lüsqtoff" },
@@ -97283,12 +97282,13 @@ Es la más cara de esta comparativa, y conviene mirar bien qué compra esa difer
       { label: "Batería", value: "No lleva, y no incluye cargador" },
     ],
     relatedProducts: ["MLA40438853", "MLA28534744", "MLA46949841"],
-    priceUpdated: "2026-11-25", priceLastChecked: "2026-10-05", priceVerifiedAt: "2026-10-05",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-17",
-    description: "Cortadora de 1.600 W con corte de 40 cm y la bolsa recolectora más grande de esta comparativa: 40 litros. Es la más elegida de las seis, con {{reviews:MLA15257170}} opiniones.",
+    visibility: "deprioritized",
+    priceUpdated: "2026-11-25", priceLastChecked: "2026-12-01", priceVerifiedAt: "2026-12-01",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-08-17",
+    description: "Cortadora de 1.600 W con corte de 40 cm y la bolsa recolectora más grande de esta comparativa: 40 litros. Sin stock verificado el 2026-12-01 (publicación sin variante disponible en MercadoLibre).",
     seoTitle: "Lüsqtoff LCO-1640B: corte de 40 cm y bolsa de 40 litros",
     metaDescription: "Cortadora de césped Lüsqtoff de 1.600 W, corte de 40 cm y bolsa de 40 L, la más grande del grupo. Ojo: varios compradores dicen que no llega igual a la foto.",
-    verdict: "Es la más elegida de esta comparativa y combina las dos cosas que hacen que cortar el pasto sea más rápido: **40 cm de ancho de corte** y **la bolsa más grande del grupo, 40 litros**. Menos pasadas y menos viajes a vaciar. Los compradores coinciden en la fuerza del motor y en que el corte queda parejo. Ahora la contra, que es de las que conviene saber antes: **al menos dos compradores avisan que la máquina que les llegó no es la de la foto de la publicación** —no trae el doble gatillo que se ve en la imagen— aunque los dos aclaran que funciona bien igual. Y un tercero suma un detalle de uso real: es **liviana adelante**, así que con la bolsa cargada se le levanta el frente.",
+    verdict: "Sin stock verificado el 2026-12-01. Combinaba dos cosas que ninguna otra de esta comparativa junta: **40 cm de ancho de corte** y **la bolsa más grande del grupo, 40 litros**. Menos pasadas y menos viajes a vaciar. Los compradores coincidían en la fuerza del motor y en que el corte quedaba parejo. La contra que conviene saber si vuelve a aparecer: **al menos dos compradores avisaban que la máquina que les llegó no era la de la foto de la publicación** —no traía el doble gatillo que se ve en la imagen— aunque los dos aclaraban que funcionaba bien igual. Y un tercero sumaba un detalle de uso real: es **liviana adelante**, así que con la bolsa cargada se le levanta el frente.",
     pros: [
       "Corte de 40 cm, el segundo más ancho de las cinco que declaran ancho de corte",
       "Bolsa de 40 litros, la más grande del grupo por bastante",
@@ -97308,9 +97308,13 @@ Es la más cara de esta comparativa, y conviene mirar bien qué compra esa difer
       { rating: 4, country: "Argentina", text: "Se nota la fuerza del motor, corte parejo, muy conforme. Lo único negativo es que es liviana adelante y cuando carga un poco de pasto al soltarla hace willy." },
       { rating: 5, country: "Argentina", text: "La maquina funciona perfecto la fuerza del motor es potente no se frena se puede regular la altura con una sola palanca muy conforme." },
     ],
-    articleBody: `## Qué es la Lüsqtoff LCO-1640B
+    articleBody: `## Sin stock desde el 2026-12-01
 
-Es la cortadora de césped más elegida de [nuestra comparativa de cortadoras de césped eléctricas en Argentina](/guias/hogar-jardin/cortadora-de-cesped). Cuesta {{precio:MLA15257170}} y tiene {{reviews:MLA15257170}} calificaciones con {{rating:MLA15257170}} estrellas en MercadoLibre Argentina.
+Verificado en vivo el 2026-12-01: la publicación no tiene variante disponible en MercadoLibre. Dejamos esta ficha online por si vuelve a reponerse. En [nuestra comparativa de cortadoras de césped eléctricas en Argentina](/guias/hogar-jardin/cortadora-de-cesped) hoy recomendamos la Wadfow WEN32014 como primera opción.
+
+## Qué es la Lüsqtoff LCO-1640B
+
+Mientras tuvo stock, tenía {{reviews:MLA15257170}} calificaciones con {{rating:MLA15257170}} estrellas en MercadoLibre Argentina.
 
 ## 40 cm de corte y la bolsa más grande del grupo
 
@@ -97328,20 +97332,20 @@ Un tercer comprador suma un detalle de uso real: es liviana adelante, así que c
 
 Suma 5 posiciones de corte, de 2,5 a 6,5 cm de altura, y sus compradores destacan repetidamente la fuerza del motor de 1.600 W.
 
-## Para quién es, y para quién no
+## Para quién era, y para quién no
 
-Es para vos si buscás la bolsa más grande y el corte más ancho de esta comparativa, con el respaldo de reseñas más grande del grupo. No es para vos si te preocupa que el producto no coincida exactamente con la foto: eso ya pasó según al menos dos compradores, aunque sin afectar el funcionamiento.
+Mientras tuvo stock, era para quien buscaba la bolsa más grande de esta comparativa junto con un corte ancho (40 cm, segundo más ancho del grupo), con buen respaldo de reseñas. No era para quien le preocupara que el producto no coincidiera exactamente con la foto: eso pasó según al menos dos compradores, aunque sin afectar el funcionamiento.
 
 ## El veredicto
 
-Es la más elegida de esta comparativa y combina las dos cosas que hacen que cortar el pasto sea más rápido: 40 cm de ancho de corte y la bolsa más grande del grupo. La contra que conviene saber antes: al menos dos compradores avisan que la máquina que les llegó no es la de la foto (sin doble gatillo), aunque funciona bien igual.`,
+Sin stock desde el 2026-12-01. Combinaba 40 cm de ancho de corte con la bolsa más grande del grupo, 40 litros. La contra que conviene saber si vuelve a aparecer: al menos dos compradores avisaban que la máquina que les llegó no era la de la foto (sin doble gatillo), aunque funcionaba bien igual.`,
     faq: [
-      { question: "¿La máquina llega igual a la foto de la publicación?", answer: "No siempre: al menos dos compradores avisan que la que les llegó no tiene el doble gatillo que se ve en la imagen, aunque ambos confirman que funciona bien de todas formas." },
-      { question: "¿Qué tan grande es la bolsa recolectora?", answer: "40 litros, la más grande de esta comparativa de cortadoras de césped, así que hacés menos viajes a vaciarla." },
-      { question: "¿Se levanta el frente al usarla?", answer: "Un comprador avisa que es liviana adelante y con la bolsa cargada de pasto tiende a levantarse el frente al soltarla." },
-      { question: "¿Cuántas posiciones de altura tiene?", answer: "5 posiciones, de 2,5 a 6,5 cm de altura de corte." },
-      { question: "¿Declara el nivel de ruido?", answer: "No, su ficha no publica ese dato." },
-      { question: "¿Por qué es la más elegida del grupo?", answer: "Combina el corte más ancho (40 cm) con la bolsa más grande (40 litros), reduciendo tanto las pasadas como los viajes a vaciar el pasto cortado." },
+      { question: "¿Tiene stock la Lüsqtoff LCO-1640B?", answer: "No, verificado en vivo el 2026-12-01: la publicación no tiene variante disponible. Si buscás una alternativa con stock hoy, la Wadfow WEN32014 es la primera opción en nuestra comparativa de cortadoras de césped." },
+      { question: "¿La máquina llegaba igual a la foto de la publicación?", answer: "No siempre: al menos dos compradores avisaban que la que les llegó no tenía el doble gatillo que se ve en la imagen, aunque ambos confirmaban que funcionaba bien de todas formas." },
+      { question: "¿Qué tan grande era la bolsa recolectora?", answer: "40 litros, la más grande de esta comparativa de cortadoras de césped, así que hacía menos viajes a vaciarla." },
+      { question: "¿Se levantaba el frente al usarla?", answer: "Un comprador avisaba que era liviana adelante y con la bolsa cargada de pasto tendía a levantarse el frente al soltarla." },
+      { question: "¿Cuántas posiciones de altura tenía?", answer: "5 posiciones, de 2,5 a 6,5 cm de altura de corte." },
+      { question: "¿Declaraba el nivel de ruido?", answer: "No, su ficha no publicaba ese dato." },
     ],
   },
   {
