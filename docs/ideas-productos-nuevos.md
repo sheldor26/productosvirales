@@ -5,6 +5,81 @@
 > toca el catálogo. Entradas nuevas arriba.
 
 
+## 2026-12-02
+
+### Freidora de aire (ML) [ml] (15 productos)
+
+- Freidora De Aire Cuk By Gadnic 7.5 Lts 1800w Horno Pizzero — $161.546
+- | +1000 vendidos — $389.549
+- | +5000 vendidos — $357.899
+- Freidora De Aire Con Función Grill Y Horno De 16 Lts Gadnic Negro — $299.999
+- Freidora De Aire Cuk By Gadnic De Vidrio 4.2 L Control Digital 1500 W — $141.962
+  - https://www.mercadolibre.com.ar/freidora-de-aire-cuk-by-gadnic-de-vidrio-42-l-control-digital-1500-w/p/MLA68114067#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=49&type=product&tracking_id=ba90762b-e155-4f72-8c41-63add5dd069e&overlay_label_capability=not_apply&wid=MLA1759999683&sid=search
+- Freidora De Aire Maverick 12 Litros Panel Tactil Led 3 En 1 Negro — $158.899
+- Freidora De Aire Gadnic 12lts Negro Pantalla Digital Táctil Negro — $193.717
+- Freidora De Aire Gadnic Cocina Sin Aceite Saludable 12 Modos Blanco — $135.699
+- | +10000 vendidos — $104.497
+- Disponible en 2 colores2 — $22.730
+- China Internacional China Enviado por FULL — $199.999
+- OFERTA IMPERDIBLE — $189.999
+- ![Freidora De Aire Philips Phna23100 13 En 1 6.2 L Negra](https://http2.mlstatic.com/D_Q_NP_2X_698984-MLA99980259093_112025-E.webp) — $329.999
+- ![Soporte 24 Pinchos Acero Inox Freidora Aire](https://http2.mlstatic.com/D_Q_NP_2X_881084-CBT115485064849_082026-E.webp) — $12.540
+- ![Tapetes Silicona Reutilizables X2 Freidora Aire](https://http2.mlstatic.com/D_Q_NP_2X_839857-CBT119838979401_102026-E.webp) — $23.842
+
+### Aspiradora robot (ML) [ml] (15 productos)
+
+- Limpiador A Vapor Gadnic Trapeadora Giratorio 3 Niveles Blanco — $199.999
+- Repuesto Depósito De Agua Gadnic Aspiradora Robot Z1300 — $28.149
+- | +10000 vendidos — $90.102
+- Juego De Repuestos Genuino Gadnic Aspiradora Robot Z970 — $49.999
+- Aspiradora Robot Gadnic Potente Succión Sensor Anti Caídas Negro — $140.040
+- Aspiradora Inalámbrica Gadnic 2 En 1 De Pie Y De Mano Luz Gris — $212.399
+- Aspiradora Robot Gadnic 4 Modos Limpieza Control App Negro — $171.399
+- Kit Repuesto Original Rob00122 Aspiradora Robot Gadnic — $52.486
+- Aspiradora Inalámbrica Gadnic 2 En 1 3 Niveles De Potencia Negro — $289.812
+- OFERTA IMPERDIBLE — $765.749
+- ![Robot aspiradora Xiaomi H50 Pro 2026 Blanco](https://http2.mlstatic.com/D_Q_NP_2X_870568-MLA118840140603_102026-E.webp) — $1.699.999
+- ![Aspiradora Robot Gadnic 4 Modos Limpieza Control App](https://http2.mlstatic.com/D_Q_NP_2X_932686-MLA118368037434_102026-E.webp) — $372.949
+- ![Aspiradora Robot Xiaomi Vacuum S40 Us Color Blanco](https://http2.mlstatic.com/D_Q_NP_2X_778237-MLA99219066155_112025-E.webp) — $435.000
+- ![Aspiradora Robot Xiaomi Vacuum H50 Blanco](https://http2.mlstatic.com/D_Q_NP_2X_634774-MLA111279769391_052026-E.webp) — $1.019.999
+- ![Aspiradora Robot Xiaomi Vacuum S40 con Fregado para Mascotas y WiFi](https://http2.mlstatic.com/D_Q_NP_2X_763122-MLA97915838626_112025-E.webp) — $499.999
+
+### Amazon Kitchen & Dining bestsellers [amazon] (15 productos)
+
+- Owala FreeSip Stainless Steel Water Bottle 24 oz Daybreak | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated — US$29.99
+- HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe — US$26.99
+- Nespresso Capsules Vertuo, Variety Pack, Medium and Dark Roast Coffee, 30 Count Coffee Pods, Brews 7.8 oz. — US$41.02
+- Bounty Quick-Size Paper Towels, White, 8 Family Triple Rolls = 27 Regular Rolls — US$29.99
+- Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insulated — US$34.99
+- Lavazza Super Crema Whole Bean Coffee, Medium Espresso Roast, Arabica and Robusta Blend, 2.2 lb Bag, Package May Vary — US$26.99
+- KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5"x13", Milkshake Tan — US$11.49
+- Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls — US$6.97
+- Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging May Vary — US$5.97
+- Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls, 108 Sheets Per Roll | Absorbent, Deep-Cleaning Ridges, Virtually Lint-Free, Reliable — US$6.84
+- Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean — US$24.98
+- Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods — US$69.99
+- Owala FreeSip Tumbler Stainless Steel Water Bottle 40 oz Off Road | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Side Handle | Triple-Wall Insulated — US$44.99
+- Bounty Essentials Select-A-Size Paper Towels, 6 Double Rolls, White, 108 Sheets Per Roll — US$7.97
+- STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | Twist On Lid and Flip Up Straw | Leak Resistant Water Bottle | Insulated Stainless Steel | BPA-Free — US$35.00
+
+### Amazon Home & Kitchen bestsellers [amazon] (15 productos)
+
+- HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe — US$26.99
+- Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated — US$29.99
+- Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids & Teens, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free Sheets, Oeko-Tex — US$24.99
+- Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Polyester, Reduces Hair Frizz & Skin Friction, Decorative Covers, Gifts for Women, Envelope Closure, 20" x 30", Beige — US$7.99
+- Amazon Echo Show 8 — US$199.99
+- Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black — US$109.99
+- Amazon Echo Show 5 — US$99.99
+- KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5"x13", Milkshake Tan — US$11.49
+- Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, Washable, 100% Cotton Washable Cover, Comfy, 20x28, OEKO-TEX — US$59.99
+- Kitsch Satin Pillowcase With Zipper - Standard Size, Blush | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine Washable — US$18.99
+- Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in — US$14.99
+- Amazon Basics Lightweight Super Soft Breathable Wrinkle-Resistant Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Queen, Bright White, Solid — US$18.44
+- BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleaning tool; 4-in. tough stain tool; upholstery & car detailing; Tea Green color — US$79.99
+- Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean — US$24.98
+- Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods — US$69.99
+
 ## 2026-10-13
 
 ### Freidora de aire (ML) [ml] (15 productos)
