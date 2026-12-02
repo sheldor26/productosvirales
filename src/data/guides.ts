@@ -7424,7 +7424,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Farmacias, locales de electrónica y MercadoLibre: comparamos precios, variedad y envío para que elijas bien.",
     h1: "Dónde comprar un masajeador en Argentina (guía actualizada)",
     publishedDate: "2026-04-11",
-    updatedDate: "2026-11-10",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     intro: [
       'Si estás buscando "masajeador cerca de mí" probablemente querés comprar uno hoy. No mañana. Hoy.',
@@ -7563,13 +7563,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           paragraphs: [
             "Acá hay dos caminos: almohadilla eléctrica (se pone en la silla) o pistola de masaje. La almohadilla es más cómoda para usar mientras trabajás. La pistola es mejor para puntos específicos de dolor.",
             "La Gadnic Álamo cubre cuello, espalda y glúteos, tiene 5 modos, calor, vibración y viene con control remoto y funda lavable. Bastante completa para ser una almohadilla.",
-            "La Femmto Brushless Pro es una pistola con motor brushless (más silenciosa que las comunes), batería recargable por USB y cabezales intercambiables.",
+            "La Femmto Kinesis+ es una pistola de percusión con ocho cabezales, función calor y batería recargable por USB.",
           ],
           ctas: [
             { label: "Ver Gadnic Álamo en MercadoLibre", href: "https://meli.la/1Bj1c47" },
             {
-              label: "Ver Femmto Pistola Brushless en MercadoLibre",
-              href: "https://meli.la/159WHqm",
+              label: "Ver Femmto Kinesis+ en MercadoLibre",
+              href: "https://meli.la/2LNZHhK",
             },
           ],
         },
@@ -7676,7 +7676,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Probé más de 15 masajeadores de MercadoLibre. Cervicales, espalda, pies, faciales y pistolas. Los que valen la pena y los que no.",
     h1: "Mejores masajeadores en Argentina: cuáles valen la pena y cuáles no",
     publishedDate: "2026-04-11",
-    updatedDate: "2026-11-10",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     intro: [
       "Estuve tres semanas probando masajeadores que encontré en MercadoLibre. Algunos son buenos. Otros son un desperdicio de plata. Acá te cuento cuáles valen la pena y para qué sirve cada uno.",
@@ -7825,12 +7825,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "card",
         card: {
-          heading: "Pistola de masaje: Femmto Brushless Pro",
+          heading: "Pistola de masaje: Femmto Kinesis+",
           paragraphs: [
-            "Motor brushless, que significa menos ruido que las pistolas comunes (no es silenciosa, pero no vas a molestar a toda la casa). Batería recargable por USB, cabezales intercambiables para distintas zonas. Para contracturas reales y recuperación muscular post-gym.",
+            "Ocho cabezales de silicona, función calor y batería recargable por USB. Declara menos de 65 dB de ruido (dato de la publicación, no medido por nosotros). Para contracturas reales y recuperación muscular post-gym.",
           ],
           ctas: [
-            { label: "Ver Femmto Brushless en MercadoLibre", href: "https://meli.la/159WHqm" },
+            { label: "Ver Femmto Kinesis+ en MercadoLibre", href: "https://meli.la/2LNZHhK" },
           ],
         },
       },
@@ -7908,12 +7908,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "card",
         card: {
-          heading: "Femmto Brushless Pro",
+          heading: "Femmto Kinesis+",
           paragraphs: [
-            "Motor brushless, que es más silencioso que los motores comunes de pistola. Batería recargable por USB, cabezales intercambiables para distintas zonas del cuerpo. Si hacés gym 3-4 veces por semana y querés algo para recuperación, es suficiente. El motor brushless es un plus real: las pistolas baratas con motor común hacen un ruido que cansa.",
+            "Ocho cabezales intercambiables, función calor y batería recargable por USB, con un ruido declarado de menos de 65 dB. Si hacés gym 3-4 veces por semana y querés algo para recuperación, es suficiente.",
           ],
           ctas: [
-            { label: "Ver Femmto Brushless en MercadoLibre", href: "https://meli.la/159WHqm" },
+            { label: "Ver Femmto Kinesis+ en MercadoLibre", href: "https://meli.la/2LNZHhK" },
           ],
         },
       },
@@ -9942,14 +9942,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Probé 6 masajeadores de espalda y lumbar. Tres me aliviaron. Dos no hicieron nada. Cuál sirve según tu dolor.",
     h1: "Masajeador de espalda y lumbar: cuál sirve para tu dolor",
     publishedDate: "2026-04-24",
-    updatedDate: "2026-11-11",
-    sitemapLastmod: "2026-11-11",
+    updatedDate: "2026-12-02",
+    sitemapLastmod: "2026-12-02",
     hasDisclosure: true,
     quickPicks: [
       { productMlaId: "MLA24127896", label: "Nuestra elección", labelColor: "green", tagline: "Portátil e inalámbrico, con calor hasta 48°C. Para cervicales y trapecios después de un día largo frente a la compu." },
       { productMlaId: "MLA28420339", label: "Asiento shiatsu", labelColor: "amber", tagline: "Para dejarlo puesto en la silla mientras trabajás. Cubre espalda, cervicales y lumbar de una." },
-      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "blue", tagline: "Motor brushless, menos ruido que las pistolas comunes. Para cuando podés poner el brazo atrás." },
-      { productMlaId: "MLA25263767", label: "Con mayor alcance", labelColor: "purple", tagline: "Mango largo: llega a la espalda media sin ayuda de nadie." },
+      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "blue", tagline: "8 cabezales y función calor. Para cuando podés poner el brazo atrás." },
+      { productMlaId: "MLA25263767", label: "A cable, sin batería", labelColor: "purple", tagline: "Percutor de mano con cable, nunca se queda sin batería a mitad de sesión." },
     ],
     intro: [
       "Probé seis modelos diferentes. Tres me aliviaron el dolor. Dos no hicieron nada. Uno era tan fuerte que me dejó peor. Te cuento cuál es cuál.",
@@ -9969,7 +9969,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           ["Almohadilla para silla", "Tensión diaria, prevención", "Suave a media", "Pasivo (sentado)", "$20.000 - $50.000"],
           ["Asiento masajeador shiatsu", "Espalda + cervicales + lumbar", "Media", "Pasivo (sentado)", "$35.000 - $65.000"],
           ["Pistola de masaje", "Contracturas, nudos, deporte", "Alta", "Activo (te lo aplicás)", "$30.000 - $70.000"],
-          ["Percutor manual/eléctrico", "Contracturas fuertes", "Alta", "Activo (te lo aplican)", "$25.000 - $55.000"],
+          ["Percutor manual/eléctrico", "Contracturas fuertes", "Alta", "Activo (te lo aplican)", "$25.000 - $72.000"],
         ],
       },
       { type: "h2", title: "Almohadillas y asientos masajeadores" },
@@ -9977,7 +9977,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "card",
         card: {
-          heading: "Femmto Cervical Shiatsu Eléctrico — $31.393",
+          heading: "Femmto Cervical Shiatsu Eléctrico — {{precio:MLA24127896}}",
           paragraphs: [
             "Portátil, inalámbrico, con batería recargable por USB. No es una almohadilla para la silla sino un masajeador que te ponés en el cuello y la espalda alta. Tiene terapia de calor (llega hasta 48°C) y un motor que gira a 2.800 RPM, que es bastante para un aparato de este tamaño.",
             "El diseño ergonómico se adapta bien a la zona cervical y espalda alta. Es silencioso (menos de 65 dB), así que lo podés usar mientras mirás tele o antes de dormir sin molestar. La batería de 1.800mAh rinde para varias sesiones antes de tener que cargarlo.",
@@ -10007,13 +10007,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "card",
         card: {
-          heading: "Femmto Brushless Pro",
+          heading: "Femmto Kinesis+",
           paragraphs: [
-            "Motor brushless, que significa menos ruido que las pistolas comunes. Batería recargable por USB, cabezales intercambiables. Esto es lo que recomiendo para espalda si podés poner el brazo atrás o tenés a alguien que te la aplique.",
-            "La potencia llega. Se siente en el músculo, no solo en la superficie. Los cabezales intercambiables ayudan: el redondo para áreas amplias, el puntual para nudos específicos. El ruido es tolerable, no vas a molestar a toda la casa.",
+            "Pistola de percusión con batería recargable por USB, ocho cabezales intercambiables y función calor. Esto es lo que recomiendo para espalda si podés poner el brazo atrás o tenés a alguien que te la aplique.",
+            "La potencia llega. Se siente en el músculo, no solo en la superficie. Los cabezales intercambiables ayudan: el redondo para áreas amplias, el puntual para nudos específicos. Declara menos de 65 dB de ruido (dato de la publicación, no medido por nosotros).",
             "El problema: llegar a la espalda media solo es complicado. Si vivís solo y tu dolor está entre los omóplatos, vas a hacer malabares. Para lumbar es más fácil porque el brazo llega.",
           ],
-          ctas: [{ label: "Ver Femmto Brushless en MercadoLibre", href: "https://meli.la/159WHqm" }],
+          ctas: [{ label: "Ver Femmto Kinesis+ en MercadoLibre", href: "https://meli.la/2LNZHhK" }],
         },
       },
       { type: "product-card", productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber" },
@@ -10022,15 +10022,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         card: {
           heading: "Caliber Doble Cabezal Percutor Infrarrojo",
           paragraphs: [
-            "Percutor clásico con doble cabezal e infrarrojo. Es diferente a la pistola: tiene un mango largo que facilita llegar a la espalda. La percusión es más amplia (dos cabezales golpean a la vez) y el infrarrojo calienta la zona.",
-            "El mango largo resuelve el problema de alcance que tienen las pistolas. Podés llegar a la espalda media sin ayuda. La percusión es fuerte y el calor infrarrojo complementa bien.",
-            "Eso sí, es más ruidoso que la Femmto. Y la percusión amplia es menos precisa: si querés trabajar un nudo puntual, la pistola es mejor.",
+            "Percutor clásico con doble cabezal e infrarrojo. Es diferente a la pistola: es un wand compacto (15 × 17 cm) con mango ergonómico, no una pistola de percusión a batería. La percusión es más amplia (dos cabezales golpean a la vez) y el infrarrojo calienta la zona.",
+            "A diferencia de la pistola, va con cable a 220V: nunca pierde potencia por batería baja, a cambio de necesitar un enchufe cerca. La percusión es fuerte y el calor infrarrojo complementa bien.",
+            "Eso sí, no declara nivel de ruido en la publicación. Y la percusión amplia es menos precisa: si querés trabajar un nudo puntual, la pistola es mejor.",
           ],
           ctas: [{ label: "Ver Caliber Percutor en MercadoLibre", href: "https://meli.la/2gqPvgW" }],
         },
       },
-      { type: "product-card", productMlaId: "MLA25263767", label: "Con mayor alcance", labelColor: "purple" },
-      { type: "verdict", content: "Mi recomendación: si el dolor es en cervicales y trapecios, el Femmto Cervical Shiatsu por $31.393 es portátil y lo usás solo. Si querés algo pasivo para la silla, los asientos shiatsu. Y si ya tenés contracturas fuertes, la Femmto Brushless o el Caliber Percutor." },
+      { type: "product-card", productMlaId: "MLA25263767", label: "A cable, sin batería", labelColor: "purple" },
+      { type: "verdict", content: "Mi recomendación: si el dolor es en cervicales y trapecios, el Femmto Cervical Shiatsu por {{precio:MLA24127896}} es portátil y lo usás solo. Si querés algo pasivo para la silla, los asientos shiatsu. Y si ya tenés contracturas fuertes, la Femmto Kinesis+ o el Caliber Percutor." },
       { type: "h2", title: "Lo que no funcionó" },
       { type: "p", content: "Probé un masajeador manual de rodillos por menos de $10.000. La idea era pasarlo por la espalda apoyándolo contra la pared. En la práctica, se resbalaba, la presión era insuficiente, y después de 10 minutos me dolían más los brazos que la espalda. No lo recomiendo." },
       { type: "p", content: "También probé una colchoneta vibradora que se pone en la cama. La vibración era tan suave que apenas la sentía. Dormí encima una siesta y me desperté igual. $15.000 tirados." },
@@ -10176,10 +10176,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     title: "Pistola masajeadora: cuál comprar en Argentina (2026)",
     seoTitle: "Pistola masajeadora: comparativa y precios en Argentina 2026",
     metaDescription:
-      "Femmto MP de motor brushless vs Caliber con infrarrojo. Qué mirar antes de comprar una pistola masajeadora en Argentina, precios reales y cuál conviene.",
+      "Femmto Kinesis+ a batería vs Caliber Percussion con cable. Qué mirar antes de comprar una pistola masajeadora en Argentina, precios reales y cuál conviene.",
     ogTitle: "Pistola masajeadora: cuál vale la pena en Argentina",
     ogDescription:
-      "Motor brushless, RPM, cabezales y batería. Comparamos dos opciones reales del mercado argentino y te decimos para quién sirve cada una.",
+      "Motor, RPM, cabezales y batería. Comparamos dos opciones reales del mercado argentino y te decimos para quién sirve cada una.",
     h1: "Pistola masajeadora: cuál vale la pena y cuál no",
     publishedDate: "2026-06-08",
     updatedDate: "2026-12-02",
@@ -10192,16 +10192,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Acá no vas a encontrar quince modelos para confundirte. Comparamos dos que se consiguen hoy con stock real y buen historial: una pistola de percusión a batería y un percutor de mano con cable e infrarrojo. Te decimos qué hace bien cada uno, dónde se queda corto y para qué caso conviene cada uno.",
     ],
     quickPicks: [
-      { productMlaId: "MLA37908577", label: "La más sólida", labelColor: "green", tagline: "Motor brushless, {{reviews:MLA37908577}} calificaciones y 4.8 de rating" },
-      { productMlaId: "MLA25263767", label: "Con calor infrarrojo", labelColor: "amber", tagline: "De mano, con cable y certificación argentina IQC" },
+      { productMlaId: "MLA37908577", label: "La más sólida", labelColor: "green", tagline: "8 cabezales, función calor y {{reviews:MLA37908577}} calificaciones con 4.9 de rating" },
+      { productMlaId: "MLA25263767", label: "A cable, sin batería", labelColor: "amber", tagline: "De mano, potencia constante y certificación argentina IQC" },
       { productMlaId: "MLA24127896", label: "Alternativa para el cuello", labelColor: "blue", tagline: "No es pistola, pero es lo más vendido y cuesta menos" },
     ],
     sections: [
-      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_767061-MLA102817516182_012026-F.webp", alt: "Pistola masajeadora Femmto MP con motor brushless y cuatro cabezales intercambiables", imageSize: "hero" },
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_814070-MLA97921086686_112025-F.webp", alt: "Pistola masajeadora Femmto Kinesis+ con 8 cabezales intercambiables y función calor", imageSize: "hero" },
 
       { type: "h2", title: "Qué mirar antes de comprar (y qué es relleno)" },
-      { type: "p", content: "La especificación que más decide la calidad es el tipo de motor. Hay dos: brushed (con carbones) y brushless (sin carbones). El brushless no tiene piezas que rocen entre sí, así que hace menos ruido, dura más y mantiene la potencia parejo cuando apoyás con fuerza. El brushed es más barato y por eso lo usan la mayoría de los modelos económicos. Si una pistola no aclara el tipo de motor en la publicación, casi siempre es brushed." },
-      { type: "p", content: "Después viene la potencia, que se mide de dos formas. Las RPM (golpes por minuto) marcan la velocidad de la percusión: entre 2.000 y 3.200 es un rango usable. La amplitud (cuánto se mueve el cabezal hacia adentro y afuera) define cuán profundo llega el golpe; los modelos de gama media no la declaran, pero a mayor amplitud, más llega al músculo. No te dejes llevar por el número de velocidades: tener 30 niveles no sirve de nada si ninguno percute fuerte." },
+      { type: "p", content: "Una de las especificaciones que más pesa en la calidad es el tipo de motor. Hay dos: brushed (con carbones) y brushless (sin carbones). El brushless no tiene piezas que rocen entre sí, así que hace menos ruido, dura más y mantiene la potencia parejo cuando apoyás con fuerza. El brushed es más barato y por eso lo usan la mayoría de los modelos económicos. El problema es que muchas publicaciones (incluida la pistola que recomendamos más abajo) directamente no lo declaran: ahí no hay forma honesta de asumir cuál es, así que tratalo como dato no confirmado en vez de dar por sentado que es brushed." },
+      { type: "p", content: "Después viene la potencia, que se mide de dos formas. Las RPM (golpes por minuto) marcan la velocidad de la percusión: entre 2.000 y 3.200 es un rango usable. La amplitud o profundidad de golpe (cuánto se mueve el cabezal hacia adentro y afuera) define cuán profundo llega la percusión; muchos modelos de gama media no la declaran, y cuando la declaran, 6mm es un valor chico frente a los 10-12mm de una gama alta. No te dejes llevar por el número de velocidades: tener 30 niveles no sirve de nada si la amplitud es corta." },
       { type: "p", content: "El resto es secundario. Los cabezales intercambiables ayudan (el redondo para zonas grandes, el de punta para nudos), pero con tres alcanza. El display con sensor de presión es un lujo cómodo, no una necesidad. Y la batería importa según tu uso: si la vas a tener cargada en casa, dos horas de autonomía sobran. El dato que sí conviene revisar es el peso, porque una pistola de más de 1 kg cansa el brazo si la usás solo en la espalda." },
       {
         type: "callout",
@@ -10211,42 +10211,42 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
 
       { type: "h2", title: "Las dos opciones, comparadas" },
-      { type: "p", content: "Son aparatos distintos que la gente busca con la misma palabra. La Femmto MP es una pistola de percusión clásica: a batería, portátil, percute fuerte. El Caliber es un percutor de mano con cable, más parecido a un wand, que suma calor infrarrojo. No compiten de igual a igual; conviene uno u otro según para qué lo quieras." },
+      { type: "p", content: "Son aparatos distintos que la gente busca con la misma palabra. La Femmto Kinesis+ es una pistola de percusión clásica: a batería, portátil, con motor de 25W. El Caliber es un percutor de mano con cable, más parecido a un wand, que también suma calor infrarrojo. No compiten de igual a igual; conviene uno u otro según para qué lo quieras." },
 
-      { type: "h3", title: "Femmto MP: la pistola de percusión" },
-      { type: "p", content: "Es el producto más sólido de esta categoría en el catálogo, y los números lo respaldan: 4.8 de rating con {{reviews:MLA37908577}} calificaciones. Trae motor brushless, seis velocidades, cuatro cabezales de silicona, batería de litio con carga USB-C y un display con sensor de presión que avisa cuando estás apretando de más. Pesa 560 gramos con el maletín y los accesorios." },
+      { type: "h3", title: "Femmto Kinesis+: la pistola de percusión" },
+      { type: "p", content: "Es el producto más sólido de esta categoría en el catálogo, y los números lo respaldan: 4.9 de rating con {{reviews:MLA37908577}} calificaciones. Trae seis velocidades, ocho cabezales de silicona, función calor y batería de litio con carga por USB-C." },
       { type: "product-card", productMlaId: "MLA37908577", label: "Mejor pistola", labelColor: "green" },
-      { type: "p", content: "Qué hace bien: el motor brushless cumple lo que promete. Percute parejo a 3.000 RPM y el ruido (unos 65 dB declarados) te deja usarla en el sillón sin molestar a nadie. Los cuatro cabezales cubren desde grupos grandes (cuádriceps, glúteos, espalda) hasta puntos finos con el cabezal en Y para la zona cervical. El sensor de presión es de verdad útil para el que nunca usó una." },
-      { type: "p", content: "Dónde se queda corta: no tiene calor. Si buscás el efecto del infrarrojo sobre una contractura fría, esta no es. Y como toda pistola, llegar solo a la espalda media es incómodo: vas a tener que hacer maniobras con el brazo o pedir ayuda. La ficha de Mercado Libre tiene algún dato cruzado (mezcla cantidades de velocidades y cabezales según la variante), así que conviene confirmarle al vendedor la versión exacta." },
+      { type: "p", content: "Qué hace bien: percute a 3.000 RPM con un motor de 25W, y declara menos de 65 dB de ruido (no lo medimos nosotros, es el dato de la publicación). La publicación no aclara si el motor es brushless o brushed, así que no lo afirmamos (al contrario de lo que decía esta guía sobre el modelo anterior). Los ocho cabezales (el doble que la versión anterior de esa publicación) cubren desde grupos grandes con la bola hasta puntos finos con la horquilla en Y para la zona cervical. Ahora también suma función calor, algo que no tenía antes." },
+      { type: "p", content: "Dónde se queda corta: el cargador no viene incluido, solo el cable USB-C, así que necesitás un adaptador de 5V/2A propio. Y como toda pistola, llegar solo a la espalda media es incómodo: vas a tener que hacer maniobras con el brazo o pedir ayuda. La ficha técnica de Mercado Libre de esta publicación trae atributos mezclados con otro producto de la marca (dice que no es pistola masajeadora y que tiene masaje shiatsu); no les prestamos atención y nos basamos en las fotos y la descripción propia del vendedor, que sí coinciden con lo que es: una pistola de percusión real." },
       {
         type: "pull-quote",
-        content: "Tiene buena potencia y el motor casi no se escucha. La uso después de entrenar y para los nudos de la espalda. El sensor de presión te ayuda a no pasarte.",
-        attribution: "— Compra verificada en Argentina · 4.8 de rating sobre {{reviews:MLA37908577}} calificaciones",
+        content: "El producto se nota de excelente calidad, muy buenos materiales de construcción, el nivel de intensidad es buenísimo y las distintas puntas ofrecen mucha variedad en los masajes.",
+        attribution: "— Compra verificada en Argentina · 4.9 de rating sobre 1.292 calificaciones",
       },
 
-      { type: "h3", title: "Caliber Percussion: el percutor con infrarrojo" },
+      { type: "h3", title: "Caliber Percussion: el percutor a cable" },
       { type: "p", content: "El Caliber juega otro partido. No funciona con batería sino con cable a 220V, entrega 28W constantes y suma tres emisores infrarrojos en el cabezal. Tiene dos nodos rotativos, mango ergonómico con el control de velocidad integrado y certificación de seguridad eléctrica argentina (T8354/3, IQC S.A.). Lleva más de 1.000 unidades vendidas con 4.6 de rating." },
-      { type: "product-card", productMlaId: "MLA25263767", label: "Con infrarrojo", labelColor: "amber" },
-      { type: "p", content: "Qué hace bien: el calor. Es el único de los dos con infrarrojo real, y el calor penetra más que una almohadilla térmica común; sobre una contractura, sumado al movimiento de los nodos, se siente. Al ir con cable nunca pierde potencia a mitad de sesión, lo que conviene si lo vas a usar 30 o 40 minutos seguidos. Y la certificación local no es menor en un aparato eléctrico que va sobre el cuerpo." },
-      { type: "p", content: "Dónde se queda corto: el cable. Lo usás donde haya enchufe y nada más, olvidate de llevarlo al gimnasio. El movimiento es unidireccional, no es la percusión seca de una pistola deportiva, así que para recuperación muscular intensa rinde menos que la Femmto. Y su rating de 4.6 está apenas por debajo del de la pistola. La publicación menciona dos accesorios pero no detalla bien el segundo: preguntá antes si te importa." },
+      { type: "product-card", productMlaId: "MLA25263767", label: "A cable, sin batería", labelColor: "amber" },
+      { type: "p", content: "Qué hace bien: el cable. Al ir enchufado nunca pierde potencia a mitad de sesión, lo que conviene si lo vas a usar 30 o 40 minutos seguidos, algo que sí le puede pasar a una pistola a batería con el uso. También suma calor infrarrojo real, igual que la Femmto Kinesis+ ahora, y una certificación de seguridad eléctrica argentina que la Femmto Kinesis+ no declara." },
+      { type: "p", content: "Dónde se queda corto: el cable. Lo usás donde haya enchufe y nada más, olvidate de llevarlo al gimnasio. El movimiento es unidireccional, no es la percusión seca de una pistola deportiva, así que para recuperación muscular intensa rinde menos que la Femmto Kinesis+. Y su rating de 4.6 está apenas por debajo del de la pistola. La publicación menciona dos accesorios pero no detalla bien el segundo: preguntá antes si te importa." },
 
       { type: "h2", title: "Tabla comparativa" },
       {
         type: "table",
-        headers: ["", "Femmto MP", "Caliber Percussion"],
+        headers: ["", "Femmto Kinesis+", "Caliber Percussion"],
         rows: [
           ["Tipo", "Pistola de percusión", "Percutor de mano (wand)"],
           ["Alimentación", "Batería (USB-C)", "Cable 220V"],
-          ["Motor", "Brushless", "Con motor, 28W"],
-          ["Calor infrarrojo", "No", "Sí (3 emisores)"],
+          ["Motor", "25W, 3.000 RPM", "28W constantes"],
+          ["Calor infrarrojo", "Sí", "Sí (3 emisores)"],
           ["Portátil", "Sí, inalámbrica", "No, requiere enchufe"],
-          ["Cabezales", "4 de silicona", "2 accesorios"],
-          ["Rating", "4.8 ({{reviews:MLA37908577}})", "4.6 (+1.000 vendidos)"],
+          ["Cabezales", "8 de silicona", "2 accesorios"],
+          ["Rating", "4.9 ({{reviews:MLA37908577}})", "4.6 (+1.000 vendidos)"],
           ["Certificación AR", "No declarada", "IQC T8354/3"],
           ["Precio aprox.", "{{precio:MLA37908577}}", "{{precio:MLA25263767}}"],
         ],
       },
-      { type: "p", content: "Resumido: si querés una pistola masajeadora de verdad, portátil y para músculo, la Femmto MP. Si tu prioridad es el calor sobre una contractura y no te molesta el cable, el Caliber cuesta más pero suma infrarrojo real." },
+      { type: "p", content: "Resumido: las dos tienen calor infrarrojo ahora. Si querés una pistola masajeadora de verdad, portátil y a batería, la Femmto Kinesis+. Si preferís potencia constante sin depender de carga y una certificación de seguridad eléctrica local, el Caliber." },
 
       { type: "h2", title: "Si no necesitás tanta potencia" },
       { type: "p", content: "Mucha gente busca pistola masajeadora cuando en realidad lo que le duele es el cuello de estar frente a la computadora. Para ese caso puntual, una pistola es exagerada y un masajeador cervical específico funciona mejor y cuesta menos. El Femmto cervical inalámbrico ronda los {{precio:MLA24127896:k}}, tiene shiatsu con calor y es el masajeador más vendido del catálogo: 4.8 de rating con {{reviews:MLA24127896}} calificaciones." },
@@ -10267,8 +10267,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "list",
         items: [
-          "[Femmto MP pistola brushless](https://meli.la/159WHqm) — **{{precio:MLA37908577}}** (la más sólida, a batería)",
-          "[Caliber Percussion infrarrojo](https://meli.la/2gqPvgW) — **{{precio:MLA25263767}}** (con calor, a cable)",
+          "[Femmto Kinesis+ pistola masajeadora](https://meli.la/2LNZHhK) — **{{precio:MLA37908577}}** (la más sólida, a batería)",
+          "[Caliber Percussion infrarrojo](https://meli.la/2gqPvgW) — **{{precio:MLA25263767}}** (a cable, sin batería)",
           "[Femmto cervical inalámbrico](https://meli.la/1VsNQ2J) — **{{precio:MLA24127896}}** (alternativa para el cuello)",
         ],
       },
@@ -10290,16 +10290,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         ],
       },
 
-      { type: "verdict", content: "Para la mayoría, la Femmto MP es la pistola masajeadora que conviene: motor brushless, percusión pareja, silenciosa y con el respaldo de {{reviews:MLA37908577}} calificaciones. El Caliber tiene sentido si lo que buscás es el calor infrarrojo y no te molesta usarlo enchufado. Y si en el fondo lo único que te duele es el cuello, ahorrá plata y comprá un masajeador cervical en vez de una pistola." },
+      { type: "verdict", content: "Para la mayoría, la Femmto Kinesis+ es la pistola masajeadora que conviene: declara menos de 65 dB de ruido, trae ocho cabezales y función calor, con el respaldo de {{reviews:MLA37908577}} calificaciones. El Caliber tiene sentido si preferís no depender de la batería y valorás la certificación eléctrica argentina. Y si en el fondo lo único que te duele es el cuello, ahorrá plata y comprá un masajeador cervical en vez de una pistola." },
     ],
     faq: [
-      { question: "¿Qué es mejor, motor brushless o normal?", answer: "El brushless es mejor: hace menos ruido, dura más y mantiene la potencia cuando apoyás con fuerza, porque no tiene carbones que rocen. El brushed es más barato y lo usan casi todos los modelos económicos. Si la publicación no aclara el tipo de motor, asumí que es brushed." },
+      { question: "¿Qué es mejor, motor brushless o normal?", answer: "El brushless es mejor: hace menos ruido, dura más y mantiene la potencia cuando apoyás con fuerza, porque no tiene carbones que rocen. El brushed es más barato y lo usan casi todos los modelos económicos. El problema es que muchas publicaciones no declaran cuál usan: ahí no lo des por sentado en ningún sentido, tratalo como dato desconocido." },
       { question: "¿La pistola masajeadora sirve para contracturas?", answer: "Sí, para contracturas y nudos en músculos grandes (espalda, piernas, glúteos) funciona bien porque aplica presión profunda y concentrada. No sirve para dolor articular, óseo ni para la columna. Si el dolor es agudo o no sabés la causa, primero consultá." },
-      { question: "¿Cuánto cuesta una pistola masajeadora buena en Argentina?", answer: "Entre $45.000 y $75.000. La Femmto MP ronda los {{precio:MLA37908577}} y el Caliber los {{precio:MLA25263767}}. Por debajo de $40.000 suelen ser modelos con motor brushed de poca potencia que se quedan cortos en músculos grandes." },
-      { question: "¿La Femmto MP tiene calor?", answer: "No. La Femmto MP no tiene calor infrarrojo. Si querés calor, el Caliber Percussion lo trae con tres emisores infrarrojos, aunque funciona con cable y no a batería." },
+      { question: "¿Cuánto cuesta una pistola masajeadora buena en Argentina?", answer: "Entre $45.000 y $75.000. La Femmto Kinesis+ ronda los {{precio:MLA37908577}} y el Caliber los {{precio:MLA25263767}}. Por debajo de $40.000 suelen ser modelos con motor brushed de poca potencia que se quedan cortos en músculos grandes." },
+      { question: "¿La Femmto Kinesis+ tiene calor?", answer: "Sí. El modelo actual incluye función de calor infrarrojo, algo que la versión anterior de esa publicación no tenía. El Caliber Percussion también tiene calor, con tres emisores infrarrojos, pero funciona con cable en vez de batería." },
       { question: "¿Cómo se usa una pistola masajeadora?", answer: "Pasala lento sobre el músculo, 30 a 60 segundos por zona, sin apretar fuerte: dejá que el peso del aparato trabaje. Empezá en velocidad baja. No la uses más de 10 a 15 minutos por zona ni sobre huesos, articulaciones o la columna." },
       { question: "¿Sirve para el cuello?", answer: "Con cuidado y el cabezal fino (en Y), sí, sobre los músculos a los costados de las cervicales. Nunca sobre la garganta ni sobre la columna directamente. Para tensión de cuello frecuente, un masajeador cervical específico es más cómodo y más barato." },
-      { question: "¿Hace mucho ruido?", answer: "Depende del motor. Las brushless como la Femmto MP rondan los 65 dB, por debajo de una conversación normal, así que se pueden usar mirando la tele. Las de motor brushed son bastante más ruidosas, entre 70 y 80 dB." },
+      { question: "¿Hace mucho ruido?", answer: "Depende del modelo. La Femmto Kinesis+ declara menos de 65 dB (dato de la publicación, no medido por nosotros). Las pistolas más económicas, sobre todo las que no declaran nada, suelen ser bastante más ruidosas." },
       { question: "¿Necesito una pistola cara con muchas velocidades?", answer: "No. Tener 30 velocidades no sirve si ninguna percute fuerte. Importa más el motor y la potencia real que la cantidad de niveles. Con tres velocidades y tres cabezales bien hechos alcanza para la mayoría de los usos." },
     ],
     internalLinksTitle: "Relacionado",
@@ -10449,7 +10449,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Una guía que ordena todos los tipos de masajeador eléctrico, qué hace cada uno y cuál conviene, con precios reales del mercado argentino.",
     h1: "Masajeador eléctrico: cuál comprar según para qué lo querés",
     publishedDate: "2026-06-08",
-    updatedDate: "2026-11-10",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     standfirst:
       "Masajeador eléctrico es un cajón enorme: entran pistolas de percusión, asientos shiatsu, aparatos de cuello, de pies y faciales. Acá ordenamos los tipos, te decimos qué hace cada uno y cuál conviene según tu problema, sin venderte el más caro.",
@@ -10460,7 +10460,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     quickPicks: [
       { productMlaId: "MLA24127896", label: "Para el cuello", labelColor: "green", tagline: "Cervical portátil, el más vendido del catálogo" },
-      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber", tagline: "Pistola brushless de percusión profunda" },
+      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber", tagline: "Pistola de percusión, con 8 cabezales y calor" },
       { productMlaId: "MLA23131501", label: "Para los pies", labelColor: "blue", tagline: "Shiatsu con calor y compresión, si estás mucho de pie" },
     ],
     sections: [
@@ -10472,8 +10472,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "table",
         headers: ["Tipo", "Para qué zona", "Sensación", "Precio aprox."],
         rows: [
-          ["Cervical portátil", "Cuello y trapecios", "Shiatsu + calor", "$33.000"],
-          ["Pistola de percusión", "Músculos grandes, nudos", "Percusión profunda", "$55.000"],
+          ["Cervical portátil", "Cuello y trapecios", "Shiatsu + calor", "$49.000"],
+          ["Pistola de percusión", "Músculos grandes, nudos", "Percusión", "$50.000"],
           ["Asiento de espalda", "Espalda completa", "Shiatsu o vibración", "$79.000-$305.000"],
           ["De pies", "Plantas y arcos", "Rodillos + compresión", "$48.000"],
           ["Facial", "Cara y contorno", "Vibración suave", "$5.000-$18.000"],
@@ -10482,15 +10482,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: "1. Cervical: para la tensión del cuello" },
       { type: "p", content: "Es el tipo más buscado y, para la mayoría, el que más sirve. La tensión de cuello y trapecios de estar frente a una pantalla es el dolor más extendido, y un masajeador cervical lo ataca justo ahí. Son aparatos chicos, a batería, con nodos shiatsu y casi siempre calor. Lo usás solo, sin ayuda, en cualquier lado." },
-      { type: "p", content: "El de referencia es el Femmto cervical inalámbrico: ronda los $32.999, tiene calor de hasta 48 grados y es el masajeador más vendido del catálogo, con 4.8 de rating sobre más de 13.000 calificaciones. La limitación es clara: llega al cuello y la espalda alta, no a la zona media ni lumbar." },
+      { type: "p", content: "El de referencia es el Femmto cervical inalámbrico: ronda los {{precio:MLA24127896:k}}, tiene calor de hasta 48 grados y es el masajeador más vendido del catálogo, con 4.8 de rating sobre {{reviews:MLA24127896}} calificaciones. La limitación es clara: llega al cuello y la espalda alta, no a la zona media ni lumbar." },
       { type: "product-card", productMlaId: "MLA24127896", label: "Para el cuello", labelColor: "green" },
 
       { type: "h2", title: "2. Pistola: para contracturas y deporte" },
       { type: "p", content: "Cuando el problema son nudos profundos en músculos grandes (espalda, piernas, glúteos) o recuperación después de entrenar, la pistola de percusión es lo que más rinde. Aplica presión concentrada y repetida que llega más profundo que la vibración o el shiatsu de un asiento. La contra: tenés que aplicártela vos y para la espalda media necesitás maniobrar o pedir ayuda." },
-      { type: "p", content: "El modelo de referencia es la Femmto MP, con motor brushless, seis velocidades, cuatro cabezales y sensor de presión, alrededor de $54.805 y 4.8 de rating sobre 6.679 calificaciones. La clave en este tipo es el motor: el brushless es más silencioso, dura más y mantiene la potencia. Hay un análisis completo en la guía de [pistola masajeadora](/guias/pistola-masajeadora)." },
+      { type: "p", content: "El modelo de referencia es la Femmto Kinesis+, con seis velocidades, ocho cabezales y función calor, alrededor de {{precio:MLA37908577:k}} y 4.9 de rating sobre {{reviews:MLA37908577}} calificaciones. Hay un análisis completo en la guía de [pistola masajeadora](/guias/pistola-masajeadora)." },
       { type: "product-card", productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber" },
-      { type: "p", content: "Una variante de este grupo es el percutor de mano con cable, como el Caliber Percussion (unos $45.579), que suma calor infrarrojo y certificación argentina, aunque al ir enchufado pierde la portabilidad y la percusión seca de una pistola deportiva." },
-      { type: "product-card", productMlaId: "MLA25263767", label: "Percutor con infrarrojo", labelColor: "purple" },
+      { type: "p", content: "Una variante de este grupo es el percutor de mano con cable, como el Caliber Percussion (unos {{precio:MLA25263767:k}}), que también suma calor infrarrojo y certificación argentina, aunque al ir enchufado pierde la portabilidad y la percusión seca de una pistola deportiva." },
+      { type: "product-card", productMlaId: "MLA25263767", label: "A cable, sin batería", labelColor: "purple" },
 
       { type: "h2", title: "3. Asiento: para toda la espalda" },
       { type: "p", content: "Si el dolor abarca toda la espalda y querés algo pasivo (lo ponés en la silla y te relajás), el asiento es lo tuyo. Hay dos familias: shiatsu, con nodos que hacen presión real, y vibración, más suave y de cobertura amplia. El shiatsu trabaja mejor los nudos; la vibración relaja la tensión difusa y cuesta bastante menos." },
@@ -10528,7 +10528,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "list",
         items: [
           "**Te duele el cuello de la computadora:** cervical portátil. Es lo más vendido, lo más barato y lo que más resuelve el caso común.",
-          "**Tenés contracturas duras o entrenás:** pistola de percusión con motor brushless.",
+          "**Tenés contracturas duras o entrenás:** pistola de percusión.",
           "**Te duele toda la espalda y querés algo pasivo:** asiento de vibración (más barato) o shiatsu (presión real, más caro).",
           "**Estás mucho de pie:** masajeador de pies con rodillos y compresión.",
           "**Buscás cuidado de la piel, no alivio muscular:** masajeador facial, que es otra categoría.",
@@ -10544,7 +10544,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           "[Femmto cervical inalámbrico](https://meli.la/1VsNQ2J) — **{{precio:MLA24127896}}** (cuello, el más vendido)",
           "[Caliber Percussion infrarrojo](https://meli.la/2gqPvgW) — **{{precio:MLA25263767}}** (percutor con calor)",
           "[Suono masajeador de pies](https://meli.la/2d7VKT6) — **{{precio:MLA23131501}}** (pies con calor y compresión)",
-          "[Femmto MP pistola brushless](https://meli.la/159WHqm) — **{{precio:MLA37908577}}** (contracturas, deporte)",
+          "[Femmto Kinesis+ pistola masajeadora](https://meli.la/2LNZHhK) — **{{precio:MLA37908577}}** (contracturas, deporte)",
           "[Wolke Blow Premium asiento vibración](https://meli.la/2R9wp8o) — **{{precio:MLA24203342}}** (espalda completa)",
           "[Melfit I2500 asiento shiatsu](https://meli.la/1zRo95J) — **{{precio:MLA28420339}}** (shiatsu premium)",
         ],
@@ -10552,7 +10552,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "trust-block",
         trustVariant: "pricing",
-        content: "Precios verificados manualmente en Mercado Libre Argentina en junio 2026. Los precios y las cuotas cambian seguido en esta categoría; confirmá en cada link antes de comprar. Para vendedores y formas de pago, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
+        content: "Precios verificados manualmente en Mercado Libre Argentina en diciembre 2026. Los precios y las cuotas cambian seguido en esta categoría; confirmá en cada link antes de comprar. Para vendedores y formas de pago, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
       },
 
       { type: "h2", title: "Por dónde seguir explorando" },
@@ -10568,13 +10568,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         ],
       },
 
-      { type: "verdict", content: "No existe el mejor masajeador eléctrico: existe el correcto para tu problema. Para el dolor más común, el cuello, el cervical portátil de $33.000 gana por practicidad y precio. Para contracturas y deporte, la pistola brushless. Para toda la espalda, un asiento según cuánta presión quieras. Para los pies, uno específico. Y para la piel, un facial, que juega otro partido. Acertá el tipo primero; el modelo viene después." },
+      { type: "verdict", content: "No existe el mejor masajeador eléctrico: existe el correcto para tu problema. Para el dolor más común, el cuello, el cervical portátil de $49.000 gana por practicidad y precio. Para contracturas y deporte, la pistola de percusión. Para toda la espalda, un asiento según cuánta presión quieras. Para los pies, uno específico. Y para la piel, un facial, que juega otro partido. Acertá el tipo primero; el modelo viene después." },
     ],
     faq: [
       { question: "¿Cuál es el mejor masajeador eléctrico?", answer: "Depende de qué te duela. No hay uno mejor para todo: el cervical es el mejor para el cuello, la pistola para contracturas, el asiento para la espalda completa, el de pies para las plantas. Acertar el tipo según tu problema importa más que la marca." },
-      { question: "¿Qué masajeador eléctrico comprar si trabajo sentado todo el día?", answer: "Si la tensión es de cuello y hombros, un masajeador cervical portátil resuelve el caso por unos $33.000. Si te duele toda la espalda, un asiento de vibración o shiatsu. Muchos empiezan por el cervical porque es barato y cubre el dolor más frecuente de la oficina." },
+      { question: "¿Qué masajeador eléctrico comprar si trabajo sentado todo el día?", answer: "Si la tensión es de cuello y hombros, un masajeador cervical portátil resuelve el caso por unos $49.000. Si te duele toda la espalda, un asiento de vibración o shiatsu. Muchos empiezan por el cervical porque es barato y cubre el dolor más frecuente de la oficina." },
       { question: "¿Conviene un masajeador eléctrico a batería o con cable?", answer: "A batería es más cómodo y portátil, pero la potencia puede caer al descargarse y la batería se gasta con los años. Con cable da potencia constante para sesiones largas, atado a un enchufe. Si lo movés mucho, batería; si lo usás siempre en el mismo lugar, cable." },
-      { question: "¿Cuánto cuesta un masajeador eléctrico en Argentina?", answer: "Hay de todo: desde $5.000 un rodillo facial hasta más de $305.000 un asiento shiatsu completo. Un cervical ronda los $33.000, una pistola unos $55.000 y un masajeador de pies cerca de $48.000. Esos son los rangos de referencia a junio 2026." },
+      { question: "¿Cuánto cuesta un masajeador eléctrico en Argentina?", answer: "Hay de todo: desde $5.000 un rodillo facial hasta más de $305.000 un asiento shiatsu completo. Un cervical ronda los $49.000, una pistola unos $50.000 y un masajeador de pies cerca de $48.000. Esos son los rangos de referencia a diciembre 2026." },
       { question: "¿Los masajeadores eléctricos sirven para el dolor de verdad?", answer: "Alivian la tensión muscular y las contracturas leves, y se sienten bien. Pero no curan problemas de fondo: si el dolor es crónico, agudo o de causa desconocida, conviene ver a un médico o kinesiólogo en vez de insistir con el aparato." },
       { question: "¿Es seguro usar un masajeador eléctrico todos los días?", answer: "En general sí, en sesiones cortas y sobre el músculo, no sobre huesos ni la columna. Conviene no excederse en intensidad ni tiempo. Si tenés hernia, marcapasos, problemas de circulación o estás embarazada, consultá con un profesional antes de usarlo." },
       { question: "¿Qué diferencia hay entre un masajeador eléctrico y una pistola masajeadora?", answer: "La pistola masajeadora es un tipo de masajeador eléctrico, el de percusión profunda para músculos grandes. Masajeador eléctrico es el término general que incluye también cervicales, asientos, de pies y faciales, cada uno con otra sensación y otro uso." },
@@ -10604,7 +10604,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: "Masajeador: qué tipo necesitás y cómo elegir bien",
     directAnswer: `Depende del dolor: para cuello y hombros —el más común— conviene el **masajeador cervical portátil** (alrededor de {{precio:MLA24127896:k}}), el más vendido. Para contracturas en músculos grandes como espalda y piernas, una pistola de percusión con presión profunda. Abajo te mostramos cuál conviene según la zona, el tipo de dolor y el presupuesto.`,
     publishedDate: "2026-06-08",
-    updatedDate: "2026-06-08",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     standfirst:
       "Antes de comparar marcas y precios conviene entender qué tipo de masajeador necesitás, porque elegir mal el tipo es el error más caro. Esta es la guía madre: te ubica en el mapa y te manda a la guía específica de cada caso.",
@@ -10615,7 +10615,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     quickPicks: [
       { productMlaId: "MLA24127896", label: "Para la mayoría", labelColor: "green", tagline: "Cervical portátil: ataca el dolor más común y es el más vendido" },
-      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber", tagline: "Pistola de percusión, presión profunda para músculos grandes" },
+      { productMlaId: "MLA37908577", label: "Para contracturas", labelColor: "amber", tagline: "Pistola de percusión, presión profunda y función calor" },
       { productMlaId: "MLAU189502779", label: "Para la espalda", labelColor: "blue", tagline: "Respaldo con rodillos shiatsu y calor, se apoya en cualquier silla" },
     ],
     sections: [
@@ -10631,14 +10631,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "table",
         headers: ["Tipo", "Para qué zona", "Sensación", "Precio aprox."],
         rows: [
-          ["Cervical", "Cuello y trapecios", "Shiatsu + calor", "$33.000"],
+          ["Cervical", "Cuello y trapecios", "Shiatsu + calor", "$49.000"],
           ["De espalda / asiento", "Espalda completa", "Shiatsu o vibración", "$100.000-$305.000"],
-          ["Pistola de percusión", "Músculos grandes, nudos", "Percusión profunda", "$55.000"],
+          ["Pistola de percusión", "Músculos grandes, nudos", "Percusión", "$50.000"],
           ["De pies", "Plantas y arcos", "Rodillos + compresión", "$48.000"],
           ["Facial", "Cara y contorno", "Vibración suave", "$5.000-$18.000"],
         ],
       },
-      { type: "p", content: "El más buscado y el que a más gente le sirve es el cervical, porque la tensión de cuello de estar frente a una pantalla es el dolor más extendido. Es barato, lo usás solo y es el masajeador más vendido del catálogo: 4.8 de rating con más de 13.000 calificaciones." },
+      { type: "p", content: "El más buscado y el que a más gente le sirve es el cervical, porque la tensión de cuello de estar frente a una pantalla es el dolor más extendido. Es barato, lo usás solo y es el masajeador más vendido del catálogo: 4.8 de rating con {{reviews:MLA24127896}} calificaciones." },
       { type: "product-card", productMlaId: "MLA24127896", label: "El más vendido", labelColor: "green" },
       {
         type: "list",
@@ -10661,7 +10661,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: "Cómo elegir tu primer masajeador" },
       { type: "p", content: "Arrancá por la zona, no por el aparato. ¿Dónde te molesta? Si es el cuello, un cervical. Si es toda la espalda, un asiento. Si son nudos puntuales o entrenás, una pistola. Si son los pies, uno de pies. Acertar la zona resuelve la mitad de la decisión y te ahorra comprar algo que no usa esa parte del cuerpo." },
       { type: "p", content: "Después definí la intensidad que buscás. La vibración es suave y relajante; el shiatsu hace presión real; la percusión es la más fuerte. Si nunca usaste uno y solo querés relajarte, no necesitás lo más potente. Si ya tenés contracturas que no ceden, andá a presión o percusión." },
-      { type: "p", content: "Por último, sé realista con el presupuesto y el uso. Si no sabés cuánto lo vas a usar, empezá por algo barato y específico (un cervical de $33.000 resuelve el caso más común) antes de gastar $300.000 en un asiento shiatsu completo. Es más fácil sumar un segundo masajeador después que justificar uno caro que terminás usando dos veces." },
+      { type: "p", content: "Por último, sé realista con el presupuesto y el uso. Si no sabés cuánto lo vas a usar, empezá por algo barato y específico (un cervical de $49.000 resuelve el caso más común) antes de gastar $300.000 en un asiento shiatsu completo. Es más fácil sumar un segundo masajeador después que justificar uno caro que terminás usando dos veces." },
       {
         type: "callout",
         calloutVariant: "tip",
@@ -10692,7 +10692,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           "[Femmto cervical inalámbrico](https://meli.la/1VsNQ2J) — **{{precio:MLA24127896}}** (cuello, el más vendido)",
           "[Caliber Percussion infrarrojo](https://meli.la/2gqPvgW) — **{{precio:MLA25263767}}** (percutor de mano con calor)",
           "[Suono masajeador de pies](https://meli.la/2d7VKT6) — **{{precio:MLA23131501}}** (pies, con calor y compresión)",
-          "[Femmto MP pistola brushless](https://meli.la/159WHqm) — **{{precio:MLA37908577}}** (contracturas y deporte)",
+          "[Femmto Kinesis+ pistola masajeadora](https://meli.la/2LNZHhK) — **{{precio:MLA37908577}}** (contracturas y deporte)",
           "[Wolke Infinity Cosmic respaldo](https://meli.la/1xVjx9e) — **{{precio:MLAU189502779}}** (espalda y glúteos, rodillos shiatsu con calor)",
           "[Melfit I2500 asiento shiatsu](https://meli.la/1zRo95J) — **{{precio:MLA28420339}}** (shiatsu premium con calor)",
         ],
@@ -10700,7 +10700,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "trust-block",
         trustVariant: "pricing",
-        content: "Precios verificados manualmente en Mercado Libre Argentina en junio 2026. Cambian seguido con ofertas y cuotas; confirmá en cada link antes de comprar. Para vendedores y formas de pago, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
+        content: "Precios verificados manualmente en Mercado Libre Argentina en diciembre 2026. Cambian seguido con ofertas y cuotas; confirmá en cada link antes de comprar. Para vendedores y formas de pago, mirá la guía de [dónde comprar masajeadores](/guias/masajeador-donde-comprar-argentina).",
       },
 
       { type: "h2", title: "Por dónde seguir" },
@@ -10715,13 +10715,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         ],
       },
 
-      { type: "verdict", content: "No existe el mejor masajeador para todos: existe el correcto para tu problema. Identificá la zona que te molesta, elegí la intensidad que buscás y empezá por algo específico antes de gastar de más. Para la mayoría, un cervical de $33.000 resuelve el dolor más frecuente; lo demás se suma según haga falta. Y si el dolor no afloja, antes que un aparato más caro, un profesional." },
+      { type: "verdict", content: "No existe el mejor masajeador para todos: existe el correcto para tu problema. Identificá la zona que te molesta, elegí la intensidad que buscás y empezá por algo específico antes de gastar de más. Para la mayoría, un cervical de $49.000 resuelve el dolor más frecuente; lo demás se suma según haga falta. Y si el dolor no afloja, antes que un aparato más caro, un profesional." },
     ],
     faq: [
       { question: "¿Qué tipo de masajeador es el mejor?", answer: "Depende de qué te duela. No hay uno mejor para todo: el cervical es el mejor para el cuello, la pistola para contracturas, el asiento para la espalda completa y el de pies para las plantas. Acertar el tipo según tu zona importa más que la marca." },
       { question: "¿Para qué sirve un masajeador?", answer: "Sirve para aliviar la tensión muscular, ayudar a relajar y mejorar momentáneamente la sensación en zonas cansadas como cuello, espalda o pies. No cura problemas de fondo como hernias o lesiones: alivia síntomas, no los corrige." },
-      { question: "¿Cuánto cuesta un masajeador en Argentina?", answer: "Desde unos $5.000 un rodillo facial hasta más de $305.000 un asiento shiatsu completo. Un cervical ronda los $33.000, una pistola unos $55.000 y un masajeador de pies cerca de $48.000. Esos son los rangos de referencia a junio 2026." },
-      { question: "¿Cuál es el mejor masajeador para empezar?", answer: "Para la mayoría, un masajeador cervical: ataca el dolor más común (cuello y hombros), cuesta unos $33.000, lo usás solo y es el más vendido. Si después aparecen contracturas más profundas, podés sumar una pistola." },
+      { question: "¿Cuánto cuesta un masajeador en Argentina?", answer: "Desde unos $5.000 un rodillo facial hasta más de $305.000 un asiento shiatsu completo. Un cervical ronda los $49.000, una pistola unos $50.000 y un masajeador de pies cerca de $48.000. Esos son los rangos de referencia a diciembre 2026." },
+      { question: "¿Cuál es el mejor masajeador para empezar?", answer: "Para la mayoría, un masajeador cervical: ataca el dolor más común (cuello y hombros), cuesta unos $49.000, lo usás solo y es el más vendido. Si después aparecen contracturas más profundas, podés sumar una pistola." },
       { question: "¿Los masajeadores adelgazan o eliminan celulitis?", answer: "No hay evidencia sólida de eso. Un masajeador alivia tensión y relaja, pero no es un tratamiento para bajar de peso ni para la celulitis. Desconfiá de las publicaciones que prometen esos resultados." },
       { question: "¿Es seguro usar un masajeador todos los días?", answer: "En general sí, en sesiones cortas y sobre el músculo, no sobre huesos ni la columna. Si tenés hernia, marcapasos, problemas de circulación, várices o estás embarazada, consultá con un profesional antes de usarlo." },
       { question: "¿Masajeador eléctrico o manual?", answer: "El eléctrico es más cómodo y constante, y cubre más tipos (cervical, pistola, asiento, pies). El manual (rodillos, pelotas, gua sha) es más barato y útil para zonas puntuales o para la cara, pero requiere que vos hagas la fuerza. Para alivio muscular real, el eléctrico rinde más." },
@@ -10882,9 +10882,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Lo honesto: funciona enchufado, no es a batería, así que no es tan libre como un cervical inalámbrico. Y llega al cuello y la espalda alta, no a la zona lumbar ni a la espalda completa. Para esa zona necesitás otro modelo de la misma línea. Pero como puerta de entrada a Gadnic y como cervical calidad-precio, es difícil de superar en Argentina.` },
 
       { type: "h3", title: `2. Gadnic Gunax — la pistola masajeadora` },
-      { type: "product-card", productMlaId: "MLA22138401", label: "Para contracturas", labelColor: "amber", ranking: 2, description: `Pistola de percusión a batería recargable, 3 velocidades y 4 cabezales intercambiables. 4.6 estrellas en 187 calificaciones, {{precio:MLA22138401}}.` },
+      { type: "product-card", productMlaId: "MLA22138401", label: "Para contracturas", labelColor: "amber", ranking: 2, description: `Pistola de percusión a batería recargable, 3 velocidades y 4 cabezales intercambiables. 4.6 estrellas en {{reviews:MLA22138401}} calificaciones, {{precio:MLA22138401}}.` },
       { type: "p", content: `Si lo tuyo son nudos profundos en músculos grandes o recuperación después de entrenar, la pistola es mejor que un cervical. La Gunax es la opción de Gadnic: **recargable, inalámbrica, con 4 cabezales** para distintas zonas y 3 velocidades regulables. Para percusión básica de marca local sin pagar lo de una premium, cumple.` },
-      { type: "p", content: `Lo honesto: la ficha no aclara el tipo de motor (lo más probable es que sea brushed, no brushless), y 3 velocidades es lo justo. Si el ruido y la durabilidad te importan, conviene comparar contra una brushless antes de decidir. Tenés el análisis a fondo en la [guía de pistola masajeadora](/guias/pistola-masajeadora).` },
+      { type: "p", content: `Lo honesto: la ficha no aclara el tipo de motor, así que no es un dato que puedas comparar entre marcas. Tiene 3 velocidades, lo justo para una pistola de entrada. Tenés el análisis a fondo en la [guía de pistola masajeadora](/guias/pistola-masajeadora).` },
 
       { type: "h3", title: `3. Gadnic 8 nodos cervical y lumbar — más alcance` },
       { type: "product-card", productMlaId: "MLA19043353", label: "Cervical + lumbar", labelColor: "blue", ranking: 3, description: `Hermano mayor del Cedro: mismos 8 nodos shiatsu y calor infrarrojo, pero suma vibración y llega a la zona lumbar. {{rating:MLA19043353}} estrellas en {{reviews:MLA19043353}} calificaciones, {{precio:MLA19043353}}.` },
@@ -10904,7 +10904,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Tabla comparativa: la línea Gadnic`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Zona`, `Rating`], rows: [
         [`[Gadnic Cedro](https://meli.la/21bCTeS)`, `{{precio:MLA18961711}}`, `Shiatsu + calor`, `Cuello, espalda alta`, `{{rating:MLA18961711}} ({{reviews:MLA18961711}})`],
-        [`[Gadnic Gunax](https://meli.la/16Cf8XR)`, `{{precio:MLA22138401}}`, `Pistola percusión`, `Músculos grandes`, `4.6 (187)`],
+        [`[Gadnic Gunax](https://meli.la/16Cf8XR)`, `{{precio:MLA22138401}}`, `Pistola percusión`, `Músculos grandes`, `4.6 ({{reviews:MLA22138401}})`],
         [`[Gadnic 8 nodos lumbar](https://meli.la/1KvJsz4)`, `{{precio:MLA19043353}}`, `Shiatsu + vibración`, `Cuello y lumbar`, `{{rating:MLA19043353}} ({{reviews:MLA19043353}})`],
         [`[Gadnic Acacia asiento](https://meli.la/26bbbro)`, `~{{precio:MLA21263803:k}}`, `Shiatsu + calor`, `Espalda completa`, `4.7 (282)`],
         [`[Gadnic Healthy Leg](https://meli.la/2J1FnpN)`, `{{precio:MLA24043083}}`, `Ejercitador piernas`, `Piernas, circulación`, `4.6 (689)`],
@@ -10915,10 +10915,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Si tu tema son **contracturas duras o entrenás**, ninguna almohadilla te va a dar la presión de una pistola: ahí va la Gunax. Si querés cubrir **toda la espalda con presión real** mientras trabajás o manejás, el asiento Acacia con shiatsu, sabiendo que es el más caro de la guía. Y si buscás **mover las piernas** por circulación, el Healthy Leg, que es otra cosa.` },
       { type: "callout", calloutVariant: "tip", calloutTitle: "La regla rápida con Gadnic", content: `Sus cervicales son la apuesta segura: ratings altísimos, miles de reseñas y precios bajos. El Cedro a {{precio:MLA18961711}} resuelve el dolor más común y es el mejor punto de partida para la marca. El asiento Acacia es otra liga de precio (~$438.000): solo si querés shiatsu para toda la espalda y el presupuesto te da.` },
 
-      { type: "h2", title: `Cuánto cuesta un masajeador Gadnic en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta un masajeador Gadnic en Argentina [diciembre 2026]`, id: "precios" },
       { type: "list", items: [
         `**$50.000 a $75.000:** los cervicales, que son lo mejor de la marca. El [8 nodos cervical-lumbar](https://meli.la/1KvJsz4) a {{precio:MLA19043353}} y el [Cedro](https://meli.la/21bCTeS) a {{precio:MLA18961711}}. Acá está la mejor relación precio-prestaciones.`,
-        `**~$70.000:** la [pistola Gunax](https://meli.la/16Cf8XR) ($69.999), para contracturas y deporte.`,
+        `**~{{precio:MLA22138401:k}}:** la [pistola Gunax](https://meli.la/16Cf8XR) ({{precio:MLA22138401}}), para contracturas y deporte.`,
         `**~{{precio:MLA24043083:k}}:** el [Healthy Leg](https://meli.la/2J1FnpN), ejercitador de piernas para activar la circulación.`,
         `**~$438.000:** el [asiento Acacia](https://meli.la/26bbbro), el premium de la línea: shiatsu, vibración y calor para toda la espalda. Es el más caro, lejos.`,
       ] },
@@ -10930,8 +10930,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     faq: [
       { question: `¿Cuál es el mejor masajeador Gadnic?`, answer: `Por datos, el [cervical Cedro](https://meli.la/21bCTeS): {{precio:MLA18961711}}, 8 nodos shiatsu con calor infrarrojo y {{rating:MLA18961711}} estrellas sobre {{reviews:MLA18961711}} calificaciones, la base de opiniones más grande del nicho. Es el mejor punto de partida para la marca. Si necesitás llegar a la zona lumbar, el modelo de 8 nodos cervical-lumbar; si son contracturas, la pistola Gunax.` },
       { question: `¿Los masajeadores Gadnic son buenos?`, answer: `Depende del modelo. Sus cervicales son de lo mejor puntuado del nicho (el Cedro tiene {{rating:MLA18961711}} con casi 29.000 reseñas) y son los más baratos. El asiento Acacia con shiatsu sube a 4.7, pero también sube fuerte el precio: es, lejos, el más caro de la línea. Gadnic es una marca local que vende directo, con productos de origen chino rebrandeados: la calidad y el precio varían por modelo, no es uniforme.` },
-      { question: `¿Cuánto cuesta un masajeador Gadnic en Argentina?`, answer: `Los cervicales van de {{precio:MLA19043353}} (8 nodos cervical-lumbar) a {{precio:MLA18961711}} (Cedro), la pistola Gunax ronda los $69.999, el ejercitador de piernas Healthy Leg está en torno a $128.000, y el asiento premium Acacia con shiatsu es el más caro, lejos, alrededor de $438.000.` },
-      { question: `¿La pistola masajeadora Gadnic sirve?`, answer: `La Gunax es una pistola de percusión recargable, con 4 cabezales y 3 velocidades, a $69.999 y 4.6 estrellas. Para contracturas y recuperación cumple. Lo que no aclara la ficha es el tipo de motor; si buscás lo más silencioso y durable, conviene compararla contra una brushless antes de decidir.` },
+      { question: `¿Cuánto cuesta un masajeador Gadnic en Argentina?`, answer: `Los cervicales van de {{precio:MLA19043353}} (8 nodos cervical-lumbar) a {{precio:MLA18961711}} (Cedro), la pistola Gunax ronda los {{precio:MLA22138401}}, el ejercitador de piernas Healthy Leg está en torno a $128.000, y el asiento premium Acacia con shiatsu es el más caro, lejos, alrededor de $438.000.` },
+      { question: `¿La pistola masajeadora Gadnic sirve?`, answer: `La Gunax es una pistola de percusión recargable, con 4 cabezales y 3 velocidades, a {{precio:MLA22138401}} y 4.6 estrellas. Para contracturas y recuperación cumple. Lo que no aclara la ficha es el tipo de motor, así que no es un dato que puedas usar para compararla contra otras marcas.` },
       { question: `¿El masajeador cervical Gadnic se puede usar en el auto?`, answer: `Sí. El Cedro y el modelo de 8 nodos cervical-lumbar incluyen adaptador de 12V para el encendedor del auto, además del cable de 220V para casa. Son ideales para usar en viajes largos o en la silla de la oficina.` },
       { question: `¿Qué diferencia hay entre el Gadnic Cedro y el de 8 nodos lumbar?`, answer: `Los dos son shiatsu de 8 nodos con calor infrarrojo. La diferencia es el alcance: el Cedro apunta al cuello y la espalda alta, mientras que el modelo cervical-lumbar suma vibración y llega también a la zona baja de la espalda. El Cedro tiene muchas más reseñas, aunque hoy cuesta un poco más; el lumbar conviene si necesitás esa cobertura extra, y el menor precio de hoy es un plus, no el motivo principal para elegirlo.` },
       { question: `¿El Gadnic Healthy Leg es un masajeador?`, answer: `No en el sentido habitual. Es un ejercitador pasivo de piernas: simula el movimiento de caminar estando sentado para activar la circulación, pensado para adultos mayores o rehabilitación. No trabaja contracturas ni nudos musculares. Si buscás eso, mirá los cervicales o la pistola.` },
@@ -27609,7 +27609,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogImage: "https://http2.mlstatic.com/D_Q_NP_890141-MLA113708481777_062026-F.webp",
     directAnswer: `El Día de la Madre 2026 en Argentina es el **domingo 18 de octubre**. Siempre cae el tercer domingo de octubre, así que la fecha cambia cada año. Para regalar hasta {{precio:MLA17840710:k}} la opción con mejor puntaje de esta guía es la **[yogurtera Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710)** ({{rating:MLA17840710}} sobre {{reviews:MLA17840710}} opiniones). En el rango medio, el **[masajeador cervical Gadnic](/producto/masajeador-cervical-gadnic-cedro-8-nodos-calor-infrarrojo-silencioso-24w-mla18961711)** es el más elegido, con {{reviews:MLA18961711}} opiniones. Y si el presupuesto da, el **[termo Stanley Mate System](/producto/termo-stanley-original-mate-system-classic-1-2-litros-mla19761025)** es el regalo que más dura de los ocho.`,
     publishedDate: "2026-08-22",
-    updatedDate: "2026-08-31",
+    updatedDate: "2026-12-02",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `El Día de la Madre 2026 es el domingo 18 de octubre. Abajo, ocho regalos ordenados por lo que estás dispuesto a gastar, con el precio real de MercadoLibre Argentina, cuántas personas los compraron y la contra honesta de cada uno.`,
@@ -27631,7 +27631,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "callout", calloutVariant: "tip", content: `Si vas a comprar por internet, tené en cuenta que la semana previa al 18 de octubre los envíos se saturan. Comprando antes del 10 llegás tranquilo.` },
 
       { type: "h2", id: "economicos", title: `Regalos económicos` },
-      { type: "p", content: `Los tres de este tramo van de {{precio:MLA17840710:k}} a {{precio:MLA19856080:k}}. Acá conviene apuntar a algo que se use seguido antes que a algo vistoso: los tres tienen más de 7.000 opiniones, que es la señal más honesta de que la gente los compra y los vuelve a comprar.` },
+      { type: "p", content: `Los tres de este tramo van de {{precio:MLA17840710:k}} a {{precio:MLA19856080:k}}. Acá conviene apuntar a algo que se use seguido antes que a algo vistoso: la yogurtera y el termo superan las 11.000 opiniones cada uno, la señal más honesta de que la gente los compra y los vuelve a comprar. La pistola tiene una base más chica ({{reviews:MLA37908577}}) pero igual de bien calificada.` },
 
       { type: "h3", id: "yogurtera-yelmo", bigNumber: true, title: `1. Yogurtera Yelmo YG-1700` },
       { type: "product-card", productMlaId: "MLA17840710", label: "Mejor puntaje de la guía", labelColor: "green", ranking: 1, description: `Yogurtera de 7 jarros con tapas de colores. Tiene {{rating:MLA17840710}} de puntaje sobre {{reviews:MLA17840710}} opiniones, el más alto de los ocho productos de esta guía.` },
@@ -27639,8 +27639,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real: tarda entre 8 y 10 horas en cuajar, así que hay que dejarla de un día para el otro. Y si en la casa nadie come yogur de forma habitual, es exactamente el tipo de regalo que se usa dos veces y queda arriba de la alacena.` },
 
       { type: "h3", id: "pistola-masajeadora", bigNumber: true, title: `2. Pistola masajeadora recargable` },
-      { type: "product-card", productMlaId: "MLA37908577", label: "Para descontracturar", labelColor: "blue", ranking: 2, description: `Pistola de masaje con motor sin escobillas y batería recargable por USB. {{rating:MLA37908577}} de puntaje sobre {{reviews:MLA37908577}} opiniones.` },
-      { type: "p", content: `Sirve para descontracturar espalda, cuello y piernas sin depender de que alguien te haga el masaje. El motor sin escobillas es lo que la hace más silenciosa que las versiones baratas, que suenan como un taladro.` },
+      { type: "product-card", productMlaId: "MLA37908577", label: "Para descontracturar", labelColor: "blue", ranking: 2, description: `Pistola de masaje con 8 cabezales, función calor y batería recargable por USB. {{rating:MLA37908577}} de puntaje sobre {{reviews:MLA37908577}} opiniones.` },
+      { type: "p", content: `Sirve para descontracturar espalda, cuello y piernas sin depender de que alguien te haga el masaje. Declara menos de 65 dB de ruido (dato de la publicación, no medido por nosotros).` },
       { type: "p", content: `La contra real: es un aparato que hay que aprender a usar. Aplicada con demasiada presión o sobre una zona equivocada molesta más de lo que alivia, y no todo el mundo tiene ganas de mirar un tutorial para usar un regalo.` },
 
       { type: "h3", id: "termo-waterdog", bigNumber: true, title: `3. Termo Waterdog Ombú de 1 litro` },
@@ -27682,7 +27682,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", id: "tabla", title: `Los 8 regalos comparados` },
       { type: "table", headers: [`Regalo`, `Precio`, `Puntaje`, `Opiniones`, `Ideal para`], rows: [
         [`[Yogurtera Yelmo YG-1700](https://meli.la/2kc6W5c)`, `{{precio:MLA17840710}}`, `{{rating:MLA17840710}}`, `{{reviews:MLA17840710}}`, `El presupuesto más ajustado`],
-        [`[Pistola masajeadora](https://meli.la/159WHqm)`, `{{precio:MLA37908577}}`, `{{rating:MLA37908577}}`, `{{reviews:MLA37908577}}`, `Descontracturar en casa`],
+        [`[Pistola masajeadora](https://meli.la/2LNZHhK)`, `{{precio:MLA37908577}}`, `{{rating:MLA37908577}}`, `{{reviews:MLA37908577}}`, `Descontracturar en casa`],
         [`[Termo Waterdog Ombú 1 L](https://meli.la/1XMp2Ui)`, `{{precio:MLA19856080}}`, `{{rating:MLA19856080}}`, `{{reviews:MLA19856080}}`, `Mate de a uno`],
         [`[Masajeador cervical Gadnic](https://meli.la/21bCTeS)`, `{{precio:MLA18961711}}`, `{{rating:MLA18961711}}`, `{{reviews:MLA18961711}}`, `Tensión en el cuello`],
         [`[Pava Atma con selector de temperatura](https://meli.la/2uprqZS)`, `{{precio:MLA19589519}}`, `{{rating:MLA19589519}}`, `{{reviews:MLA19589519}}`, `Mate a la temperatura justa`],
