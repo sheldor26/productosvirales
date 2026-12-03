@@ -7559,4 +7559,14 @@ export const socialPosts: SocialPost[] = [
     offPct: "0",
     postedAt: "2026-11-20T10:25:39-03:00",
   },
+  {
+    title: "Notebook HP OmniBook 3 AI 14 táctil Core 5 8GB 512GB SSD",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_861372-MLA120193627567_102026-F.webp",
+    affiliateUrl: "https://meli.la/2bkfiC8",
+    newPrice: "1499999",
+    oldPrice: "3069999",
+    offPct: "51",
+    postedAt: "2026-12-03T11:51:00-03:00",
+  },
 ];
