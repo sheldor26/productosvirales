@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "total": 769,
+  "total": 740,
   "porArchivo": {
-    "src/data/guides.ts": 362,
+    "src/data/guides.ts": 333,
     "src/data/curated-products.ts": 407
   }
 }
