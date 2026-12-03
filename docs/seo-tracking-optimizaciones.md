@@ -1,5 +1,31 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-03 — Lote tier-90 "3": 9 guías vencidas corregidas (datos desactualizados + framings que quedaron falsos por drift de precio/reseñas)
+
+Origen: mismo relevamiento tier-90 (vencidas por fecha + con tráfico real, cruzando GSC+GA4) que ya cerró el lote anterior de 10 guías (ver commit `f7e8274`). Las 9 guías de este lote: `guitarra-electrica-precio`, `guitarra-criolla-precio`, `tostadora`, `masajeador-espalda-cuello`, `gopro-cual-comprar`, `mouse-gamer`, `monitor-gamer`, `dia-del-nino-argentina`, `salamandra-a-lena`.
+
+**Qué se corrigió (resumen por guía):**
+- **`guitarra-electrica-precio`:** reordenado el bloque Ibanez GRX40/Epiphone SG Special (precio real invertido respecto al orden viejo) en H3, product-card, callout y tabla; corregido el framing de la Yamaha Pacifica como "la base más chica de las ocho" cuando sus 479 reseñas superan a 4 de las otras 7.
+- **`guitarra-criolla-precio`:** la claim "Yamaha C40 sale más de cuatro veces la entrada" era falsa (real 3,88x) — a "casi cuatro veces". El standfirst y el `directAnswer` afirmaban que la medida infantil (Parquer 1/4, $127.038) "sale menos" que la de tamaño completo ($93.155) — al revés; corregido en los dos lugares (el `directAnswer` quedó como residuo de una corrección incompleta, encontrado recién en la 2ª ronda de auditoría). FAQ: "perfecto" (rating 4.8) → "casi perfecto", alineado con el resto de la guía.
+- **`tostadora`:** Atma se presentaba como "el precio más bajo" (real: Liliana $41.899 es la más barata) y Philips como "la más cara" en 3 lugares + el standfirst (real: Daewoo $74.071 es la más cara) — reordenada la lista de precios, corregido el veredicto y una FAQ renombrada.
+- **`mouse-gamer`:** el G203 se presentaba como "por lejos el producto con más evidencia real de todo el sitio" (62.990 reseñas) cuando el catálogo tiene productos de otras categorías con más — acotado a "de esta comparativa de mouse gamer".
+- **`monitor-gamer`:** Odyssey G3 con "5.0 estrellas"/"puntaje perfecto" hardcodeado (real 4.9) tokenizado; Xiaomi G34WQi vendido como "al mejor precio" cuando cuesta $267.000 más que el Gigabyte — repuesto por "el más veloz" (180 Hz vs 120); dirección de precio Philips/Noblex 22 invertida en 2 lugares, corregida.
+- **`salamandra-a-lena`:** quedaban 2 menciones del ranking viejo de reseñas (Tromen ahora tiene más que Qutral Andes, 1.164 vs 1.100) en un callout y la primera FAQ — corregidas, más unificación de "más de 900" a "más de 1.000" opiniones del Tromen.
+- **`dia-del-nino-argentina`:** los Bloques Magnéticos se etiquetaban "2 a 5 años" en 6 lugares pese a que su propia ficha dice "desde 3 años" y no apto para menores de 3 — corregido a "3 a 5 años"/"desde los 3 años". La sección de adolescentes (11+) recomendaba un drone oficialmente de 14+ — agregada aclaración in situ.
+- **`gopro-cual-comprar`:** 3 restos del argumento viejo (de cuando la HERO12 era más barata que la HERO13; hoy es al revés) en el alt de la imagen, un párrafo y un lead-in — corregidos. Tramo de precio invertido en "Cuánto cuesta" (MAX2 agrupada como la más cara junto a MISSION 1 PRO, cuando cuesta menos que las dos HERO Black) — reformulado.
+- **`masajeador-espalda-cuello`:** 2 precios hardcodeados stale ($300.000 vs real $381.999) tokenizados; 2 calificadores "más de"/"puede superar" quedaban pegados a un token de precio exacto, contradictorios — corregidos a "ronda los".
+
+**Trío AI-OS (Codex + Gemini) en 3 rondas hasta GO/GO:**
+- **Ronda 1 (NO-GO/NO-GO):** la investigación inicial (3 agentes en paralelo antes de esta sesión) no había atrapado todo. Codex encontró bloqueantes reales en 8 de las 9 guías (los de arriba). Gemini encontró overlap parcial más 2 hallazgos propios: el tramo de precio invertido de `gopro-cual-comprar` y el calificador contradictorio de `masajeador-espalda-cuello`.
+- **Ronda 2 (NO-GO/NO-GO):** tras corregir todo lo de arriba, ambos coincidieron en el mismo bloqueante residual: el `directAnswer` de `guitarra-criolla-precio` (el bloque de más peso para GEO/AIO) seguía con la claim vieja de la medida infantil "más barata" que el standfirst ya tenía corregida — se había arreglado un lugar y no el otro.
+- **Ronda 3, acotada al arreglo puntual (GO/GO):** corregido el `directAnswer`, las otras 8 guías ya habían dado GO limpio en la ronda 2 y no se re-auditaron completas.
+
+**Hallazgo fuera de alcance, flageado a Juan (spawn_task):** Codex encontró de paso que la ficha de producto de la Parquer 1/4 infantil (`curated-products.ts`, MLA25482706) todavía dice "la más barata del catálogo" en 4 lugares (pros, articleBody x2, FAQ) cuando hoy es la más cara de las tres que compara contra la Femmto y la Gadnic — mismo error que en la guía, pero en el archivo de productos, fuera del alcance de esta tarea.
+
+**Lección reforzada (ya documentada antes, se repite acá):** corregir el hallazgo más visible de una guía no es señal de haber terminado. En `guitarra-criolla-precio`, haber arreglado el `standfirst` pero no el `directAnswer` con la misma claim —a dos campos de distancia dentro de la misma guía— pasó dos rondas de revisión propia antes de que el trío lo encontrara; refuerza grepear la frase exacta en todo el archivo antes de dar por cerrado un arreglo, no solo revisar los lugares que uno recuerda haber escrito.
+
+**Verificación:** `npm run guides:check` (8 checks) en verde, `npx tsc --noEmit` limpio, `npm run build` OK (sin errores nuevos) en cada ronda.
+
 ## 2026-12-03 — Guía nueva `nintendo-switch-2-vs-oled` (silo gaming) + 4 fichas de Nintendo Switch
 
 Origen: Rally Nintendo de Mercado Libre Afiliados (5/12 al 19/12). El sitio no tenía ficha ni guía de Switch.
