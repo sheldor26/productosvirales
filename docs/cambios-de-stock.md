@@ -7,6 +7,12 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-03
+
+- 🟢 VOLVIO EL STOCK — **MLA47759077** Power Bank Energizer Ultimate Cargador Portatil Powerbank 10000mah Carga Rapida 22.5W Color Negro
+  - ML: https://www.mercadolibre.com.ar/p/MLA47759077
+  - Sitio: https://productosvirales.com.ar/producto/MLA47759077
+
 ## 2026-12-01
 
 - 🟢 VOLVIO EL STOCK — **MLA36781598** Hidrolavadora Trent HLT407 Profesional — 2 kW, 150 Bar, Manguera de 8 m
