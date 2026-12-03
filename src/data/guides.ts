@@ -7232,12 +7232,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogDescription: `Minipimer de 800 W para licuar directo en la olla: sopas, purés, cremas y mayonesas. La guía honesta de la licuadora de mano en Argentina, con precio real y contras.`,
     h1: `Licuadora de mano: cuál comprar en Argentina y para qué sirve [2026]`,
     publishedDate: "2026-06-26",
-    updatedDate: "2026-06-26",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     readingTime: 8,
     standfirst: `La licuadora de mano (o minipimer) licúa directo en la olla: ideal para sopas, purés, cremas y mayonesas. Te mostramos cuál conviene en Argentina, qué trae en la caja y cuándo te alcanza esta y cuándo necesitás una de vaso.`,
     quickPicks: [
-      { productMlaId: "MLA13112158", label: "La de mano recomendada", labelColor: "green", tagline: "Peabody de 800 W con 5 accesorios y 4.6 estrellas en 6.868 opiniones" },
+      { productMlaId: "MLA13112158", label: "La de mano recomendada", labelColor: "green", tagline: "Peabody de 800 W con 5 accesorios y {{rating:MLA13112158}} estrellas en {{reviews:MLA13112158}} opiniones" },
       { productMlaId: "MLA19693634", label: "Si querés una de vaso", labelColor: "blue", tagline: "Atma Pro de vidrio por ~{{precio:MLA19693634:k}} para licuados y jugos en jarra" },
       { productMlaId: "MLA17734241", label: "La de vaso que dura", labelColor: "green", tagline: "Oster Classic de vidrio y metal, la licuadora principal de la casa" },
     ],
@@ -7248,7 +7248,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_994881-MLA99490288888_112025-F.jpg", alt: `Licuadora de mano Peabody PE-LMA327B de 800 W con varilla de acero inoxidable y accesorios`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las licuadoras de mano disponibles hoy en MercadoLibre Argentina y las cruzamos con lo que dicen los compradores reales, incluidos los contras. En una de mano lo que importa es distinto a una de vaso: la **potencia** del motor, los **accesorios** que trae (batidor, picadora, vaso), el **material de la varilla** y la durabilidad de los **encastres**. Los precios son de junio 2026 y los revisamos periódicamente.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las licuadoras de mano disponibles hoy en MercadoLibre Argentina y las cruzamos con lo que dicen los compradores reales, incluidos los contras. En una de mano lo que importa es distinto a una de vaso: la **potencia** del motor, los **accesorios** que trae (batidor, picadora, vaso), el **material de la varilla** y la durabilidad de los **encastres**. Los precios se actualizan en vivo y los revisamos periódicamente.` },
 
       { type: "h2", title: `Qué es una licuadora de mano y para qué sirve`, id: "que-es" },
       { type: "p", content: `Una licuadora de mano es un mango con motor del que sale una varilla con cuchilla en la punta, que sumergís directo en lo que querés procesar. No tiene jarra: trabajás en la propia olla, en un bol o en el vaso que viene incluido. Eso la hace imbatible para preparaciones calientes (no tenés que pasar la sopa hirviendo a una jarra) y para texturas finas como cremas y purés.` },
@@ -7257,15 +7257,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "callout", calloutVariant: "note", calloutTitle: "¿Vas a hornear seguido, no solo cocinar?", content: `La de mano trae un accesorio batidor para claras o crema ocasional, pero si tu uso principal es hornear (bizcochuelos, masas, merengue con frecuencia), conviene una **batidora** dedicada, con dos varillas pensadas para eso. Mirá la [guía de batidoras](/guias/cocina/batidora) para esa comparación.` },
 
       { type: "h2", title: `La mejor licuadora de mano: Peabody PE-LMA327B`, id: "ranking" },
-      { type: "product-card", productMlaId: "MLA13112158", label: "La de mano recomendada", labelColor: "green", ranking: 1, description: `800 W, 5 velocidades más pulso y varilla de acero inoxidable, con batidor, vaso medidor, picadora y organizador. 4.6 estrellas en 6.868 calificaciones, la base de opiniones más grande de las licuadoras del catálogo.` },
+      { type: "product-card", productMlaId: "MLA13112158", label: "La de mano recomendada", labelColor: "green", ranking: 1, description: `800 W, 5 velocidades más pulso y varilla de acero inoxidable, con batidor, vaso medidor, picadora y organizador. {{rating:MLA13112158}} estrellas en {{reviews:MLA13112158}} calificaciones, la base de opiniones más grande de las licuadoras del catálogo.` },
       { type: "p", content: `Es la de mano que recomendamos por una combinación difícil de igualar: **potencia, accesorios y respaldo de opiniones**. Trae **800 W**, 5 velocidades más máxima potencia, varilla y hoja de **acero inoxidable**, y un set completo en la caja: batidor para claras y cremas, vaso medidor, vaso picador y un organizador para tener todo ordenado. Con eso cubrís prácticamente toda la cocina del día a día.` },
       { type: "p", content: `La parte honesta la dan los propios compradores, y conviene leerla. La advertencia más útil que se repite: respetá el **tiempo de uso continuo** que indica el fabricante. Quien lo respeta queda encantado ("no tengo ninguna queja, muy cómodo el soporte"); algunos que la exigieron de más reportan que los plásticos de los encastres se resienten con los meses. Usada como corresponde, con su potencia de sobra para el uso doméstico, es la más recomendable de su tipo.` },
       { type: "pull-quote", content: `"Para alguien que no tiene ni idea de cocina como yo, esta máquina te vuela la cabeza. Se me abrió un infinito mundo de posibilidades culinarias. 10/10."`, attribution: `Comprador verificado en MercadoLibre, diciembre 2020 · 466 personas lo encontraron útil` },
 
       { type: "h2", title: `¿Y si también querés licuados? Sumá una de vaso`, id: "alternativas" },
       { type: "p", content: `La de mano es media cocina, pero le falta la otra media: licuados de fruta, jugos y batidos en jarra para varios. Si querés cubrir todo, lo ideal es una de mano más una de vaso. Estas son las dos de vaso que mejor relación dan en el catálogo, según presupuesto.` },
-      { type: "product-card", productMlaId: "MLA19693634", variant: "compact", label: "De vaso económica", labelColor: "blue", description: `Atma Pro de vidrio de 1,5 L por ~{{precio:MLA19693634:k}} y 4.980 opiniones: la mejor relación precio para licuados y jugos.` },
-      { type: "product-card", productMlaId: "MLA17734241", variant: "compact", label: "De vaso que dura", labelColor: "green", description: `Oster Classic de vidrio grueso y encastre de metal, 4.8 estrellas en 5.229 opiniones: la que dura años.` },
+      { type: "product-card", productMlaId: "MLA19693634", variant: "compact", label: "De vaso económica", labelColor: "blue", description: `Atma Pro de vidrio de 1,5 L por ~{{precio:MLA19693634:k}} y {{reviews:MLA19693634}} opiniones: la mejor relación precio para licuados y jugos.` },
+      { type: "product-card", productMlaId: "MLA17734241", variant: "compact", label: "De vaso que dura", labelColor: "green", description: `Oster Classic de vidrio grueso y encastre de metal, {{rating:MLA17734241}} estrellas en {{reviews:MLA17734241}} opiniones: la que dura años.` },
 
       { type: "h2", title: `Tabla comparativa: de mano y de vaso`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Potencia`, `Ideal para`], rows: [
@@ -7282,7 +7282,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h3", title: `3. El material y los encastres` },
       { type: "p", content: `La varilla de **acero inoxidable** es el estándar a buscar: no se mancha y aguanta el calor de las preparaciones. El punto a cuidar son los encastres de plástico, que son el talón de Aquiles de cualquier minipimer si se la exige de más. La regla de oro que repiten los compradores: respetar el tiempo de uso continuo del fabricante y dejarla descansar. Así dura.` },
 
-      { type: "h2", title: `Cuánto cuesta una licuadora de mano en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta una licuadora de mano en Argentina`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA13112158:k}}:** la [Peabody PE-LMA327B](https://meli.la/2xEshc3) de 800 W con set completo de accesorios. La opción con mejor respaldo de opiniones.`,
         `**Por debajo de $60.000:** aparecen minipimer básicas de menor potencia y sin accesorios. Sirven para un puré ocasional, pero rinden menos en uso frecuente.`,
@@ -7290,10 +7290,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       ] },
 
       { type: "h2", title: `Veredicto: cuál licuadora de mano comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para una de mano, la **Peabody PE-LMA327B** es la elección clara: 800 W, varilla de acero inoxidable y un set completo de accesorios (batidor, picadora, vaso medidor, organizador), con la mayor base de opiniones de las licuadoras del catálogo (4.6 en 6.868). Es imbatible para sopas, purés, cremas y mayonesas directo en la olla. El único cuidado, que vale para toda minipimer, es respetar el tiempo de uso continuo del fabricante para que los encastres duren. Si también querés licuados y jugos en jarra, sumá una de vaso como la [Atma Pro](/guias/licuadora-atma) de vidrio: entre las dos, cocina completa.` },
+      { type: "verdict", content: `Para una de mano, la **Peabody PE-LMA327B** es la elección clara: 800 W, varilla de acero inoxidable y un set completo de accesorios (batidor, picadora, vaso medidor, organizador), con la mayor base de opiniones de las licuadoras del catálogo ({{rating:MLA13112158}} en {{reviews:MLA13112158}}). Es imbatible para sopas, purés, cremas y mayonesas directo en la olla. El único cuidado, que vale para toda minipimer, es respetar el tiempo de uso continuo del fabricante para que los encastres duren. Si también querés licuados y jugos en jarra, sumá una de vaso como la [Atma Pro](/guias/licuadora-atma) de vidrio: entre las dos, cocina completa.` },
     ],
     faq: [
-      { question: `¿Cuál es la mejor licuadora de mano en Argentina?`, answer: `La [Peabody PE-LMA327B](https://meli.la/2xEshc3): 800 W, varilla de acero inoxidable y un set completo de accesorios (batidor, picadora, vaso medidor, organizador), con 4.6 estrellas en 6.868 opiniones, la base más grande de las licuadoras del catálogo. Es la más recomendable para sopas, purés y cremas.` },
+      { question: `¿Cuál es la mejor licuadora de mano en Argentina?`, answer: `La [Peabody PE-LMA327B](https://meli.la/2xEshc3): 800 W, varilla de acero inoxidable y un set completo de accesorios (batidor, picadora, vaso medidor, organizador), con {{rating:MLA13112158}} estrellas en {{reviews:MLA13112158}} opiniones, la base más grande de las licuadoras del catálogo. Es la más recomendable para sopas, purés y cremas.` },
       { question: `¿Qué diferencia hay entre una licuadora de mano y una de vaso?`, answer: `La de mano (o minipimer) mete una varilla directo en la olla o el bol, ideal para sopas, purés, cremas y mayonesas. La de vaso tiene jarra sobre una base con motor y es mejor para licuados de fruta y jugos en cantidad. No se reemplazan: la de mano va a la preparación, la de vaso espera los ingredientes en la jarra. Mirá la [guía de licuadoras](/guias/licuadora) para elegir.` },
       { question: `¿Para qué sirve una licuadora de mano?`, answer: `Para sopas crema, purés, cremas, mayonesas, salsas, aderezos, batir claras y picar, todo directo en la olla, el bol o el vaso que trae. Su fuerte es la versatilidad y las preparaciones calientes, porque no tenés que trasvasar nada a una jarra. La [Peabody](https://meli.la/2xEshc3) suma accesorios que amplían esos usos.` },
       { question: `¿La licuadora de mano sirve para licuados de fruta?`, answer: `Para un licuado individual o una porción chica, sí, usando el vaso que trae. Pero para licuados o jugos en cantidad para varios, una de vaso rinde mejor por la jarra y la cuchilla. Si querés cubrir las dos cosas, lo ideal es una de mano más una de vaso económica como la [Atma Pro](/guias/licuadora-atma).` },
@@ -8523,9 +8523,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Comparativa honesta de pavas Philips frente a Atma, Peabody y Oster. Cuándo sí vale y cuándo no.",
     h1: "Pava eléctrica Philips: ¿vale la pena pagar el precio premium?",
     publishedDate: "2026-04-13",
-    updatedDate: "2026-08-31",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
-    standfirst: "Philips cobra el doble o el triple que una Atma o Peabody. Comparamos si la diferencia se nota de verdad, cuándo se justifica pagar el premium y cuándo no.",
+    standfirst: "Philips cobra bastante más que una Atma, aunque no toda la línea cuesta lo mismo. Comparamos si la diferencia se nota de verdad, cuándo se justifica pagar el premium y cuándo no.",
     quickPicks: [
       { productMlaId: "MLA24601443", label: "La Philips que se justifica", labelColor: "green", tagline: "Acero completo, dura 4-5 años con uso diario" },
       { productMlaId: "MLA49199049", label: "Mejor relación precio", labelColor: "amber", tagline: "Interior de acero, con service en Argentina" },
@@ -8533,8 +8533,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { productMlaId: "MLA47183370", label: "El premium de diseño", labelColor: "purple", tagline: "Doble pared y 6 niveles de temperatura" },
     ],
     intro: [
-      "Philips cobra más. Bastante más. Una pava Philips cuesta entre {{precio:MLA24601443}} y {{precio:MLA47183370}} en MercadoLibre, mientras que una Atma o Peabody decente la conseguís por bastante menos.",
-      "Probamos cinco pavas eléctricas diferentes, incluyendo dos modelos Philips. La pregunta que todos se hacen es simple: ¿vale la pena pagar el doble o triple solo por el nombre?",
+      "Philips cobra más. Una pava Philips cuesta entre {{precio:MLA24601443}} y {{precio:MLA47183370}} en MercadoLibre, mientras que una Atma la conseguís por bastante menos. Frente a la Peabody con control de temperatura, en cambio, la Philips básica hoy sale más barata, no más cara.",
+      "Probamos cinco pavas eléctricas diferentes, incluyendo dos modelos Philips. La pregunta que todos se hacen es simple: ¿vale la pena pagar más solo por el nombre?",
       "La respuesta corta: depende para qué la necesites y cuánto dure tu pava actual. Acá te contamos todo lo que necesitás saber sobre pavas Philips antes de gastar esa plata.",
     ],
     sections: [
@@ -8571,11 +8571,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: "Ni la HD9350 ni la HD9396 tienen control de temperatura real (la HD9396 tiene niveles preseteados, no continuo). Si necesitás elegir la temperatura exacta para té verde, té blanco o café de especialidad, esta es la opción, no una Philips." },
 
       { type: "h3", title: "4. Oster con control de temperatura — alternativa con función mate" },
-      { type: "product-card", productMlaId: "MLA11145436", label: "Alternativa con mate", labelColor: "blue", ranking: 4, description: "Control de temperatura específico para mate, 1.7L. 4.7 estrellas en 1.634 calificaciones." },
+      { type: "product-card", productMlaId: "MLA11145436", label: "Alternativa con mate", labelColor: "blue", ranking: 4, description: "Control de temperatura específico para mate, 1.7L. {{rating:MLA11145436}} estrellas en {{reviews:MLA11145436}} calificaciones." },
       { type: "p", content: "Si el mate es tu uso principal y querés control de temperatura con el respaldo de una marca internacional, es una alternativa válida a la Peabody — con la salvedad de que la Peabody tiene mejor rating y control continuo, no solo preseteado." },
 
       { type: "h3", title: "5. Philips HD9396 — el premium de diseño" },
-      { type: "product-card", productMlaId: "MLA47183370", label: "Premium de diseño", labelColor: "purple", ranking: 5, description: "Acero inoxidable pulido, doble pared, base con enrollador de cable, apertura de tapa con botón, indicador de nivel iluminado. 4.8 estrellas en 910 calificaciones." },
+      { type: "product-card", productMlaId: "MLA47183370", label: "Premium de diseño", labelColor: "purple", ranking: 5, description: "Acero inoxidable pulido, doble pared, base con enrollador de cable, apertura de tapa con botón, indicador de nivel iluminado. {{rating:MLA47183370}} estrellas en {{reviews:MLA47183370}} calificaciones." },
       { type: "p", content: "Cuesta bastante más que la HD9350. NO hierve más rápido, pero SÍ suma doble pared (el exterior no quema al tacto) y varios niveles de temperatura preseteados. Es puro diseño y seguridad extra: funciona parecido a la HD9350 pero cuesta más porque es más lindo y más segura si hay chicos en la casa." },
 
       { type: "h2", title: "Tabla comparativa", id: "tabla-comparativa" },
@@ -14062,7 +14062,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     metaDescription: `Opiniones reales de la Gadnic freidora de aire 6.5L 1400W: qué cocina bien, qué no, y si vale la pena frente a una Atma de precio parecido.`,
     h1: `Gadnic freidora de aire 6.5L 1400W: ¿vale la pena en Argentina?`,
     publishedDate: "2026-05-16",
-    updatedDate: "2026-08-18",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     standfirst: `Análisis de la Gadnic 6.5L: qué tan buena es, qué perdés frente a una Atma, y qué comprar ahora que ese modelo ya no se consigue en Mercado Libre.`,
     quickPicks: [
@@ -14076,11 +14076,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     sections: [
       { type: "image", src: "/images/freidoras/gadnic-airfryer-6-5l.webp", alt: `Gadnic Airfryer freidora de aire 6.5 litros 1400W Argentina` },
-      { type: "callout", calloutVariant: "warning", calloutTitle: "El modelo que probamos ya no se consigue", content: `Confirmamos en vivo que esta Gadnic 6.5L de 1400 W está agotada, y la ficha de catálogo de Mercado Libre ya la da como no disponible, así que no parece una falta de stock pasajera. Hoy la línea Gadnic de 6,5 litros se vende como [Cuk by Gadnic 1600 W digital](https://meli.la/2fd4Psa), que **no es el modelo de este análisis**: tiene más potencia y panel digital con programas en vez de las dos perillas. Si preferís gastar menos, la [Philips NA120/00 de 4.2L](https://meli.la/2gU6JZ1) sigue disponible (más chica, pero con 2 años de garantía formal). El resto de este análisis queda como referencia de qué esperar de la marca.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "El modelo que probamos ya no se consigue", content: `Confirmamos en vivo que esta Gadnic 6.5L de 1400 W está agotada, y la ficha de catálogo de Mercado Libre ya la da como no disponible, así que no parece una falta de stock pasajera. Hoy la línea Gadnic de 6,5 litros se vende como [Cuk by Gadnic 1600 W digital](https://meli.la/2fd4Psa), que **no es el modelo de este análisis**: tiene más potencia y más programas preestablecidos. Si preferís algo más chico, la [Philips NA120/00 de 4.2L](https://meli.la/2gU6JZ1) sigue disponible (menor capacidad, pero con 2 años de garantía formal). El resto de este análisis queda como referencia de qué esperar de la marca.` },
       { type: "h3", title: `El reemplazo más parecido que sí está en stock` },
       { type: "product-card", productMlaId: "MLA46208363", label: "Reemplazo directo", labelColor: "green", ranking: 1, description: "Liliana AF966N Airview: 6 litros contra los 6,5 de la Gadnic que probamos, 1.650 W y ventana para mirar sin abrir. Es la que más se le parece en tamaño y formato de las que hoy conseguís." },
       { type: "h2", title: `Especificaciones: potencia justa para el tamaño` },
-      { type: "p", content: `La Gadnic 6.5L tiene 1400W, pantalla digital con display pequeño pero legible, controles táctiles responsivos, y selector de temperatura (150-400°C).` },
+      { type: "p", content: `La Gadnic 6.5L tiene 1400W, pantalla digital con display pequeño pero legible, controles táctiles responsivos, y selector de temperatura (80-200°C).` },
       { type: "p", content: `El cuerpo es acero inoxidable con detalles negros, lo que le da un aspecto más terminado que otras opciones. El diseño es compacto: no ocupa tanto como una Atma de 8 litros pero entra más que una PowerXL.` },
       { type: "p", content: `El cestillo es de acero inoxidable con revestimiento antiadherente. El mango está diseñado para sacar sin quemarte.` },
       { type: "p", content: `Peso: 2.8 kg, manejable sin ser frágil.` },
@@ -14148,7 +14148,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     faq: [
       {
         question: `¿Qué tan diferente es una Gadnic de una Atma?`,
-        answer: `Atma es un poco más robusta, mejor terminación interna, 1.5L más de capacidad. Gadnic es más barata y tiene servicio local. Para cocinar, el resultado es muy similar.`,
+        answer: `Atma es un poco más robusta y con mejor terminación interna, aunque tiene medio litro menos de capacidad que la Gadnic (6 contra 6.5). Gadnic era más barata y tenía servicio local. Para cocinar, el resultado es muy similar.`,
       },
       {
         question: `¿Puedo guardar la Gadnic en un mueble de cocina cuando no la uso?`,
@@ -14160,7 +14160,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: `¿Conviene Gadnic o mejor espero a tener más presupuesto para Atma?`,
-        answer: `Con ese modelo de Gadnic discontinuado, la decisión real hoy es entre la Philips NA120/00 (más barata, 4.2L) y la Atma FR246AWP (más cara, 6L, con ventana). Si el espacio y el presupuesto son ajustados, Philips. Si querés ventana y más potencia, Atma. Y si querés seguir en Gadnic, está la Cuk by Gadnic de 6,5 litros y 1600 W, más cara y con panel digital en vez de perillas.`,
+        answer: `Con ese modelo de Gadnic discontinuado, la decisión real hoy es entre la Philips NA120/00 ({{precio:MLA61393261}}, 4.2L) y la Atma FR246AWP ({{precio:MLA39932833}}, 6L, con ventana). Hoy salen prácticamente lo mismo, así que no es una decisión de presupuesto: si el espacio es lo que importa, Philips; si querés más capacidad, ventana y potencia, Atma. Y si querés seguir en Gadnic, está la Cuk by Gadnic de 6,5 litros y 1600 W, más cara y con más programas preestablecidos.`,
       },
       {
         question: `¿La Gadnic calienta mucho el exterior mientras funciona?`,
@@ -14499,12 +14499,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     metaDescription: `Comparamos las freidoras de aire Peabody: opiniones reales, contras y cuál conviene según tu hogar, del visor 360° de la PE-AFD720N a la doble piso de 10L.`,
     h1: `Freidoras de aire Peabody: cuál conviene según tu uso`,
     publishedDate: "2026-04-22",
-    updatedDate: "2026-07-08",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     standfirst: `Comparamos los 4 modelos de Peabody disponibles en Argentina: visor 360°, controles digitales y capacidad, para que elijas según tu uso.`,
     quickPicks: [
-      { productMlaId: "MLA41829394", label: "Nuestra elección", labelColor: "green", tagline: "7.2L con visor 360°, la mejor relación precio-comodidad" },
-      { productMlaId: "MLA44703897", label: "Opción base", labelColor: "blue", tagline: "6.5L, para parejas o uso ocasional" },
+      { productMlaId: "MLA41829394", label: "Nuestra elección", labelColor: "green", tagline: "7.2L con visor 360°, hoy también la más barata de la línea" },
+      { productMlaId: "MLA44703897", label: "Más compacta", labelColor: "blue", tagline: "6.5L, compacta, si el espacio en la mesada es lo que manda" },
       { productMlaId: "MLA23318618", label: "Con función grill", labelColor: "purple", tagline: "6L + grill, para quien quiere versatilidad" },
     ],
     intro: [
@@ -14522,19 +14522,19 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `La pantalla táctil es lo único que diferencia un poco de otros básicos. No tiene muchas opciones, pero las que tiene funcionan. Podés preseleccionar temperatura y tiempo, y algunas funciones automáticas para papas, pollo, pescado.` },
       { type: "p", content: `El ruido es controlado. No es silencioso, pero tampoco es de esos que parecen una turbina de avión. Manejable.` },
       { type: "p", content: `La bandeja es fácil de limpiar, los accesorios genéricos entran sin drama. Si pasa algo, los repuestos están disponibles en Mercado Libre.` },
-      { type: "p", content: `Mejor para: Parejas, personas viviendo solas, quien quiere ahorrar espacio, presupuesto cuidado.` },
-      { type: "product-card", productMlaId: "MLA44703897", label: "Opción base", labelColor: "blue", ranking: 2, description: `6.5 litros, pantalla táctil básica, sin lujos innecesarios.` },
+      { type: "p", content: `Mejor para: Parejas, personas viviendo solas, quien quiere ahorrar espacio en la cocina y se conforma con una ventana frontal chica en vez del visor panorámico de la 720N.` },
+      { type: "product-card", productMlaId: "MLA44703897", label: "Más compacta", labelColor: "blue", ranking: 2, description: `6.5 litros, pantalla táctil básica, sin lujos innecesarios.` },
       { type: "h2", title: `Peabody PE-AFD720N 7.2L con visor 360°: la opción versátil` },
-      { type: "p", content: `Acá Peabody metió diferencias que sí se notan. Un litro más que la anterior, y lo importante: visor 360.` },
-      { type: "p", content: `El visor es grande, casi te deja ver todo lo que pasa adentro sin abrir la puerta. Algunos dirían que es marketing, pero la verdad es que cambió mi forma de cocinar con freidora. Podés seguir el proceso, ver cuándo empieza a dorarse, evitar abrir la puerta cada cinco segundos.` },
+      { type: "p", content: `Acá Peabody metió diferencias que sí se notan. Casi un litro más que la anterior (7.2 contra 6.5), y lo importante: visor 360°, más grande que la ventana frontal de la 650N.` },
+      { type: "p", content: `El visor es panorámico, casi te deja ver todo lo que pasa adentro sin abrir la puerta — un paso más que la ventana frontal con luz de la 650N. Algunos dirían que es marketing, pero la verdad es que cambió mi forma de cocinar con freidora. Podés seguir el proceso, ver cuándo empieza a dorarse, evitar abrir la puerta cada cinco segundos.` },
       { type: "p", content: `Los 7.2 litros la ponen en un punto intermedio perfecto. Cocinas para 4 personas sin drama. Un pollo entero, dos bandejas de papas si querés, croquetas para diez sin repetir bandada.` },
       { type: "p", content: `La potencia subió a 1500W, así que el aire es un poco más agresivo. Los tiempos de cocción son más rápidos que el modelo anterior, tal vez un par de minutos menos en cosas grandes.` },
       { type: "p", content: `Los controles son más sofisticados. Pantalla más grande, más presets disponibles, opciones de temporizador inteligente. Si querés un poco más de comodidad, está acá.` },
       { type: "p", content: `La bandeja tiene un diseño mejorado. Salvo que bien, las esquinas no quedan tan al pedo. Menos grasa acumulada en lugares raros.` },
       { type: "p", content: `El ruido sigue siendo controlado. Un poco más que el anterior, pero nada alarmante.` },
       { type: "p", content: `El visor hace que la freidora se vea de más categoría. No es un detalle menor si tu cocina es un lugar donde pasás tiempo: un equipo que se ve bien cambia la experiencia.` },
-      { type: "p", content: `Mejor para: Familias de 4 a 5 personas, quien disfruta cocinar y quiere ver el proceso, presupuesto de rango medio.` },
-      { type: "product-card", productMlaId: "MLA41829394", label: "Nuestra elección", labelColor: "green", ranking: 1, description: `7.2 litros, visor 360°, pantalla más grande con más presets.` },
+      { type: "p", content: `Mejor para: Familias de 4 a 5 personas, quien disfruta cocinar y quiere ver el proceso, y también para quien busca el precio más bajo de toda la línea.` },
+      { type: "product-card", productMlaId: "MLA41829394", label: "Nuestra elección", labelColor: "green", ranking: 1, description: `7.2 litros, visor 360°, pantalla más grande con más presets, y hoy la más barata de las cuatro.` },
       { type: "h2", title: `Peabody PE-AFDL102N Doble Piso 10L: para quien cocina en serio` },
       { type: "p", content: `Acá nos metemos en territorio heavy. Doble piso significa dos niveles de cocción, 10 litros de capacidad total.` },
       { type: "p", content: `La principal ventaja es que cocinás mucho más sin esperar. Un nivel para el plato fuerte, otro para guarnición. Dos cosas a la vez, cada una con su temperatura. Eso ahorra tiempo real en la cocina, especialmente en fin de semana cuando hay que cocinar para muchos.` },
@@ -14558,8 +14558,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "product-card", productMlaId: "MLA23318618", label: "Con función grill", labelColor: "purple", ranking: 4, description: `6 litros con grill, acabado plateado, pantalla táctil.` },
       { type: "h2", title: `Comparativa rápida de los 4 modelos`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Ideal para`], rows: [
-        [`[PE-AFD650N](https://meli.la/2zaHWZ2)`, `{{precio:MLA44703897}}`, `6.5L`, `Parejas, chicos`],
-        [`[PE-AFD720N](https://meli.la/1tZqZqD)`, `{{precio:MLA41829394}}`, `7.2L`, `Familias medianas`],
+        [`[PE-AFD720N](https://meli.la/1tZqZqD)`, `{{precio:MLA41829394}}`, `7.2L`, `Familias medianas; la más barata`],
+        [`[PE-AFD650N](https://meli.la/2zaHWZ2)`, `{{precio:MLA44703897}}`, `6.5L`, `La más compacta`],
         [`[PE-AFDL102N (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `—`, `10L doble`, `Familias grandes, cuando repongan`],
         [`[PE-AFG01IX](https://meli.la/1afZm1r)`, `{{precio:MLA23318618}}`, `6L + grill`, `Versátiles`],
       ]},
@@ -14615,7 +14615,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: `¿Cuál es el modelo más vendido de Peabody?`,
-        answer: `El PE-AFD720N. La combinación de tamaño, características y precio lo convierte en el favorito. No es el más barato ni el más grande, pero está en el punto justo para la mayoría.`,
+        answer: `No hay un dato oficial de ventas por modelo. Por calificaciones acumuladas en Mercado Libre, la PE-AFD650N lleva algo más de recorrido, pero la que nosotros recomendamos es la PE-AFD720N: hoy es la más barata de la línea y la que mejor combina tamaño, visor y precio.`,
       },
     ],
     internalLinks: [
@@ -14997,26 +14997,26 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_974342-MLA111154952966_052026-F.jpg`,
     h1: `Khamrah Lattafa: la guía honesta del gourmand árabe (original vs Qahwa)`,
     publishedDate: "2026-06-26",
-    updatedDate: "2026-06-26",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     readingTime: 8,
     standfirst: `Khamrah es el perfume árabe dulce de invierno que más se vende en Argentina, con miles de calificaciones. Pero hay dos: el original y el Qahwa, la versión con café. Te contamos a qué huele cada uno, cuánto dura de verdad, para quién es y cuál conviene, con precio real de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA22845568", label: "El clásico de invierno", labelColor: "amber", tagline: "Khamrah original: dátil, canela y vainilla, el gourmand dulce con más de 4.300 opiniones" },
-      { productMlaId: "MLA31178643", label: "La versión con café", labelColor: "purple", tagline: "Khamrah Qahwa: suma café tostado, más sobrio y adictivo, con 2.400 opiniones" },
+      { productMlaId: "MLA22845568", label: "El clásico de invierno", labelColor: "amber", tagline: "Khamrah original: dátil, canela y vainilla, el gourmand dulce con {{reviews:MLA22845568}} opiniones" },
+      { productMlaId: "MLA31178643", label: "La versión con café", labelColor: "purple", tagline: "Khamrah Qahwa: suma café tostado, más sobrio y adictivo, con {{reviews:MLA31178643}} opiniones" },
     ],
     intro: [
-      `Khamrah es de esos perfumes que se hicieron virales y se quedaron por mérito propio. Lattafa lo lanzó en 2022 y hoy es el gourmand árabe dulce más vendido de Argentina: el original junta más de 4.300 calificaciones en MercadoLibre, una barbaridad para el nicho. Es dulce, especiado y cálido, pensado para el frío.`,
+      `Khamrah es de esos perfumes que se hicieron virales y se quedaron por mérito propio. Lattafa lo lanzó en 2022 y hoy es el gourmand árabe dulce más vendido de Argentina: el original junta {{reviews:MLA22845568}} calificaciones en MercadoLibre, una barbaridad para el nicho. Es dulce, especiado y cálido, pensado para el frío.`,
       `El lío al comprar es que hay dos versiones que se confunden: el **Khamrah original** y el **Khamrah Qahwa**, la variante con café. No huelen igual ni son para lo mismo. Acá te contamos a qué huele cada uno, cuánto dura de verdad, para quién es y para quién no, y cómo no comprar un falso, que de Khamrah hay muchos dando vueltas.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_974342-MLA111154952966_052026-F.jpg", alt: `Perfume Lattafa Khamrah EDP 100ml, el gourmand árabe dulce más vendido en Argentina`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo lo evaluamos:** cruzamos la pirámide olfativa oficial de Lattafa con las calificaciones públicas de compradores en MercadoLibre Argentina, donde Khamrah tiene una de las bases de opiniones más grandes del nicho árabe. Miramos lo que define la compra: el **perfil de aroma**, la **duración y proyección** reales, la **temporada** ideal y cómo distinguir un original de un falso. Los precios son de junio 2026 y los revisamos periódicamente.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo lo evaluamos:** cruzamos la pirámide olfativa oficial de Lattafa con las calificaciones públicas de compradores en MercadoLibre Argentina, donde Khamrah tiene una de las bases de opiniones más grandes del nicho árabe. Miramos lo que define la compra: el **perfil de aroma**, la **duración y proyección** reales, la **temporada** ideal y cómo distinguir un original de un falso. Los precios se actualizan solos en cada ficha, no son de una revisión vieja.` },
 
       { type: "h2", title: `Qué es Khamrah`, id: "que-es" },
       { type: "p", content: `Lattafa es una casa de perfumes de Emiratos Árabes Unidos, la marca que metió los perfumes árabes en el mapa masivo. Khamrah es uno de sus gourmand estrella: un perfume **dulce, especiado y avainillado**, con dátil y canela al frente. La palabra "khamrah" remite a algo embriagador, y va con el perfil: es envolvente y cálido, de esos que se sienten "ricos" apenas los olés.` },
-      { type: "p", content: `Se volvió viral por tres cosas concretas. El precio: ronda los $50.000, contra perfumes nicho de perfil parecido (tipo los gourmand especiados caros) que salen cinco o diez veces más. La duración: aguanta gran parte del día en piel y al otro día seguís oliéndolo en la ropa. Y el perfil "para todos": dulce sin ser infantil, que funciona en hombres y mujeres. Es unisex de verdad.` },
+      { type: "p", content: `Se volvió viral por tres cosas concretas. El precio: entre {{precio:MLA31178643:k}} y {{precio:MLA22845568:k}}, contra perfumes nicho de perfil parecido (tipo los gourmand especiados caros) que salen cinco o diez veces más. La duración: aguanta gran parte del día en piel y al otro día seguís oliéndolo en la ropa. Y el perfil "para todos": dulce sin ser infantil, que funciona en hombres y mujeres. Es unisex de verdad.` },
 
       { type: "h2", title: `A qué huele Khamrah`, id: "notas" },
       { type: "p", content: `El original abre con **canela y nuez moscada** sobre un toque de bergamota, entra a un corazón de **praliné, dátil y nardo**, y cierra en un fondo de **vainilla, haba tonka, benjuí y mirra**. Traducido: arranca especiado, se pone dulce a dátil y caramelo, y termina en una vainilla cálida y resinosa. La imagen que más se repite para describirlo es "torta de canela con dátiles", y es bastante exacta.` },
@@ -15027,19 +15027,19 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Esta es la duda que trae a la mayoría. "Qahwa" significa **café** en árabe, y ahí está toda la diferencia: el Qahwa toma la base dulce del original y le suma una nota de **café tostado** que lo vuelve más sobrio y menos azucarado. No es mejor ni peor, es otro perfil. Estos son los dos, cuál es cuál.` },
 
       { type: "h3", title: `1. Khamrah original — el gourmand dulce` },
-      { type: "product-card", productMlaId: "MLA22845568", label: "El clásico de invierno", labelColor: "amber", ranking: 1, description: `El Khamrah de siempre: dátil, canela, praliné y vainilla. Dulce, cálido y con mucha duración. 4.8 estrellas en más de 4.300 calificaciones, la base de opiniones más grande del nicho.` },
-      { type: "p", content: `Es el que recomendamos si entrás por primera vez a Khamrah. Es el más **dulce y postre**: el dátil y el praliné mandan, con la canela dándole el toque especiado y la vainilla cerrando cálido. Es el perfil que se hizo viral, el que la mayoría busca cuando dice "quiero el Khamrah". Tiene la enorme base de opiniones que lo respalda: más de 4.300 calificaciones con 4.8 estrellas.` },
+      { type: "product-card", productMlaId: "MLA22845568", label: "El clásico de invierno", labelColor: "amber", ranking: 1, description: `El Khamrah de siempre: dátil, canela, praliné y vainilla. Dulce, cálido y con mucha duración. {{rating:MLA22845568}} estrellas en {{reviews:MLA22845568}} calificaciones, una de las bases de opiniones más grandes del nicho árabe.` },
+      { type: "p", content: `Es el que recomendamos si entrás por primera vez a Khamrah. Es el más **dulce y postre**: el dátil y el praliné mandan, con la canela dándole el toque especiado y la vainilla cerrando cálido. Es el perfil que se hizo viral, el que la mayoría busca cuando dice "quiero el Khamrah". Tiene la enorme base de opiniones que lo respalda: {{reviews:MLA22845568}} calificaciones con {{rating:MLA22845568}} estrellas.` },
       { type: "p", content: `La pega es justamente su dulzura: para algunos es demasiado, sobre todo en verano o si no te van los gourmand. Pero para frío y noche, por este precio, es difícil de superar. Si te gustan los aromas dulces y cálidos, empezá por el original.` },
 
       { type: "h3", title: `2. Khamrah Qahwa — la versión con café` },
-      { type: "product-card", productMlaId: "MLA31178643", label: "La versión con café", labelColor: "purple", ranking: 2, description: `El original más una nota de café tostado: más sobrio, menos azucarado y muy adictivo. 4.8 estrellas en más de 2.400 calificaciones.` },
+      { type: "product-card", productMlaId: "MLA31178643", label: "La versión con café", labelColor: "purple", ranking: 2, description: `El original más una nota de café tostado: más sobrio, menos azucarado y muy adictivo. {{rating:MLA31178643}} estrellas en {{reviews:MLA31178643}} calificaciones.` },
       { type: "p", content: `Si el original te parece demasiado dulce, o querés algo un poco más "de grande", el Qahwa es tu Khamrah. La nota de **café tostado** corta el azúcar del dátil y le da un aire más serio y envolvente, sin perder la calidez de la base de vainilla y haba tonka. Mucha gente que arrancó por el original termina prefiriendo el Qahwa por eso: dulce pero con más carácter.` },
-      { type: "p", content: `Comparte todo lo bueno del original (duración, proyección, precio bajo) y suma matices. Tiene menos opiniones que el original, pero igual son más de 2.400, así que está sobradamente probado. La elegís si el café te suma y querés diferenciarte del Khamrah más común.` },
+      { type: "p", content: `Comparte todo lo bueno del original (duración, proyección, precio bajo) y suma matices. Tiene menos opiniones que el original, pero igual son {{reviews:MLA31178643}}, así que está sobradamente probado. La elegís si el café te suma y querés diferenciarte del Khamrah más común.` },
 
       { type: "h2", title: `Tabla comparativa: original vs Qahwa`, id: "tabla-comparativa" },
       { type: "table", headers: [`Versión`, `Precio`, `Nota que la define`, `Perfil`, `Reseñas`], rows: [
-        [`[Khamrah original](https://meli.la/2sBMfk2)`, `{{precio:MLA22845568}}`, `Dátil y canela`, `Dulce gourmand, tipo postre`, `4.8 (4.327)`],
-        [`[Khamrah Qahwa](https://meli.la/1B8Vwwf)`, `{{precio:MLA31178643}}`, `Café tostado`, `Dulce pero más sobrio`, `4.8 (2.432)`],
+        [`[Khamrah original](https://meli.la/2sBMfk2)`, `{{precio:MLA22845568}}`, `Dátil y canela`, `Dulce gourmand, tipo postre`, `{{rating:MLA22845568}} ({{reviews:MLA22845568}})`],
+        [`[Khamrah Qahwa](https://meli.la/1B8Vwwf)`, `{{precio:MLA31178643}}`, `Café tostado`, `Dulce pero más sobrio`, `{{rating:MLA31178643}} ({{reviews:MLA31178643}})`],
       ] },
 
       { type: "h2", title: `Cómo elegir entre original y Qahwa`, id: "como-elegir" },
@@ -15047,20 +15047,20 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Es la decisión clave. Si te gustan los perfumes dulces, postre, sin culpa: **original**. Si el dulce intenso te marea o querés algo más serio para usar más seguido: **Qahwa**, que el café equilibra el azúcar. Los dos son cálidos y de invierno, la diferencia está en cuánto pesa el dulzor.` },
       { type: "h3", title: `2. Cuándo y dónde lo vas a usar` },
       { type: "p", content: `Los dos son de **otoño-invierno y noche**. Para eventos, salidas o frío, cualquiera de los dos rinde. Si lo querés para usar también de día o en ambientes de trabajo, el Qahwa es un poco más llevadero por ser menos azucarado, pero igual aplicá poco: ninguno de los dos es un perfume liviano de verano.` },
-      { type: "h3", title: `3. El precio casi no mueve la aguja` },
-      { type: "p", content: `Salen prácticamente lo mismo (alrededor de $48.000 a $51.000 los 100 ml), así que el precio no debería decidir. Elegí por aroma, no por unos pesos de diferencia. Los dos dan una relación precio-calidad que en perfumería tradicional no se consigue: duración de gama alta por precio de gama baja.` },
+      { type: "h3", title: `3. El precio, un dato más, no el que decide` },
+      { type: "p", content: `Hoy el original sale {{precio:MLA22845568}} y el Qahwa {{precio:MLA31178643}}, una diferencia real pero chica frente a lo que cuesta un nicho de perfil parecido. No es la plata la que tiene que decidir acá: elegí por aroma. Los dos dan una relación precio-calidad que en perfumería tradicional no se consigue: duración de gama alta por precio de gama baja.` },
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "Ojo con los Khamrah falsos", content: `Khamrah es tan vendido que hay muchas falsificaciones. Señales de un falso: tapa floja o de plástico berreta, líquido demasiado transparente (el original tiene un tono ambarino), etiqueta o caja con impresión borrosa, y proyección y duración muy por debajo de lo esperado. Comprá siempre de **vendedores con buena reputación** en MercadoLibre y revisá estos detalles al recibirlo.` },
 
-      { type: "h2", title: `Cuánto cuesta Khamrah en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta Khamrah en Argentina`, id: "precios" },
       { type: "list", items: [
-        `**$48.000 a $51.000 (100 ml):** la franja normal de ambos. El [Khamrah original](https://meli.la/2sBMfk2) y el [Qahwa](https://meli.la/1B8Vwwf), de vendedores con reputación. Es el precio justo para un EDP de esta duración.`,
+        `**{{precio:MLA31178643}} a {{precio:MLA22845568}} (100 ml):** la franja normal de ambos. El [Khamrah original](https://meli.la/2sBMfk2) y el [Qahwa](https://meli.la/1B8Vwwf), de vendedores con reputación. Es el precio justo para un EDP de esta duración.`,
         `**Mucho más barato que eso:** desconfiá. Un Khamrah de 100 ml muy por debajo de los $40.000 suele ser falso, recargado o un decant (fracción) que no aclara que no es el frasco completo.`,
         `**Decants (5 a 10 ml):** si no querés arriesgar el frasco entero sin probarlo, un decant chico te deja conocerlo por poca plata antes de comprar los 100 ml. Buena opción para decidir entre original y Qahwa.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál Khamrah comprar`, id: "veredicto" },
-      { type: "verdict", content: `Si querés el Khamrah viral, el dulce de postre que todos nombran, andá al **original**: dátil, canela y vainilla, con la mayor base de opiniones del nicho (más de 4.300, 4.8★) y un precio que para esa duración es regalado. Si el dulce intenso no es lo tuyo, o querés algo más sobrio y con carácter, el **Qahwa** suma café tostado y equilibra el azúcar, sin perder nada de lo bueno. Los dos son de frío y noche, los dos proyectan fuerte (aplicá poco), y los dos salen casi lo mismo: elegí por aroma. Y comprá de vendedor con reputación, que de Khamrah hay muchos falsos.` },
+      { type: "verdict", content: `Si querés el Khamrah viral, el dulce de postre que todos nombran, andá al **original**: dátil, canela y vainilla, con una de las bases de opiniones más grandes del nicho árabe ({{reviews:MLA22845568}}, {{rating:MLA22845568}}★) y un precio que para esa duración es regalado. Si el dulce intenso no es lo tuyo, o querés algo más sobrio y con carácter, el **Qahwa** suma café tostado y equilibra el azúcar, sin perder nada de lo bueno, y hoy además sale un poco menos. Los dos son de frío y noche, los dos proyectan fuerte (aplicá poco): elegí por aroma, no por la diferencia de precio. Y comprá de vendedor con reputación, que de Khamrah hay muchos falsos.` },
     ],
     faq: [
       { question: `¿A qué huele Khamrah de Lattafa?`, answer: `A un gourmand dulce y especiado: abre con canela y nuez moscada, tiene un corazón de dátil y praliné, y cierra en vainilla, haba tonka y mirra. La descripción más común es "torta de canela con dátiles": cálido, dulce y envolvente. Es un perfume de otoño-invierno y noche. El [Khamrah original](https://meli.la/2sBMfk2) es el más dulce; el [Qahwa](https://meli.la/1B8Vwwf) suma café y es más sobrio.` },
@@ -20099,17 +20099,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     category: "aspiradoras-robot",
     title: `Robot aspiradora precio en Argentina [2026]: cuánto sale y qué te da cada rango`,
     seoTitle: `Robot aspiradora precio Argentina 2026: guía por rango`,
-    metaDescription: `Cuánto sale un robot aspiradora en Argentina en 2026: desde la Fika SENSE a {{precio:MLA54522658}} hasta la Xiaomi X20 Max a {{precio:MLA44235159}}. Tabla de 17 modelos.`,
+    metaDescription: `Cuánto sale un robot aspiradora en Argentina en 2026: desde la Fika Nexos a {{precio:MLA63784269}} hasta el Samsung Jetbot LIDAR a {{precio:MLA26504431}}. Tabla de 17 modelos.`,
     ogTitle: `¿Cuánto sale un robot aspiradora en serio? La tabla completa 2026`,
-    ogDescription: `De {{precio:MLA54522658:k}} a {{precio:MLA44718960:k}}: te mostramos qué hace cada robot en cada rango y dónde está el punto justo entre lo barato que decepciona y lo caro que no necesitás.`,
+    ogDescription: `De {{precio:MLA63784269:k}} a {{precio:MLA26504431:k}}: te mostramos qué hace cada robot en cada rango y dónde está el punto justo entre lo barato que decepciona y lo caro que no necesitás.`,
     h1: `Robot aspiradora: precios en Argentina y qué te da cada rango [2026]`,
     publishedDate: "2026-06-06",
-    updatedDate: "2026-06-06",
-    sitemapLastmod: "2026-08-25",
+    updatedDate: "2026-12-03",
+    sitemapLastmod: "2026-12-03",
     hasDisclosure: true,
-    standfirst: `Comparamos 17 robots aspiradora que se consiguen hoy en MercadoLibre Argentina, de {{precio:MLA54522658:k}} a {{precio:MLA44718960:k}}. La pregunta no es "cuál es el mejor", es "qué estoy comprando exactamente con cada peso".`,
+    standfirst: `Comparamos 17 robots aspiradora que se consiguen hoy en MercadoLibre Argentina, de {{precio:MLA63784269:k}} a {{precio:MLA26504431:k}}. La pregunta no es "cuál es el mejor", es "qué estoy comprando exactamente con cada peso".`,
     intro: [
-      `La búsqueda más honesta del tema es la más simple: **"robot aspiradora precio"**. Antes de elegir marca o features, casi todo el mundo quiere saber una sola cosa: cuánto sale esto y si lo barato sirve. La respuesta corta es que en Argentina hay robots desde **$130.979** y otros que se van a más de **$3.000.000**. Esa diferencia de más de veinte veces no es marketing: es navegación, succión, autonomía y, sobre todo, si el robot piensa por dónde va o choca contra todo.`,
+      `La búsqueda más honesta del tema es la más simple: **"robot aspiradora precio"**. Antes de elegir marca o features, casi todo el mundo quiere saber una sola cosa: cuánto sale esto y si lo barato sirve. La respuesta corta es que en Argentina hay robots desde **{{precio:MLA63784269}}** y otros que se van a casi **$4.000.000**. Esa diferencia de más de veinte veces no es marketing: es navegación, succión, autonomía y, sobre todo, si el robot piensa por dónde va o choca contra todo.`,
       `Lo difícil no es encontrar el más caro ni el más barato, es entender el medio. Entre un robot de $130.000 que anda chocando al azar y uno de $600.000 que mapea tu casa con láser hay seis o siete escalones de precio, y cada uno te da algo concreto. Acá los separamos en tres rangos —entrada, medio y premium— y te decimos qué ganás exactamente al subir de uno al otro.`,
       `No vendemos el más caro porque sí. Para un monoambiente, un robot de $170.000 puede dejarte la casa impecable todos los días y el de $1.000.000 sería plata tirada. Para una casa de tres ambientes con dos perros, lo barato te va a frustrar en una semana. Acá va la versión larga, con la tabla de los 17 modelos al final.`,
     ],
@@ -20118,25 +20118,25 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   
       { type: "h2", id: "resumen", title: `Resumen rápido: cuánto sale y qué esperar` },
       { type: "list", items: [
-        `**Entrada ($120K–$250K):** limpieza diaria de mantenimiento. Andan "a las chapas" (navegación al azar o giroscópica básica), sin mapa. Bárbaros para departamento chico. El mejor valor: [Fika Nexos](https://meli.la/2P2DXaC) a {{precio:MLA63784269}}.`,
-        `**Medio ($270K–$520K):** acá aparece el mapeo y, en la parte alta, el láser y el autovaciado. El robot deja de chocar y empieza a limpiar ordenado. El mejor valor: [Gadnic AC800 con LIDAR](https://meli.la/2UjN3FV) a {{precio:MLA62126950}}.`,
-        `**Premium ($750K+):** mapeo láser fino, succión de 15.000 Pa, baterías de 3 horas y marcas con service oficial. La puerta de entrada: [Xiaomi S40 Pro](https://meli.la/117oW5y) a {{precio:MLA66281403}}, el premium más accesible.`,
-        `**Regla rápida:** abajo de $250K comprás un ayudante; entre $300K y $520K comprás un robot que entiende tu casa; arriba de $950K comprás respaldo de marca grande y autonomía total.`,
+        `**Entrada ($130K–$260K):** limpieza diaria de mantenimiento. Andan "a las chapas" (navegación al azar o giroscópica básica), sin mapa. Bárbaros para departamento chico. El mejor valor: [Fika Nexos](https://meli.la/2P2DXaC) a {{precio:MLA63784269}}.`,
+        `**Medio ($180K–$575K):** acá aparece el mapeo y, en la parte alta, el láser y el autovaciado. El robot deja de chocar y empieza a limpiar ordenado. El mejor valor: [Gadnic AC800 con LIDAR](https://meli.la/2UjN3FV) a {{precio:MLA62126950}}.`,
+        `**Premium (desde los $575K):** mapeo fino, succión de 15.000 Pa, baterías de 3 horas y marcas con service oficial. La puerta de entrada: [Xiaomi S40 Pro](https://meli.la/117oW5y) a {{precio:MLA66281403}}, el premium más accesible.`,
+        `**Regla rápida:** abajo de $260K comprás un ayudante que no mapea (con la excepción del [Atma con láser](https://meli.la/14txuhx), que mete LIDAR por $229.999); entre $300K y $575K comprás un robot que entiende tu casa; arriba de $575K comprás succión y respaldo de marca a lo grande, y recién por encima del millón y medio entrás al verdadero tope de gama.`,
       ] },
-  
-      { type: "trust-block", trustVariant: "methodology", content: `Cómo armamos los precios: tomamos los 17 robots aspiradora que se consiguen hoy en MercadoLibre Argentina (junio 2026) y los ordenamos por precio real publicado, no por precio de lista ni por promesa. Para cada rango miramos lo mismo: si tiene mapeo, qué tipo de navegación usa, cuánta succión declara, la autonomía y —clave en Argentina— si la marca tiene distribución oficial con service y repuestos locales. Los precios se mueven; verificá siempre el número actual en el link antes de comprar.` },
-  
-      { type: "h2", id: "entrada", title: `Rango entrada: $120.000 a $250.000` },
-      { type: "p", content: `Este es el rango donde la mayoría entra al mundo robot, y donde más fácil es decepcionarse si esperás de más. Por **$130.000 a $250.000** comprás un robot honesto para una función honesta: pasar todos los días por el piso y mantener el polvo a raya. Lo que casi ninguno hace en este rango es **mapear**: no arman un plano de tu casa, así que limpian por barrido (chocan, giran, siguen) o con navegación giroscópica básica que al menos los hace ir más ordenados.` },
+
+      { type: "trust-block", trustVariant: "methodology", content: `Cómo armamos los precios: tomamos los 17 robots aspiradora que se consiguen hoy en MercadoLibre Argentina y los ordenamos por precio real publicado, no por precio de lista ni por promesa. Para cada rango miramos lo mismo: si tiene mapeo, qué tipo de navegación usa, cuánta succión declara, la autonomía y —clave en Argentina— si la marca tiene distribución oficial con service y repuestos locales. Los precios se mueven; verificá siempre el número actual en el link antes de comprar.` },
+
+      { type: "h2", id: "entrada", title: `Rango entrada: {{precio:MLA63784269:k}} a $260.000` },
+      { type: "p", content: `Este es el rango donde la mayoría entra al mundo robot, y donde más fácil es decepcionarse si esperás de más. Por este rango comprás un robot honesto para una función honesta: pasar todos los días por el piso y mantener el polvo a raya. Lo que casi ninguno hace en este rango es **mapear**: no arman un plano de tu casa, así que limpian por barrido (chocan, giran, siguen) o con navegación giroscópica básica que al menos los hace ir más ordenados.` },
       { type: "p", content: `¿Para quién va sobrado? Monoambiente, departamento de uno o dos ambientes, piso liso sin laberinto de muebles. Ahí un robot de entrada te deja la casa impecable a diario y no extrañás el mapa. ¿Para quién se queda corto? Casa grande, varios ambientes, muchas patas de silla: sin mapa, el robot deja zonas sin tocar y repite otras.` },
-  
+
       { type: "h3", title: `El mejor valor de entrada: Fika Nexos` },
-      { type: "product-card", productMlaId: "MLA63784269", label: "Mejor valor de entrada", labelColor: "green", ranking: 1, description: `A {{precio:MLA63784269}} es el robot de entrada que mejor resuelve el problema típico de los baratos: el desorden. Usa navegación giroscópica, así que limpia en líneas ordenadas en vez de chocar al azar, y está optimizada para pelos de mascota. Tiene app Fika con WiFi y un rating de 4.6 con 2.324 calificaciones, de los más respaldados del rango.` },
-      { type: "p", content: `La [Fika Nexos](https://meli.la/2P2DXaC) es el punto donde "barato" deja de significar "torpe". Te da navegación ordenada y manejo de pelos de mascota, dos cosas que en el resto del rango hay que pagar bastante más caro. Si querés gastar todavía menos, la [Fika SENSE](https://meli.la/2L3rk3G) a {{precio:MLA54522658}} es lo más barato del catálogo: antichoque, app WiFi y nada más, pero cumple para un ambiente chico.` },
+      { type: "product-card", productMlaId: "MLA63784269", label: "Mejor valor de entrada", labelColor: "green", ranking: 1, description: `A {{precio:MLA63784269}} es el robot más barato de todo el catálogo y el que mejor resuelve el problema típico de los baratos: el desorden. Usa navegación giroscópica, así que limpia en líneas ordenadas en vez de chocar al azar, y está optimizada para pelos de mascota. Tiene app Fika con WiFi y un rating de {{rating:MLA63784269}} con {{reviews:MLA63784269}} calificaciones, de los más respaldados del rango.` },
+      { type: "p", content: `La [Fika Nexos](https://meli.la/2P2DXaC) es hoy lo más barato de las 17 opciones y el punto donde "barato" deja de significar "torpe". Te da navegación ordenada y manejo de pelos de mascota, dos cosas que en el resto del rango hay que pagar bastante más caro. La [Fika SENSE](https://meli.la/2L3rk3G) a {{precio:MLA54522658}} es la otra opción de entrada absoluta: antichoque, app WiFi y nada más, pero cumple para un ambiente chico.` },
       { type: "pull-quote", content: `Lo compré para los pelos del gato y la verdad que no falla, pasa todos los días solo y no se traba con las patas de la mesa.`, attribution: `— Comprador en Argentina, 2025` },
       { type: "p", content: `Las otras opciones de entrada cubren casos puntuales. La [Midow Smart 115W](https://meli.la/1ZQQnmr) a {{precio:MLA48378491}} suma WiFi y base por poca plata. La [Kärcher RCV 1](https://meli.la/12hGhQB) a {{precio:MLA42103831}} trae el respaldo de una marca conocida y tres modos (Auto, Esquinas, Focus) más mando a distancia. Y las dos Atma nacionales —la [ATAR21C1PI](https://meli.la/2BGRKbq) a {{precio:MLA20033508}} y la [ATAR21C1DH](https://meli.la/1TWykcE) a {{precio:MLA18642318}}— son la jugada "marca argentina con service local": aspiran y trapean a la vez, aunque sin mapa.` },
   
-      { type: "h2", id: "medio", title: `Rango medio: $270.000 a $520.000` },
+      { type: "h2", id: "medio", title: `Rango medio: $180.000 a $575.000` },
       { type: "p", content: `Acá es donde el precio empieza a comprar inteligencia, no solo músculo. El salto de entrada a medio se paga con **mapeo**: el robot arma un plano de tu casa, sabe dónde estuvo y dónde le falta, y muchos te dejan ver ese mapa en la app y mandarlo a limpiar un solo ambiente. Es la diferencia entre un robot que pasa y uno que **limpia con criterio**. En la parte alta del rango ya aparecen dos cosas que hasta hace poco eran de lujo: el **láser/LIDAR** y la **base de autovaciado**.` },
       { type: "callout", calloutVariant: "update", calloutTitle: "Lo que cambió en 2024–2025", content: `El autovaciado y el LIDAR bajaron de gama premium a gama media. Hace dos años, un robot con láser y base que se vacía sola arrancaba en el millón de pesos; hoy lo conseguís por debajo de $510.000. Si tu presupuesto llega al rango medio-alto, esto es lo más importante que ganás respecto de 2023.` },
   
@@ -20147,8 +20147,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Dos opciones más para tener en cuenta en este rango: la [Atma láser/mapeo](https://meli.la/14txuhx) a {{precio:MLA53579189}} combina láser y mapeo con doble tarea (450 ml de polvo + 250 ml de agua) y marca nacional con service, y la [Xiaomi S20](https://meli.la/18CB1Wa) a {{precio:MLA44714806}} agrega comando de voz y aspirado de alfombras al ecosistema Xiaomi.` },
       { type: "pull-quote", content: `Pasé de uno que chocaba contra todo a este que mapea la casa y la diferencia es de otro planeta. Lo programo desde el laburo y cuando llego está todo hecho.`, attribution: `— Comprador en Argentina, 2025` },
   
-      { type: "h2", id: "premium", title: `Rango premium: $950.000 en adelante` },
-      { type: "p", content: `Hay un salto grande acá: después del Gadnic AC800 a {{precio:MLA62126950}}, el próximo escalón ya arranca cerca del millón. Arriba de **$950.000** ya no comprás "que limpie": eso lo hace bien el rango medio. Comprás **máxima succión, autonomía total, mapeo láser fino y respaldo de marca con distribución oficial**. La pregunta clave deja de ser técnica y pasa a ser práctica: ¿vas a usar todo esto? En un departamento, un premium es un Ferrari para ir a comprar el pan. En una casa grande, con alfombras, mascotas y varios pisos, recién acá el robot trabaja sin que tengas que rescatarlo.` },
+      { type: "h2", id: "premium", title: `Rango premium: desde los {{precio:MLA66281403:k}}` },
+      { type: "p", content: `Hay un salto grande acá: después del Gadnic AC800 a {{precio:MLA62126950}}, el próximo escalón ronda el medio millón, con Xiaomi y Samsung ya mostrando sus cartas. De ahí para arriba ya no comprás "que limpie": eso lo hace bien el rango medio. Comprás **máxima succión, autonomía total, mapeo fino y respaldo de marca con distribución oficial**, y cuanto más subís, más autonomía y tope de gama real. La pregunta clave deja de ser técnica y pasa a ser práctica: ¿vas a usar todo esto? En un departamento, un premium es un Ferrari para ir a comprar el pan. En una casa grande, con alfombras, mascotas y varios pisos, recién acá el robot trabaja sin que tengas que rescatarlo.` },
       { type: "p", content: `El tope de la marca Xiaomi lo pone la [Xiaomi X20 Max](https://meli.la/1Jsg7hm) a {{precio:MLA44235159}}: mapeo, WiFi y sensores de obstáculos y anticaída. En premium de marca, la [Samsung Jetbot LIDAR](https://meli.la/15C617u) ronda los {{precio:MLA26504431:k}}: es el robot de marca por excelencia (LIDAR, SmartThings, estación de limpieza y la mejor red de service oficial del país), aunque a ese precio es una compra para pocos. Después de ver esos números, el resto del rango se entiende mejor.` },
   
       { type: "h3", title: `El premium más accesible: Xiaomi S40 Pro` },
@@ -20161,19 +20161,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "table",
         headers: [`Modelo`, `Precio`, `Mapeo`, `Para quién`],
         rows: [
-          [`[Midow Smart 115W](https://meli.la/1ZQQnmr)`, `{{precio:MLA48378491}}`, `Barrido`, `El más barato; WiFi y base`],
+          [`[Fika Nexos](https://meli.la/2P2DXaC)`, `{{precio:MLA63784269}}`, `Giroscópico`, `El más barato; mascotas`],
+          [`[Midow Smart 115W](https://meli.la/1ZQQnmr)`, `{{precio:MLA48378491}}`, `Barrido`, `WiFi y base`],
           [`[Fika SENSE](https://meli.la/2L3rk3G)`, `{{precio:MLA54522658}}`, `Barrido`, `Entrada absoluta; ambiente chico`],
-          [`[Fika Nexos](https://meli.la/2P2DXaC)`, `{{precio:MLA63784269}}`, `Giroscópico`, `Mascotas; mejor valor de entrada`],
           [`[Kärcher RCV 1](https://meli.la/12hGhQB)`, `{{precio:MLA42103831}}`, `Barrido`, `Marca conocida; barre+aspira+trapo`],
+          [`[Gadnic 3 Modos](https://meli.la/2WGATBu)`, `{{precio:MLA42045783}}`, `Barrido`, `Entrada al medio con app y voz, sin láser`],
           [`[Atma ATAR21C1PI](https://meli.la/2BGRKbq)`, `{{precio:MLA20033508}}`, `Barrido`, `El Atma más barato; pelos de mascota`],
+          [`[Atma láser/mapeo](https://meli.la/14txuhx)`, `{{precio:MLA53579189}}`, `Láser`, `Láser nacional con service`],
           [`[Atma ATAR21C1DH](https://meli.la/1TWykcE)`, `{{precio:MLA18642318}}`, `Barrido`, `Nacional; aspira+trapea a la vez`],
-          [`[Gadnic 3 Modos](https://meli.la/2WGATBu)`, `{{precio:MLA42045783}}`, `Barrido`, `Entrada al medio sin app ni láser`],
-          [`[Xiaomi S40c](https://meli.la/16WtjsG)`, `{{precio:MLA61420449}}`, `Mapeo`, `Entrada al ecosistema Xiaomi`],
           [`[Gadnic AspiRob](https://meli.la/2mPhJwy)`, `{{precio:MLA36838658}}`, `Mapeo`, `Trapeado + mapeo; rating 4.8`],
+          [`[Xiaomi S40c](https://meli.la/16WtjsG)`, `{{precio:MLA61420449}}`, `Mapeo`, `Entrada al ecosistema Xiaomi`],
+          [`[Gadnic AC800 LIDAR](https://meli.la/2UjN3FV)`, `{{precio:MLA62126950}}`, `Láser/LIDAR`, `Láser + autovaciado; mejor valor medio`],
           [`[Xiaomi S20](https://meli.la/18CB1Wa)`, `{{precio:MLA44714806}}`, `Mapeo`, `Comando de voz; aspira alfombras`],
           [`[Samsung POWERbot E](https://meli.la/2UEp3uq)`, `{{precio:MLA18917302}}`, `Mapeo`, `Aspira+trapea simultáneo; marca grande`],
-          [`[Atma láser/mapeo](https://meli.la/14txuhx)`, `{{precio:MLA53579189}}`, `Láser`, `Láser nacional con service`],
-          [`[Gadnic AC800 LIDAR](https://meli.la/2UjN3FV)`, `{{precio:MLA62126950}}`, `Láser/LIDAR`, `Láser + autovaciado; mejor valor medio`],
           [`[Xiaomi S40 Pro](https://meli.la/117oW5y)`, `{{precio:MLA66281403}}`, `Mapeo`, `15.000 Pa; premium más accesible`],
           [`[Xiaomi X20 Pro](https://meli.la/2ViGUz3)`, `{{precio:MLA44240016}}`, `Mapeo`, `Batería 3h; casas grandes`],
           [`[Xiaomi X20 Max](https://meli.la/1Jsg7hm)`, `{{precio:MLA44235159}}`, `Mapeo`, `Tope de gama Xiaomi`],
@@ -20186,8 +20186,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "list", items: [
         `**De $150K a $300K:** pasás de "barrido al azar" a **mapeo y app**. El robot deja de chocar a ciegas, arma un plano de tu casa y lo programás desde el celular. Es el salto que más se nota en una casa de más de un ambiente.`,
         `**De $300K a $520K:** ganás **láser (LIDAR) y autovaciado**. El robot navega con precisión milimétrica y la base se vacía sola, así que te olvidás de tocarlo por semanas. Acá es donde el robot pasa de "herramienta" a "electrodoméstico que no atendés".`,
-        `**De $520K a $950K:** ganás **succión bruta** (hasta 15.000 Pa) y **respaldo de marca oficial**. Es el salto del Gadnic AC800 al Xiaomi S40 Pro: casi el doble de plata, a cambio de más potencia para alfombras y pelos, y el respaldo de una marca grande el día que necesitás un repuesto.`,
-        `**De $950K a $1.550.000:** ganás **autonomía total y tope de gama Xiaomi** (baterías de 3 horas, sensores premium, estaciones de limpieza completas) con la X20 Pro y la X20 Max. Y bien arriba, el Samsung Jetbot a más de $3.000.000 suma la mejor red de service oficial. Todo esto solo vale la pena en casas grandes, con varios pisos, alfombras y mascotas. En un departamento es plata de más.`,
+        `**De $360K a $575K:** ganás **succión bruta** (hasta 15.000 Pa) y **respaldo de marca oficial**. Es el salto del Gadnic AC800 al Xiaomi S40 Pro: un 60% más de plata, a cambio de más potencia para alfombras y pelos, y el respaldo de una marca grande el día que necesitás un repuesto.`,
+        `**De $575K a casi $2.000.000:** ganás **autonomía total y tope de gama Xiaomi** (baterías de 3 horas, sensores premium, estaciones de limpieza completas) con la X20 Pro y la X20 Max. Y bien arriba, el Samsung Jetbot a casi $4.000.000 suma la mejor red de service oficial. Todo esto solo vale la pena en casas grandes, con varios pisos, alfombras y mascotas. En un departamento es plata de más.`,
       ] },
       { type: "pull-quote", content: `Casi compro el de un millón por las dudas. Al final agarré uno del medio con láser y me sobra para un PH de dos ambientes. Me habría gastado el triple sin necesidad.`, attribution: `— Comprador en Argentina, 2025` },
   
@@ -20195,8 +20195,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "list", items: [
         `**Tengo hasta $200.000:** [Fika Nexos](https://meli.la/2P2DXaC) ({{precio:MLA63784269}}). Navegación ordenada y bueno con pelos de mascota; el mejor robot honesto del rango bajo.`,
         `**Tengo hasta $350.000:** [Xiaomi S40c](https://meli.la/16WtjsG) ({{precio:MLA61420449}}). Entrás al ecosistema Xiaomi con mapeo y la mejor app; ideal si querés crecer después.`,
-        `**Tengo hasta $520.000:** [Gadnic AC800 LIDAR](https://meli.la/2UjN3FV) ({{precio:MLA62126950}}). Láser y autovaciado por la mitad de lo que costaban hace dos años; el mejor valor absoluto del catálogo.`,
-        `**Tengo $750.000 o más:** [Xiaomi S40 Pro](https://meli.la/117oW5y) ({{precio:MLA66281403}}) es el premium más accesible, con la mayor succión del catálogo. Si querés autonomía de 3 horas para una casa grande, la [Xiaomi X20 Pro](https://meli.la/2ViGUz3) ({{precio:MLA44240016}}). Y solo si la plata no es límite y querés el mejor service oficial, el [Samsung Jetbot LIDAR](https://meli.la/15C617u) ({{precio:MLA26504431}}).`,
+        `**Tengo hasta $575.000:** [Gadnic AC800 LIDAR](https://meli.la/2UjN3FV) ({{precio:MLA62126950}}). Láser y autovaciado por la mitad de lo que costaban hace dos años; el mejor valor absoluto del catálogo.`,
+        `**Tengo {{precio:MLA66281403:k}} o más:** [Xiaomi S40 Pro](https://meli.la/117oW5y) ({{precio:MLA66281403}}) es el premium más accesible, con la mayor succión del catálogo. Si querés autonomía de 3 horas para una casa grande, la [Xiaomi X20 Pro](https://meli.la/2ViGUz3) ({{precio:MLA44240016}}). Y solo si la plata no es límite y querés el mejor service oficial, el [Samsung Jetbot LIDAR](https://meli.la/15C617u) ({{precio:MLA26504431}}).`,
         `**Quiero que también trapee bien:** mirá la [guía de robots con trapeadora](/guias/mejores-robot-aspiradora-trapeadora), donde comparamos los que aspiran y fregan a la vez.`,
       ] },
   
@@ -20205,7 +20205,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Si todavía no tenés claro qué función priorizar antes que el precio, arrancá por el [hub de robots aspiradora](/guias/robot-aspiradora), donde está el panorama completo del tema. Y si lo que te interesa puntualmente es el mapeo láser, lo profundizamos en la [guía de robots con mapeo láser](/guias/robot-aspiradora-con-mapeo-laser).` },
     ],
     faq: [
-      { question: `¿Cuánto sale un robot aspiradora en Argentina en 2026?`, answer: `Los precios van de {{precio:MLA54522658}} (Fika SENSE, el más barato del catálogo) a {{precio:MLA44718960}} (Roomba j9, el tope de gama). El tope de la línea Xiaomi es la X20 Max a {{precio:MLA44235159}}. El rango de entrada arranca cerca de los $130.000, el medio entre $270.000 y $520.000, y el premium desde unos $750.000. El mejor valor absoluto está alrededor de los {{precio:MLA62126950:k}} de la Gadnic AC800, que trae láser y autovaciado.` },
+      { question: `¿Cuánto sale un robot aspiradora en Argentina en 2026?`, answer: `Los precios van de {{precio:MLA63784269}} (Fika Nexos, el más barato del catálogo) a {{precio:MLA26504431}} (Samsung Jetbot LIDAR, el tope de gama). El tope de la línea Xiaomi es la X20 Max a {{precio:MLA44235159}}. El rango de entrada arranca en {{precio:MLA63784269}}, el medio va de $180.000 a $575.000, y el premium arranca en {{precio:MLA66281403}}. El mejor valor absoluto está alrededor de los {{precio:MLA62126950:k}} de la Gadnic AC800, que trae láser y autovaciado.` },
       { question: `¿Vale la pena un robot aspiradora barato de menos de $200.000?`, answer: `Sí, para departamentos chicos de uno o dos ambientes. Modelos como la Fika Nexos ({{precio:MLA63784269}}) hacen un trabajo de mantenimiento diario muy decente con navegación ordenada. Lo que no esperes en este rango es mapeo láser ni autovaciado: para eso hay que subir al rango medio. En una casa grande, un robot barato sin mapa te va a frustrar.` },
       { question: `¿Por qué un robot cuesta $1.000.000 si otro de $300.000 también limpia?`, answer: `Ambos limpian, pero no de la misma forma. La diferencia se paga en mapeo láser (navegación precisa), succión (hasta 15.000 Pa), autonomía (baterías de 3 horas), autovaciado y respaldo de marca con service oficial en Argentina. Para un departamento, el de $300.000 alcanza; el de $1.000.000 se justifica en casas grandes con mascotas y alfombras.` },
       { question: `¿Qué gano al pasar de un robot de $150.000 a uno de $500.000?`, answer: `Dos saltos grandes: de $150.000 a $300.000 ganás mapeo y app (el robot deja de chocar al azar y arma un plano de tu casa); de $300.000 a $500.000 ganás láser LIDAR y base de autovaciado (navegación milimétrica y te olvidás de vaciar el robot por semanas). Es el tramo donde el robot pasa de ayudante a electrodoméstico que no atendés.` },
@@ -20488,7 +20488,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `El LIDAR dejó de ser cosa de robots de un millón. Te explicamos qué hace, qué modelos lo traen en Argentina y cómo no pagar de más.`,
     h1: `Robot aspiradora y trapeadora con mapeo láser en Argentina [2026]`,
     publishedDate: "2026-06-06",
-    updatedDate: "2026-06-06",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     standfirst: `El mapeo láser es lo que separa un robot que limpia en orden de uno que choca paredes al azar. La buena noticia de 2026: dejó de ser exclusivo de los modelos de un millón de pesos.`,
     intro: [
@@ -20560,7 +20560,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   
       { type: "h3", title: `3. Xiaomi S40 Pro 15.000 Pa — el mapeo de Xiaomi con la mayor succión` },
       { type: "product-card", productMlaId: "MLA66281403", label: "Más potencia con mapeo", labelColor: "purple", ranking: 3, description: `Mapeo Xiaomi (de los mejores del mercado) más 15.000 Pa de succión y brazos extensibles que llegan a las esquinas. Si tenés alfombras o mascotas y querés mapeo, este levanta lo que el resto deja.` },
-      { type: "p", content: `El [Xiaomi S40 Pro](https://meli.la/117oW5y) combina el mapeo de Xiaomi —que es de lo mejor que hay en navegación y app— con **15.000 Pa de succión**, muchísima potencia. Suma **brazos extensibles** que sacan el cepillo y la mopa hacia afuera para limpiar bien las esquinas y los bordes, el punto débil clásico de los robots. A unos {{precio:MLA66281403:k}} es el premium más accesible del catálogo: no es barato (cuesta casi el doble que el Gadnic AC800), pero es la potencia de tope de gama por menos que cualquier otro premium. Para casas con alfombras o pelos de mascota, la succión hace la diferencia. Más opciones de la marca en la [guía de robots Xiaomi](/guias/robot-aspiradora-xiaomi).` },
+      { type: "p", content: `El [Xiaomi S40 Pro](https://meli.la/117oW5y) combina el mapeo de Xiaomi —que es de lo mejor que hay en navegación y app— con **15.000 Pa de succión**, muchísima potencia. Suma **brazos extensibles** que sacan el cepillo y la mopa hacia afuera para limpiar bien las esquinas y los bordes, el punto débil clásico de los robots. A unos {{precio:MLA66281403:k}} es el premium más accesible del catálogo: no es barato (cuesta un 60% más que el Gadnic AC800), pero es la potencia de tope de gama por menos que cualquier otro premium. Para casas con alfombras o pelos de mascota, la succión hace la diferencia. Más opciones de la marca en la [guía de robots Xiaomi](/guias/robot-aspiradora-xiaomi).` },
   
       { type: "h3", title: `4. Xiaomi X20 Pro — mapeo premium para casas grandes` },
       { type: "product-card", productMlaId: "MLA44240016", label: "Mejor para casas grandes", labelColor: "purple", ranking: 4, description: `Mapeo, sensor de obstáculos y 3 horas de batería. La autonomía extra es justo lo que necesita una casa grande de varios ambientes para limpiarla entera de una pasada.` },
@@ -20578,7 +20578,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         [`[Xiaomi X20 Pro](https://meli.la/2ViGUz3)`, `Mapeo + sensor`, `7 kPa`, `{{precio:MLA44240016}}`, `Casas grandes (3h batería)`],
         [`[Atma láser](https://meli.la/14txuhx)`, `Láser + mapeo`, `—`, `{{precio:MLA53579189}}`, `Entrada al mapeo láser`],
       ] },
-      { type: "callout", calloutVariant: "note", content: `Los precios son de junio de 2026 y se mueven. Donde la ficha no publica la succión en pascales, dejamos el guion en vez de inventar un número.` },
+      { type: "callout", calloutVariant: "note", content: `Los precios se actualizan en vivo. Donde la ficha no publica la succión en pascales, dejamos el guion en vez de inventar un número.` },
   
       { type: "h2", id: "como-elegir", title: `Cómo elegir según tu caso` },
       { type: "list", items: [
@@ -21907,14 +21907,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `Nespresso, Dolce Gusto o multisistema: primero elegí el sistema, después la máquina. La guía honesta de la cafetera de cápsulas en Argentina, con precios reales.`,
     h1: `Cafetera de cápsulas: cuál comprar en Argentina y qué sistema elegir [2026]`,
     publishedDate: "2026-06-26",
-    updatedDate: "2026-06-26",
-    sitemapLastmod: "2026-07-27",
+    updatedDate: "2026-12-03",
+    sitemapLastmod: "2026-12-03",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Con una cafetera de cápsulas, lo primero que elegís no es la máquina sino el sistema, porque te casás con sus cápsulas. Te explicamos Nespresso, Dolce Gusto y multisistema, el costo por taza y cuál conviene, con precios reales de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA15705813", label: "La más vendida", labelColor: "amber", tagline: "Dolce Gusto Piccolo XS: variedad de bebidas y 8.392 opiniones, la de cápsulas más probada del país" },
-      { productMlaId: "MLA24730361", label: "Mejor espresso", labelColor: "blue", tagline: "Nespresso Essenza Mini: el espresso corto italiano, compacta y con 2.663 calificaciones" },
+      { productMlaId: "MLA15705813", label: "La más vendida", labelColor: "amber", tagline: "Dolce Gusto Piccolo XS: variedad de bebidas y {{reviews:MLA15705813}} opiniones, la de cápsulas más probada del país" },
+      { productMlaId: "MLA24730361", label: "Mejor espresso", labelColor: "blue", tagline: "Nespresso Essenza Mini: el espresso corto italiano, compacta y con {{reviews:MLA24730361}} calificaciones" },
       { productMlaId: "MLA28314113", label: "Multisistema", labelColor: "purple", tagline: "Smartlife 3 en 1: acepta cápsulas Nespresso, Dolce Gusto y café molido" },
     ],
     intro: [
@@ -21924,7 +21924,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_734553-MLA99935520841_112025-F.jpg", alt: `Cafetera de cápsulas multisistema Smartlife 3 en 1 compatible con Nespresso, Dolce Gusto y café molido`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las cafeteras de cápsulas disponibles hoy en MercadoLibre Argentina y las cruzamos con lo que dicen los compradores reales. Lo que define la compra es distinto a una express: el **sistema de cápsulas** (de qué dependés para siempre), el **tipo de café** que da (espresso corto vs. variedad de bebidas), el **costo por taza** y las calificaciones públicas. Los precios son de junio 2026 y los revisamos periódicamente.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las cafeteras de cápsulas disponibles hoy en MercadoLibre Argentina y las cruzamos con lo que dicen los compradores reales. Lo que define la compra es distinto a una express: el **sistema de cápsulas** (de qué dependés para siempre), el **tipo de café** que da (espresso corto vs. variedad de bebidas), el **costo por taza** y las calificaciones públicas. Los precios se actualizan en vivo y los revisamos periódicamente.` },
 
       { type: "h2", title: `Lo primero: elegí el sistema, no la máquina`, id: "sistemas" },
       { type: "p", content: `Cada sistema te ata a sus cápsulas, así que esta es la decisión que más importa. **Nespresso** hace espresso corto al estilo italiano, intenso y con crema, y tiene la mayor variedad de cápsulas (oficiales y compatibles más baratas) del país. **Dolce Gusto** apunta a la variedad de bebidas: además de café, hace capuchinos, lattes, chocolatadas y bebidas frías con cápsulas específicas. Y las **multisistema** aceptan más de un formato, lo que te saca el problema de elegir.` },
@@ -21934,19 +21934,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Las mejores cafeteras de cápsulas 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Dolce Gusto Piccolo XS — la más vendida` },
-      { type: "product-card", productMlaId: "MLA15705813", label: "La más vendida", labelColor: "amber", ranking: 1, description: `Sistema Dolce Gusto, 15 bares, compacta y de las más accesibles. 4.8 estrellas en 8.392 calificaciones: la cafetera de cápsulas más probada del país.` },
-      { type: "p", content: `Es la de cápsulas que recomendamos para la mayoría, y los números lo respaldan: **8.392 calificaciones** con 4.8 estrellas, la base de opiniones más grande de toda la categoría. La Piccolo XS usa el sistema Dolce Gusto, que es el más versátil para una casa: además de espresso y café largo, hace capuchinos, lattes, chocolatadas y bebidas frías, cada una con su cápsula. Es compacta y de las más accesibles en precio de máquina.` },
+      { type: "product-card", productMlaId: "MLA15705813", label: "La más vendida", labelColor: "amber", ranking: 1, description: `Sistema Dolce Gusto, 15 bares, compacta y de las más accesibles. {{rating:MLA15705813}} estrellas en {{reviews:MLA15705813}} calificaciones: la cafetera de cápsulas más probada del país.` },
+      { type: "p", content: `Es la de cápsulas que recomendamos para la mayoría, y los números lo respaldan: **{{reviews:MLA15705813}} calificaciones** con {{rating:MLA15705813}} estrellas, la base de opiniones más grande de toda la categoría. La Piccolo XS usa el sistema Dolce Gusto, que es el más versátil para una casa: además de espresso y café largo, hace capuchinos, lattes, chocolatadas y bebidas frías, cada una con su cápsula. Es compacta y de las más accesibles en precio de máquina.` },
       { type: "p", content: `El detalle honesto que conviene saber: es **100% manual**, es decir, vos frenás el agua cuando la taza llega al nivel que querés (tiene una guía visual para eso). No es un defecto, es cómo funciona la Piccolo, pero si esperabas que cortara sola, ese es el punto. Para variedad de bebidas y comprar tranquilo por respaldo de opiniones, es la elección obvia.` },
 
       { type: "h3", title: `2. Nespresso Essenza Mini — mejor espresso` },
-      { type: "product-card", productMlaId: "MLA24730361", label: "Mejor espresso", labelColor: "blue", ranking: 2, description: `Sistema Nespresso Original, compacta (depósito de 600 mL) y de las más accesibles de la línea. 4.8 estrellas en 2.663 calificaciones.` },
+      { type: "product-card", productMlaId: "MLA24730361", label: "Mejor espresso", labelColor: "blue", ranking: 2, description: `Sistema Nespresso Original, compacta (depósito de 600 mL) y de las más accesibles de la línea. {{rating:MLA24730361}} estrellas en {{reviews:MLA24730361}} calificaciones.` },
       { type: "p", content: `Si lo tuyo es el espresso corto e intenso al estilo italiano, el sistema Nespresso es el camino, y la Essenza Mini es su puerta de entrada. Es la más compacta de la línea, ideal para cocinas chicas, y da el espresso con crema característico de Nespresso con solo apretar un botón. Tiene una enorme variedad de cápsulas, incluidas las compatibles más económicas, lo que baja el costo por taza frente a otros sistemas.` },
       { type: "p", content: `Lo que resigna por tamaño y precio: no trae espumador de leche, así que es café negro (espresso, lungo). Si querés capuchinos, vas a necesitar un espumador aparte o mirar un modelo Nespresso con leche. Para quien toma espresso o café negro y valora el formato compacto, la Essenza Mini es la mejor relación de la línea Nespresso. Si antes de decidir querés ver toda la línea, tenemos los [modelos y precios de cafeteras Nespresso](/guias/cafetera-nespresso) comparados aparte.` },
 
       { type: "h3", title: `3. Smartlife 3 en 1 — la multisistema` },
-      { type: "product-card", productMlaId: "MLA28314113", label: "Multisistema", labelColor: "purple", ranking: 3, description: `Acepta cápsulas Nespresso, cápsulas Dolce Gusto y café molido, con espumador de leche. 4.7 estrellas en 1.654 calificaciones.` },
+      { type: "product-card", productMlaId: "MLA28314113", label: "Multisistema", labelColor: "purple", ranking: 3, description: `Acepta cápsulas Nespresso, cápsulas Dolce Gusto y café molido, con espumador de leche. {{rating:MLA28314113}} estrellas en {{reviews:MLA28314113}} calificaciones.` },
       { type: "p", content: `Es la respuesta para quien no quiere casarse con un solo sistema. La Smartlife 3 en 1 acepta **cápsulas Nespresso, cápsulas Dolce Gusto y café molido**, las tres cosas, más un espumador de leche para capuchinos. Es la flexibilidad total: usás el sistema que tengas a mano o el que esté más barato esa semana, sin depender de un solo formato de cápsula.` },
-      { type: "p", content: `El compromiso es el precio de la máquina, bastante más alto que una de cápsulas de un solo sistema, porque integra varios mecanismos. Con 4.7 estrellas en 1.654 calificaciones, tiene respaldo. La elegís si valorás no atarte a una sola cápsula y querés también la opción del café molido cuando te canses de las cápsulas. Es la más completa, a cambio de pagar por esa versatilidad.` },
+      { type: "p", content: `El compromiso es el precio de la máquina, bastante más alto que una de cápsulas de un solo sistema, porque integra varios mecanismos. Con {{rating:MLA28314113}} estrellas en {{reviews:MLA28314113}} calificaciones, tiene respaldo. La elegís si valorás no atarte a una sola cápsula y querés también la opción del café molido cuando te canses de las cápsulas. Es la más completa, a cambio de pagar por esa versatilidad.` },
 
       { type: "h2", title: `Tabla comparativa: los tres sistemas`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Sistema`, `Qué hace`, `Ideal para`], rows: [
@@ -21963,7 +21963,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. Espresso corto o variedad de bebidas` },
       { type: "p", content: `Definí qué tomás. Si sos de espresso, cortado o café negro intenso, Nespresso es el sistema natural. Si en casa toman capuchinos, lattes, chocolatadas o bebidas frías, Dolce Gusto está pensado para eso. Y si querés las dos cosas o sumar leche al espresso de Nespresso, una multisistema con espumador como la Smartlife resuelve todo en un aparato.` },
 
-      { type: "h2", title: `Cuánto cuesta una cafetera de cápsulas en Argentina [junio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta una cafetera de cápsulas en Argentina`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA15705813:k}}:** la franja accesible. La [Dolce Gusto Piccolo XS](https://meli.la/1f93McA), la de cápsulas más vendida y probada del país.`,
         `**Alrededor de {{precio:MLA24730361:k}}:** el espresso Nespresso. La [Essenza Mini](https://meli.la/1g3EDxT) compacta, la entrada a la línea con la mejor relación.`,
@@ -21972,11 +21972,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       ] },
 
       { type: "h2", title: `Veredicto: cuál cafetera de cápsulas comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, la **Dolce Gusto Piccolo XS**: variedad de bebidas, máquina accesible y la base de opiniones más grande de la categoría (8.392 calificaciones, 4.8 estrellas). Si lo tuyo es el **espresso corto e intenso**, el sistema Nespresso con la **Essenza Mini** compacta es la mejor entrada. Y si no querés casarte con un solo sistema, la **Smartlife 3 en 1** acepta cápsulas Nespresso, Dolce Gusto y café molido. El error a evitar: elegir la máquina sin pensar en sus cápsulas, porque de ese formato dependés después. Para decidir la máquina exacta, mirá las guías de [Nespresso](/guias/cafetera-nespresso) y [Dolce Gusto](/guias/cafetera-dolce-gusto).` },
+      { type: "verdict", content: `Para la mayoría, la **Dolce Gusto Piccolo XS**: variedad de bebidas, máquina accesible y la base de opiniones más grande de la categoría ({{reviews:MLA15705813}} calificaciones, {{rating:MLA15705813}} estrellas). Si lo tuyo es el **espresso corto e intenso**, el sistema Nespresso con la **Essenza Mini** compacta es la mejor entrada. Y si no querés casarte con un solo sistema, la **Smartlife 3 en 1** acepta cápsulas Nespresso, Dolce Gusto y café molido. El error a evitar: elegir la máquina sin pensar en sus cápsulas, porque de ese formato dependés después. Para decidir la máquina exacta, mirá las guías de [Nespresso](/guias/cafetera-nespresso) y [Dolce Gusto](/guias/cafetera-dolce-gusto).` },
     ],
     faq: [
       { question: `¿Qué sistema de cápsulas conviene, Nespresso o Dolce Gusto?`, answer: `Depende de qué tomes. Nespresso hace espresso corto e intenso y tiene la mayor variedad de cápsulas y compatibles baratas, así que el costo por taza es más bajo. Dolce Gusto apunta a la variedad: capuchinos, lattes y bebidas frías, a cambio de cápsulas algo más caras. Si querés las dos, una multisistema como la [Smartlife 3 en 1](https://meli.la/1soScPB) acepta ambas.` },
-      { question: `¿Cuál es la mejor cafetera de cápsulas en Argentina?`, answer: `Por respaldo de opiniones, la [Dolce Gusto Piccolo XS](https://meli.la/1f93McA): 4.8 estrellas en 8.392 calificaciones, la más probada del país, con variedad de bebidas y precio accesible. Si preferís espresso de verdad, la [Nespresso Essenza Mini](https://meli.la/1g3EDxT) es la mejor entrada al sistema Nespresso.` },
+      { question: `¿Cuál es la mejor cafetera de cápsulas en Argentina?`, answer: `Por respaldo de opiniones, la [Dolce Gusto Piccolo XS](https://meli.la/1f93McA): {{rating:MLA15705813}} estrellas en {{reviews:MLA15705813}} calificaciones, la más probada del país, con variedad de bebidas y precio accesible. Si preferís espresso de verdad, la [Nespresso Essenza Mini](https://meli.la/1g3EDxT) es la mejor entrada al sistema Nespresso.` },
       { question: `¿Cuánto cuesta una cápsula de café?`, answer: `Varía según el sistema. Las cápsulas Nespresso tienen mucha competencia de compatibles, así que son de las más económicas por unidad; las de Dolce Gusto, al incluir leche para los capuchinos, suelen costar algo más por bebida. En cualquier caso, la cápsula siempre sale más que el café molido de una express: si tomás mucho café por día, conviene calcularlo.` },
       { question: `¿Hay cápsulas recargables o compatibles más baratas?`, answer: `Sí, sobre todo en el sistema Nespresso, que tiene la mayor oferta de cápsulas compatibles de otras marcas más económicas, e incluso recargables para usar tu propio café molido. Es una de las razones por las que Nespresso suele dar el costo por taza más bajo entre las de cápsulas. En Dolce Gusto la oferta de compatibles es menor.` },
       { question: `¿Una cafetera de cápsulas hace capuchino?`, answer: `Depende del sistema. Dolce Gusto hace capuchinos y lattes con cápsulas específicas que ya traen la leche. Nespresso, en sus modelos básicos como la [Essenza Mini](https://meli.la/1g3EDxT), hace café negro y necesitás un espumador aparte para la leche. Las multisistema como la [Smartlife 3 en 1](https://meli.la/1soScPB) traen espumador integrado.` },
@@ -24321,7 +24321,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Difusor de aromas: cuál comprar en Argentina y cuál conviene según el ambiente [2026]`,
     directAnswer: `Para la mayoría conviene el **[Gadnic DIFU0001](/producto/difusor-aromatizador-gadnic-difu0001-300ml-aceites-esenciales-mla231395761)** (alrededor de {{precio:MLA231395761:k}}): el de mejor rating y más calificaciones de esta comparativa ({{reviews:MLA231395761}}, {{rating:MLA231395761}} estrellas), y el único de los tres compatible con aceites esenciales puros. Si priorizás precio, el **[aromatizador USB simil madera](/producto/aromatizador-ultrasonico-usb-led-rgb-simil-madera-130ml-mla705286189)** es el más barato, alrededor de {{precio:MLA705286189:k}}. Y para escritorio o mesita de luz, el **[AJ-507](/producto/humidificador-aromatizador-usb-130ml-aj-507-led-7-colores-mla210122868)** es el compacto más elegido, con {{reviews:MLA210122868}} calificaciones.`,
     publishedDate: "2026-09-04",
-    updatedDate: "2026-09-04",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     readingTime: 8,
     standfirst: `Comparamos tres difusores de aromas eléctricos con stock real en MercadoLibre Argentina, de {{precio:MLA705286189:k}} a {{precio:MLA231395761:k}}. Un dato que ninguna publicación aclara de frente: no todos aceptan aceites esenciales puros, y usar el que no corresponde puede arruinar el aparato. Te mostramos cuál conviene según el ambiente y qué esencia le vas a poner.`,
@@ -24358,7 +24358,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. AJ-507 — el compacto para escritorio` },
       { type: "product-card", productMlaId: "MLA210122868", label: "El compacto para escritorio", labelColor: "purple", ranking: 3, description: `130ml, LED de 7 colores rotativo, pensado para el espacio personal inmediato. {{rating:MLA210122868}} estrellas en {{reviews:MLA210122868}} calificaciones.` },
       { type: "p", content: `Con {{reviews:MLA210122868}} calificaciones es de los aromatizadores USB más elegidos de esta comparativa. Su tamaño (13 × 11 cm) lo ubica bien en un escritorio, una mesa de trabajo o una mesita de noche — no está pensado para un living grande. Como el USB simil madera, solo admite fragancias a base de agua, nunca aceites comestibles: el fabricante advierte que pueden derretir el plástico del depósito.` },
-      { type: "p", content: `Un detalle a tener en cuenta: no tiene apagado automático. Sí trae un indicador de poca agua, pero conviene estar atento para no dejarlo funcionando en seco. Al momento de verificar esta ficha quedaban solo 3 unidades disponibles — confirmá el stock antes de decidirte.` },
+      { type: "p", content: `Un detalle a tener en cuenta: no tiene apagado automático. Sí trae un indicador de poca agua, pero conviene estar atento para no dejarlo funcionando en seco.` },
 
       { type: "table", headers: [`Difusor`, `Precio`, `Capacidad`, `Autonomía`, `Esencias`, `Calificaciones`], rows: [
         [`[Gadnic DIFU0001](https://meli.la/2bqzDDr)`, `{{precio:MLA231395761}}`, `300 ml`, `Hasta 20 h`, `Puras o a base de agua`, `{{reviews:MLA231395761}}`],
@@ -28766,14 +28766,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `De la más elegida a la más barata: 6 bicicletas rodado 26 comparadas por precio real, respaldo de reseñas y componentes, con contras honestos incluidos.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_831918-MLA97919587548_112025-O.webp`,
     h1: `Bicicleta rodado 26: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)** (alrededor de {{precio:MLA1173239137:k}}): la más elegida, con 205 reseñas reales verificadas. Si priorizás precio, la **[Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305)** (alrededor de {{precio:MLA26928305:k}}), la más barata. Si buscás la más vendida en unidades y doble suspensión, la **[Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497)**. Y si preferís frenos a disco y cuadro de aluminio, la **[Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)**.`,
+    directAnswer: `Para la mayoría conviene la **[Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)** (alrededor de {{precio:MLA1173239137:k}}): la más elegida, con {{reviews:MLA1173239137}} reseñas reales verificadas. Si priorizás precio, la **[Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305)** (alrededor de {{precio:MLA26928305:k}}), la más barata. Si buscás la más vendida en unidades y doble suspensión, la **[Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497)**. Y si preferís frenos a disco y cuadro de aluminio, la **[Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)**.`,
     publishedDate: "2026-08-06",
-    updatedDate: "2026-08-06",
+    updatedDate: "2026-12-03",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Una bicicleta rodado 26 va de {{precio:MLA26928305:k}} (la más barata de esta comparativa) a {{precio:MLA1376856967:k}} (la más cara). Comparamos 6 bicicletas rodado 26 reales de MercadoLibre Argentina por precio, respaldo de reseñas y componentes de verdad, con contras honestos incluidos. Este rodado apunta a otro público que el [rodado 29](/guias/movilidad/bicicleta-rodado-29): mujeres, ciclistas de estatura menor y uso urbano liviano.`,
     quickPicks: [
-      { productMlaId: "MLA1173239137", label: "La más elegida", labelColor: "green", tagline: "Hoko MTB Dama: 205 calificaciones reales, 4.7 estrellas, sin salvedades" },
+      { productMlaId: "MLA1173239137", label: "La más elegida", labelColor: "green", tagline: "Hoko MTB Dama: {{reviews:MLA1173239137}} calificaciones reales, {{rating:MLA1173239137}} estrellas, sin salvedades" },
       { productMlaId: "MLA26928305", label: "La más barata", labelColor: "amber", tagline: "Kelinbike Playera: la de menor precio, estilo cruiser/playera" },
       { productMlaId: "MLA47793497", label: "La más vendida en unidades", labelColor: "blue", tagline: "Fire Bird Doble Suspensión: +1.000 ventas, única con doble suspensión" },
       { productMlaId: "MLA1376856967", label: "Mejor equipada", labelColor: "purple", tagline: "Oxea Shadane: cuadro de aluminio, frenos a disco, componentes Shimano" },
@@ -28785,7 +28785,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_831918-MLA97919587548_112025-O.webp", alt: `Bicicleta rodado 26 Hoko MTB Dama, la más elegida de esta comparativa`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la **mayoría**, la **[Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)** (la más elegida, 205 reseñas reales). Si priorizás **precio**, la **[Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305)** (la más barata). Para la **más vendida en unidades**, la **[Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497)**. Y para **mejor equipada**, la **[Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)** (aluminio, frenos a disco).` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la **mayoría**, la **[Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)** (la más elegida, {{reviews:MLA1173239137}} reseñas reales). Si priorizás **precio**, la **[Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305)** (la más barata). Para la **más vendida en unidades**, la **[Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497)**. Y para **mejor equipada**, la **[Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)** (aluminio, frenos a disco).` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos bicicletas rodado 26 con ventas reales en MercadoLibre Argentina, verificadas en vivo. Las ordenamos por **respaldo de reseñas** (no solo la nota, sino cuántas opiniones la sostienen), **componentes reales** cruzados contra la ficha técnica y **precio**. Las calificaciones citadas son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
@@ -28798,36 +28798,36 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Las mejores bicicletas rodado 26 de 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Hoko MTB Dama — la más elegida` },
-      { type: "product-card", productMlaId: "MLA1173239137", label: "La más elegida", labelColor: "green", ranking: 1, description: `205 calificaciones reales y 4.7 estrellas, la mayor base de reseñas verificadas de esta comparativa. Cuadro de acero de 18", suspensión delantera, 18 velocidades.` },
-      { type: "p", content: `La [Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137) tiene la base de reseñas más grande y mejor verificada de esta comparativa: **205 calificaciones con 4.7 estrellas**, sin ninguna salvedad sobre el origen de las reseñas, a alrededor de {{precio:MLA1173239137:k}}. Trae suspensión delantera y soporta hasta 120 kg, empatada con la [Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) como el mayor soporte de peso de esta guía.` },
+      { type: "product-card", productMlaId: "MLA1173239137", label: "La más elegida", labelColor: "green", ranking: 1, description: `{{reviews:MLA1173239137}} calificaciones reales y {{rating:MLA1173239137}} estrellas, la mayor base de reseñas verificadas de esta comparativa. Cuadro de acero de 18", suspensión delantera, 18 velocidades.` },
+      { type: "p", content: `La [Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137) tiene la base de reseñas más grande y mejor verificada de esta comparativa: **{{reviews:MLA1173239137}} calificaciones con {{rating:MLA1173239137}} estrellas**, sin ninguna salvedad sobre el origen de las reseñas, a alrededor de {{precio:MLA1173239137:k}}. Trae suspensión delantera y soporta hasta 120 kg, empatada con la [Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) como el mayor soporte de peso de esta guía.` },
       { type: "p", content: `Lo honesto: los cambios de velocidad son de marca genérica ("Power o fast" según la ficha técnica), no un componente reconocido como Shimano. Los frenos son V-brakes, no a disco.` },
       { type: "pull-quote", content: `"Muy linda y facil de armar, super contenta, le hice unas modificaciones para que quede más a mi gusto."`, attribution: `Compradora verificada en MercadoLibre, reseña con calificación 5/5` },
 
       { type: "h3", title: `2. Fire Bird Mtb Lady — mejor relación precio-reseñas` },
-      { type: "product-card", productMlaId: "MLA1727747416", label: "Mejor relación precio-reseñas", labelColor: "slate", ranking: 2, description: `La segunda más barata de esta comparativa, con 192 calificaciones reales y 4.7 estrellas. Cuadro de acero, 18 velocidades, vendida por tienda oficial con más de 10 mil ventas.` },
-      { type: "p", content: `La [Fire Bird Mtb Lady](/producto/bicicleta-fire-bird-mtb-lady-18-velocidades-rodado-26-mla1727747416) combina un precio bajo (la segunda más barata de esta comparativa, alrededor de {{precio:MLA1727747416:k}}) con buen respaldo de reseñas: **192 calificaciones con 4.7 estrellas**, vendida por una tienda oficial con más de 10 mil ventas históricas.` },
+      { type: "product-card", productMlaId: "MLA1727747416", label: "Mejor relación precio-reseñas", labelColor: "slate", ranking: 2, description: `La segunda más barata de esta comparativa, con {{reviews:MLA1727747416}} calificaciones reales y {{rating:MLA1727747416}} estrellas. Cuadro de acero, 18 velocidades, vendida por tienda oficial con más de 10 mil ventas.` },
+      { type: "p", content: `La [Fire Bird Mtb Lady](/producto/bicicleta-fire-bird-mtb-lady-18-velocidades-rodado-26-mla1727747416) combina un precio bajo (la segunda más barata de esta comparativa, alrededor de {{precio:MLA1727747416:k}}) con buen respaldo de reseñas: **{{reviews:MLA1727747416}} calificaciones con {{rating:MLA1727747416}} estrellas**, vendida por una tienda oficial con más de 10 mil ventas históricas.` },
       { type: "p", content: `Lo honesto: los pedales son de plástico, y soporta hasta 100 kg, menos que la [Hoko](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137) o la [Kelinbike](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305). Una reseña real la describe como "de aluminio", pero la ficha técnica declara el cuadro de acero (solo las llantas son de aluminio) — lo aclaramos para no repetir la confusión.` },
 
       { type: "h3", title: `3. Fire Bird Doble Suspensión — la más vendida en unidades` },
       { type: "product-card", productMlaId: "MLA47793497", label: "La más vendida en unidades", labelColor: "blue", ranking: 3, description: `Más de 1.000 ventas según la insignia de MercadoLibre, y la única con suspensión delantera y trasera de esta comparativa. Cuadro de acero, sin género declarado.` },
       { type: "p", content: `La [Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497) es la más vendida en unidades de esta comparativa (**más de 1.000 ventas** según la insignia de MercadoLibre) y la única con suspensión delantera y trasera, a alrededor de {{precio:MLA47793497:k}}. Sin género declarado, apta desde los 10 años.` },
-      { type: "p", content: `Lo honesto: soporta solo **85 kg**, notablemente menos que el resto de esta comparativa (100-120 kg) — no es un error, es la especificación real declarada. Además, sus 315 calificaciones con 4.5 estrellas incluyen reseñas de otros países del catálogo regional, no son 100% de compradores argentinos.` },
+      { type: "p", content: `Lo honesto: soporta solo **85 kg**, notablemente menos que el resto de esta comparativa (100-120 kg) — no es un error, es la especificación real declarada. Además, sus {{reviews:MLA47793497}} calificaciones con {{rating:MLA47793497}} estrellas incluyen reseñas de otros países del catálogo regional, no son 100% de compradores argentinos.` },
       { type: "pull-quote", content: `"Buena relación precio calidad, llegó impecable el mismo día de la compra, lo único que hay que llevarla a una bicicletería que ajusten los cambios, y la pongan a punto para que funcione..."`, attribution: `Comprador verificado en MercadoLibre, reseña con calificación 4/5` },
 
       { type: "h3", title: `4. Kelinbike Playera — la más barata` },
-      { type: "product-card", productMlaId: "MLA26928305", label: "La más barata", labelColor: "amber", ranking: 4, description: `La de menor precio de esta comparativa, con 137 calificaciones reales. Estilo playera/cruiser, un solo desarrollo, sin cambios de velocidad.` },
-      { type: "p", content: `La [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305) es la más barata de esta comparativa, a alrededor de {{precio:MLA26928305:k}}, con **137 calificaciones y 4.5 estrellas**. Es un estilo playera/cruiser distinto al resto de la guía: un solo desarrollo, sin cambios de velocidad, para paseo urbano cómodo.` },
+      { type: "product-card", productMlaId: "MLA26928305", label: "La más barata", labelColor: "amber", ranking: 4, description: `La de menor precio de esta comparativa, con {{reviews:MLA26928305}} calificaciones reales. Estilo playera/cruiser, un solo desarrollo, sin cambios de velocidad.` },
+      { type: "p", content: `La [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305) es la más barata de esta comparativa, a alrededor de {{precio:MLA26928305:k}}, con **{{reviews:MLA26928305}} calificaciones y {{rating:MLA26928305}} estrellas**. Es un estilo playera/cruiser distinto al resto de la guía: un solo desarrollo, sin cambios de velocidad, para paseo urbano cómodo.` },
       { type: "p", content: `Lo honesto: al no tener cambios, no sirve para subidas ni terreno irregular. El cuadro es de hierro, más pesado que el acero o aluminio del resto de la comparativa.` },
 
       { type: "h3", title: `5. Olmo Amelie Rapide — estilo vintage con Shimano confirmado` },
-      { type: "product-card", productMlaId: "MLA25595804", label: "Estilo vintage con Shimano", labelColor: "purple", ranking: 5, description: `Único modelo de esta comparativa con cambios traseros Shimano TZ500 confirmados. Estilo vintage/paseo, vendida por la tienda oficial Olmo. Solo 18 calificaciones todavía.` },
-      { type: "p", content: `La [Olmo Amelie Rapide](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804) es la única bicicleta de esta comparativa con un componente Shimano confirmado en la ficha técnica (cambios traseros TZ500), en un estilo vintage/paseo distinto al resto de la guía, a alrededor de {{precio:MLA25595804:k}}. Vendida por la tienda oficial de [Olmo](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804) (Gariotti), con más de 50 mil ventas históricas de la marca.` },
-      { type: "p", content: `Lo honesto: tiene solo **18 calificaciones** todavía, la base de reseñas más chica de esta comparativa. La descripción genérica de la marca menciona "cuadros de aluminio hidroformado", pero la ficha técnica de este modelo específico declara cuadro de acero — aclaramos la diferencia.` },
+      { type: "product-card", productMlaId: "MLA25595804", label: "Estilo vintage con Shimano", labelColor: "purple", ranking: 5, description: `Único modelo de esta comparativa con cambios traseros Shimano TZ500 confirmados. Estilo vintage/paseo, vendida por la tienda oficial Olmo. Solo {{reviews:MLA25595804}} calificaciones todavía.` },
+      { type: "p", content: `La [Olmo Amelie Rapide](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804) tiene cambios traseros Shimano TZ500 confirmados en la ficha técnica, en un estilo vintage/paseo distinto al resto de la guía, a alrededor de {{precio:MLA25595804:k}}. Vendida por la tienda oficial de [Olmo](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804) (Gariotti), con más de 50 mil ventas históricas de la marca.` },
+      { type: "p", content: `Lo honesto: tiene solo **{{reviews:MLA25595804}} calificaciones** todavía, una base chica (la [Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) tiene incluso menos). La descripción genérica de la marca menciona "cuadros de aluminio hidroformado", pero la ficha técnica de este modelo específico declara cuadro de acero — aclaramos la diferencia.` },
 
       { type: "h3", title: `6. Oxea Shadane — mejor equipada` },
-      { type: "product-card", productMlaId: "MLA1376856967", label: "Mejor equipada", labelColor: "slate", ranking: 6, description: `Único cuadro de aluminio y frenos a disco mecánico de esta comparativa, con componentes Shimano TX30/Tourney confirmados. Mejor rating (4.9), pero solo 10 calificaciones.` },
-      { type: "p", content: `La [Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) es la más cara y mejor equipada de esta comparativa: **cuadro de aluminio** (el resto es acero), **frenos a disco mecánico** y componentes Shimano TX30/Tourney confirmados, a alrededor de {{precio:MLA1376856967:k}}. Tiene el mejor rating de la guía, 4.9 estrellas.` },
-      { type: "p", content: `Lo honesto: solo tiene **10 calificaciones**, así que ese 4.9 tiene poco respaldo estadístico todavía. Un comprador real avisa que los cambios llegaron descalibrados de fábrica, aunque igual calificó 5/5.` },
+      { type: "product-card", productMlaId: "MLA1376856967", label: "Mejor equipada", labelColor: "slate", ranking: 6, description: `Único cuadro de aluminio y frenos a disco mecánico de esta comparativa, con componentes Shimano TX30/Tourney confirmados. Mejor rating ({{rating:MLA1376856967}}), pero solo {{reviews:MLA1376856967}} calificaciones.` },
+      { type: "p", content: `La [Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) es la más cara y mejor equipada de esta comparativa: **cuadro de aluminio** (el resto es acero), **frenos a disco mecánico** y componentes Shimano TX30/Tourney confirmados, a alrededor de {{precio:MLA1376856967:k}}. Tiene el mejor rating de la guía, {{rating:MLA1376856967}} estrellas.` },
+      { type: "p", content: `Lo honesto: solo tiene **{{reviews:MLA1376856967}} calificaciones**, así que ese rating tiene poco respaldo estadístico todavía. Un comprador real avisa que los cambios llegaron descalibrados de fábrica, aunque igual calificó 5/5.` },
 
       { type: "h2", title: `Tabla comparativa: precio, cuadro y componentes`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Cuadro`, `Peso máximo`, `Cambios`, `Ideal para`], rows: [
@@ -28841,11 +28841,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cómo elegir tu bicicleta rodado 26`, id: "como-elegir" },
       { type: "h3", title: `1. El respaldo de reseñas, no solo la nota` },
-      { type: "p", content: `Un 4.9 con 10 opiniones ([Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)) no pesa igual que un 4.7 con 205 ([Hoko](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)). Si preferís comprar con la mayor certeza posible, priorizá el volumen de reseñas.` },
+      { type: "p", content: `Un {{rating:MLA1376856967}} con {{reviews:MLA1376856967}} opiniones ([Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)) no pesa igual que un {{rating:MLA1173239137}} con {{reviews:MLA1173239137}} ([Hoko](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)). Si preferís comprar con la mayor certeza posible, priorizá el volumen de reseñas.` },
       { type: "h3", title: `2. Con o sin cambios de velocidad`, },
       { type: "p", content: `Si vas a andar solo en plano urbano, la [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305) (sin cambios) es la opción más simple y barata. Si necesitás subir pendientes, cualquiera de las otras 5 con cambios de velocidad cumple mejor esa función.` },
 
-      { type: "h2", title: `Cuánto cuesta una bicicleta rodado 26 [agosto 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta una bicicleta rodado 26`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA26928305:k}}:** la más barata, la [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305).`,
         `**Alrededor de {{precio:MLA1727747416:k}}:** mejor relación precio-reseñas, la [Fire Bird Mtb Lady](/producto/bicicleta-fire-bird-mtb-lady-18-velocidades-rodado-26-mla1727747416).`,
@@ -28859,7 +28859,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "verdict", content: `Para la **mayoría**, la **[Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137)**: la mejor base de reseñas verificadas de la categoría, sin salvedades. Si priorizás **precio**, la **[Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305)**, aunque sin cambios de velocidad. Para la **más vendida en unidades** y doble suspensión, la **[Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497)** (ojo con el límite de 85 kg). Si te importa un **componente Shimano confirmado** en estilo vintage, la **[Olmo Amelie Rapide](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804)**. Y si buscás **cuadro de aluminio y frenos a disco**, la **[Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967)**, aunque con poco historial de reseñas todavía.` },
     ],
     faq: [
-      { question: `¿Cuál es la mejor bicicleta rodado 26 en Argentina?`, answer: `Por respaldo de reseñas, la [Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137): 4.7 estrellas en 205 calificaciones, sin ninguna salvedad sobre el origen de las reseñas. Si priorizás precio, la [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305) es la más barata.` },
+      { question: `¿Cuál es la mejor bicicleta rodado 26 en Argentina?`, answer: `Por respaldo de reseñas, la [Hoko MTB Dama](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137): {{rating:MLA1173239137}} estrellas en {{reviews:MLA1173239137}} calificaciones, sin ninguna salvedad sobre el origen de las reseñas. Si priorizás precio, la [Kelinbike Playera](/producto/bicicleta-playera-kelinbike-v26pdf-rodado-26-mujer-fucsia-hierro-mla26928305) es la más barata.` },
       { question: `¿Qué diferencia hay entre rodado 26 y rodado 29?`, answer: `El rodado 26 tiene rueda más chica, pensado sobre todo para mujeres, ciclistas de estatura menor y uso urbano liviano. El rodado 29 (ver nuestra [guía dedicada](/guias/movilidad/bicicleta-rodado-29)) tiene rueda más grande, mejor para superar pozos y terreno más exigente.` },
       { question: `¿Alguna de esta comparativa tiene componentes Shimano confirmados?`, answer: `Sí, dos: la [Olmo Amelie Rapide](/producto/olmo-bicicleta-vintage-amelie-rapide-acero-rod-26-6v-mla25595804) (cambio trasero TZ500) y la [Oxea Shadane](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967) (TX30 delantero, Tourney trasero). El resto usa marcas genéricas.` },
       { question: `¿Cuánto peso soportan estas bicicletas rodado 26?`, answer: `Varía entre 85 kg (la [Fire Bird Doble Suspensión](/producto/bicicleta-mountain-bike-firebird-doble-suspension-rodado-26-color-negro-tamano-d-mla47793497), el límite más bajo) y 120 kg (la [Hoko](/producto/bic-mtb-dama-rodado-26-con-suspension-18-vel-hoko-envio-mla1173239137) y la [Oxea](/producto/bicicleta-aluminio-oxea-shadane-rodado-26-21-vel-shimano-mla1376856967), el máximo de esta comparativa).` },
