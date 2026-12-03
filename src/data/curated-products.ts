@@ -65834,7 +65834,7 @@ Comprá la Omron HN-289 si valorás la precisión y el respaldo de una marca mé
     price: 58235,
     originalPrice: 64235,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_959353-MLA40287511478_122019-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_906196-MLA112547642212_062026-O.webp",
     category: "Salud y Bienestar",
     categorySlug: "salud-bienestar",
     permalink: "https://www.mercadolibre.com.ar/balanza-de-bano-personal-inteligente-bluetooth-200-kg-utile-azul/p/MLA65535495",
