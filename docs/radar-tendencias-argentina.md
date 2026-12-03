@@ -8,6 +8,34 @@
 > Entradas nuevas arriba.
 
 
+## 2026-12-03
+
+- **boca juniors - platense** — 1 M+ búsquedas (+1.000%, 17 h)
+- **boca juniors - gimnasia** — 500 mil+ búsquedas (+1.000%, 3 d)
+- **barcelona - atlético madrid** — 200 mil+ búsquedas (+1.000%, 20 h)
+- **croacia sub-17 - argentina sub-17** — 50 mil+ búsquedas (+1.000%, 2 h)
+- **michael caine** — 50 mil+ búsquedas (+1.000%, ayer)
+- **river vs independiente** — 50 mil+ búsquedas (+1.000%, 4 d)
+- **declaración** — 20 mil+ búsquedas (+1.000%, ayer)
+- **uejn - unión de empleados judiciales de la nación** — 20 mil+ búsquedas (+1.000%, 20 h)
+- **warren buffett** — 20 mil+ búsquedas (+1.000%, ayer)
+- **starlink** — 20 mil+ búsquedas (+200%, anteayer)
+- **8 de diciembre** — 20 mil+ búsquedas (+900%, ayer)
+- **spotify wrapped** — 20 mil+ búsquedas (+900%, anteayer)
+- **beneficios cuenta dni diciembre 2026** — 20 mil+ búsquedas (+1.000%, 9 h)
+- **2 de diciembre** — 10 mil+ búsquedas (+1.000%, ayer)
+- **página 12** — 10 mil+ búsquedas (+1.000%, 22 h)
+- **asociación de trabajadores del estado** — 10 mil+ búsquedas (+1.000%, ayer)
+- **ramiro de bonis** — 10 mil+ búsquedas (+1.000%, ayer)
+- **maría sol mensi** — 10 mil+ búsquedas (+900%, 19 h)
+- **límites de velocidad** — 10 mil+ búsquedas (+1.000%, ayer)
+- **leonel flores** — 10 mil+ búsquedas (+700%, 13 h)
+- **chi mcbride** — 5 mil+ búsquedas (+1.000%, 15 h)
+- **navidad** — 5 mil+ búsquedas (+300%, anteayer)
+- **botafogo** — 5 mil+ búsquedas (+600%, 13 h)
+- **jorginho** — 5 mil+ búsquedas (+800%, ayer)
+- **bitcoin** — 2 mil+ búsquedas (+900%, 5 h)
+
 ## 2026-10-07
 
 - **argentina - benín** — 2 M+ búsquedas (+1.000%, 21 h)
