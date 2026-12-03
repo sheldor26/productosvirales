@@ -2690,6 +2690,7 @@ export const guides: Guide[] = [
       { label: `Auriculares Kotion Each G9000: ficha y opiniones`, href: `/producto/auriculares-gamer-kotion-each-g9000-negro-y-azul-con-luz-led-mla9406415` },
       { label: `Teclado Redragon Kumara K552: ficha y opiniones`, href: `/producto/teclado-gamer-redragon-kumara-k552-mecanico-rgb-espanol-latinoamerica-mla16369071` },
       { label: `Mouse Logitech G203: ficha y opiniones`, href: `/producto/mouse-gamer-logitech-g203-lightsync-white-mla44849297` },
+      { label: "Nintendo Switch 2 o Switch OLED: cuál conviene", href: "/guias/gaming/nintendo-switch-2-vs-oled" },
     ],
   },
   {
@@ -2927,6 +2928,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: "Mouse gamer: cuál comprar", href: "/guias/gaming/mouse-gamer" },
       { label: "Joystick para PC: cuál comprar", href: "/guias/gaming/joystick-pc" },
       { label: "Kit gamer: teclado + mouse en una compra", href: "/guias/gaming/kit-gamer" },
+      { label: "Nintendo Switch 2 o Switch OLED: cuál conviene", href: "/guias/gaming/nintendo-switch-2-vs-oled" },
     ],
     internalLinksTitle: "Más para tu setup gamer",
   },
@@ -4210,8 +4212,132 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: "Joystick PS5: cuál comprar", href: "/guias/gaming/joystick-ps5" },
       { label: "Joystick Xbox: cuál comprar", href: "/guias/gaming/joystick-xbox" },
       { label: "GTA VI edición física para PS5: ficha y opiniones", href: "/producto/grand-theft-auto-vi-gta-vi-caja-fisica-con-codigo-de-descarga-para-ps5-mla74108173" },
+      { label: "Nintendo Switch 2 o Switch OLED: cuál conviene", href: "/guias/gaming/nintendo-switch-2-vs-oled" },
     ],
     internalLinksTitle: "Guías relacionadas",
+  },
+
+  // ─────────────────────────────────────────────────────────
+  // nintendo-switch-2-vs-oled — silo gaming
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "nintendo-switch-2-vs-oled",
+    category: "gaming",
+    silo: "gaming",
+    title: `Nintendo Switch 2 o Switch OLED: cuál conviene comprar en Argentina [2026]`,
+    seoTitle: `Nintendo Switch 2 o OLED: cuál conviene en Argentina`,
+    metaDescription: `Switch 2 o Switch OLED: pantalla, memoria, batería, juegos y precio en Argentina. Cuatro combos de la tienda oficial de Nintendo, con sus contras.`,
+    ogTitle: `Nintendo Switch 2 o Switch OLED: cuál conviene comprar`,
+    ogDescription: `La OLED gana en precio y batería; la Switch 2 en tamaño y resolución de pantalla, memoria y juegos nuevos. Comparamos cuatro combos.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp`,
+    h1: `Nintendo Switch 2 o Switch OLED: cuál conviene comprar en Argentina en 2026`,
+    publishedDate: "2026-12-03",
+    updatedDate: "2026-12-03",
+    hasDisclosure: true,
+    readingTime: 8,
+    standfirst: `La Switch OLED es la forma más accesible de entrar a Nintendo y la Switch 2 es la consola nueva. Comparamos cuatro combos de la tienda oficial de Nintendo en Mercado Libre Argentina: qué cambia entre las dos, qué juego trae cada uno y qué gastos aparecen después.`,
+    directAnswer: `Si podés pagarla, conviene la **Switch 2** ({{precio:MLA80242025}} con Mario Kart World): pantalla más grande en 1080p, 256 GB y juegos nuevos. Si el presupuesto manda o es para empezar, la **Switch OLED** ({{precio:MLA31000132}} con Super Mario Bros. Wonder) cuesta {{preciodif:MLA80242025:MLA31000132}} menos y su batería dura más.`,
+    intro: [
+      `La duda es concreta: pagar más por la **Nintendo Switch 2** o quedarte con la **Switch modelo OLED**, que sigue a la venta en combo con un Mario. Las dos son híbridas, se juegan en la mano o en el televisor, pero no son la misma consola con otra pantalla: cambian la memoria, el tipo de tarjeta que acepta, el peso, la batería y los juegos que vas a poder comprar de acá en adelante.`,
+      `Un dato que confunde a mucha gente: la Switch 2 **no tiene pantalla OLED**. Usa un panel LCD, más grande y de mayor resolución. Abajo está la comparación punto por punto, con las especificaciones publicadas por Nintendo, las publicaciones revisadas el 3 de diciembre de 2026 y lo que cuentan compradores de Argentina.`,
+    ],
+    quickPicks: [
+      { productMlaId: "MLA80242025", label: "La Switch 2 más fácil", labelColor: "purple", tagline: "Con Mario Kart World y 3 meses de Online, a {{precio:MLA80242025}}" },
+      { productMlaId: "MLA31000132", label: "La más accesible", labelColor: "green", tagline: "OLED con Super Mario Bros. Wonder, a {{precio:MLA31000132}}" },
+      { productMlaId: "MLA80242009", label: "Para fútbol", labelColor: "blue", tagline: "Switch 2 con EA Sports FC 27 en descarga, a {{precio:MLA80242009}}" },
+      { productMlaId: "MLA80069317", label: "Para el living", labelColor: "amber", tagline: "Switch 2 con Nintendo Switch Sports Resort, a {{precio:MLA80069317}}" },
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp", alt: `Caja de la consola Nintendo Switch 2 en combo con Mario Kart World`, imageSize: "hero" },
+
+      { type: "callout", calloutVariant: "tip", calloutTitle: "La respuesta rápida", content: `Para comprar consola nueva y usarla varios años, la [Switch 2 con Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025) ({{precio:MLA80242025}}). Para gastar bastante menos, la [Switch OLED con Super Mario Bros. Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132) ({{precio:MLA31000132}}). Si en casa se juega al fútbol, la [Switch 2 con EA Sports FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009) ({{precio:MLA80242009}}). Si la idea es jugar parados y en grupo, la [Switch 2 con Switch Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317) ({{precio:MLA80069317}}).` },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparación:** revisamos el 3 de diciembre de 2026 las cuatro publicaciones de la tienda oficial de Nintendo en Mercado Libre Argentina (precio, fotos de la caja, descripción y opiniones de compradores) y cruzamos las especificaciones con las fichas técnicas que publica Nintendo. No probamos las consolas en mano. Cuando la publicación y la caja o el fabricante no coinciden, lo decimos en la ficha de cada producto.` },
+
+      { type: "h2", title: `Switch 2 vs Switch OLED: las diferencias en una tabla`, id: "diferencias" },
+      { type: "p", content: `La Switch 2 gana en tamaño y resolución de pantalla, salida a la tele y memoria. La Switch OLED gana en contraste, precio, batería y peso.` },
+      { type: "table", headers: [`Característica`, `Switch OLED`, `Switch 2`], rows: [
+        [`Pantalla`, `7 pulgadas OLED, 720p`, `7,9 pulgadas LCD, 1080p, HDR y hasta 120 Hz`],
+        [`En el televisor`, `Hasta 1080p`, `Hasta 4K a 60 cuadros, según el juego`],
+        [`Memoria interna`, `64 GB`, `256 GB`],
+        [`Tarjeta para ampliar`, `microSD común, hasta 2 TB`, `Solo microSD Express, hasta 2 TB`],
+        [`Batería (estimada por Nintendo)`, `De 4,5 a 9 horas`, `De 2 a 6,5 horas`],
+        [`Peso con los controles`, `Unos 420 g`, `Unos 535 g`],
+        [`Controles`, `Joy-Con`, `Joy-Con 2, magnéticos y con función de mouse`],
+        [`Juegos`, `Catálogo de Switch`, `Juegos de Switch 2 y la mayoría de los de Switch`],
+      ] },
+
+      { type: "h2", title: `Cuánto cuesta cada combo en Argentina`, id: "precios" },
+      { type: "p", content: `La Switch OLED con juego cuesta {{precio:MLA31000132}} y la Switch 2 con Mario Kart World, {{precio:MLA80242025}}: son {{preciodif:MLA80242025:MLA31000132}} de diferencia. Los cuatro combos los publica la tienda oficial de Nintendo. El 3 de diciembre las publicaciones mostraban entre 12 y 18 cuotas al mismo precio con tarjeta Mercado Pago; la cantidad cambia según la tarjeta y el día, así que confirmala en el pago.` },
+      { type: "table", headers: [`Modelo`, `Precio`, `Juego incluido`, `3 meses de Online`, `Ideal para`], rows: [
+        [`[Switch OLED + Mario Wonder](https://meli.la/1jkRbKC)`, `{{precio:MLA31000132}}`, `Super Mario Bros. Wonder`, `Sí`, `Entrar a Nintendo gastando menos`],
+        [`[Switch 2 + Mario Kart World](https://meli.la/2BypFKy)`, `{{precio:MLA80242025}}`, `Mario Kart World`, `Sí`, `Jugar carreras en casa y en línea`],
+        [`[Switch 2 + EA Sports FC 27](https://meli.la/1TZhHRk)`, `{{precio:MLA80242009}}`, `EA Sports FC 27`, `No`, `Fútbol, en la tele o en la mano`],
+        [`[Switch 2 + Switch Sports Resort](https://meli.la/1jjEa43)`, `{{precio:MLA80069317}}`, `Nintendo Switch Sports Resort`, `Sí`, `Deportes con movimiento en grupo`],
+      ] },
+      { type: "p", content: `En los cuatro el juego es **en descarga**: no viene el cartucho. Si tenés cupón de Mercado Libre, revisá en el carrito si aplica a la publicación antes de contar con el descuento.` },
+
+      { type: "h2", title: `Los cuatro combos, uno por uno`, id: "combos" },
+      { type: "p", content: `Los tres combos de Switch 2 traen la misma consola y cambian el juego. El cuarto es la Switch OLED, la opción para gastar menos.` },
+
+      { type: "h3", title: `Switch 2 con Mario Kart World` },
+      { type: "p", content: `Es el combo más fácil de compartir. [Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025) admite hasta 4 jugadores en la misma consola, de 2 a 8 en juego local entre consolas y hasta 24 en línea, y pesa unos 22,3 GB. Para jugar de a cuatro en una sola consola hacen falta controles extra.` },
+      { type: "product-card", productMlaId: "MLA80242025", label: "La Switch 2 más fácil", labelColor: "purple", ranking: 1, description: `Switch 2 con el juego de carreras en descarga y 3 meses de Online. {{rating:MLA80242025}} estrellas en {{reviews:MLA80242025}} calificaciones, todavía pocas.` },
+
+      { type: "h3", title: `Switch OLED con Super Mario Bros. Wonder` },
+      { type: "p", content: `Es la generación anterior en su mejor versión. La [Switch OLED con Mario Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132) tiene colores y contraste que los compradores destacan, el juego pesa unos 3,7 GB y se juega de a cuatro. Dos avisos: la descripción de la publicación dice versión japonesa mientras la foto muestra la caja americana, y un comprador argentino cuenta que el cargador trae patas planas y necesitó adaptador.` },
+      { type: "product-card", productMlaId: "MLA31000132", label: "La más accesible", labelColor: "green", ranking: 2, description: `Pantalla OLED de 7 pulgadas, 64 GB, juego y 3 meses de Online. {{rating:MLA31000132}} estrellas en {{reviews:MLA31000132}} calificaciones acumuladas de varios países.` },
+
+      { type: "h3", title: `Switch 2 con EA Sports FC 27` },
+      { type: "p", content: `Para la casa donde el juego de siempre es el de fútbol. [EA Sports FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009) pesa unos 83,2 GB, casi un tercio de la memoria, y admite hasta 4 jugadores en una consola. Este combo **no incluye Nintendo Switch Online**, que se paga aparte para jugar en línea, y según la ficha de Nintendo el juego no admite guardado en la nube.` },
+      { type: "product-card", productMlaId: "MLA80242009", label: "Para fútbol", labelColor: "blue", ranking: 3, description: `Switch 2 con FC 27 completo en descarga. {{rating:MLA80242009}} estrellas en {{reviews:MLA80242009}} calificaciones, todavía pocas.` },
+
+      { type: "h3", title: `Switch 2 con Nintendo Switch Sports Resort` },
+      { type: "p", content: `El combo para moverse. [Switch Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317) trae 12 deportes con control por movimiento, pesa unos 10,3 GB y admite hasta 4 jugadores en la misma consola. La contra importante: **no se juega en modo portátil**, solo en la tele o con la consola apoyada en la mesa. Y con el par de Joy-Con 2 de la caja no alcanza para jugar de a cuatro.` },
+      { type: "product-card", productMlaId: "MLA80069317", label: "Para el living", labelColor: "amber", ranking: 4, description: `Switch 2 con deportes por movimiento y 3 meses de Online. {{rating:MLA80069317}} estrellas en {{reviews:MLA80069317}} calificaciones, todavía pocas.` },
+
+      { type: "h2", title: `Lo que vas a gastar después`, id: "gastos-extra" },
+      { type: "p", content: `El precio del combo no es el gasto total. Estos son los extras que conviene tener en la cuenta antes de comprar:` },
+      { type: "list", items: [
+        `**Tarjeta de memoria:** en la OLED los 64 GB se llenan rápido si comprás juegos digitales y sirve una microSD común. En la Switch 2 hay 256 GB, pero para ampliar hace falta una microSD Express, que no es la misma tarjeta.`,
+        `**Nintendo Switch Online:** los combos con Mario y con Sports Resort traen 3 meses; el de FC 27 no. En la caja de la OLED se aclara que la suscripción se renueva sola si no la cancelás.`,
+        `**Controles:** para jugar de a cuatro en una consola hay que sumar controles.`,
+        `**Adaptador de enchufe:** en la publicación de la OLED, un comprador argentino avisa que el transformador trae las dos patas rectas.`,
+        `**Juegos:** los de Nintendo no son baratos. Antes de comprar la consola, mirá cuánto salen los dos o tres que querés jugar.`,
+      ] },
+
+      { type: "h2", title: `Qué cuentan los compradores en Argentina`, id: "opiniones" },
+      { type: "p", content: `Las publicaciones de Switch 2 son recientes y tienen pocas opiniones, en su mayoría cortas. La de la OLED acumula {{reviews:MLA31000132}} calificaciones de varios años y países.` },
+      { type: "pull-quote", content: `Si son de argentina tengan en cuenta que van a necesitar un adaptador para conectar el transformador (el que viene tiene las dos patas rectas).`, attribution: `— Comprador de la Switch OLED con Mario Wonder, Argentina, septiembre 2026` },
+      { type: "pull-quote", content: `No queria comprarla todavia , pero ya habia comprado el zelda antes , asi q habia q aprovechar las 18 cuotas.`, attribution: `— Comprador de la Switch 2 con Mario Kart World, Argentina, noviembre 2026` },
+
+      { type: "h2", title: `Cuál conviene según tu caso`, id: "cual-conviene" },
+      { type: "list", items: [
+        `**Es la primera consola o es para chicos y el presupuesto es ajustado:** Switch OLED. Vas a gastar menos y el catálogo de Switch es enorme.`,
+        `**Querés la consola que va a recibir los juegos nuevos de Nintendo:** Switch 2.`,
+        `**Jugás mucho lejos del enchufe:** la OLED aguanta más según los datos de Nintendo y pesa menos.`,
+        `**Jugás casi siempre en una tele 4K:** Switch 2. La OLED se queda en 1080p y su pantalla no la vas a usar.`,
+        `**Ya tenés una Switch:** el salto vale si querés los juegos de Switch 2. La mayoría de los que ya compraste deberían funcionar, con excepciones que publica Nintendo.`,
+      ] },
+
+      { type: "verdict", content: `La compra más redonda hoy es la **[Switch 2 con Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025)** ({{precio:MLA80242025}}): consola nueva, un juego para compartir y 3 meses de Online. Si esa cifra no entra, la **[Switch OLED con Super Mario Bros. Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132)** ({{precio:MLA31000132}}) sigue siendo una buena entrada a Nintendo, sabiendo que es la generación anterior. Las versiones con **[FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009)** y con **[Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317)** son la misma consola: elegilas solo por el juego.` },
+    ],
+    faq: [
+      { question: `¿Qué diferencia hay entre la Nintendo Switch 2 y la Switch OLED?`, answer: `La Switch 2 tiene una pantalla más grande (7,9 pulgadas y 1080p contra 7 pulgadas y 720p), llega a 4K en la tele según el juego, trae 256 GB contra 64 GB y usa controles Joy-Con 2 magnéticos. La Switch OLED cuesta menos, pesa menos y su batería dura más.` },
+      { question: `¿La Switch 2 tiene pantalla OLED?`, answer: `No. La Nintendo Switch 2 usa una pantalla LCD de 7,9 pulgadas y 1080p, con HDR y hasta 120 Hz. La pantalla OLED es la del modelo anterior, de 7 pulgadas y 720p.` },
+      { question: `¿Cuánto cuesta la Nintendo Switch 2 en Argentina?`, answer: `En la tienda oficial de Nintendo en Mercado Libre, el combo de Switch 2 con Mario Kart World cuesta {{precio:MLA80242025}} el de EA Sports FC 27, {{precio:MLA80242009}}, y el de Switch Sports Resort, {{precio:MLA80069317}}. La Switch OLED con Super Mario Bros. Wonder cuesta {{precio:MLA31000132}}. Los precios cambian: confirmalos antes de pagar.` },
+      { question: `¿La Switch 2 sirve para los juegos de la Switch?`, answer: `La mayoría sí. Nintendo publica una lista de juegos de la Switch original que tienen problemas o no son compatibles, así que si hay uno que te importa, revisalo antes.` },
+      { question: `¿Sirve mi tarjeta microSD en la Switch 2?`, answer: `Para ampliar la memoria de juegos de la Switch 2 hace falta una microSD Express. Una microSD común, como la que usa la Switch OLED, no sirve para eso.` },
+      { question: `¿Hay que pagar Nintendo Switch Online para jugar?`, answer: `Para jugar solo o con otras personas en la misma consola, no. Para jugar en línea, la mayoría de los juegos pide la suscripción. Los combos con Super Mario Bros. Wonder, Mario Kart World y Sports Resort incluyen 3 meses; el de EA Sports FC 27 no.` },
+      { question: `¿Qué combo de Nintendo Switch 2 conviene?`, answer: `La consola es la misma en los tres. Mario Kart World es el más fácil de compartir, FC 27 tiene sentido si jugás al fútbol y Sports Resort si querés jugar parado y en grupo, aunque no funciona en modo portátil.` },
+    ],
+    internalLinks: [
+      { label: "Switch OLED con Super Mario Bros. Wonder: ficha y opiniones", href: "/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132" },
+      { label: "Switch 2 con Mario Kart World: ficha y opiniones", href: "/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025" },
+      { label: "Setup gamer: qué necesitás y cuánto sale armarlo", href: "/guias/gaming/setup-gamer" },
+      { label: "Mejor consola para jugar GTA 6", href: "/guias/gaming/mejor-consola-para-gta-6" },
+    ],
+    internalLinksTitle: "Fichas y guías relacionadas",
   },
 
   // ─────────────────────────────────────────────────────────

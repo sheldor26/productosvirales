@@ -123086,6 +123086,969 @@ Tiene sentido si buscás una notebook liviana para facultad, oficina, navegació
 
 curatedProducts.push(...curatedProductsHpOmnibook);
 
+// Nintendo Switch: 4 consolas de la tienda oficial de Nintendo (verificadas en vivo el 2026-12-03).
+const curatedProductsNintendoSwitch: Product[] = [
+  {
+    currency: "ARS",
+    brand: "Nintendo",
+    category: "Gaming",
+    categorySlug: "gaming",
+    condition: "new",
+    freeShipping: true,
+    visibility: "normal",
+    reviewsSampledAt: "2026-12-03",
+    priceUpdated: "2026-12-03",
+    priceLastChecked: "2026-12-03",
+    priceVerifiedAt: "2026-12-03",
+    priceStatus: "fresh",
+    id: "MLA31000132",
+    title: "Consola Nintendo Switch OLED + Super Mario Bros. Wonder + 3 meses de Online",
+    canonicalName: "Nintendo Switch OLED con Super Mario Bros. Wonder",
+    price: 799999,
+    originalPrice: 1039999,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_813812-MLA118587329809_102026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_813812-MLA118587329809_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_699521-MLA96862837805_102025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_826865-MLA95362769103_102025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_881387-MLU74196763344_012024-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_965595-MLU74196868692_012024-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_737995-MLA118586889683_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_708696-MLA117017294102_102026-F.webp"
+    ],
+    permalink: "https://www.mercadolibre.com.ar/p/MLA31000132",
+    affiliateUrl: "https://meli.la/1jkRbKC",
+    rating: 4.9,
+    reviewCount: 29002,
+    soldQuantity: 5000,
+    ratingBreakdown: {
+      five: "92.27%",
+      four: "5.07%",
+      three: "1.04%",
+      two: "0.29%",
+      one: "1.33%"
+    },
+    pastelColor: "var(--pastel-coral)",
+    description: "La Switch OLED con pantalla de 7 pulgadas, Super Mario Bros. Wonder en descarga y 3 meses de Nintendo Switch Online. {{rating:MLA31000132}} estrellas en {{reviews:MLA31000132}} calificaciones.",
+    seoTitle: "Switch OLED + Mario Wonder en Argentina: precio y contras",
+    metaDescription: "Nintendo Switch OLED con Super Mario Bros. Wonder y 3 meses de Online a {{precio:MLA31000132}}. Ojo con la descripción, la memoria de 64 GB y el enchufe.",
+    ogTitle: "Switch OLED con Mario Wonder: lo que conviene mirar antes de comprarla",
+    ogDescription: "{{rating:MLA31000132}} estrellas en {{reviews:MLA31000132}} calificaciones. Pantalla OLED de 7 pulgadas, 64 GB y 3 meses de Online.",
+    h1: "Nintendo Switch OLED con Super Mario Bros. Wonder: qué trae y qué mirar",
+    pros: [
+      "Es la forma más barata de la selección de entrar a Nintendo: {{precio:MLA31000132}} con un juego grande incluido",
+      "Pantalla OLED de 7 pulgadas: es lo que más destacan los compradores por colores y contraste",
+      "Híbrida: se usa en la mano, apoyada en la mesa o conectada al televisor con la base incluida",
+      "La base trae puerto de red para jugar con cable",
+      "Super Mario Bros. Wonder se juega de a cuatro en la misma consola",
+      "{{rating:MLA31000132}} estrellas en {{reviews:MLA31000132}} calificaciones, aunque la publicación acumula opiniones de años y de varios países"
+    ],
+    cons: [
+      "La descripción de la publicación dice versión japonesa y la foto muestra la caja americana: si te importa qué caja llega, preguntá antes de comprar",
+      "Un comprador argentino avisa que el cargador trae patas planas y hace falta adaptador",
+      "Los 64 GB quedan chicos si comprás juegos digitales: conviene sumar una microSD",
+      "La pantalla es 720p: los 1080p de la publicación son solo conectada al televisor",
+      "Un banner de la publicación habla de 12 meses de Online, pero el título y la caja dicen 3: contá con 3",
+      "Entre las opiniones de 1 y 2 estrellas hay fallas de carga, de base y cajas golpeadas, en su mayoría de otros países"
+    ],
+    verdict: "A {{precio:MLA31000132}} es la entrada sensata a Nintendo: pantalla OLED, Super Mario Bros. Wonder incluido y todo el catálogo de la Switch. Comprala sabiendo que es la generación anterior, que los 64 GB piden una microSD y que la descripción de la publicación no coincide del todo con la caja que muestra.",
+    articleBody: `## Qué es este combo
+
+Es la Nintendo Switch modelo OLED, blanca, con Super Mario Bros. Wonder en descarga y 3 meses de Nintendo Switch Online. Cuesta {{precio:MLA31000132}} y la publica la tienda oficial de Nintendo en Mercado Libre. La OLED es la versión más completa de la Switch original: no es la Switch 2.
+
+En la caja vienen la consola, los dos Joy-Con, el agarre, las correas, la base, el cable HDMI y el adaptador de corriente.
+
+## La pantalla OLED es la razón para elegirla
+
+La pantalla es de 7 pulgadas y resolución 1280 x 720. Un comprador que venía de la primera Switch lo cuenta así: "La pantalla es brutal a pesar de ser solo hd". Conectada al televisor sube hasta 1080p. Si pensás jugar siempre en la tele, buena parte de esa ventaja no la vas a usar: otro comprador dice que la pantalla no le cambió tanto porque juega casi todo el tiempo en el televisor.
+
+## Lo que la publicación dice mal o de forma confusa
+
+La descripción habla de versión japonesa y la ficha técnica marca comercialización japonesa, pero la foto principal es la caja americana, en inglés, francés y español. Varios compradores recibieron la caja en japonés y reportan que funciona igual: la consola permite elegir español al configurarla. La ficha técnica también declara conectividad 4G, y la Switch no tiene red móvil: solo Wi-Fi, Bluetooth y el puerto de red de la base.
+
+Sobre el servicio en línea, un banner dentro de la publicación menciona 12 meses, mientras el título y la caja dicen 3 meses. La caja además aclara que la suscripción se renueva sola si no la cancelás.
+
+## Memoria, enchufe y gastos que aparecen después
+
+Trae 64 GB y una parte la usa el sistema. Super Mario Bros. Wonder pesa unos 3,7 GB, así que al principio sobra, pero una compradora argentina recomienda sumar memoria SD si vas a comprar solo juegos digitales. Otro comprador avisa que el transformador tiene las dos patas rectas y necesitó adaptador. Y los juegos de Nintendo no son baratos: una opinión reciente celebra la consola y lamenta justamente eso.
+
+## OLED o Switch 2
+
+La diferencia de precio es grande: la [Switch 2 con Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025) cuesta {{precio:MLA80242025}}. Por esa plata tenés pantalla de 7,9 pulgadas y 1080p, salida 4K, 256 GB y los juegos exclusivos de Switch 2. Si tu presupuesto manda o la consola es para los chicos, la OLED resuelve. Si querés lo nuevo y jugar fútbol actual, mirá la [Switch 2 con EA Sports FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009); si la querés para moverte en el living, la [Switch 2 con Nintendo Switch Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317).
+
+## Para quién es y para quién no
+
+Es para vos si querés los juegos de Nintendo gastando menos, jugás bastante en modo portátil o buscás un regalo que ya venga con un juego. No es para vos si querés los exclusivos de Switch 2, si vas a bajar muchos juegos sin comprar una tarjeta o si te molesta no saber de antemano qué idioma tiene la caja. Ojo con los más chicos: un comprador advierte que los Joy-Con le parecen delicados.
+
+Si todavía estás dudando entre modelos, comparamos los cuatro combos en [Nintendo Switch 2 o Switch OLED: cuál conviene](/guias/gaming/nintendo-switch-2-vs-oled).`,
+    specs: [
+      {
+        label: "Marca",
+        value: "Nintendo"
+      },
+      {
+        label: "Modelo",
+        value: "Switch modelo OLED (HEG-001), blanca"
+      },
+      {
+        label: "Qué incluye",
+        value: "Consola, 2 Joy-Con, agarre, 2 correas, base, cable HDMI, adaptador de corriente, Super Mario Bros. Wonder en descarga y 3 meses de Switch Online"
+      },
+      {
+        label: "Pantalla",
+        value: "OLED táctil de 7 pulgadas, 1280 x 720"
+      },
+      {
+        label: "Salida a TV",
+        value: "Hasta 1080p por HDMI, máximo 60 cuadros por segundo"
+      },
+      {
+        label: "Almacenamiento",
+        value: "64 GB (una parte la usa el sistema)"
+      },
+      {
+        label: "Ampliación",
+        value: "microSD, microSDHC o microSDXC hasta 2 TB (se venden aparte)"
+      },
+      {
+        label: "Batería",
+        value: "4.310 mAh, entre 4,5 y 9 horas aproximadas según el juego"
+      },
+      {
+        label: "Tiempo de carga",
+        value: "Unas 3 horas con la consola en reposo"
+      },
+      {
+        label: "Peso",
+        value: "Unos 320 g sola y 420 g con los Joy-Con"
+      },
+      {
+        label: "Medidas",
+        value: "Unos 10,2 x 24,2 x 1,4 cm con los Joy-Con"
+      },
+      {
+        label: "Conectividad",
+        value: "Wi-Fi, Bluetooth 4.1 y puerto de red en la base"
+      },
+      {
+        label: "Juego incluido",
+        value: "Super Mario Bros. Wonder, descarga digital, unos 3,7 GB"
+      },
+      {
+        label: "Jugadores del juego incluido",
+        value: "De 1 a 4 en la misma consola; en línea con Nintendo Switch Online"
+      }
+    ],
+    faq: [
+      {
+        question: "¿Es la Switch 2?",
+        answer: "No. Es la Switch modelo OLED, la versión más completa de la generación anterior. Los juegos exclusivos de Switch 2 no funcionan en esta consola."
+      },
+      {
+        question: "¿Qué juego trae?",
+        answer: "Super Mario Bros. Wonder en formato de descarga, más 3 meses de Nintendo Switch Online. Para canjearlo necesitás cuenta Nintendo e internet."
+      },
+      {
+        question: "¿Son 3 o 12 meses de Nintendo Switch Online?",
+        answer: "El título de la publicación y la caja dicen 3 meses. Hay un banner que menciona 12, pero conviene contar con 3. La caja aclara que se renueva sola si no se cancela."
+      },
+      {
+        question: "¿Es la versión japonesa?",
+        answer: "La descripción y la ficha técnica dicen que sí, y la foto muestra la caja americana. Varios compradores recibieron la caja en japonés y la consola se configura en español. Si te importa, preguntá antes de comprar."
+      },
+      {
+        question: "¿Necesito adaptador para el enchufe?",
+        answer: "Un comprador argentino avisa que el transformador trae las dos patas rectas y necesitó adaptador. Conviene tener uno a mano."
+      },
+      {
+        question: "¿Alcanzan los 64 GB?",
+        answer: "Para pocos juegos digitales sí. Si vas a comprar varios, sumá una tarjeta microSD. Los juegos en cartucho ocupan mucho menos espacio."
+      },
+      {
+        question: "¿Pueden jugar dos personas con lo que trae?",
+        answer: "Sí en muchos juegos, usando un Joy-Con cada uno. Super Mario Bros. Wonder admite hasta cuatro en la misma consola, para lo que hacen falta controles extra."
+      }
+    ],
+    customerReviews: [
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2022",
+        useful: 378,
+        text: "La compré hace 11 meses y recién para de jugar para calificar mi experiencia, bueee re fanático de jugar era xd. En fin. Valió la pena por la experiencia de mi primer consola original de nintendo. Calidad en cada detalle. La pantalla oled es una locura lo hermoso que se ven los colores y denoche cuando le bajas el brillo se prolonga un poquito mas la duración de la batería."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "junio 2026",
+        useful: 8,
+        text: "Muy buena, vino con el código del juego que prometía y el online. Cooperativo stardew valley se traba a veces en modo dock, principalmente después de muchas horas de juego. Individual y jugando cosas indies, nunca un problema. La app de la eshop anda más o menos pero te deja usar tarjeta de arg y pagás en pesos con muy poco de impuesto."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "septiembre 2026",
+        useful: 6,
+        text: "La caja llegó con unos golpes mínimos, pero la consola en perfecto estado. Si son de argentina tengan en cuenta que van a necesitar un adaptador para conectar el transformador (el que viene tiene las dos patas rectas)."
+      },
+      {
+        rating: 2,
+        country: "Argentina",
+        date: "mayo 2026",
+        useful: 0,
+        text: "Al año exacto dejo de funcionar. No tuvo arreglo."
+      }
+    ],
+    aiReviewSummary: "Las opiniones destacan la pantalla OLED, la comodidad de pasar de portátil a televisor y que los juegos llegan según lo prometido. Los reparos que se repiten son la caja en japonés, el enchufe de patas planas, la memoria chica y el precio de los juegos. Las notas bajas incluyen fallas y cajas golpeadas, mayormente de compradores de otros países, en una publicación que acumula opiniones de varios años.",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Nintendo Switch OLED con Super Mario Bros. Wonder",
+      image: "https://http2.mlstatic.com/D_NQ_NP_2X_813812-MLA118587329809_102026-F.webp",
+      description: "Nintendo Switch modelo OLED de 64 GB con Super Mario Bros. Wonder en descarga y 3 meses de Nintendo Switch Online, publicada por la tienda oficial de Nintendo en Mercado Libre.",
+      brand: {
+        "@type": "Brand",
+        name: "Nintendo"
+      },
+      offers: {
+        "@type": "Offer",
+        url: "https://meli.la/1jkRbKC",
+        priceCurrency: "ARS",
+        price: 799999,
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition"
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        reviewCount: "29002"
+      }
+    },
+    relatedProducts: [
+      "MLA80242025",
+      "MLA80242009",
+      "MLA80069317"
+    ]
+  },
+  {
+    currency: "ARS",
+    brand: "Nintendo",
+    category: "Gaming",
+    categorySlug: "gaming",
+    condition: "new",
+    freeShipping: true,
+    visibility: "normal",
+    reviewsSampledAt: "2026-12-03",
+    priceUpdated: "2026-12-03",
+    priceLastChecked: "2026-12-03",
+    priceVerifiedAt: "2026-12-03",
+    priceStatus: "fresh",
+    id: "MLA80242025",
+    title: "Consola Nintendo Switch 2 + Mario Kart World + 3 meses de Switch Online",
+    canonicalName: "Nintendo Switch 2 con Mario Kart World",
+    mpn: "BGESKB6NE",
+    price: 1599999,
+    originalPrice: 1869999,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_915754-MLA119269198059_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_706781-MLA119269347133_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_820986-MLA119269257761_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_788680-MLA119269051635_102026-F.webp"
+    ],
+    permalink: "https://www.mercadolibre.com.ar/p/MLA80242025",
+    affiliateUrl: "https://meli.la/2BypFKy",
+    rating: 4.9,
+    reviewCount: 41,
+    soldQuantity: 100,
+    ratingBreakdown: {
+      five: "95.12%",
+      four: "2.44%",
+      three: "2.44%",
+      two: "0%",
+      one: "0%"
+    },
+    pastelColor: "var(--pastel-blue)",
+    description: "Nintendo Switch 2 de 256 GB con Mario Kart World en descarga y 3 meses de Nintendo Switch Online. {{rating:MLA80242025}} estrellas en {{reviews:MLA80242025}} calificaciones.",
+    seoTitle: "Switch 2 + Mario Kart World: precio en Argentina y contras",
+    metaDescription: "Nintendo Switch 2 con Mario Kart World y 3 meses de Online a {{precio:MLA80242025}}. Pantalla 1080p, 256 GB y lo que conviene saber antes de comprar.",
+    ogTitle: "Switch 2 con Mario Kart World: qué trae el combo",
+    ogDescription: "Pantalla de 7,9 pulgadas, salida 4K, 256 GB, Mario Kart World y 3 meses de Online.",
+    h1: "Nintendo Switch 2 con Mario Kart World: qué trae y para quién",
+    pros: [
+      "Trae el juego insignia de la consola, Mario Kart World, y 3 meses de Nintendo Switch Online",
+      "Pantalla de 7,9 pulgadas 1080p con hasta 120 Hz y salida 4K en la tele",
+      "256 GB internos, cuatro veces la memoria de la Switch OLED",
+      "Corre la mayoría de los juegos de la Switch original",
+      "Mario Kart World admite hasta 4 jugadores en una consola y hasta 24 en línea"
+    ],
+    cons: [
+      "El juego es en descarga, no viene en cartucho",
+      "La suscripción incluida se renueva sola al terminar los 3 meses si no la cancelás",
+      "La memoria solo se amplía con microSD Express: las tarjetas comunes no sirven para instalar juegos",
+      "La batería va de 2 a 6,5 horas según el juego",
+      "Para jugar de a cuatro hacen falta controles extra",
+      "Todavía pocas opiniones: {{reviews:MLA80242025}} calificaciones, la mayoría de pocas palabras"
+    ],
+    verdict: "A {{precio:MLA80242025}} es la Switch 2 para quien quiere jugar apenas la abre y juntarse a correr. Mario Kart World es el combo más fácil de compartir. Si no te interesan las carreras, mirá las otras dos versiones al mismo rango de precio.",
+    articleBody: `## Qué es este combo
+
+Es la Nintendo Switch 2 con la descarga completa de Mario Kart World y una suscripción individual de 3 meses a Nintendo Switch Online. Cuesta {{precio:MLA80242025}} y la publica la tienda oficial de Nintendo en Mercado Libre.
+
+La caja incluye la consola, los Joy-Con 2 azul claro y rojo claro, la base, el armazón para los controles, dos correas, el cable HDMI, el cable USB-C y el adaptador de corriente.
+
+## Qué cambia frente a la Switch anterior
+
+La pantalla crece a 7,9 pulgadas y 1080p, con frecuencia variable de hasta 120 Hz. En el televisor llega hasta 4K a 60 cuadros por segundo con juegos compatibles. El almacenamiento pasa a 256 GB y los Joy-Con 2 se acoplan con imán y pueden usarse como mouse en los juegos que lo soportan.
+
+## Mario Kart World, el motivo de este combo
+
+El juego admite de 1 a 4 jugadores en la misma consola y carreras en línea de hasta 24 corredores. Pesa unos 22,3 GB, así que deja bastante lugar libre. Para correr en línea hace falta la suscripción: los 3 meses vienen incluidos y después se paga aparte.
+
+## Lo que conviene saber antes de pagar
+
+El código del juego se canjea con una cuenta Nintendo e internet. La suscripción se renueva automáticamente al precio vigente salvo que la canceles, algo que la propia publicación aclara. Y si te vas a quedar sin espacio, las tarjetas tienen que ser microSD Express.
+
+## Las otras opciones de Switch 2
+
+Si en tu casa se juega al fútbol, la [Switch 2 con EA Sports FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009) cambia el juego por el EA Sports FC 27. Si buscan juegos para moverse en familia, la [Switch 2 con Nintendo Switch Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317) trae doce deportes. Y si el presupuesto no llega, la [Switch OLED con Super Mario Bros. Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132) sale {{precio:MLA31000132}}.
+
+## Para quién es y para quién no
+
+Es para vos si querés la consola nueva de Nintendo, tenés con quién correr o venís de la Switch y querés dar el salto. No es para vos si preferís los juegos en cartucho, si solo vas a jugar juegos de la generación anterior (ahí la OLED rinde por menos plata) o si Mario Kart no te dice nada.
+
+Si todavía estás dudando entre modelos, comparamos los cuatro combos en [Nintendo Switch 2 o Switch OLED: cuál conviene](/guias/gaming/nintendo-switch-2-vs-oled).`,
+    specs: [
+      {
+        label: "Marca",
+        value: "Nintendo"
+      },
+      {
+        label: "Modelo",
+        value: "Switch 2, bundle Mario Kart World (BGESKB6NE)"
+      },
+      {
+        label: "Qué incluye",
+        value: "Consola, Joy-Con 2, base, armazón, 2 correas, cable HDMI, cable USB-C, adaptador, Mario Kart World en descarga y 3 meses de Switch Online"
+      },
+      {
+        label: "Pantalla",
+        value: "LCD táctil de 7,9 pulgadas, 1920 x 1080, HDR10 y frecuencia variable hasta 120 Hz"
+      },
+      {
+        label: "Salida a TV",
+        value: "Hasta 4K a 60 cuadros por segundo, o 120 en 1080p y 1440p, según el juego y el televisor"
+      },
+      {
+        label: "Almacenamiento",
+        value: "256 GB internos (una parte la usa el sistema)"
+      },
+      {
+        label: "Ampliación",
+        value: "Solo tarjetas microSD Express, hasta 2 TB (se venden aparte)"
+      },
+      {
+        label: "Controles",
+        value: "Joy-Con 2 (izquierdo y derecho) con acople magnético y sensor tipo mouse"
+      },
+      {
+        label: "Batería",
+        value: "5.220 mAh, entre 2 y 6,5 horas aproximadas según el juego"
+      },
+      {
+        label: "Tiempo de carga",
+        value: "Unas 3 horas con la consola en reposo"
+      },
+      {
+        label: "Peso",
+        value: "Unos 400 g sola y 535 g con los Joy-Con 2"
+      },
+      {
+        label: "Medidas",
+        value: "Unos 11,6 x 27,2 x 1,4 cm con los Joy-Con 2 puestos"
+      },
+      {
+        label: "Conectividad",
+        value: "Wi-Fi 6, Bluetooth, puerto de red en la base y dos USB-C en la consola"
+      },
+      {
+        label: "Juegos de la Switch original",
+        value: "Compatible en formato físico y digital, con algunas excepciones"
+      },
+      {
+        label: "Juego incluido",
+        value: "Mario Kart World, descarga digital, unos 22,3 GB"
+      },
+      {
+        label: "Jugadores del juego incluido",
+        value: "1 a 4 en una consola, 2 a 8 en red local y hasta 24 en línea"
+      }
+    ],
+    faq: [
+      {
+        question: "¿Mario Kart World viene en cartucho?",
+        answer: "No. Este combo trae la descarga completa del juego. Necesitás cuenta Nintendo e internet para canjearla."
+      },
+      {
+        question: "¿Incluye Nintendo Switch Online?",
+        answer: "Sí, 3 meses de suscripción individual. Se renueva sola al precio vigente si no la cancelás."
+      },
+      {
+        question: "¿Cuántos pueden jugar?",
+        answer: "Hasta 4 en la misma consola y hasta 24 en línea. Para cuatro personas en una consola vas a necesitar controles extra."
+      },
+      {
+        question: "¿Puedo usar mis juegos de la Switch anterior?",
+        answer: "La mayoría sí, en formato físico y digital. Nintendo aclara que algunos títulos pueden no ser compatibles total o parcialmente."
+      },
+      {
+        question: "¿Qué memoria le puedo poner?",
+        answer: "Solo microSD Express, hasta 2 TB. Las microSD comunes no sirven para instalar juegos en la Switch 2."
+      },
+      {
+        question: "¿Cuánto dura la batería?",
+        answer: "Entre 2 y 6,5 horas aproximadas, según el juego, de acuerdo a Nintendo."
+      },
+      {
+        question: "¿Sale 4K en el televisor?",
+        answer: "Hasta 4K a 60 cuadros por segundo con la base y juegos y televisor compatibles. En modo portátil la resolución máxima es 1080p."
+      }
+    ],
+    customerReviews: [
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 2,
+        text: "Llego todo perfecto. Rapidisimo el traspaso de la swith lite a este modelo. La verdad un lujo."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 3,
+        text: "La consola es genial muy fluida !."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 0,
+        text: "No queria comprarla todavia , pero ya habia comprado el zelda antes , asi q habia q aprovechar las 18 cuotas. Es calidad , es nintendo."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "diciembre 2026",
+        useful: 0,
+        text: "Mi hijo quedo super feliz. Facul manejo."
+      }
+    ],
+    aiReviewSummary: "Las primeras opiniones son muy positivas: consola fluida, envío sin problemas y traspaso rápido desde una Switch anterior. Son pocas y breves, así que todavía no dicen nada sobre durabilidad.",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Nintendo Switch 2 con Mario Kart World",
+      image: "https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp",
+      description: "Nintendo Switch 2 de 256 GB con Mario Kart World en descarga y 3 meses de Nintendo Switch Online.",
+      brand: {
+        "@type": "Brand",
+        name: "Nintendo"
+      },
+      offers: {
+        "@type": "Offer",
+        url: "https://meli.la/2BypFKy",
+        priceCurrency: "ARS",
+        price: 1599999,
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition"
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        reviewCount: "41"
+      }
+    },
+    relatedProducts: [
+      "MLA80242009",
+      "MLA80069317",
+      "MLA31000132"
+    ]
+  },
+  {
+    currency: "ARS",
+    brand: "Nintendo",
+    category: "Gaming",
+    categorySlug: "gaming",
+    condition: "new",
+    freeShipping: true,
+    visibility: "normal",
+    reviewsSampledAt: "2026-12-03",
+    priceUpdated: "2026-12-03",
+    priceLastChecked: "2026-12-03",
+    priceVerifiedAt: "2026-12-03",
+    priceStatus: "fresh",
+    id: "MLA80242009",
+    title: "Consola Nintendo Switch 2 + EA Sports FC 27 (juego descargable)",
+    canonicalName: "Nintendo Switch 2 con EA Sports FC 27",
+    mpn: "BGESKB64D",
+    price: 1599999,
+    originalPrice: 1869999,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_891780-MLA118776556471_102026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_891780-MLA118776556471_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_618493-MLA118420948920_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_687116-MLA118420830990_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_982132-MLA118420331378_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_881218-MLA118421008216_102026-F.webp"
+    ],
+    permalink: "https://www.mercadolibre.com.ar/p/MLA80242009",
+    affiliateUrl: "https://meli.la/1TZhHRk",
+    rating: 5.0,
+    reviewCount: 22,
+    soldQuantity: 100,
+    ratingBreakdown: {
+      five: "95.45%",
+      four: "4.55%",
+      three: "0%",
+      two: "0%",
+      one: "0%"
+    },
+    pastelColor: "var(--pastel-green)",
+    description: "Nintendo Switch 2 de 256 GB con EA Sports FC 27 en descarga. {{rating:MLA80242009}} estrellas en {{reviews:MLA80242009}} calificaciones.",
+    seoTitle: "Switch 2 + EA Sports FC 27: precio en Argentina y contras",
+    metaDescription: "Nintendo Switch 2 con EA Sports FC 27 a {{precio:MLA80242009}}. El juego pesa 83 GB, jugar en línea pide suscripción aparte y no guarda en la nube.",
+    ogTitle: "Switch 2 con FC 27: lo que la publicación no cuenta",
+    ogDescription: "El juego ocupa unos 83 GB de los 256 y jugar en línea requiere Nintendo Switch Online, que no viene incluido.",
+    h1: "Nintendo Switch 2 con EA Sports FC 27: el combo futbolero",
+    pros: [
+      "Trae EA Sports FC 27 completo en descarga",
+      "Fútbol portátil: se juega en la tele o en la mano",
+      "Hasta 4 jugadores en una misma consola",
+      "Pantalla de 7,9 pulgadas 1080p y salida 4K en la tele, según el juego",
+      "256 GB internos y compatibilidad con la mayoría de los juegos de la Switch original"
+    ],
+    cons: [
+      "El juego pesa unos 83,2 GB: se lleva casi un tercio de la memoria",
+      "No incluye Nintendo Switch Online, necesario para jugar en línea",
+      "Según la ficha de Nintendo, el juego no admite guardado en la nube",
+      "La publicación no tiene descripción: no detalla el contenido de la caja",
+      "El juego es en descarga y pide una conexión que aguante bajar más de 80 GB",
+      "Pocas opiniones todavía: {{reviews:MLA80242009}} calificaciones"
+    ],
+    verdict: "A {{precio:MLA80242009}} tiene sentido si en tu casa el juego de siempre es el de fútbol y querés llevarlo a todos lados. Hacé la cuenta completa: vas a sumar la suscripción para jugar en línea y, tarde o temprano, una tarjeta microSD Express.",
+    articleBody: `## Qué es este combo
+
+Es la Nintendo Switch 2 con un código de descarga de EA Sports FC 27. Cuesta {{precio:MLA80242009}} y la publica la tienda oficial de Nintendo en Mercado Libre. La publicación no trae descripción, así que lo que sigue sale de la foto de la caja, de la ficha de la publicación y de los datos oficiales de Nintendo.
+
+## La consola
+
+Es la misma Switch 2 de los otros combos: pantalla de 7,9 pulgadas 1080p, salida hasta 4K en el televisor con juegos compatibles, 256 GB y Joy-Con 2 que se acoplan con imán. Se usa conectada a la tele, apoyada en la mesa o en la mano.
+
+## El juego pesa mucho
+
+Nintendo informa unos 83,2 GB para EA Sports FC 27 en Switch 2. Sobre 256 GB, de los que el sistema ya reserva una parte, es un espacio enorme. Si pensás sumar varios juegos, presupuestá una microSD Express, porque las tarjetas comunes no sirven para instalarlos.
+
+## En línea y partidas guardadas
+
+Para jugar en línea hace falta Nintendo Switch Online y una cuenta Nintendo, y este combo no incluye la suscripción. Además, la ficha de Nintendo indica que el juego no admite guardado en la nube. En la misma consola juegan de 1 a 4 personas.
+
+## Contra los otros combos de Switch 2
+
+La [Switch 2 con Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025) cuesta {{precio:MLA80242025}} y suma 3 meses de Online con un juego bastante más liviano. La [Switch 2 con Nintendo Switch Sports Resort](/producto/consola-nintendo-switch-2-nintendo-switch-sports-resort-3-meses-de-online-mla80069317) también incluye 3 meses y apunta a jugar en familia. Esta versión se justifica por una sola cosa: querer el fútbol. Si no, las otras dos entregan más en la caja. Y si querés gastar menos, está la [Switch OLED con Super Mario Bros. Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132), aunque FC 27 no viene con ella.
+
+## Para quién es y para quién no
+
+Es para vos si el fútbol es lo que más vas a jugar y valorás jugarlo fuera de casa. No es para vos si tu internet es lento o con límite de datos, si esperabas jugar en línea sin pagar nada más o si ya tenés una consola de sobremesa donde jugarlo y no necesitás la portabilidad.
+
+Si todavía estás dudando entre modelos, comparamos los cuatro combos en [Nintendo Switch 2 o Switch OLED: cuál conviene](/guias/gaming/nintendo-switch-2-vs-oled).`,
+    specs: [
+      {
+        label: "Marca",
+        value: "Nintendo"
+      },
+      {
+        label: "Modelo",
+        value: "Switch 2, bundle EA Sports FC 27 (BGESKB64D)"
+      },
+      {
+        label: "Qué incluye",
+        value: "Consola Switch 2 con sus controles y base, y EA Sports FC 27 en descarga. No incluye Nintendo Switch Online"
+      },
+      {
+        label: "Pantalla",
+        value: "LCD táctil de 7,9 pulgadas, 1920 x 1080, HDR10 y frecuencia variable hasta 120 Hz"
+      },
+      {
+        label: "Salida a TV",
+        value: "Hasta 4K a 60 cuadros por segundo, o 120 en 1080p y 1440p, según el juego y el televisor"
+      },
+      {
+        label: "Almacenamiento",
+        value: "256 GB internos (una parte la usa el sistema)"
+      },
+      {
+        label: "Ampliación",
+        value: "Solo tarjetas microSD Express, hasta 2 TB (se venden aparte)"
+      },
+      {
+        label: "Controles",
+        value: "Joy-Con 2 (izquierdo y derecho) con acople magnético y sensor tipo mouse"
+      },
+      {
+        label: "Batería",
+        value: "5.220 mAh, entre 2 y 6,5 horas aproximadas según el juego"
+      },
+      {
+        label: "Tiempo de carga",
+        value: "Unas 3 horas con la consola en reposo"
+      },
+      {
+        label: "Peso",
+        value: "Unos 400 g sola y 535 g con los Joy-Con 2"
+      },
+      {
+        label: "Medidas",
+        value: "Unos 11,6 x 27,2 x 1,4 cm con los Joy-Con 2 puestos"
+      },
+      {
+        label: "Conectividad",
+        value: "Wi-Fi 6, Bluetooth, puerto de red en la base y dos USB-C en la consola"
+      },
+      {
+        label: "Juegos de la Switch original",
+        value: "Compatible en formato físico y digital, con algunas excepciones"
+      },
+      {
+        label: "Juego incluido",
+        value: "EA Sports FC 27, descarga digital, unos 83,2 GB"
+      },
+      {
+        label: "Jugadores del juego incluido",
+        value: "1 a 4 en una consola, 2 en red local y hasta 100 en línea"
+      },
+      {
+        label: "Guardado en la nube",
+        value: "El juego no lo admite"
+      }
+    ],
+    faq: [
+      {
+        question: "¿El FC 27 viene en cartucho?",
+        answer: "No. La caja indica descarga del juego completo. Necesitás cuenta Nintendo e internet."
+      },
+      {
+        question: "¿Cuánto espacio ocupa?",
+        answer: "Unos 83,2 GB según Nintendo. Es mucho para una consola de 256 GB."
+      },
+      {
+        question: "¿Puedo jugar en línea sin pagar?",
+        answer: "No. Hace falta Nintendo Switch Online, que este combo no incluye."
+      },
+      {
+        question: "¿Trae Nintendo Switch Online de regalo?",
+        answer: "No figura ni en el título ni en la caja. Los combos con Mario Kart World y con Sports Resort sí incluyen 3 meses."
+      },
+      {
+        question: "¿Se guarda la partida en la nube?",
+        answer: "Según la ficha de Nintendo, este juego no admite guardado en la nube."
+      },
+      {
+        question: "¿Cuántos juegan en una misma consola?",
+        answer: "De 1 a 4. Para más de dos personas vas a necesitar controles extra."
+      }
+    ],
+    customerReviews: [
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 27,
+        text: "Soy nuevo en el mundo nintendo y la verdad que es un espectáculo está consola. El hecho de que se pueda jugar remoto es una genialidad. Muy conforme, hice una excelente compra."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 4,
+        text: "Es hermosa! la conseguí en 18 cuotas, y estoy chocha!."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 11,
+        text: "Bueno. Ya sabemos lo que es. Espectacular."
+      }
+    ],
+    aiReviewSummary: "Las pocas opiniones son muy buenas: conformidad con la consola, la entrega y las cuotas. Ninguna habla todavía del peso del juego ni del juego en línea.",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Nintendo Switch 2 con EA Sports FC 27",
+      image: "https://http2.mlstatic.com/D_NQ_NP_2X_891780-MLA118776556471_102026-F.webp",
+      description: "Nintendo Switch 2 de 256 GB con EA Sports FC 27 en descarga.",
+      brand: {
+        "@type": "Brand",
+        name: "Nintendo"
+      },
+      offers: {
+        "@type": "Offer",
+        url: "https://meli.la/1TZhHRk",
+        priceCurrency: "ARS",
+        price: 1599999,
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition"
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "5.0",
+        reviewCount: "22"
+      }
+    },
+    relatedProducts: [
+      "MLA80242025",
+      "MLA80069317",
+      "MLA31000132"
+    ]
+  },
+  {
+    currency: "ARS",
+    brand: "Nintendo",
+    category: "Gaming",
+    categorySlug: "gaming",
+    condition: "new",
+    freeShipping: true,
+    visibility: "normal",
+    reviewsSampledAt: "2026-12-03",
+    priceUpdated: "2026-12-03",
+    priceLastChecked: "2026-12-03",
+    priceVerifiedAt: "2026-12-03",
+    priceStatus: "fresh",
+    id: "MLA80069317",
+    title: "Consola Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 meses de Online",
+    canonicalName: "Nintendo Switch 2 con Nintendo Switch Sports Resort",
+    mpn: "BGESKB6ND",
+    price: 1599999,
+    originalPrice: 1869999,
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_870257-MLA118460300957_092026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_870257-MLA118460300957_092026-F.webp"
+    ],
+    permalink: "https://www.mercadolibre.com.ar/p/MLA80069317",
+    affiliateUrl: "https://meli.la/1jjEa43",
+    rating: 5.0,
+    reviewCount: 22,
+    soldQuantity: 100,
+    ratingBreakdown: {
+      five: "95.45%",
+      four: "4.55%",
+      three: "0%",
+      two: "0%",
+      one: "0%"
+    },
+    pastelColor: "var(--pastel-amber)",
+    description: "Nintendo Switch 2 de 256 GB con Nintendo Switch Sports Resort en descarga y 3 meses de Nintendo Switch Online. {{rating:MLA80069317}} estrellas en {{reviews:MLA80069317}} calificaciones.",
+    seoTitle: "Switch 2 + Switch Sports Resort: precio y qué deportes trae",
+    metaDescription: "Nintendo Switch 2 con Switch Sports Resort y 3 meses de Online a {{precio:MLA80069317}}. 12 deportes con movimiento, pero no se juega en modo portátil.",
+    ogTitle: "Switch 2 con Sports Resort: 12 deportes para jugar en familia",
+    ogDescription: "Tenis, bowling, arco, básquet y más con control por movimiento. Incluye 3 meses de Online.",
+    h1: "Nintendo Switch 2 con Switch Sports Resort: para jugar moviéndose",
+    pros: [
+      "12 deportes con control por movimiento: tenis, bowling, arco, boxeo, vóley, tenis de mesa, básquet, golf, pulgares, avión a hélice, skate y lanchas",
+      "Hasta 4 jugadores en la misma consola",
+      "Incluye 3 meses de Nintendo Switch Online",
+      "El juego pesa unos 10,3 GB y deja casi toda la memoria libre",
+      "Textos disponibles en español latinoamericano"
+    ],
+    cons: [
+      "El juego no admite modo portátil: se juega en la tele o con la consola apoyada",
+      "Con el par de Joy-Con 2 de la caja no alcanza para jugar de a cuatro",
+      "El juego es en descarga, no viene en cartucho",
+      "La publicación tiene una sola foto y una descripción genérica, con una memoria RAM mal cargada",
+      "Pocas opiniones todavía: {{reviews:MLA80069317}} calificaciones"
+    ],
+    verdict: "A {{precio:MLA80069317}} es el combo para el living: pararse, mover el control y que juegue cualquiera de la casa. Dejalo pasar si querés la consola sobre todo para usarla en la mano, porque este juego no funciona así.",
+    articleBody: `## Qué es este combo
+
+Es la Nintendo Switch 2 con la descarga de Nintendo Switch Sports Resort y 3 meses de Nintendo Switch Online. Cuesta {{precio:MLA80069317}} y la publica la tienda oficial de Nintendo en Mercado Libre. El juego salió el 22 de octubre de 2026 y es exclusivo de Switch 2.
+
+## Los 12 deportes
+
+Según Nintendo: tenis, bowling, tiro con arco, boxeo, vóley, tenis de mesa, básquet, golf, lucha de pulgares, avión a hélice, skate y lanchas. Se juega con control por movimiento usando los Joy-Con 2 de la caja.
+
+## Cuántos juegan y con qué
+
+En la misma consola participan hasta 4 personas, y en línea hay partidas de hasta 16 jugadores, según el deporte. La caja trae un par de Joy-Con 2, así que para sumar a toda la familia vas a necesitar controles extra. Antes de arrancar, usá siempre las correas.
+
+## Lo que la publicación no aclara bien
+
+La descripción es genérica, hay una sola foto y la ficha declara 256 GB de memoria RAM: esos 256 GB son de almacenamiento. Tampoco avisa algo importante que sí figura en Nintendo: el juego admite modo televisor y modo sobremesa, no modo portátil.
+
+## La consola y sus alternativas
+
+Es la misma Switch 2 de los otros combos: pantalla de 7,9 pulgadas 1080p, salida hasta 4K con juegos compatibles y 256 GB. Si preferís carreras, la [Switch 2 con Mario Kart World](/producto/consola-nintendo-switch-2-mario-kart-world-3-meses-de-switch-online-mla80242025) cuesta {{precio:MLA80242025}}; si lo tuyo es el fútbol, la [Switch 2 con EA Sports FC 27](/producto/consola-nintendo-switch-2-ea-sports-fc-27-juego-descargable-mla80242009). Con menos presupuesto, la [Switch OLED con Super Mario Bros. Wonder](/producto/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-de-online-mla31000132) sale {{precio:MLA31000132}}.
+
+## Para quién es y para quién no
+
+Es para vos si la consola va a estar en el living y la van a usar chicos y grandes juntos. No es para vos si buscás una portátil para viajes, si no tenés espacio para moverte frente al televisor o si querés juegos largos para jugar solo, aunque el juego tiene un modo para un jugador.
+
+Si todavía estás dudando entre modelos, comparamos los cuatro combos en [Nintendo Switch 2 o Switch OLED: cuál conviene](/guias/gaming/nintendo-switch-2-vs-oled).`,
+    specs: [
+      {
+        label: "Marca",
+        value: "Nintendo"
+      },
+      {
+        label: "Modelo",
+        value: "Switch 2, bundle Sports Resort (BGESKB6ND)"
+      },
+      {
+        label: "Qué incluye",
+        value: "Consola Switch 2 con sus controles y base, Nintendo Switch Sports Resort en descarga y 3 meses de Switch Online"
+      },
+      {
+        label: "Pantalla",
+        value: "LCD táctil de 7,9 pulgadas, 1920 x 1080, HDR10 y frecuencia variable hasta 120 Hz"
+      },
+      {
+        label: "Salida a TV",
+        value: "Hasta 4K a 60 cuadros por segundo, o 120 en 1080p y 1440p, según el juego y el televisor"
+      },
+      {
+        label: "Almacenamiento",
+        value: "256 GB internos (una parte la usa el sistema)"
+      },
+      {
+        label: "Ampliación",
+        value: "Solo tarjetas microSD Express, hasta 2 TB (se venden aparte)"
+      },
+      {
+        label: "Controles",
+        value: "Joy-Con 2 (izquierdo y derecho) con acople magnético y sensor tipo mouse"
+      },
+      {
+        label: "Batería",
+        value: "5.220 mAh, entre 2 y 6,5 horas aproximadas según el juego"
+      },
+      {
+        label: "Tiempo de carga",
+        value: "Unas 3 horas con la consola en reposo"
+      },
+      {
+        label: "Peso",
+        value: "Unos 400 g sola y 535 g con los Joy-Con 2"
+      },
+      {
+        label: "Medidas",
+        value: "Unos 11,6 x 27,2 x 1,4 cm con los Joy-Con 2 puestos"
+      },
+      {
+        label: "Conectividad",
+        value: "Wi-Fi 6, Bluetooth, puerto de red en la base y dos USB-C en la consola"
+      },
+      {
+        label: "Juegos de la Switch original",
+        value: "Compatible en formato físico y digital, con algunas excepciones"
+      },
+      {
+        label: "Juego incluido",
+        value: "Nintendo Switch Sports Resort, descarga digital, unos 10,3 GB"
+      },
+      {
+        label: "Jugadores del juego incluido",
+        value: "1 a 4 en una consola; en línea hasta 16, según el deporte"
+      },
+      {
+        label: "Modos admitidos por el juego",
+        value: "Televisor y sobremesa (sin modo portátil)"
+      }
+    ],
+    faq: [
+      {
+        question: "¿Qué deportes trae?",
+        answer: "Doce: tenis, bowling, tiro con arco, boxeo, vóley, tenis de mesa, básquet, golf, lucha de pulgares, avión a hélice, skate y lanchas."
+      },
+      {
+        question: "¿Se puede jugar en modo portátil?",
+        answer: "No este juego. Nintendo indica modo televisor y modo sobremesa. La consola sí es portátil para otros juegos."
+      },
+      {
+        question: "¿Cuántos controles necesito?",
+        answer: "La caja trae un par de Joy-Con 2. Para jugar de a cuatro vas a necesitar controles extra."
+      },
+      {
+        question: "¿Incluye Nintendo Switch Online?",
+        answer: "Sí, 3 meses. Después se paga aparte para seguir jugando en línea."
+      },
+      {
+        question: "¿El juego está en español?",
+        answer: "Nintendo lista español latinoamericano entre los idiomas disponibles."
+      },
+      {
+        question: "¿Viene en cartucho?",
+        answer: "No, es descarga digital de unos 10,3 GB."
+      }
+    ],
+    customerReviews: [
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 9,
+        text: "Que locura de consola. Es pura diversión. Recomendada con ojos cerrados."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "diciembre 2026",
+        useful: 0,
+        text: "Excelente fácil de configurar."
+      },
+      {
+        rating: 5,
+        country: "Argentina",
+        date: "noviembre 2026",
+        useful: 6,
+        text: "Mejor de lo que esperaba."
+      }
+    ],
+    aiReviewSummary: "Opiniones muy positivas pero escasas y cortas: destacan la diversión y la facilidad de configuración. Todavía no hay comentarios sobre el control por movimiento ni sobre la durabilidad.",
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Nintendo Switch 2 con Nintendo Switch Sports Resort",
+      image: "https://http2.mlstatic.com/D_NQ_NP_2X_870257-MLA118460300957_092026-F.webp",
+      description: "Nintendo Switch 2 de 256 GB con Nintendo Switch Sports Resort en descarga y 3 meses de Nintendo Switch Online.",
+      brand: {
+        "@type": "Brand",
+        name: "Nintendo"
+      },
+      offers: {
+        "@type": "Offer",
+        url: "https://meli.la/1jjEa43",
+        priceCurrency: "ARS",
+        price: 1599999,
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition"
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "5.0",
+        reviewCount: "22"
+      }
+    },
+    relatedProducts: [
+      "MLA80242025",
+      "MLA80242009",
+      "MLA31000132"
+    ]
+  },
+];
+
+curatedProducts.push(...curatedProductsNintendoSwitch);
+
 export const categoryPastels: Record<string, string> = {
   cocina: 'var(--pastel-coral)',
   hogar: 'var(--pastel-amber)',

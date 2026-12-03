@@ -1,5 +1,15 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-03 — Guía nueva `nintendo-switch-2-vs-oled` (silo gaming) + 4 fichas de Nintendo Switch
+
+Origen: Rally Nintendo de Mercado Libre Afiliados (5/12 al 19/12). El sitio no tenía ficha ni guía de Switch.
+
+**Baseline:** URL nueva, sin datos en Search Console (tampoco había impresiones para las queries de Switch, sin canibalización). Keyword Planner AR: "nintendo switch 2" 40.500/mes, "nintendo switch oled" 4.400, "nintendo switch precio" 1.300, "nintendo switch 2 precio" 880.
+
+**Qué se publicó:** guía comparativa con los 4 combos de la tienda oficial (MLA80242025, MLA31000132, MLA80242009, MLA80069317), fichas nuevas, bloque Switch en la portada y en /enlaces, y links desde `setup-gamer`, `auriculares-gamer` y `mejor-consola-para-gta-6` (en esta última solo un link relacionado; título, meta y respuesta directa sin tocar).
+
+**A medir:** impresiones y clics de la guía y las fichas desde el 10/12; clics de afiliado con `home-switch` y `enlaces-switch`. Con la autoridad actual no se espera posicionar durante el rally.
+
 ## 2026-11-02 — Refresh de `cargador-portatil` (pilar tech) — el Energizer con visor LCD quedó sin stock, y una baja de precio del Xiaomi rompió dos superlativos del Gadnic
 
 Origen: último guía del backlog "vencidas con más afiliados" del día (111 días, 9 afiliados), tras `tensiometro-digital`. Verifiqué en vivo los 6 productos activos con el Chrome del usuario.

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { baseOpenGraph } from "@/lib/site-og";
 import { AffiliateLink } from "@/components/affiliate/AffiliateLink";
+import { SwitchBlock } from "@/components/feed/SwitchBlock";
 import { socialPosts } from "@/data/social-posts";
 import { couponDiscountFor, getApplicableCoupon } from "@/lib/coupons";
 import type { SocialPost } from "@/lib/types";
@@ -177,6 +178,10 @@ export default function EnlacesPage() {
           Lo que posteamos hoy
         </span>
       </h1>
+
+      <div className="w-full mb-6">
+        <SwitchBlock variant="bio" />
+      </div>
 
       <div className="w-full flex flex-col gap-4">
         {recentPosts.length === 0 && (

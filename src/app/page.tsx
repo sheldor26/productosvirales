@@ -8,6 +8,7 @@ import { ProductGrid } from "@/components/products/ProductGrid";
 import { RecentlyViewed } from "@/components/products/RecentlyViewed";
 import { PriceAlert } from "@/components/widgets/PriceAlert";
 import { HomeFAQ } from "@/components/feed/HomeFAQ";
+import { SwitchBlock } from "@/components/feed/SwitchBlock";
 import { getRotatedVisibleProducts, makeRotationSeed, seededShuffle, toFeedCard, toCardProduct } from "@/lib/products";
 import { getPublishedGuides } from "@/data/guides";
 
@@ -104,6 +105,10 @@ export default function Home() {
       />
 
       <HeroBanner />
+
+      <div className="mt-6 md:mt-8">
+        <SwitchBlock variant="home" />
+      </div>
 
       <div className="mt-6 md:mt-8">
         {/* Se esconde sola en la primera visita (sin historial todavía) — no
