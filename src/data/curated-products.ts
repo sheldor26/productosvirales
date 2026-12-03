@@ -30254,8 +30254,9 @@ La Iberia Pronto cumple para la limpieza rápida y de mantenimiento, y el cepill
     metaDescription: "Mopa spray de cabezal doble que sirve para pisos y también vidrios o azulejos. Buena para mantenimiento sin balde; pocas reseñas todavía.",
     price: 69601,
     priceUpdated: "2026-07-02",
-    priceLastChecked: "2026-07-20",
+    priceLastChecked: "2026-12-02",
     priceStatus: "out_of_stock",
+    visibility: "deprioritized",
     originalPrice: 99431,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_791700-MLA96062836097_102025-F.webp',
@@ -30288,32 +30289,32 @@ La Iberia Pronto cumple para la limpieza rápida y de mantenimiento, y el cepill
       "Microfibra que hay que lavar y, en mopas spray, conviene tener repuestos",
       "No reemplaza baldear en suciedad pesada",
     ],
-    verdict: "Una mopa spray con cabezal doble que sirve para pisos y también para superficies verticales como vidrios y azulejos. La propuesta es buena para el mantenimiento sin balde; con pocas reseñas todavía, conviene mirarla como opción práctica más que comprobada a largo plazo.",
-    articleBody: `La Pearl Spray Mop es una mopa con rociador de cabezal doble, pensada para limpiar pisos y también superficies como espejos, azulejos, ventanas y mamparas sin usar químicos. Todavía tiene pocas calificaciones, así que esta nota se apoya en lo que ofrece el producto más que en un patrón de reseñas.
+    verdict: "Sin stock verificado el 2026-12-02. Era una mopa spray con cabezal doble que servía para pisos y también para superficies verticales como vidrios y azulejos: una propuesta práctica para el mantenimiento sin balde.",
+    articleBody: `## Sin stock desde diciembre de 2026
 
-## Cómo funciona el rociador
+Verificado en vivo el 2026-12-02: la publicación no tiene stock disponible. Dejamos esta ficha online por si vuelve a reponerse. Para mopas con rociador alternativas, mirá [más en hogar](/categoria/hogar).
 
-El sistema es el de cualquier mopa spray: cargás el tanque con agua, rociás con el gatillo justo delante del paño y pasás la microfibra. No necesitás balde ni andar escurriendo trapos. La diferencia de este modelo es el cabezal doble, que cubre más superficie en cada pasada y se puede usar de los dos lados.
+La Pearl Spray Mop era una mopa con rociador de cabezal doble, pensada para limpiar pisos y también superficies como espejos, azulejos, ventanas y mamparas sin usar químicos. Todavía tenía pocas calificaciones cuando se reseñó, así que esta nota se apoya en lo que ofrecía el producto más que en un patrón de reseñas.
 
-## En qué pisos rinde
+## Cómo funcionaba el rociador
 
-Sirve para el mantenimiento de pisos lisos como cerámica y flotante. Como la microfibra trabaja con poca agua, también la podés usar en azulejos, mamparas y vidrios bajos, que es donde se diferencia de una mopa común. Como con toda mopa spray, conviene barrer o aspirar antes: está pensada para mantener, no para levantar tierra gruesa ni reemplazar un baldeado cuando la suciedad es pesada.
+El sistema era el de cualquier mopa spray: se cargaba el tanque con agua, se rociaba con el gatillo justo delante del paño y se pasaba la microfibra. No hacía falta balde ni andar escurriendo trapos. La diferencia de este modelo era el cabezal doble, que cubría más superficie en cada pasada y se podía usar de los dos lados.
 
-## Qué dicen los compradores
+## En qué pisos rendía
 
-Acá conviene ser honesto: el producto todavía tiene muy pocas calificaciones, así que no hay un patrón sólido de opiniones para resumir. Lo que se puede decir es lo que promete la ficha: limpieza rápida sin balde y sin químicos, apoyada en el cabezal doble de microfibra. Cuando se sume más volumen de reseñas, va a poder leerse mejor cómo aguanta con el uso.
+Servía para el mantenimiento de pisos lisos como cerámica y flotante. Como la microfibra trabajaba con poca agua, también se podía usar en azulejos, mamparas y vidrios bajos, que es donde se diferenciaba de una mopa común. Como con toda mopa spray, convenía barrer o aspirar antes: estaba pensada para mantener, no para levantar tierra gruesa ni reemplazar un baldeado cuando la suciedad era pesada.
 
-## Para quién conviene
+## Qué decían los compradores
 
-Conviene si buscás una mopa con rociador versátil para mantener pisos y de paso pasar por vidrios o azulejos, y no te molesta ser de los primeros en probarla. No conviene si querés comprar con muchas reseñas que respalden la durabilidad, o si necesitás algo para suciedad pesada que solo sale baldeando. Para ver otras opciones, mirá [más en hogar](/categoria/hogar).
+El producto tenía muy pocas calificaciones cuando se reseñó, así que no llegó a formarse un patrón sólido de opiniones.
 
 ## En resumen
 
-La Pearl Spray Mop es una mopa spray de cabezal doble con una propuesta práctica: limpiar pisos y superficies sin balde ni químicos. Como todavía tiene pocas reseñas, conviene tomarla como una opción interesante para el mantenimiento, sabiendo que la prueba del tiempo está pendiente.`,
+La Pearl Spray Mop era una mopa spray de cabezal doble con una propuesta práctica: limpiar pisos y superficies sin balde ni químicos. Si vuelve a tener stock, actualizamos esta ficha.`,
     faq: [
-      { question: "¿Sirve para vidrios y azulejos?", answer: "Sí, la ficha la presenta para pisos, espejos, azulejos, ventanas y mamparas. Como trabaja con microfibra y poca agua, sirve para superficies verticales además del piso." },
-      { question: "¿Necesito usar químicos?", answer: "Está pensada para usar solo con agua, sin químicos. Igual podés agregar un poco de detergente o limpiador al tanque si querés, como en cualquier mopa spray." },
-      { question: "¿Tiene muchas reseñas?", answer: "Todavía no. Tiene pocas calificaciones, así que no hay un patrón firme de opiniones sobre su durabilidad. Conviene tenerlo en cuenta si preferís comprar productos ya muy probados." },
+      { question: "¿Tiene stock la Pearl Spray Mop?", answer: "No, verificado en vivo el 2026-12-02: la publicación no tiene stock disponible. Para mopas con rociador alternativas, mirá más en nuestra categoría de hogar." },
+      { question: "¿Servía para vidrios y azulejos?", answer: "Sí, la ficha la presentaba para pisos, espejos, azulejos, ventanas y mamparas. Como trabajaba con microfibra y poca agua, servía para superficies verticales además del piso." },
+      { question: "¿Necesitaba usar químicos?", answer: "Estaba pensada para usar solo con agua, sin químicos." },
     ],
   },
   {
@@ -38621,8 +38622,9 @@ No es para quien quiere porciones simétricas en las dos canastas: para eso, la 
     brand: "Peabody",
     price: 599999,
     priceUpdated: "2026-11-24",
-    priceLastChecked: "2026-11-27",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-01",
+    priceStatus: "out_of_stock",
+    visibility: "deprioritized",
     originalPrice: undefined,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_749040-MLA99953958559_112025-F.webp',
@@ -38635,6 +38637,12 @@ No es para quien quiere porciones simétricas en las dos canastas: para eso, la 
       ],
     category: 'Cocina',
     categorySlug: 'cocina',
+    // Sin stock desde 2026-12-01 (verificado en vivo, chequeo diario de productos caros):
+    // "Este producto no está disponible", sin precio ni botón de compra. No hay otra
+    // publicación nueva de este modelo. Marcada deprioritized, no se borra. Lo más parecido
+    // es la PE-AFG02N (otro modelo, 7 L, negra; link propio https://meli.la/2fquSf6, ~$386.000
+    // el 1/12, sin reseñas propias todavía): no se promueve como reemplazo hasta verificarla.
+    // Si vuelve el stock: visibility normal y priceStatus fresh.
     permalink: 'https://www.mercadolibre.com.ar/freidora-de-aire-peabody-con-grill-6-litros-1600-watts-pe-afg01ix-color-plateado/p/MLA23318618',
     affiliateUrl: 'https://meli.la/1afZm1r',
     condition: 'new',
@@ -38664,8 +38672,12 @@ No es para quien quiere porciones simétricas en las dos canastas: para eso, la 
       'Necesita espacio vertical para abrir la tapa',
       'Menos programas (6) que el Atma FR901DP (12)',
     ],
-    verdict: 'El único con acero inoxidable + olla + rango térmico 40-265°C. Si querés algo entre freidora, horno y multicooker, es la opción más completa por $159K.',
-    articleBody: `## Cuerpo de acero inoxidable
+    verdict: 'Sin stock desde el 1/12/2026, verificado en vivo. Era el único con acero inoxidable + olla + rango térmico 40-265°C: la opción más completa si querías algo entre freidora, horno y multicooker.',
+    articleBody: `## Sin stock desde el 1/12/2026
+
+En el chequeo del 1/12/2026 la publicación figuraba como "no disponible", sin precio ni botón de compra, y no encontramos otra del mismo modelo. Dejamos la ficha online por si repone. Lo más parecido que vimos es la [Peabody PE-AFG02N](https://meli.la/2fquSf6), de 7 litros y color negro: es otro modelo, la vimos a unos $386.000 y todavía no tiene opiniones propias, así que no la recomendamos como reemplazo hasta verificarla mejor.
+
+## Cuerpo de acero inoxidable
 
 Es el único modelo de acero inoxidable en el catálogo. La diferencia respecto al plástico es práctica en varios sentidos: el acero no se mancha con salpicaduras de grasa de la misma forma, no absorbe olores, y resiste el calor superficial sin deformarse con el tiempo. También hace al aparato más pesado (6.75 kg) y ancho (43.5 cm) — dos datos relevantes para elegir dónde ponerlo.
 
@@ -85468,7 +85480,7 @@ Comprala si priorizás cuadro de aluminio y frenos a disco por sobre el precio, 
     ],
     cons: [
       "La ficha técnica declara la autonomía en \"45 h\" (horas), un error de unidad que no pudimos traducir a kilómetros reales con certeza",
-      "No es la más barata de esta comparativa: la Safeway y la Rango cuestan menos",
+      "No es la más barata de esta comparativa: la Rango Worker Plus cuesta menos",
       "Motor de 350 W, menos potente que la MOOY M7 (500 W) o la HONEYWHALE (1.000 W) de esta comparativa",
       "Solo {{reviews:MLA59609902}} calificaciones todavía",
     ],
@@ -85486,9 +85498,9 @@ La ficha técnica de MercadoLibre declara la autonomía como "45 h" (horas), un 
 
 ## Para quién sí y para quién no
 
-Comprala si buscás stock inmediato y formato plegable sin esperar una importación. Si priorizás el precio más bajo, la Safeway o la Rango de esta comparativa cuestan menos. Si necesitás un dato de autonomía real y verificable antes de comprar, la Rango Worker Plus o la HONEYWHALE de esta guía declaran su autonomía en kilómetros de forma más clara.`,
+Comprala si buscás stock inmediato y formato plegable sin esperar una importación. Si priorizás el precio más bajo, la Rango Worker Plus de esta comparativa cuesta menos. Si necesitás un dato de autonomía real y verificable antes de comprar, la Rango Worker Plus o la HONEYWHALE de esta guía declaran su autonomía en kilómetros de forma más clara.`,
     faq: [
-      { question: "¿Es la bicicleta eléctrica más barata de esta comparativa?", answer: "No: a {{precio:MLA59609902}}, la Safeway EM100 y la Rango Worker Plus cuestan menos. La Valentini se destaca por tener stock inmediato en Argentina, sin espera de importación." },
+      { question: "¿Es la bicicleta eléctrica más barata de esta comparativa?", answer: "No: a {{precio:MLA59609902}}, la Rango Worker Plus cuesta menos. La Valentini se destaca por tener stock inmediato en Argentina, sin espera de importación." },
       { question: "¿Cuál es la autonomía real de la Valentini Plegable 20?", answer: "La ficha técnica de MercadoLibre la declara como \"45 h\" (horas), un dato con error de unidad que no pudimos confirmar en kilómetros. No hay reseñas que reporten la distancia real recorrida." },
       { question: "¿Tiene stock inmediato en Argentina?", answer: "Sí, según la publicación se envía en 1-2 días desde Argentina, no es una importación con demora." },
       { question: "¿Es plegable?", answer: "Sí, según la ficha técnica, con batería de litio removible." },
@@ -85695,17 +85707,18 @@ Comprala si buscás específicamente el formato rodado 29 (rueda grande) con com
     priceLastChecked: "2026-12-01",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-08-06",
-    description: "MOOY M7: el mejor rating de esta comparativa de bicicletas eléctricas ({{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones), formato fat-tire/chopper único de esta guía. Velocidad máxima de 40 km/h confirmada por una reseña real.",
+    description: "MOOY M7: formato fat-tire/chopper único de esta guía de bicicletas eléctricas. Velocidad máxima de 40 km/h confirmada por una reseña real. {{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones.",
     seoTitle: "MOOY M7: bicicleta eléctrica de 500W formato chopper",
-    metaDescription: "Bicicleta eléctrica MOOY M7: motor 500W, batería 48V 15Ah, velocidad máxima 40km/h confirmada. {{rating:MLAU3143206258}}★, el mejor rating de la comparativa.",
-    verdict: "La MOOY M7 tiene el mejor rating de esta comparativa ({{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones) y la segunda mayor potencia de motor, detrás de la HONEYWHALE: 500 W con batería de 48V/15Ah (720 Wh). Un comprador real confirmó que alcanza los 40 km/h reales. Formato fat-tire/chopper, único de esta guía. La contra real: el vendedor no declara la autonomía en kilómetros en ningún lugar de la ficha.",
+    metaDescription: "Bicicleta eléctrica MOOY M7: motor 500W, batería 48V 15Ah, velocidad máxima 40km/h confirmada. Formato fat-tire/chopper único de la comparativa.",
+    verdict: "La MOOY M7 tiene un formato fat-tire/chopper único de esta guía y la segunda mayor potencia de motor, detrás de la HONEYWHALE: 500 W con batería de 48V/15Ah (720 Wh). Un comprador real confirmó que alcanza los 40 km/h reales. Es, hoy, la más cara de la comparativa y la que tiene menos calificaciones ({{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}}), volumen bajo para confiar del todo en el promedio. La contra real: el vendedor no declara la autonomía en kilómetros en ningún lugar de la ficha.",
     pros: [
-      "El mejor rating de esta comparativa: {{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones",
+      "Formato fat-tire/chopper, único de esta comparativa",
       "Segunda mayor potencia de motor de esta comparativa, detrás de la HONEYWHALE: 500 W",
       "Velocidad máxima de 40 km/h confirmada por una reseña real, no solo por el vendedor",
-      "Formato fat-tire/chopper, variedad visual y de uso frente al resto de la comparativa",
     ],
     cons: [
+      "Es, hoy, la más cara de las cinco bicicletas eléctricas de esta comparativa",
+      "La que tiene menos calificaciones de las cinco ({{reviews:MLAU3143206258}}), volumen bajo para confiar del todo en el {{rating:MLAU3143206258}}★ de promedio",
       "El vendedor no declara la autonomía en kilómetros en ningún lugar de la ficha técnica",
       "Requiere ensamblado al recibirla",
       "No es plegable, ocupa más espacio para guardar que las opciones plegables de esta comparativa",
@@ -85716,18 +85729,18 @@ La MOOY M7 es una bicicleta eléctrica de formato fat-tire/chopper (rueda ancha,
 
 ## Lo bueno
 
-Tiene el mejor rating de esta comparativa ({{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones) y la segunda mayor potencia de motor, detrás de la HONEYWHALE (1.000 W): 500 W, con la batería de mayor capacidad energética del grupo (720 Wh). Un comprador real confirma que "la velocidad máxima alcanzada es de 40 km/h reales" y que "prácticamente no hace ruido y se puede usar sin necesidad de pedalear".
+Tiene un formato fat-tire/chopper único de esta comparativa y la segunda mayor potencia de motor, detrás de la HONEYWHALE (1.000 W): 500 W, con batería de 48V/15Ah (720 Wh). Un comprador real confirma que "la velocidad máxima alcanzada es de 40 km/h reales" y que "prácticamente no hace ruido y se puede usar sin necesidad de pedalear".
 
 ## La contra real
 
-El vendedor no declara la autonomía en kilómetros en ningún lugar de la ficha técnica — con esa capacidad de batería sería razonable esperar un buen rango, pero no hay un número oficial que confirmar, así que no inventamos una cifra. Requiere ensamblado al recibirla (viene en caja, según la misma reseña que confirma la velocidad) y no es plegable.
+Es, hoy, la más cara de las cinco y la que tiene menos calificaciones ({{reviews:MLAU3143206258}}, {{rating:MLAU3143206258}}★), volumen bajo para confiar del todo en el promedio. El vendedor tampoco declara la autonomía en kilómetros en ningún lugar de la ficha técnica — con esa capacidad de batería sería razonable esperar un buen rango, pero no hay un número oficial que confirmar, así que no inventamos una cifra. Requiere ensamblado al recibirla (viene en caja, según la misma reseña que confirma la velocidad) y no es plegable.
 
 ## Para quién sí y para quién no
 
 Comprala si priorizás potencia de motor y un formato visual distinto (fat-tire/chopper) por sobre un dato de autonomía declarado. Si necesitás saber la autonomía exacta antes de comprar, la Rango Worker Plus o la HONEYWHALE de esta comparativa sí declaran una cifra en kilómetros (aunque también con matices que aclaramos en sus propias fichas).`,
     faq: [
       { question: "¿Cuál es la velocidad máxima real de la MOOY M7?", answer: "40 km/h según el vendedor, y un comprador real confirmó en su reseña que alcanzó esa velocidad de forma efectiva." },
-      { question: "¿Tiene el mejor rating de la comparativa?", answer: "Sí, hoy es la de mejor rating entre las cinco bicicletas eléctricas de esta guía: {{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones." },
+      { question: "¿Tiene el mejor rating de la comparativa?", answer: "No. Hoy el rating más alto de las cinco bicicletas eléctricas de esta guía es el de la Rango Worker Plus ({{rating:MLA47150419}}★, aunque sobre una base todavía chica). La MOOY M7 tiene {{rating:MLAU3143206258}}★ en {{reviews:MLAU3143206258}} calificaciones, el volumen más bajo de las cinco." },
       { question: "¿Cuál es la autonomía de la MOOY M7?", answer: "El vendedor no la declara en kilómetros en ningún lugar de la ficha técnica. No inventamos una cifra: es un dato faltante, no confirmado." },
       { question: "¿Qué potencia tiene el motor?", answer: "500 W, la segunda mayor potencia de esta comparativa de bicicletas eléctricas, detrás de la HONEYWHALE (1.000 W)." },
       { question: "¿Viene armada?", answer: "No, según una reseña real llega en caja y requiere ensamblar algunas partes, aunque el proceso se describe como \"nada complicado\"." },
@@ -113698,9 +113711,9 @@ Comprá esta versión si querés toda la experiencia Pro Max (pantalla y baterí
     priceStatus: "fresh",
     visibility: "normal",
     pastelColor: "var(--pastel-green)",
-    seoTitle: "Escritorio Gamer Madesa 9424: el más barato, ¿conviene?",
-    metaDescription: "A {{precio:MLA1684821953}} es el más barato de la comparativa y el único con estantería y lugar para la CPU. Lo que conviene saber antes de comprarlo.",
-    description: "Escritorio gamer Madesa 9424: el más barato de esta comparativa y el único con estantería lateral (5 estantes, uno para la CPU). Negro, 120x54x76cm, con {{reviews:MLA1684821953}} calificaciones reales.",
+    seoTitle: "Escritorio Gamer Madesa 9424: el único con estantería, ¿conviene?",
+    metaDescription: "A {{precio:MLA1684821953}} es el único con estantería y lugar para la CPU de esta comparativa. Lo que conviene saber antes de comprarlo.",
+    description: "Escritorio gamer Madesa 9424: el único con estantería lateral (5 estantes, uno para la CPU) de esta comparativa. Negro, 120x54x76cm, con {{reviews:MLA1684821953}} calificaciones reales.",
     specs: [
       { label: "Marca", value: "Madesa" },
       { label: "Modelo", value: "94248N" },
@@ -113721,10 +113734,9 @@ Comprá esta versión si querés toda la experiencia Pro Max (pantalla y baterí
       { rating: 5, date: "2025-11", country: "Brasil", text: "¡Excelente, fácil de instalar con el video de instrucciones, color hermoso, tamaño ideal y aún sobra, lo recomiendo mucho!", useful: 6 },
     ],
     reviewsSampledAt: "2026-10-25",
-    verdict: "El Madesa 9424 es, con diferencia, el más barato de esta comparativa y el único que suma estantería lateral con un lugar pensado para la CPU, útil si no tenés otro mueble donde guardar la torre o la consola. A cambio no tiene forma de L (menos superficie de apoyo) ni luces. De sus {{reviews:MLA1684821953}} calificaciones, buena parte de las que traen texto visible en la publicación son de compradores de Brasil y Colombia (MercadoLibre comparte el sistema de reseñas entre países de la región), así que conviene leerlas sabiendo eso, aunque el patrón que describen (buena relación precio-calidad, fácil de armar) se sostiene.",
+    verdict: "El Madesa 9424 es el único de esta comparativa que suma estantería lateral con un lugar pensado para la CPU, útil si no tenés otro mueble donde guardar la torre o la consola. Ya no es el más barato de las cuatro (hoy ese lugar lo ocupa el Good Game EGG-01), pero sigue siendo más económico que el Gadnic y el Tecno4U. A cambio no tiene forma de L (menos superficie de apoyo) ni luces. De sus {{reviews:MLA1684821953}} calificaciones, buena parte de las que traen texto visible en la publicación son de compradores de Brasil y Colombia (MercadoLibre comparte el sistema de reseñas entre países de la región), así que conviene leerlas sabiendo eso, aunque el patrón que describen (buena relación precio-calidad, fácil de armar) se sostiene.",
     pros: [
-      "El más barato de la comparativa por lejos: {{preciodif:MLAU3521484692:MLA1684821953}} menos que el Good Game, el segundo más económico",
-      "Único con estantería lateral (5 estantes) y un lugar pensado específicamente para la CPU o la consola",
+      "Único con estantería lateral (5 estantes) y un lugar pensado específicamente para la CPU o la consola, de los cuatro de esta comparativa",
       "Vendido por la tienda oficial de Madesa, MercadoLíder Platinum con más de 10 mil ventas",
       "Trae manual de ensamblado impreso",
       "{{reviews:MLA1684821953}} calificaciones con {{rating:MLA1684821953}} estrellas de promedio",
@@ -113737,11 +113749,11 @@ Comprá esta versión si querés toda la experiencia Pro Max (pantalla y baterí
     ],
     articleBody: `## Qué es y para quién
 
-El Madesa 9424 es un escritorio recto de MDP y MDF, pensado para PC de escritorio o consola, con una columna lateral de cinco estantes (uno de ellos, el de abajo, pensado para apoyar la CPU o la consola en vertical). Es el más barato de esta comparativa de escritorios gamer, a {{precio:MLA1684821953}}, bastante por debajo incluso del segundo más económico.
+El Madesa 9424 es un escritorio recto de MDP y MDF, pensado para PC de escritorio o consola, con una columna lateral de cinco estantes (uno de ellos, el de abajo, pensado para apoyar la CPU o la consola en vertical). Cuesta {{precio:MLA1684821953}} y es el único de esta comparativa de escritorios gamer que trae estantería incorporada.
 
-## Lo bueno: precio y estantería
+## Lo bueno: estantería incorporada
 
-La ventaja real frente a los otros tres de esta guía no es solo el precio: es que viene con un mueble de guardado incorporado. Los otros tres son mesas lisas, pensadas para que el resto del setup (torre, consola, libros, parlantes) se acomode en otro lado. El Madesa 9424 ya trae dónde ponerlo, lo cual simplifica bastante si estás armando un rincón gamer desde cero y no tenés otro mueble a mano.
+La ventaja real frente a los otros tres de esta guía es que viene con un mueble de guardado incorporado. Los otros tres son mesas lisas, pensadas para que el resto del setup (torre, consola, libros, parlantes) se acomode en otro lado. El Madesa 9424 ya trae dónde ponerlo, lo cual simplifica bastante si estás armando un rincón gamer desde cero y no tenés otro mueble a mano.
 
 ## La contra real: de dónde vienen las reseñas
 
@@ -113749,7 +113761,7 @@ Un dato que conviene saber antes de leer las opiniones: buena parte de las {{rev
 
 ## Para quién sí y para quién no
 
-Tiene sentido si tu prioridad es gastar lo menos posible y necesitás un lugar para guardar la torre o la consola sin comprar un mueble aparte. No es la opción si buscás más superficie de trabajo (ahí el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde mejor) o si el detalle RGB te importa (para eso, el [Tecno4U Spirit](/producto/escritorio-gamer-mesa-led-rgb-spirit-control-remoto-negro-tecno4u-mla1502626043)).`,
+Tiene sentido si necesitás un lugar para guardar la torre o la consola sin comprar un mueble aparte. No es la opción si buscás más superficie de trabajo (ahí el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde mejor), si el detalle RGB te importa (para eso, el [Tecno4U Spirit](/producto/escritorio-gamer-mesa-led-rgb-spirit-control-remoto-negro-tecno4u-mla1502626043)), o si solo buscás el precio más bajo (hoy ese lugar lo ocupa el [Good Game EGG-01](/producto/escritorio-gamer-mesa-pc-gaming-good-game-egg-01-carbono-mlau3521484692)).`,
     faq: [
       { question: "¿El Madesa 9424 tiene cajones?", answer: "No. Tiene estantería lateral abierta (5 estantes), uno de ellos pensado para apoyar la CPU o la consola, pero no cajones cerrados." },
       { question: "¿Cuánto peso soporta?", answer: "Según la ficha técnica, 20 kg de capacidad total sobre la superficie de trabajo." },
@@ -113830,9 +113842,10 @@ Tiene sentido si tu prioridad es gastar lo menos posible y necesitás un lugar p
       { rating: 5, date: "2025-12", country: "Argentina", text: "Un espectáculo la mesa, fácil de instalar, viene con el manual. Además los materiales de primera calidad, super cómoda y práctica. Tiene todo lo necesario. Fuerte y resistente.", useful: 13 },
     ],
     reviewsSampledAt: "2026-10-25",
-    verdict: "El Good Game EGG-01 es el escritorio gamer con más calificaciones de esta comparativa: {{reviews:MLAU3521484692}}, por encima de los otros tres. MercadoLibre además lo marca como 3° en el ranking de Mesas de Computación de todo el sitio. Es una mesa sin vueltas (sin LED, sin forma de L, sin cajones), pero con estructura firme y buenas terminaciones según quienes ya la compraron. Para quien solo necesita una superficie de trabajo sólida y no busca accesorios extra, es la entrada más probada.",
+    verdict: "El Good Game EGG-01 es el escritorio gamer con más calificaciones de esta comparativa: {{reviews:MLAU3521484692}}, por encima de los otros tres. MercadoLibre además lo marca como 3° en el ranking de Mesas de Computación de todo el sitio. Y hoy, además, es el más barato de los cuatro. Es una mesa sin vueltas (sin LED, sin forma de L, sin cajones), pero con estructura firme y buenas terminaciones según quienes ya la compraron. Para quien solo necesita una superficie de trabajo sólida y no busca accesorios extra, es la entrada más probada.",
     pros: [
       "El de más calificaciones de la comparativa: {{reviews:MLAU3521484692}}, además 3° en el ranking propio de MercadoLibre para Mesas de Computación",
+      "Hoy también el más barato de los cuatro: {{preciodif:MLA1684821953:MLAU3521484692}} menos que el Madesa, el segundo más económico",
       "Vendido por Good Game, tienda oficial MercadoLíder Platinum con más de 10 mil ventas",
       "{{reviews:MLAU3521484692}} calificaciones reales con {{rating:MLAU3521484692}} estrellas de promedio",
       "Varias reseñas destacan que es más grande de lo que esperaban y que las terminaciones son buenas para el precio",
@@ -113841,15 +113854,14 @@ Tiene sentido si tu prioridad es gastar lo menos posible y necesitás un lugar p
     cons: [
       "Sin luces LED ni ningún detalle RGB, pese a venderse como escritorio \"gamer\"",
       "No tiene forma de L ni estantería: es una superficie plana sin guardado",
-      "{{preciodif:MLAU3521484692:MLA1684821953}} más caro que el Madesa, el más barato de la comparativa",
     ],
     articleBody: `## Qué es y para quién
 
 El Good Game EGG-01 es un escritorio recto con patas en Z, tablero de MDF laqueado con terminación "Carbono" sobre estructura de metal. Es el escritorio con más calificaciones de esta comparativa, y MercadoLibre lo marca además como 3° en el ranking de Mesas de Computación, con más de mil unidades vendidas por la tienda oficial de Good Game.
 
-## Lo bueno: la base de opiniones más grande y buenas terminaciones
+## Lo bueno: la base de opiniones más grande, buenas terminaciones y hoy el más barato
 
-El dato que más pesa acá no es una característica de la ficha técnica, es el volumen: con {{reviews:MLAU3521484692}} calificaciones y {{rating:MLAU3521484692}} estrellas, es la opción con más respaldo de compradores de las cuatro. Las reseñas repiten el mismo patrón: fácil de armar, viene con las herramientas, y más de un comprador menciona que el tablero es más grande y de mejor terminación de lo que esperaba por el precio.
+El dato que más pesa acá no es una característica de la ficha técnica, es el volumen: con {{reviews:MLAU3521484692}} calificaciones y {{rating:MLAU3521484692}} estrellas, es la opción con más respaldo de compradores de las cuatro. Las reseñas repiten el mismo patrón: fácil de armar, viene con las herramientas, y más de un comprador menciona que el tablero es más grande y de mejor terminación de lo que esperaba por el precio. Y hoy, a {{precio:MLAU3521484692}}, es también el más barato de los cuatro escritorios de esta comparativa.
 
 ## La contra real: es una mesa, sin más
 
@@ -113857,7 +113869,7 @@ A diferencia del Madesa (que suma estantería) o del Gadnic (que suma forma en L
 
 ## Para quién sí y para quién no
 
-Comprala si priorizás una superficie de trabajo firme, con buen respaldo de otros compradores, sin pagar de más por accesorios que capaz no vas a usar. Si buscás guardado incorporado, el [Madesa 9424](/producto/escritorio-gamer-moderno-madesa-para-pc-y-consola-negro-94248n-mla1684821953) es más barato y además lo trae; si buscás más superficie en esquina, el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde más.`,
+Comprala si priorizás una superficie de trabajo firme, con buen respaldo de otros compradores, al mejor precio de la comparativa. Si buscás guardado incorporado, el [Madesa 9424](/producto/escritorio-gamer-moderno-madesa-para-pc-y-consola-negro-94248n-mla1684821953) lo trae (aunque hoy cuesta más); si buscás más superficie en esquina, el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde más.`,
     faq: [
       { question: "¿Por qué tiene tantas calificaciones?", answer: "Es el escritorio con más opiniones de esta comparativa ({{reviews:MLAU3521484692}}). MercadoLibre además lo marca como 3° en el ranking de Mesas de Computación de todo el sitio, con más de mil unidades vendidas por su tienda oficial. Las reseñas destacan buena terminación y armado fácil." },
       { question: "¿Tiene luces LED?", answer: "No. Es un escritorio sin RGB ni ningún detalle luminoso, pese a venderse como \"gamer\"." },
@@ -113966,7 +113978,7 @@ Dos aclaraciones honestas antes de comprar. Primero, el "carbono" del nombre es 
 
 ## Para quién sí y para quién no
 
-Comprala si necesitás más superficie de trabajo que un escritorio recto, sobre todo si tenés dos monitores o pensás usar la esquina de la habitación. Si tu prioridad es el precio más bajo posible, el [Madesa](/producto/escritorio-gamer-moderno-madesa-para-pc-y-consola-negro-94248n-mla1684821953) cuesta bastante menos; si buscás el detalle RGB, el [Tecno4U Spirit](/producto/escritorio-gamer-mesa-led-rgb-spirit-control-remoto-negro-tecno4u-mla1502626043) es la opción de esta comparativa.`,
+Comprala si necesitás más superficie de trabajo que un escritorio recto, sobre todo si tenés dos monitores o pensás usar la esquina de la habitación. Si tu prioridad es el precio más bajo posible, el [Good Game EGG-01](/producto/escritorio-gamer-mesa-pc-gaming-good-game-egg-01-carbono-mlau3521484692) cuesta bastante menos; si buscás el detalle RGB, el [Tecno4U Spirit](/producto/escritorio-gamer-mesa-led-rgb-spirit-control-remoto-negro-tecno4u-mla1502626043) es la opción de esta comparativa.`,
     faq: [
       { question: "¿El Gadnic en L tiene luces LED?", answer: "No. El filo rojo que se ve en las fotos es la terminación de color del borde del tablero, no una luz. Para RGB real, el Tecno4U Spirit de esta comparativa sí lo trae." },
       { question: "¿Es fibra de carbono de verdad?", answer: "No. \"Textura carbono\" es el nombre comercial de un acabado impreso sobre el tablero de MFC, no el material real. Es una aclaración de honestidad, no afecta la resistencia del mueble." },
@@ -114064,7 +114076,7 @@ Comprala si necesitás más superficie de trabajo que un escritorio recto, sobre
     ],
     articleBody: `## Qué es y para quién
 
-El Tecno4U Spirit es un escritorio gamer recto, de acero laminado en frío con un tablero de acabado texturizado tipo fibra de carbono, que suma luz LED RGB en el borde controlada por Bluetooth desde el celular. Es el más caro de esta comparativa, pero también el mejor valorado: {{rating:MLA1502626043}} estrellas en {{reviews:MLA1502626043}} calificaciones.
+El Tecno4U Spirit es un escritorio gamer recto, de acero laminado en frío con un tablero de acabado texturizado tipo fibra de carbono, que suma luz LED RGB en el borde controlada por Bluetooth desde el celular. Es el segundo más caro de esta comparativa (detrás del Gadnic en L), pero también el mejor valorado: {{rating:MLA1502626043}} estrellas en {{reviews:MLA1502626043}} calificaciones.
 
 ## Lo que hay que aclarar antes de comprarlo: el nombre promete de más
 
@@ -114080,7 +114092,7 @@ Una reseña real y honesta avisa que a su unidad no le vino el portavasos pese a
 
 ## Para quién sí y para quién no
 
-Comprala si el detalle RGB real te importa y estás dispuesto a manejarlo desde el celular por Bluetooth, no con un control físico. Si buscás precio, el [Madesa](/producto/escritorio-gamer-moderno-madesa-para-pc-y-consola-negro-94248n-mla1684821953) es bastante más barato; si buscás superficie, el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde más espacio por el mismo rango de precio.`,
+Comprala si el detalle RGB real te importa y estás dispuesto a manejarlo desde el celular por Bluetooth, no con un control físico. Si buscás precio, el [Good Game EGG-01](/producto/escritorio-gamer-mesa-pc-gaming-good-game-egg-01-carbono-mlau3521484692) es hoy el más barato de la comparativa; si buscás superficie, el [Gadnic en L](/producto/escritorio-gamer-en-l-gadnic-mfc-textura-carbono-estructura-acero-130x50x74-mla2861789374) rinde más espacio.`,
     faq: [
       { question: "¿El Tecno4U Spirit trae control remoto?", answer: "No, pese a que el nombre de la publicación lo menciona. La propia descripción del vendedor aclara que NO incluye control remoto físico: las luces RGB se controlan por Bluetooth desde el celular." },
       { question: "¿Las luces son RGB de verdad o solo un detalle de color?", answer: "Son luces LED RGB reales en el borde del tablero, no un acabado de color fijo como en el Gadnic de esta comparativa. Se controlan por una app de Bluetooth." },
@@ -116595,12 +116607,11 @@ Compralo si buscás un retráctil DC silencioso con luz integrada y no te import
     ],
     relatedProducts: ["MLA59609902", "MLA47150419", "MLAU3143206258", "MLA62339970"],
     reviewsSampledAt: "2026-10-31",
-    description: "Safeway EM100: la más barata de esta comparativa de bicicletas eléctricas y la única rodado 29 (rueda grande), motor de 350W, componentes Shimano y batería removible. {{reviews:MLAU3399532573}} calificaciones reales a {{rating:MLAU3399532573}} estrellas.",
-    seoTitle: "Safeway EM100: bicicleta eléctrica rodado 29 más barata",
-    metaDescription: "Bicicleta eléctrica Safeway EM100: la más barata de la comparativa, rodado 29, motor 350W, Shimano, batería removible. {{reviews:MLAU3399532573}} opiniones reales.",
-    verdict: "La Safeway EM100 es la más barata de esta comparativa de bicicletas eléctricas y la única mountain bike rígida rodado 29 (rueda grande), con motor de 350W, componentes Shimano y batería removible de 10,4 Ah. La contra real: solo {{reviews:MLAU3399532573}} calificaciones todavía, volumen bajo para confirmar el rating de forma sólida, y requiere ensamblado al recibirla (aunque varias reseñas dicen que es simple con las herramientas que trae).",
+    description: "Safeway EM100: la única rodado 29 (rueda grande) de esta comparativa de bicicletas eléctricas, motor de 350W, componentes Shimano y batería removible. {{reviews:MLAU3399532573}} calificaciones reales a {{rating:MLAU3399532573}} estrellas.",
+    seoTitle: "Safeway EM100: la bicicleta eléctrica rodado 29 de esta comparativa",
+    metaDescription: "Bicicleta eléctrica Safeway EM100: la única rodado 29 de la comparativa, motor 350W, Shimano, batería removible. {{reviews:MLAU3399532573}} opiniones reales.",
+    verdict: "La Safeway EM100 es la única mountain bike rígida rodado 29 (rueda grande) de esta comparativa de bicicletas eléctricas, con motor de 350W, componentes Shimano y batería removible de 10,4 Ah. Ya no es la más barata de las cinco (hoy ese lugar lo ocupa la Rango Worker Plus). La contra real: solo {{reviews:MLAU3399532573}} calificaciones todavía, volumen bajo para confirmar el rating de forma sólida, y requiere ensamblado al recibirla (aunque varias reseñas dicen que es simple con las herramientas que trae).",
     pros: [
-      "La más barata de esta comparativa de bicicletas eléctricas",
       "Única mountain bike rígida rodado 29 (rueda grande) de esta comparativa",
       "Motor de 350W con componentes Shimano",
       "Batería removible de 36V/10,4 Ah, más fácil de cargar sin mover toda la bicicleta",
@@ -116636,17 +116647,17 @@ La Safeway EM100 es una bicicleta eléctrica mountain bike rígida, rodado 29 (r
 
 ## Lo bueno
 
-Es la más barata de esta comparativa, y también la única con rodado 29. Varias reseñas coinciden en que el armado es simple con las herramientas que trae de fábrica ("fácil de armar", "llega casi armada"), y que el motor rinde lo que promete la publicación. Suma acelerador independiente además de la asistencia al pedaleo.
+Es la única con rodado 29 (rueda grande) de esta comparativa, más estable en asfalto desparejo que una plegable rodado 20. Varias reseñas coinciden en que el armado es simple con las herramientas que trae de fábrica ("fácil de armar", "llega casi armada"), y que el motor rinde lo que promete la publicación. Suma acelerador independiente además de la asistencia al pedaleo.
 
 ## La contra real
 
-Solo tiene {{reviews:MLAU3399532573}} calificaciones todavía: una base chica para confiar en el {{rating:MLAU3399532573}} con total solidez, aunque las reseñas visibles son consistentes entre sí. La ficha técnica no declara autonomía en kilómetros, así que no hay un número oficial para citar. Requiere ensamblado al recibirla (no llega 100% armada).
+Ya no es la más barata de esta comparativa (hoy ese lugar lo ocupa la Rango Worker Plus). Solo tiene {{reviews:MLAU3399532573}} calificaciones todavía: una base chica para confiar en el {{rating:MLAU3399532573}} con total solidez, aunque las reseñas visibles son consistentes entre sí. La ficha técnica no declara autonomía en kilómetros, así que no hay un número oficial para citar. Requiere ensamblado al recibirla (no llega 100% armada).
 
 ## Para quién sí y para quién no
 
-Comprala si buscás el precio más bajo de esta comparativa o específicamente el formato rodado 29 con componentes Shimano, y no te molesta armarla vos mismo al recibirla. Si preferís más historial de reseñas, la Valentini o la HONEYWHALE de esta comparativa tienen más respaldo.`,
+Comprala si buscás específicamente el formato rodado 29 con componentes Shimano, y no te molesta armarla vos mismo al recibirla. Si priorizás el precio, la Rango Worker Plus de esta comparativa cuesta menos. Si preferís más historial de reseñas, la Valentini o la HONEYWHALE de esta comparativa tienen más respaldo.`,
     faq: [
-      { question: "¿Es la bicicleta eléctrica más barata de esta comparativa?", answer: "Sí, hoy es la más barata de las cinco bicicletas eléctricas de esta guía." },
+      { question: "¿Es la bicicleta eléctrica más barata de esta comparativa?", answer: "No. Hoy la más barata de las cinco bicicletas eléctricas de esta guía es la Rango Worker Plus. La Safeway EM100 ocupa el tercer lugar en precio." },
       { question: "¿La Safeway EM100 tiene rodado 29?", answer: "Sí, es la única bicicleta eléctrica de esta comparativa con rodado 29 (rueda grande de mountain bike)." },
       { question: "¿Cuánto pesa?", answer: "26 kg según la ficha técnica." },
       { question: "¿Cuál es la autonomía real?", answer: "La ficha técnica no declara un número de kilómetros. No inventamos una cifra que el vendedor no publicó." },
