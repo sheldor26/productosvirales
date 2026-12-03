@@ -35,7 +35,13 @@ export function NewsletterBanner() {
     }
     if (dismissedOrSubscribed) return;
 
-    const onScroll = () => {
+    // Las lecturas de geometría (scrollHeight, getBoundingClientRect) de más
+    // abajo fuerzan un recálculo de layout si corren sin atar a un frame —
+    // con rAF, como máximo se leen una vez por frame en vez de una vez por
+    // cada evento nativo de scroll (medido como "forced reflow" en Lighthouse).
+    let raf = 0;
+    const check = () => {
+      raf = 0;
       const scrolled = window.scrollY + window.innerHeight;
       const full = document.documentElement.scrollHeight;
       // Necesita recorrido real (guías largas) Y haber pasado el umbral de ratio.
@@ -54,9 +60,15 @@ export function NewsletterBanner() {
         window.removeEventListener("scroll", onScroll);
       }
     };
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(check);
+    };
     window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll(); // por si carga ya scrolleado
-    return () => window.removeEventListener("scroll", onScroll);
+    check(); // por si carga ya scrolleado
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (raf) window.cancelAnimationFrame(raf);
+    };
   }, []);
 
   function dismiss() {

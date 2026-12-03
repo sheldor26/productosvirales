@@ -93,6 +93,12 @@ export function injectLivePrices(text: string): string {
     const a = getProductById(idA);
     const b = getProductById(idB);
     if (!a?.price || !b?.price) return whole;
+    // Mismo precio hoy: Math.abs() daría 0 y el token se vería como "$0" en
+    // plena frase comparativa ("...por $0 menos"). Mismo criterio que el
+    // resto de los tokens: si el dato no sirve, dejarlo visible en vez de
+    // mostrar un número que contradice la frase. scripts/check-price-tokens.cjs
+    // ya frena esto antes de publicar; esto es el resguardo en runtime.
+    if (a.price === b.price) return whole;
     return formatPrice(Math.abs(a.price - b.price), a.currency);
   });
 

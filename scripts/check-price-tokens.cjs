@@ -39,6 +39,12 @@ while ((pm = prodRe.exec(productsSrc)) !== null) {
 // falta el campo, y ahí valida un token contra el dato del vecino.
 const withReviews = new Set();
 const withRating = new Set();
+// Precio real por ID (no solo "tiene precio"), para poder detectar pares de
+// {{preciodif:A:B}} que hoy renderizarían "$0" porque A y B quedaron al mismo
+// precio — el renderer (src/lib/price-token.ts) ya los deja sin resolver en
+// ese caso, pero conviene que esto se note ACÁ, antes de publicar, no solo
+// como un token roto visible en producción.
+const priceById = new Map();
 {
   const posiciones = [];
   const idRe = /^    id: ['"]([^'"]+)['"],/gm;
@@ -51,8 +57,10 @@ const withRating = new Set();
     // (`rating: 4.1, reviewCount: 48,`): matchear por palabra, no por columna.
     const rc = bloque.match(/\breviewCount: *(\d+)/);
     const rt = bloque.match(/\brating: *([\d.]+)/);
+    const pr = bloque.match(/\bprice: *(\d+)/);
     if (rc && Number(rc[1]) > 0) withReviews.add(posiciones[i].id);
     if (rt && Number(rt[1]) > 0) withRating.add(posiciones[i].id);
+    if (pr && Number(pr[1]) > 0) priceById.set(posiciones[i].id, Number(pr[1]));
   }
 }
 
@@ -93,6 +101,18 @@ const usedPriceMinFecha = recolectar(/\{\{\s*preciominfecha:([A-Za-z0-9]+)\s*\}\
 
 const broken = [...new Set(used)].filter((id) => !priced.has(id));
 const brokenPairs = usedPairs.filter(([a, b]) => !priced.has(a) || !priced.has(b));
+// Pares válidos (ambos con precio) pero que hoy quedaron al mismo precio: el
+// renderer calcula Math.abs(a-b), que da 0 — se vería "$0" en plena frase
+// comparativa. No es un ID roto, es un empate real de precio que invalida la
+// comparación tal como está escrita.
+const samePricePairs = usedPairs.filter(
+  ([a, b]) =>
+    priced.has(a) &&
+    priced.has(b) &&
+    priceById.has(a) &&
+    priceById.has(b) &&
+    priceById.get(a) === priceById.get(b)
+);
 const brokenReviews = [...new Set(usedReviews)].filter((id) => !withReviews.has(id));
 const brokenRating = [...new Set(usedRating)].filter((id) => !withRating.has(id));
 const brokenPriceMin = [...new Set(usedPriceMin)].filter((id) => !priced.has(id) || !withHistory.has(id));
@@ -139,6 +159,20 @@ if (broken.length > 0 || brokenPairs.length > 0) {
     for (const [a, b] of brokenPairs) console.error(`   {{preciodif:${a}:${b}}}`);
   }
   console.error(`\nRevisá el/los ID en curated-products.ts.`);
+  process.exit(1);
+}
+
+if (samePricePairs.length > 0) {
+  console.error(
+    `\n✖ ${samePricePairs.length} token(s) {{preciodif:A:B}} con A y B al MISMO precio hoy (renderizarían "$0"):`
+  );
+  for (const [a, b] of samePricePairs) {
+    console.error(`   {{preciodif:${a}:${b}}} — ambos a $${priceById.get(a).toLocaleString("es-AR")}`);
+  }
+  console.error(
+    `\nLa comparación de precio tal como está escrita ya no es cierta. Reformulá la frase ` +
+      `(ver sección "Tokens de precio" de src/lib/price-token.ts) en vez de dejar el token.`
+  );
   process.exit(1);
 }
 

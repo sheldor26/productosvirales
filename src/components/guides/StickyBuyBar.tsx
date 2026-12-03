@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { formatPrice } from "@/lib/utils";
 import { productHref } from "@/lib/product-url";
 import { AffiliateLink } from "@/components/affiliate/AffiliateLink";
@@ -88,10 +89,11 @@ export function StickyBuyBar({ product }: StickyBuyBarProps) {
         data-cta-location="sticky-product"
         className="flex flex-1 min-w-0 items-center gap-3"
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Image
           src={product.image}
           alt=""
+          width={42}
+          height={42}
           className="w-[42px] h-[42px] shrink-0 object-contain rounded-[8px] bg-[var(--bg-secondary)]"
         />
         <div className="flex-1 min-w-0">

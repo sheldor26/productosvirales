@@ -69,6 +69,17 @@ for (const f of [
 ]) {
   const s = fs.readFileSync(path.join(REPO, "scripts", f), "utf8");
   ok(s.includes("price-guard.cjs"), `${f} requiere el guard`);
+  // No alcanza con importar el modulo: hubo un caso real
+  // (apply-brightdata-prices.cjs) donde el script importaba price-guard.cjs
+  // pero reimplementaba la comparacion a mano en vez de llamar a la funcion
+  // compartida — este chequeo pasaba igual porque solo miraba si el string
+  // "price-guard.cjs" aparecia en el archivo, sin ver si de verdad se USABA
+  // la regla. Exigir que aparezca una llamada real a estaProtegido(...) o
+  // estaProtegidoDesde(...) cierra ese agujero.
+  ok(
+    /\bestaProtegido(?:Desde)?\s*\(/.test(s),
+    `${f} llama a estaProtegido()/estaProtegidoDesde(), no solo importa el modulo`
+  );
 }
 const bs = fs.readFileSync(path.join(REPO, "scripts/batch-scrape.ts"), "utf8");
 ok(bs.includes("si-quiero-regenerar-todo"), "batch-scrape.ts aborta sin confirmacion explicita");

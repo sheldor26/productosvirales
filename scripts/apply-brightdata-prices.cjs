@@ -31,8 +31,13 @@
 const fs = require("fs");
 const path = require("path");
 // Guard compartido con los otros 3 scripts que escriben precios, para que el
-// umbral no viva duplicado en cuatro lugares que se desincronizan.
-const { PROTECCION_MANUAL_DIAS, diasDesde, FORCE_FLAG } = require("./lib/price-guard.cjs");
+// umbral no viva duplicado en cuatro lugares que se desincronizan. Antes este
+// script reimplementaba la comparación (`diasDesde(x) <= PROTECCION_MANUAL_DIAS`)
+// en vez de llamar a la regla compartida — mismo resultado hoy, pero un cambio
+// futuro al umbral/regla no se heredaba acá solo. `estaProtegidoDesde` ya
+// recibe la fecha extraída (este script no trabaja con el bloque de texto
+// crudo, trabaja con el catálogo ya parseado en memoria).
+const { PROTECCION_MANUAL_DIAS, diasDesde, estaProtegidoDesde, FORCE_FLAG } = require("./lib/price-guard.cjs");
 
 const CATALOG_PATH = path.resolve("src/data/curated-products.ts");
 const SUSPICIOUS_DOC_PATH = path.resolve("docs/precios-sospechosos.md");
@@ -640,9 +645,7 @@ function main() {
   // sospechosos: son motivos distintos) para que se vea que el scraper
   // propuso otra cosa y se descarto a proposito.
   const forzar = args.includes(FORCE_FLAG);
-  const protegidos = forzar
-    ? []
-    : changes.filter((c) => diasDesde(c.priceVerifiedAt) <= PROTECCION_MANUAL_DIAS);
+  const protegidos = changes.filter((c) => estaProtegidoDesde(c.priceVerifiedAt, { forzar }));
   if (forzar) {
     console.log(`${FORCE_FLAG}: la proteccion manual de precios queda DESACTIVADA en esta corrida.`);
   }

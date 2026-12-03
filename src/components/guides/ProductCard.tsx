@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Package, TrendingDown } from "lucide-react";
 import type { GuideSection, LabelColor } from "@/lib/types";
 import { getProductById } from "@/lib/products";
@@ -133,14 +134,21 @@ export function ProductCard({ section }: ProductCardProps) {
             href={productHref(product)}
             prefetch={false}
             aria-label={`Ver ficha de ${product.title}`}
-            className="shrink-0 w-[100px] sm:w-[120px] flex items-center justify-center p-2"
+            className="relative shrink-0 w-[100px] sm:w-[120px] flex items-center justify-center"
             style={{ backgroundColor: "var(--bg-secondary)" }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            {/* El padding va EN la Image, no en el Link: un elemento `fill`
+                (position:absolute; inset:0) se posiciona contra el padding
+                edge del ancestro posicionado, es decir que CUBRE el padding
+                del Link en vez de respetarlo como aire. Mismo motivo por el
+                que products/ProductCard.tsx y ProductGallery.tsx ya ponen el
+                padding en el propio <Image> (box-sizing: border-box). */}
+            <Image
               src={product.image}
               alt={product.title}
-              className="w-full h-full object-contain"
+              fill
+              sizes="120px"
+              className="object-contain p-2"
               loading="lazy"
             />
           </Link>
@@ -180,9 +188,8 @@ export function ProductCard({ section }: ProductCardProps) {
                 <span>Incluye estuche</span>
               </p>
             )}
-            <div className="flex flex-wrap items-center gap-1.5 self-start">
-              <CouponBadge price={product.price} categorySlug={product.categorySlug} />
-              {bestPrice && (
+            {bestPrice && (
+              <div className="flex flex-wrap items-center gap-1.5 self-start">
                 <Badge
                   variant="price-low"
                   title={
@@ -194,8 +201,15 @@ export function ProductCard({ section }: ProductCardProps) {
                   <TrendingDown size={10} />
                   {isExactMin ? "Mínimo histórico" : "Cerca de su mínimo"}
                 </Badge>
-              )}
-            </div>
+              </div>
+            )}
+            {/* Línea propia, separada del badge de arriba: si comparten fila,
+                el placeholder invisible de CouponBadge (reserva alto para evitar
+                CLS cuando el cupón aparece recién tras montar) empuja el badge
+                de "mínimo histórico" hacia la derecha dejando un hueco a la
+                izquierda. Mismo patrón ya usado en products/ProductCard.tsx y
+                ProductDetail.tsx (su propia línea vertical). */}
+            <CouponBadge price={product.price} categorySlug={product.categorySlug} className="self-start" />
             {product.priceStatus === "out_of_stock" ? (
               <Link
                 href={productHref(product)}
@@ -267,14 +281,17 @@ export function ProductCard({ section }: ProductCardProps) {
           href={productHref(product)}
           prefetch={false}
           aria-label={`Ver ficha de ${product.title}`}
-          className="shrink-0 md:w-[300px] aspect-square md:aspect-auto md:h-auto flex items-center justify-center p-3 md:p-6"
+          className="relative shrink-0 md:w-[300px] aspect-square md:aspect-auto md:h-auto md:max-h-[270px] flex items-center justify-center"
           style={{ backgroundColor: "var(--bg-secondary)" }}
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          {/* Padding en la Image, no en el Link: ver comentario equivalente
+              más arriba en la variante "compact" de este mismo componente. */}
+          <Image
             src={product.image}
             alt={product.title}
-            className="w-full h-full object-contain md:max-h-[270px]"
+            fill
+            sizes="(min-width: 768px) 300px, 100vw"
+            className="object-contain p-3 md:p-6"
             loading="lazy"
           />
         </Link>
@@ -351,6 +368,13 @@ export function ProductCard({ section }: ProductCardProps) {
             </p>
           )}
 
+          {/* CouponBadge en su propia línea, fuera de la caja gris de abajo:
+              su placeholder invisible (reserva alto para evitar CLS cuando el
+              cupón aparece recién tras montar) comparte fila con el precio Y
+              el botón de compra ahí adentro — si cambiara de ancho ahí, podría
+              correr el CTA. Mismo patrón ya usado en products/ProductCard.tsx
+              y ProductDetail.tsx (su propia línea vertical). */}
+          <CouponBadge price={product.price} categorySlug={product.categorySlug} className="self-start" />
           {/* Unidad precio → botón aislada: solo precio + botón, con aire. */}
           <div
             className="mt-2 flex flex-wrap items-center gap-4 rounded-[12px] p-3 md:p-3.5"
@@ -378,22 +402,19 @@ export function ProductCard({ section }: ProductCardProps) {
                 </span>
               </Link>
             )}
-            <div className="flex flex-wrap items-center gap-1.5">
-              <CouponBadge price={product.price} categorySlug={product.categorySlug} />
-              {bestPrice && (
-                <Badge
-                  variant="price-low"
-                  title={
-                    isExactMin
-                      ? "El precio de hoy es el más bajo que le registramos a este producto."
-                      : "El precio de hoy está a 5% o menos de su mínimo registrado."
-                  }
-                >
-                  <TrendingDown size={10} />
-                  {isExactMin ? "Mínimo histórico" : "Cerca de su mínimo"}
-                </Badge>
-              )}
-            </div>
+            {bestPrice && (
+              <Badge
+                variant="price-low"
+                title={
+                  isExactMin
+                    ? "El precio de hoy es el más bajo que le registramos a este producto."
+                    : "El precio de hoy está a 5% o menos de su mínimo registrado."
+                }
+              >
+                <TrendingDown size={10} />
+                {isExactMin ? "Mínimo histórico" : "Cerca de su mínimo"}
+              </Badge>
+            )}
             {product.priceStatus === "out_of_stock" ? (
               <Link
                 href={productHref(product)}

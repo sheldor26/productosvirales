@@ -74,8 +74,23 @@ export function analyzePriceHistory(
   const current = points[points.length - 1].p;
   const pctFromMin = min > 0 ? Math.round(((current - min) / min) * 100) : 0;
 
+  // Chequeos REALES (sin contar el punto sintético de "hoy" que se agrega
+  // arriba). Con 1 solo, "hoy está en su mínimo histórico" es técnicamente
+  // cierto pero vacío de contenido: no hay nada para comparar. Esto es
+  // distinto de `rangeDays` (días transcurridos) — un producto con un único
+  // chequeo de hace 150 días tiene `rangeDays` grande pero sigue teniendo UN
+  // solo dato real; gatear solo por días no alcanzaba (caso real encontrado:
+  // MLA2631146943, 1 chequeo de hace ~5 meses, mismo precio hoy, mostraba el
+  // badge "mínimo histórico" igual).
+  const realCheckCount = raw.length;
+
   let verdict: PriceChartData["verdict"];
-  if (current <= min) {
+  if (realCheckCount < 2) {
+    verdict = {
+      tone: "neutral",
+      text: "Todavía no tenemos suficiente historial de precio de este producto para saber si hoy es un buen momento para comprar.",
+    };
+  } else if (current <= min) {
     verdict = {
       tone: "good",
       text: "Hoy está en su precio más bajo registrado. Buen momento para comprar.",

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Guide, LabelColor } from "@/lib/types";
 import { getProductById } from "@/lib/products";
 import { productHref } from "@/lib/product-url";
@@ -92,13 +93,20 @@ export function QuickPicks({ picks }: QuickPicksProps) {
                 prefetch={false}
                 data-cta-location="quickpick-image"
                 aria-label={`Ver la ficha de ${p.product.title}`}
+                className="relative block w-full h-[160px] overflow-hidden rounded-[9px]"
+                style={{ backgroundColor: "var(--bg-secondary)" }}
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                {/* Padding en la Image (no en el Link): un `fill` se posiciona
+                    contra el padding edge del ancestro, así que el padding del
+                    Link quedaría cubierto en vez de respetado. `overflow-hidden`
+                    en el Link reemplaza el recorte que antes daba el propio
+                    <img> con las esquinas redondeadas. */}
+                <Image
                   src={p.product.image}
                   alt={p.product.title}
-                  className="w-full h-[160px] object-contain rounded-[9px] p-1"
-                  style={{ backgroundColor: "var(--bg-secondary)" }}
+                  fill
+                  sizes="(min-width: 640px) 340px, 100vw"
+                  className="object-contain p-1"
                   loading="lazy"
                 />
               </Link>

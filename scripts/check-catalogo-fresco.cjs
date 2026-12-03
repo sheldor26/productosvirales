@@ -171,7 +171,17 @@ const diasSinEscribir = dias(ultimaEscritura);
 const pipelineCongelado = diasSinEscribir > DIAS_PIPELINE;
 
 // ── 2. sin stock en rol critico ───────────────────────────────────────────
-const CRITICO = /RECOMENDACION #1|ANCLA DE PRECIO|ranking #1|quickPick/;
+// Incluye "ranking top-3" y "tabla": antes solo capturaba los 4 roles mas
+// visibles (recomendacion #1, ancla de precio, ranking #1, quickPick) y un
+// producto sin stock que SOLO aparecia en el ranking #2/#3 o en una fila de
+// tabla comparativa quedaba invisible para este chequeo Y excluido del
+// bucket 3 de abajo (que ignora a proposito todo lo out_of_stock, asumiendo
+// que ya quedo cubierto aca) — 6 casos reales encontrados asi en una
+// auditoria (ej. Lusqtoff LCO-1640B apareciendo sin stock en el ranking
+// top-3 Y en la tabla de "cortadora-de-cesped", sin que ningun chequeo lo
+// viera). Siguen siendo roles de menor peso que un ranking #1, pero el
+// lector igual puede hacer click ahi.
+const CRITICO = /RECOMENDACION #1|ANCLA DE PRECIO|ranking #1|quickPick|ranking top-3|tabla/;
 const sinStockCritico = apariciones.filter(
   (a) => a.producto.estado === "out_of_stock" && a.roles.some((r) => CRITICO.test(r))
 );
@@ -239,8 +249,12 @@ if (viejos.length === 0) {
   console.log(`  ${viejos.length} ficha(s), ordenadas por impacto. Ésta es la cola de verificación:\n`);
   for (const a of viejos.slice(0, 25)) {
     const d = dias(a.producto.chequeado);
+    // `dias()` devuelve Infinity cuando priceLastChecked nunca se seteó —
+    // sin este caso especial, se imprimía literal "Infinityd", confuso para
+    // quien lee el issue (parece un número gigante, no "nunca se chequeó").
+    const dTexto = Number.isFinite(d) ? `${String(d).padStart(3)}d` : "nunca";
     console.log(
-      `    ${String(d).padStart(3)}d  ${money(a.producto.precio).padStart(12)}  ${a.roles[0].padEnd(17)}  ${a.guia}`
+      `    ${dTexto.padStart(4)}  ${money(a.producto.precio).padStart(12)}  ${a.roles[0].padEnd(17)}  ${a.guia}`
     );
     console.log(`          ${a.producto.id} ${a.producto.nombre.slice(0, 50)}`);
   }

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ProductGrid } from "@/components/products/ProductGrid";
+import { Skeleton, ProductCardSkeleton } from "@/components/ui/Skeleton";
 import { useRecentlyViewed } from "@/lib/use-recently-viewed";
 import type { CardProduct } from "@/lib/types";
 
@@ -51,14 +52,29 @@ export function RecentlyViewed({
   subtitle,
 }: RecentlyViewedProps) {
   const { ids, clear } = useRecentlyViewed();
-  const [products, setProducts] = useState<CardProduct[]>([]);
+  // `null` = "todavía no sabemos" (recién montado, o hay historial pero el
+  // fetch no resolvió); `[]` = "ya se resolvió y no hay nada que mostrar".
+  // Antes arrancaba directo en `[]`, indistinguible de "no hay historial" —
+  // eso hacía que el componente no reservara NADA de espacio mientras
+  // esperaba la respuesta de red, y cuando la grilla real aparecía empujaba
+  // todo lo de abajo (confirmado como la causa principal del Cumulative
+  // Layout Shift medido en fichas de producto: 0.207 de 0.212).
+  const [products, setProducts] = useState<CardProduct[] | null>(null);
   const idsKey = ids.filter((id) => id !== excludeId).join(",");
 
   useEffect(() => {
     if (!idsKey) {
-      setProducts([]);
+      // Seguimos en "todavía no sabemos" (null) hasta que algo deje de ser
+      // null: si ya habíamos resuelto productos antes (el usuario borró el
+      // historial), ahí sí pasamos a "no hay nada" ([]). Si nunca resolvimos
+      // nada (typeof === montaje inicial, antes de que el hook lea
+      // localStorage), NO pisamos con `[]` todavía — evita un frame de más
+      // (null→[]→null) entre "recién montado" y "ya sabemos que hay
+      // historial", detectado en auditoría externa.
+      setProducts((prev) => (prev === null ? null : []));
       return;
     }
+    setProducts(null); // nuevo historial: volvemos a "cargando" (muestra el skeleton de nuevo)
     let cancelled = false;
     fetch(`/api/saved-products?ids=${encodeURIComponent(idsKey)}`)
       .then((res) => res.json())
@@ -72,6 +88,34 @@ export function RecentlyViewed({
       cancelled = true;
     };
   }, [idsKey]);
+
+  if (products === null) {
+    // `ids` también arranca en `[]` y se resuelve recién en su propio efecto
+    // (lee localStorage, sin red) — en el primer render, tanto en el server
+    // como en el cliente, `idsKey` todavía está vacío: no reservamos nada
+    // todavía, coincide con el HTML que mandó el servidor (sin esto, se
+    // reservaría espacio de más en la inmensa mayoría de las visitas, que
+    // nunca van a tener historial).
+    if (!idsKey) return null;
+    // Ya sabemos (por localStorage, ya resuelto) que SÍ hay historial —
+    // reservamos un alto parecido al de la grilla real mientras esperamos la
+    // única parte que de verdad tarda: el fetch a /api/saved-products.
+    const count = Math.min(idsKey.split(",").length, 8);
+    return (
+      <div>
+        <div className="mb-5">
+          <Skeleton className="h-6 w-48" />
+        </div>
+        <div className="flex overflow-x-auto gap-3 pb-1 md:grid md:grid-cols-3 lg:grid-cols-4 md:gap-4 md:overflow-visible md:pb-0">
+          {Array.from({ length: count }).map((_, i) => (
+            <div key={i} className="w-[75vw] shrink-0 md:w-auto md:shrink">
+              <ProductCardSkeleton />
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   if (products.length === 0) return null;
 

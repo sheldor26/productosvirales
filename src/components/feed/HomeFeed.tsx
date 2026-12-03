@@ -10,8 +10,7 @@ import { ComparisonTable } from "@/components/products/ComparisonTable";
 import { filterBySearch } from "@/lib/utils";
 import { sortProducts, SORT_LABELS, type SortOption } from "@/lib/product-sort";
 import { useProductCompare } from "@/lib/use-product-compare";
-import { categories } from "@/data/categories";
-import { CATEGORY_NAV } from "@/data/category-nav";
+import { ALL_CATEGORIES_LIGHT, CATEGORY_NAV } from "@/data/category-nav";
 import type { CardProduct } from "@/lib/types";
 
 const PAGE_SIZE = 12;
@@ -157,7 +156,7 @@ export function HomeFeed({ products }: HomeFeedProps) {
             Probá con otra palabra, o mirá alguna de estas categorías.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2 max-w-lg mx-auto">
-            {categories
+            {ALL_CATEGORIES_LIGHT
               .filter((c) => !c.isSpecial)
               .map((c) => (
                 <Link

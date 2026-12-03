@@ -81,14 +81,28 @@ function bloqueDeProducto(src, id) {
 }
 
 /**
+ * True si una fecha de `priceVerifiedAt` NO se puede pisar automaticamente
+ * todavia. Es la regla en si, sin asumir de donde salio la fecha: algunos
+ * scripts ya la tienen extraida (de un catalogo parseado en memoria) y no
+ * necesitan volver a cortar el bloque de texto crudo solo para leerla de
+ * nuevo.
+ *
+ * @param {string|null} fecha  valor de `priceVerifiedAt`, o null/undefined
+ * @param {{forzar?: boolean}} [opts]  forzar: true ignora la proteccion
+ */
+function estaProtegidoDesde(fecha, opts = {}) {
+  if (opts.forzar) return false;
+  return diasDesde(fecha) <= PROTECCION_MANUAL_DIAS;
+}
+
+/**
  * True si el precio de ese bloque NO se puede pisar automaticamente.
  *
  * @param {string} bloque  texto del producto en curated-products.ts
  * @param {{forzar?: boolean}} [opts]  forzar: true ignora la proteccion
  */
 function estaProtegido(bloque, opts = {}) {
-  if (opts.forzar) return false;
-  return diasDesde(leerVerificadoAt(bloque)) <= PROTECCION_MANUAL_DIAS;
+  return estaProtegidoDesde(leerVerificadoAt(bloque), opts);
 }
 
 /**
@@ -121,5 +135,6 @@ module.exports = {
   leerVerificadoAt,
   bloqueDeProducto,
   estaProtegido,
+  estaProtegidoDesde,
   avisarProtegidos,
 };

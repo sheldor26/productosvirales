@@ -85,13 +85,24 @@ jobs:
           # no-opea sin romper cuando faltan estas credenciales (ver notifyTelegram
           # ahí mismo: "sin credenciales de Telegram, no se manda el aviso"). Para
           # reactivar el aviso, volver a pegar estas dos líneas.
+          #
+          # DRY_RUN_INPUT / PRODUCTO_INPUT: los inputs de workflow_dispatch se pasan
+          # por env, nunca interpolados directo en el script de abajo. GitHub
+          # sustituye el texto de un ${{ }} ANTES de que bash lo vea — interpolado
+          # en el run:, un input con `;`/backticks ejecutaría comandos arbitrarios
+          # en este runner, que tiene los secrets de arriba en el entorno. Pasado
+          # por env y leído entre comillas ("$VAR"), bash lo trata siempre como un
+          # valor de texto, nunca como código (mismo patrón ya usado en
+          # brightdata-scoped-scrape.yml para su input).
+          DRY_RUN_INPUT: ${{ github.event.inputs.dry_run }}
+          PRODUCTO_INPUT: ${{ github.event.inputs.producto }}
         run: |
           ARGS=""
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+          if [ "$DRY_RUN_INPUT" = "true" ]; then
             ARGS="$ARGS --dry-run"
           fi
-          if [ -n "${{ github.event.inputs.producto }}" ]; then
-            ARGS="$ARGS --producto ${{ github.event.inputs.producto }}"
+          if [ -n "$PRODUCTO_INPUT" ]; then
+            ARGS="$ARGS --producto $PRODUCTO_INPUT"
           fi
           echo "Corriendo: node scripts/bot-social.mjs $ARGS"
           node scripts/bot-social.mjs $ARGS

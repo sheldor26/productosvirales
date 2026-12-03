@@ -23,6 +23,13 @@ interface CouponBadgeProps {
  * al generar el HTML, el cupón podría seguir apareciendo horas después de
  * vencido. Arrancando en null y resolviendo en useEffect, cada visita lee la
  * hora real del visitante y el badge desaparece solo apenas vence.
+ *
+ * Mientras no hay cupón (todavía no se chequeó, o se chequeó y no aplica
+ * ninguno) se reserva el mismo alto que el badge real con un placeholder
+ * invisible, en vez de no renderizar nada. Si no hiciéramos esto, el badge
+ * real aparecería recién después de montar y empujaría hacia abajo todo lo
+ * que sigue (incluido, en cascada, el footer global) — confirmado como la
+ * causa principal del Cumulative Layout Shift medido en fichas y guías.
  */
 export function CouponBadge({ price, categorySlug, className }: CouponBadgeProps) {
   const [coupon, setCoupon] = useState<Coupon | null>(null);
@@ -32,7 +39,16 @@ export function CouponBadge({ price, categorySlug, className }: CouponBadgeProps
     setCoupon(getApplicableCoupon(price, categorySlug));
   }, [price, categorySlug]);
 
-  if (!coupon) return null;
+  if (!coupon) {
+    return (
+      <span className={`invisible inline-flex ${className ?? ""}`} aria-hidden="true">
+        <Badge variant="coupon">
+          <Ticket size={10} />
+          Cupón
+        </Badge>
+      </span>
+    );
+  }
 
   // Monto real para ESTE producto: en los cupones porcentuales cambia
   // con el precio, así que no se puede leer un valor fijo del cupón.

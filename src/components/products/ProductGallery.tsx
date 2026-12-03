@@ -117,7 +117,20 @@ export function ProductGallery({ product }: ProductGalleryProps) {
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-contain p-8"
+            // Es la imagen principal de la ficha, casi siempre el elemento LCP
+            // de la página. OJO acá (ver AGENTS.md: esta no es la versión de
+            // Next que conocés): desde Next 16, `priority` está DEPRECADA a
+            // favor de `preload` — `preload` ya estaba bien puesto, lo que
+            // faltaba es `fetchPriority`, que `preload` NO setea solo (solo
+            // agrega el <link rel=preload> al head; la propia doc de Next dice
+            // "en la mayoría de los casos, usá loading=eager o
+            // fetchPriority=high en vez de preload"). Mismo patrón ya usado en
+            // products/ProductCard.tsx: las tres props explícitas, no asumir
+            // que una implica a la otra. Lighthouse medía LCP en rojo (4.4s
+            // mobile) por faltar fetchPriority en el <img> real.
             preload
+            fetchPriority="high"
+            loading="eager"
             onError={() => handleImageError(activeIdx)}
           />
         )}
