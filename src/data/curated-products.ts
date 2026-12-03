@@ -122965,6 +122965,127 @@ const curatedProductsBicicletaBmx: Product[] = [
 
 curatedProducts.push(...curatedProductsBicicletaBmx);
 
+const curatedProductsHpOmnibook: Product[] = [
+  {
+    id: "MLA79058156",
+    title: "Notebook HP OmniBook 3 AI 14-ht0061la Intel Core 5 320 8GB 512GB SSD 14\" Táctil Windows 11 Home",
+    canonicalName: "HP OmniBook 3 AI 14 (14-ht0061la), Core 5 320, 8 GB, 512 GB, táctil",
+    brand: "HP",
+    mpn: "DX7B8LA",
+    color: "Azul",
+    price: 1499999,
+    originalPrice: 3069999,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_974678-MLA118529543082_102026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_974678-MLA118529543082_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_861372-MLA120193627567_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_875227-MLA120194068017_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_609419-MLA120193980015_102026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_713567-MLA118529543140_102026-F.webp",
+    ],
+    category: "Tech",
+    categorySlug: "tech",
+    pastelColor: "var(--pastel-blue)",
+    permalink: "https://www.mercadolibre.com.ar/notebook-hp-omnibook-3-ai-14-ht0061la-intel-core-5-8gb-ram-512gb-ssd-14-tactil-2k-windows-11-home/p/MLA79058156",
+    affiliateUrl: "https://meli.la/2dcMy7g",
+    condition: "new",
+    freeShipping: true,
+    rating: 5,
+    reviewCount: 2,
+    ratingBreakdown: { five: "100%", four: "0%", three: "0%", two: "0%", one: "0%" },
+    reviewsSampledAt: "2026-12-03",
+    soldQuantity: 50,
+    priceUpdated: "2026-12-03",
+    priceLastChecked: "2026-12-03",
+    priceVerifiedAt: "2026-12-03",
+    priceStatus: "fresh",
+    seoTitle: "HP OmniBook 3 AI 14 (14-ht0061la): qué trae y sus contras",
+    metaDescription: "HP OmniBook 3 AI 14 táctil con Core 5 320, 8 GB y 512 GB a {{precio:MLA79058156}}. La pantalla es 1920x1200, la RAM no se amplía y hay solo {{reviews:MLA79058156}} opiniones.",
+    description: "Notebook de 14 pulgadas y 1,4 kg con pantalla táctil IPS de 1920x1200, Intel Core 5 320, 8 GB de RAM DDR5 y SSD de 512 GB con Windows 11 Home. El título de la publicación dice \"2K\", la ficha declara 1920x1200. Es un modelo 2026 con muy pocas opiniones todavía.",
+    pros: [
+      "Pantalla táctil IPS de 14 pulgadas en 1920x1200, con tratamiento antirreflejo según la ficha",
+      "Liviana y fina: 1,4 kg y 1,48 cm de alto",
+      "SSD PCIe de 512 GB",
+      "Puertos de sobra para su tamaño: 2 USB-A, 2 USB-C (con salida de video DisplayPort 1.4), HDMI 2.1 y salida de auriculares",
+      "Cámara web Full HD y teclado en español",
+      "Vendida por la tienda oficial de Mercado Libre, con envío Full, factura A y 12 meses de garantía de fábrica",
+    ],
+    cons: [
+      "8 GB de RAM y la ficha declara cero ranuras de memoria: hay que asumir que no se puede ampliar",
+      "El título dice \"2K\" pero la resolución declarada es 1920x1200, y otro campo de la misma ficha la rotula \"HD\"",
+      "La pantalla cubre 62,5% de sRGB y trabaja a 60 Hz: no es para editar color ni para jugar fluido",
+      "El teclado no es retroiluminado y no tiene lector de huella ni de tarjetas de memoria",
+      "Pese al \"AI\" del nombre, el procesador tiene una NPU de 16 TOPS según Intel, lejos de los 40 que Microsoft pide para una PC Copilot+",
+      "Solo {{reviews:MLA79058156}} opiniones al momento de revisarla, ambas muy cortas: todavía no hay experiencia de uso para contrastar",
+    ],
+    verdict: "Sirve para estudio, oficina y uso diario de quien quiere una notebook liviana, táctil y con 512 GB de SSD. No es la indicada si necesitás más de 8 GB de RAM, editás fotos o video con color fiel o querés jugar. Como el modelo es nuevo y casi no tiene opiniones, lo que se puede afirmar sale de la ficha técnica y no del uso real.",
+    specs: [
+      { label: "Marca", value: "HP" },
+      { label: "Modelo", value: "OmniBook 3 AI 14-ht0061la (DX7B8LA)" },
+      { label: "Año de lanzamiento (ficha)", value: "2026" },
+      { label: "Procesador", value: "Intel Core 5 320, 6 núcleos (2 de rendimiento y 4 de bajo consumo), 6 hilos, hasta 4,6 GHz" },
+      { label: "NPU", value: "16 TOPS (dato de Intel para este procesador)" },
+      { label: "Memoria RAM", value: "8 GB DDR5, sin ranuras según la ficha" },
+      { label: "Almacenamiento", value: "SSD PCIe de 512 GB" },
+      { label: "Gráficos", value: "Intel integrados" },
+      { label: "Pantalla", value: "14 pulgadas, IPS, táctil, antirreflejo" },
+      { label: "Resolución", value: "1920 x 1200 px" },
+      { label: "Frecuencia y color", value: "60 Hz, 62,5% sRGB" },
+      { label: "Puertos", value: "2 USB-A, 2 USB-C (DisplayPort 1.4), 1 HDMI 2.1, salida de auriculares" },
+      { label: "Cámara y audio", value: "Webcam Full HD, micrófono, 2 parlantes" },
+      { label: "Teclado", value: "Español, sin retroiluminación, sin bloque numérico" },
+      { label: "Peso y medidas", value: "1,4 kg; 31,45 x 22,6 x 1,48 cm" },
+      { label: "Sistema operativo", value: "Windows 11 Home" },
+      { label: "Garantía", value: "12 meses de fábrica, según la publicación" },
+    ],
+    customerReviews: [
+      { rating: 5, country: "Argentina", date: "2026-12-01", text: "Muy bueno el equipo, super recomendable.", useful: 7 },
+      { rating: 5, country: "Argentina", date: "2026-12-01", text: "Excelente! funciona perfectamente y llegó super rápido.", useful: 2 },
+    ],
+    aiReviewSummary: "Hay apenas dos opiniones, las dos de 5 estrellas y muy breves: una recomienda el equipo y la otra destaca que funciona bien y llegó rápido. Ninguna habla de batería, pantalla, temperatura ni rendimiento, así que no alcanzan para sacar conclusiones de uso.",
+    articleBody: `## Qué es la HP OmniBook 3 AI 14-ht0061la
+
+Es una notebook de 14 pulgadas de la línea OmniBook 3 de HP, en color azul, con pantalla táctil, Intel Core 5 320, 8 GB de RAM y SSD de 512 GB. Pesa 1,4 kg y la ficha la fecha como lanzamiento 2026. En Mercado Libre la vende la tienda oficial de la plataforma y al revisarla estaba a {{precio:MLA79058156}}. El precio tachado que muestra la publicación es bastante más alto, pero no tenemos historial para confirmar que se haya vendido a ese valor, así que conviene mirar el precio final y no el porcentaje de descuento.
+
+## La pantalla: táctil, pero ojo con el "2K"
+
+El título anuncia 2K. La ficha técnica declara 1920 x 1200 píxeles: es el formato 16:10, con un poco más de alto que una Full HD común, útil para leer y trabajar con documentos. No es una pantalla de 2560 x 1440. El panel es IPS, antirreflejo según la ficha, trabaja a 60 Hz y cubre 62,5% de sRGB. Para oficina y estudio alcanza; para retocar fotos con color fiel, no.
+
+## Procesador, memoria y almacenamiento
+
+El Core 5 320 es un procesador de 2026. Según Intel tiene 6 núcleos (2 de rendimiento y 4 de bajo consumo), 6 hilos y llega a 4,6 GHz. Está pensado más para consumir poco que para exprimir potencia. Los gráficos son integrados. La memoria es de 8 GB DDR5 y la ficha declara cero ranuras, así que lo prudente es comprarla sabiendo que se queda en 8 GB. El SSD es PCIe de 512 GB.
+
+## Qué hay de la inteligencia artificial
+
+El nombre dice AI y la foto principal dice IA. El procesador sí tiene una unidad dedicada (NPU), pero Intel la declara en 16 TOPS. Microsoft pide 40 para que una máquina sea Copilot+, así que no cuentes con las funciones exclusivas de esa categoría. La propia ficha de Mercado Libre marca "Optimizado para IA: No".
+
+## Batería, puertos y detalles
+
+Las imágenes de la publicación prometen hasta 17 horas de batería. Es una cifra del anuncio, el aviso legal aclara que depende del uso y no tenemos mediciones independientes de este modelo. En puertos está bien: 2 USB-A, 2 USB-C con salida de video, HDMI 2.1 y auriculares. Le faltan la retroiluminación del teclado, el lector de huella y la ranura para tarjetas de memoria.
+
+## Qué dicen las opiniones
+
+Al revisarla tenía {{reviews:MLA79058156}} calificaciones, con promedio de {{rating:MLA79058156}}. Son textos de una línea que confirman que el equipo llegó y funciona, nada más. Es la mayor limitación de esta ficha: todavía no se puede saber cómo envejece, cuánto dura la batería en la práctica ni si calienta.
+
+## Para quién sí y para quién no
+
+Tiene sentido si buscás una notebook liviana para facultad, oficina, navegación y videollamadas, y valorás que sea táctil. Buscá otra cosa si usás muchas pestañas pesadas o programas que piden 16 GB, si editás video o color, o si querés jugar títulos exigentes.`,
+    faq: [
+      { question: "¿La pantalla es 2K de verdad?", answer: "La publicación la anuncia como 2K, pero la ficha técnica declara 1920 x 1200 píxeles. Es una resolución 16:10, algo más alta que Full HD, y no llega a 2560 x 1440." },
+      { question: "¿Se le puede ampliar la memoria RAM?", answer: "La ficha declara 8 GB DDR5 y cero ranuras de memoria, así que no hay que contar con ampliarla. Si vas a necesitar 16 GB, conviene elegir otro modelo desde el principio." },
+      { question: "¿Es una PC Copilot+?", answer: "No. Intel declara 16 TOPS para la NPU del Core 5 320 y Microsoft pide 40 para la categoría Copilot+." },
+      { question: "¿Tiene teclado retroiluminado?", answer: "No, según la ficha técnica. El teclado viene en español y sin bloque numérico." },
+      { question: "¿Cuánto dura la batería?", answer: "Las imágenes de la publicación hablan de hasta 17 horas y el aviso legal aclara que depende del uso. No tenemos mediciones independientes de este modelo y las opiniones revisadas no lo cuentan." },
+      { question: "¿Qué puertos trae?", answer: "Dos USB-A, dos USB-C (con salida de video DisplayPort 1.4), un HDMI 2.1 y salida de auriculares. No tiene lector de tarjetas de memoria." },
+      { question: "¿Sirve para jugar?", answer: "No es una notebook gamer: tiene gráficos integrados y pantalla de 60 Hz." },
+    ],
+    relatedProducts: ["MLA26972402", "MLA15144095"],
+  },
+];
+
+curatedProducts.push(...curatedProductsHpOmnibook);
+
 export const categoryPastels: Record<string, string> = {
   cocina: 'var(--pastel-coral)',
   hogar: 'var(--pastel-amber)',
