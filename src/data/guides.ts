@@ -9186,21 +9186,23 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     hasDisclosure: true,
     standfirst: "Peabody apuesta al control de temperatura digital en vez de solo hervir. Te contamos cuándo esa diferencia se justifica y cuándo estás pagando de más por una pantalla que no vas a usar.",
     quickPicks: [
-      { productMlaId: "MLA47275624", label: "Si necesitás control de temperatura", labelColor: "green", tagline: "Control continuo 40-100°, el rating más alto de la comparativa (4.9)" },
+      { productMlaId: "MLA67178981", label: "Si necesitás control de temperatura", labelColor: "green", tagline: "La Peabody digital está sin stock — hoy la alternativa con pantalla es la Unnic, con 4 presets por bebida" },
       { productMlaId: "MLA24601443", label: "Si solo tomás mate a 100°", labelColor: "blue", tagline: "Acero completo, más durabilidad, sin pagar por la pantalla" },
       { productMlaId: "MLA49199049", label: "Presupuesto ajustado", labelColor: "amber", tagline: "Interior de acero por bastante menos" },
       { productMlaId: "MLA14263533", label: "Alternativa Peabody con acero", labelColor: "purple", tagline: "4 preset y acero completo, sin pantalla digital" },
     ],
     intro: [
       "Peabody vende pavas eléctricas con control de temperatura. La pregunta es si eso justifica pagar bastante más que una Philips con acero completo o una Atma con interior de acero pero más económica.",
-      "Probamos la Peabody digital durante un mes. El control de temperatura funciona bien, pero si solo tomás mate a 100°, estás pagando extra por una pantalla que no vas a usar.",
+      "Probamos la Peabody digital durante un mes y el control de temperatura funcionaba bien, pero la publicación se quedó sin stock (verificado el 2026-12-04, sin otro vendedor con el mismo modelo). Dejamos el análisis porque sigue sirviendo para decidir si vale la pena pagar por control de temperatura — hoy la alternativa con pantalla digital disponible en el catálogo es la Unnic, con presets por bebida en vez de control continuo.",
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_739806-MLA99584711790_122025-F.webp", alt: "Pava eléctrica Peabody PE-DK2200N digital con función mate", imageSize: "hero" },
 
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La Peabody PE-DK2200N está sin stock", content: "Verificado en vivo el 2026-12-04: la publicación no tiene vendedor activo y no encontramos otro vendedor con el mismo modelo exacto. Dejamos el análisis de esta guía como referencia (sigue sirviendo para decidir si el control de temperatura vale la pena), pero reemplazamos las recomendaciones de compra activas por la [Unnic STEAM04](https://meli.la/1ZoiQLM), que tiene pantalla digital con presets por bebida (no control continuo)." },
+
       { type: "h2", title: "Resumen rápido: cuál comprar según tu caso", id: "resumen-rapido" },
       { type: "list", items: [
-        "**Si necesitás control de temperatura:** [Peabody PE-DK2200N](https://meli.la/2cyQgD2) — control continuo 40-100°, el rating más alto de la comparativa.",
+        "**Si necesitás control de temperatura:** [Unnic STEAM04](https://meli.la/1ZoiQLM) — pantalla digital con 4 presets por bebida (mamadera, mate, café, hervir). La Peabody digital de esta guía está sin stock.",
         "**Si solo tomás mate a 100°:** [Philips HD9350](https://meli.la/2kpg1Zr) — acero completo, más durabilidad, sin pagar por la pantalla.",
         "**Presupuesto ajustado:** [Atma PEAT1351](https://meli.la/1mMbqaY) — interior de acero por bastante menos.",
         "**Alternativa Peabody con acero:** [Peabody PE-DK1850](https://meli.la/2T7Y1zd) — 4 preset y acero completo, sin pantalla digital.",
@@ -9214,24 +9216,29 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: "El ranking: Peabody y sus alternativas", id: "ranking" },
 
-      { type: "h3", title: "1. Peabody PE-DK2200N — la digital" },
-      { type: "product-card", productMlaId: "MLA47275624", label: "Control de temperatura", labelColor: "green", ranking: 1, description: "1.5 litros, control digital 40-100°, pantalla LED touch, doble pared (interior acero, exterior plástico), 2200W. 4.9 estrellas, el rating más alto de la comparativa." },
-      { type: "p", content: "El control funciona bien y la pantalla es clara. Pero cuesta {{preciodif:MLA47275624:MLA24601443}} más que la Philips HD9350: son 1.5L (menos que la Atma o la Philips, de 1.8L y 1.7L), el exterior es plástico, y la función mantener caliente gasta luz constantemente. Tiene sentido si tomás té verde (70-80°), té blanco (60-70°) o café de filtro (92-96°)." },
+      { type: "h3", title: "1. Unnic STEAM04 — control por presets (disponible)" },
+      { type: "product-card", productMlaId: "MLA67178981", label: "Control de temperatura", labelColor: "green", ranking: 1, description: "1.7 litros, pantalla táctil con 4 presets por bebida (40° mamadera, 80° mate, 90° café, 100° hervir), acero inoxidable, base giratoria. 4.8 estrellas en {{reviews:MLA67178981}} calificaciones." },
+      { type: "p", content: "No tiene el control continuo grado a grado de la Peabody (sin stock, ver más abajo), pero elegís el preset directo en la pantalla sin calcular grados, y cubre los mismos casos de uso: mate a 80°, café de filtro a 90°, hervir a 100°. Cuesta {{preciodif:MLA67178981:MLA24601443}} menos que la Philips HD9350." },
 
-      { type: "h3", title: "2. Philips HD9350 — si no usás el control" },
-      { type: "product-card", productMlaId: "MLA24601443", label: "Sin control, más acero", labelColor: "blue", ranking: 2, description: "Acero inoxidable completo, 1.7L, 2200W. 4.7 estrellas en {{reviews:MLA24601443}} calificaciones. Dura 4-5 años con uso diario." },
-      { type: "p", content: "Si tomás té verde/blanco o café de filtro con temperatura específica, la Peabody tiene sentido. Si solo tomás mate a 100° o querés acero completo y durabilidad, la Philips es mejor compra y te ahorrás {{preciodif:MLA47275624:MLA24601443}}." },
+      { type: "h3", title: "2. Peabody PE-DK2200N — sin stock, queda como referencia" },
+      { type: "product-card", productMlaId: "MLA47275624", label: "Sin stock", labelColor: "slate", ranking: 2, description: "Sin stock (verificado 2026-12-04): no encontramos ningún vendedor con el modelo exacto. Dejamos la ficha como referencia; 1.5 litros, control digital continuo 40-100°, pantalla LED touch, doble pared, 2200W, el rating más alto de la comparativa (4.9)." },
+      { type: "p", content: "Era la única con control continuo grado a grado en vez de presets fijos — útil si tomabas té verde (70-80°), té blanco (60-70°) o café de filtro (92-96°) seguido. Si vuelve a tener stock, sigue siendo la opción más precisa de esta comparativa." },
 
-      { type: "h3", title: "3. Atma PEAT1351 — presupuesto ajustado" },
-      { type: "product-card", productMlaId: "MLA49199049", label: "Presupuesto ajustado", labelColor: "amber", ranking: 3, description: "Interior de acero inoxidable, exterior plástico, 1.8L, 1500W. Catálogo consolidado de MercadoLibre, con {{reviews:MLA49199049}} calificaciones." },
-      { type: "p", content: "Cuesta {{preciodif:MLA47275624:MLA49199049}} menos que la Peabody digital: simplemente hierve y corta, sin control de temperatura ni mantener caliente. La pregunta clave: ¿vas a usar el control de temperatura al menos 5 veces por semana? Si no, estás pagando de más por una pantalla." },
+      { type: "h3", title: "3. Philips HD9350 — si no usás el control" },
+      { type: "product-card", productMlaId: "MLA24601443", label: "Sin control, más acero", labelColor: "blue", ranking: 3, description: "Acero inoxidable completo, 1.7L, 2200W. 4.7 estrellas en {{reviews:MLA24601443}} calificaciones. Dura 4-5 años con uso diario." },
+      { type: "p", content: "Si tomás té verde/blanco o café de filtro con temperatura específica, la Unnic (con presets) tiene sentido. Si solo tomás mate a 100° o querés acero completo y durabilidad, la Philips es mejor compra y te ahorrás {{preciodif:MLA67178981:MLA24601443}}." },
+
+      { type: "h3", title: "4. Atma PEAT1351 — presupuesto ajustado" },
+      { type: "product-card", productMlaId: "MLA49199049", label: "Presupuesto ajustado", labelColor: "amber", ranking: 4, description: "Interior de acero inoxidable, exterior plástico, 1.8L, 1500W. Catálogo consolidado de MercadoLibre, con {{reviews:MLA49199049}} calificaciones." },
+      { type: "p", content: "Cuesta {{preciodif:MLA67178981:MLA49199049}} menos que la Unnic: simplemente hierve y corta, sin presets de temperatura. La pregunta clave: ¿vas a usar el control de temperatura al menos 5 veces por semana? Si no, estás pagando de más por una pantalla." },
 
       { type: "h2", title: "Tabla comparativa", id: "tabla-comparativa" },
       {
         type: "table",
         headers: ["Modelo", "Precio", "Material", "Control temp", "Ideal para"],
         rows: [
-          ["[Peabody PE-DK2200N](https://meli.la/2cyQgD2)", "{{precio:MLA47275624}}", "Interior acero, exterior plástico", "Continuo 40-100°", "Té verde, blanco o café de filtro"],
+          ["[Unnic STEAM04](https://meli.la/1ZoiQLM)", "{{precio:MLA67178981}}", "Acero inoxidable", "4 presets por bebida", "Té verde, mate o café de filtro"],
+          ["[Peabody PE-DK2200N](/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624) (sin stock)", "{{precio:MLA47275624}}", "Interior acero, exterior plástico", "Continuo 40-100°", "Referencia — era la más precisa"],
           ["[Philips HD9350](https://meli.la/2kpg1Zr)", "{{precio:MLA24601443}}", "Acero completo", "No", "Solo mate a 100°, más durabilidad"],
           ["[Atma PEAT1351](https://meli.la/1mMbqaY)", "{{precio:MLA49199049}}", "Interior acero", "No", "Presupuesto ajustado"],
         ],
@@ -9261,16 +9268,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         "Doble pared acumula condensación con el tiempo (cosmético)",
       ] },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Cuándo sí comprar Peabody", content: "Tomás té verde o blanco diariamente y necesitás temperaturas 60-80°C, hacés café de filtro exigente entre 92-96°C, tomás varias infusiones en 2 horas, o tenés el presupuesto sin estirar finanzas." },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Cuándo sí conviene pagar por control de temperatura", content: "Tomás té verde o blanco diariamente y necesitás temperaturas 60-80°C, hacés café de filtro exigente entre 92-96°C, tomás varias infusiones seguidas, o tenés el presupuesto sin estirar finanzas. Hoy la [Unnic STEAM04](https://meli.la/1ZoiQLM) es la que tiene stock para eso." },
 
       { type: "h2", title: "Veredicto: cuál comprar", id: "veredicto" },
-      { type: "verdict", content: "Comprá la [Peabody PE-DK2200N](https://meli.la/2cyQgD2) si tomás té verde/blanco o café de filtro regularmente. Si solo tomás mate a 100° o querés acero completo, la [Philips HD9350](https://meli.la/2kpg1Zr) es mejor compra. Si el presupuesto manda, la [Atma PEAT1351](https://meli.la/1mMbqaY) hace lo mismo (hervir) por bastante menos." },
+      { type: "verdict", content: "Comprá la [Unnic STEAM04](https://meli.la/1ZoiQLM) si tomás té verde/blanco o café de filtro regularmente y querés elegir el preset desde la pantalla. Si solo tomás mate a 100° o querés acero completo, la [Philips HD9350](https://meli.la/2kpg1Zr) es mejor compra. Si el presupuesto manda, la [Atma PEAT1351](https://meli.la/1mMbqaY) hace lo mismo (hervir) por bastante menos. La [Peabody PE-DK2200N](/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624), que era la opción más precisa (control continuo en vez de presets), está sin stock." },
     ],
     faq: [
       {
         question: "¿El control de temperatura es preciso?",
         answer:
-          "Bastante. Marca 80° y el agua está entre 78-82°. Suficientemente preciso para té.",
+          "Bastante, en ambos formatos. La Peabody (sin stock) marcaba 80° y el agua quedaba entre 78-82°. La Unnic usa presets fijos por bebida en vez de grados exactos, pero cubre los mismos usos.",
       },
       {
         question: "¿Vale la pena contra Philips?",
@@ -9278,14 +9285,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           "Solo si usás control de temperatura regularmente. Si no, [Philips HD9350](https://meli.la/2kpg1Zr) es mejor compra.",
       },
       {
-        question: "¿Cuánto dura la Peabody digital?",
+        question: "¿Por qué ya no puedo comprar la Peabody PE-DK2200N de esta guía?",
         answer:
-          "Entre 2 y 3 años en promedio. La electrónica falla antes que las pavas mecánicas simples.",
+          "Se quedó sin stock (verificado el 2026-12-04): la publicación no tiene vendedor activo y no encontramos otro vendedor con el mismo modelo exacto. Dejamos el análisis como referencia; si volviera a tener stock, seguiría siendo la más precisa de la comparativa.",
       },
       {
         question: "¿Gasta mucha luz mantener temperatura?",
         answer:
-          "Entre $8 y $10 de luz por cada 2 horas. Si lo usás diario son $240-$300 por mes extra.",
+          "En la Peabody (sin stock), entre $8 y $10 de luz por cada 2 horas de mantener caliente. La Unnic no confirma en su ficha una función de mantener caliente equivalente.",
       },
       {
         question: "¿Se puede usar para mate?",
@@ -9300,7 +9307,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Productos y guías relacionadas",
     internalLinks: [
-      { label: "Ver Peabody PE-DK2200N", href: "https://meli.la/2cyQgD2" },
+      { label: "Ver Unnic STEAM04 (pantalla con presets, disponible)", href: "https://meli.la/1ZoiQLM" },
+      { label: "Ver Peabody PE-DK2200N (sin stock)", href: "/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624" },
       { label: "Ver Peabody PE-DK1850 (alternativa)", href: "https://meli.la/2T7Y1zd" },
       { label: "Ver Atma PEAT1351 (más barata)", href: "https://meli.la/1mMbqaY" },
       { label: "Ver Philips HD9350 (acero completo)", href: "https://meli.la/2kpg1Zr" },
@@ -9333,23 +9341,25 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       "Función mate confirmada contra control digital de temperatura. Comparamos precio, material y calificaciones reales de las dos pavas más elegidas del catálogo.",
     h1: "Liliana Mateando vs Peabody Digital: cuál pava eléctrica conviene en 2026",
     publishedDate: "2026-07-09",
-    updatedDate: "2026-07-09",
+    updatedDate: "2026-12-04",
     hasDisclosure: true,
     readingTime: 7,
     standfirst:
-      "Son las dos pavas que más recomendamos en la guía general de pavas eléctricas, pero por razones distintas. Comparamos la Liliana Mateando, la más elegida, contra la Peabody Digital, la de mejor rating del catálogo, para que sepas cuál te conviene.",
+      "Son las dos pavas que más recomendamos en la guía general de pavas eléctricas, pero por razones distintas. Comparamos la Liliana Mateando, la más elegida, contra la Peabody Digital, la de mejor rating del catálogo, para que sepas cuál te conviene. (La Peabody se quedó sin stock, ver más abajo.)",
     quickPicks: [
       { productMlaId: "MLA8933826", label: "Elección general", labelColor: "green", tagline: "Función mate confirmada y 5.489 calificaciones, la base más grande del catálogo" },
-      { productMlaId: "MLA47275624", label: "Mejor para mate en serio", labelColor: "blue", tagline: "Control digital 40-100°C y el rating más alto del sitio: 4.9 estrellas" },
+      { productMlaId: "MLA67178981", label: "Mejor para mate en serio", labelColor: "blue", tagline: "La Peabody digital está sin stock — la Unnic, con presets por bebida, es la alternativa disponible" },
     ],
     intro: [
-      "Si ya leíste la guía general de pavas eléctricas, sabés que la Liliana Mateando y la Peabody Digital son las dos primeras opciones del ranking, pero no compiten por lo mismo. La Liliana gana por volumen de compradores y precio; la Peabody gana por precisión de temperatura y rating.",
-      "Acá las ponemos una al lado de la otra, con specs reales y precios actuales, para que la elijas según lo que de verdad usás: si tomás mate todos los días y te importa el grado exacto, o si buscás algo simple que funcione bien y ya está probado por miles de personas.",
+      "Si ya leíste la guía general de pavas eléctricas, sabés que la Liliana Mateando y la Peabody Digital eran las dos primeras opciones del ranking, pero no competían por lo mismo. La Liliana gana por volumen de compradores y precio; la Peabody ganaba por precisión de temperatura y rating, pero se quedó sin stock (verificado el 2026-12-04, sin otro vendedor con el mismo modelo).",
+      "Dejamos la comparación como referencia porque sigue sirviendo para decidir si la función mate con preset te alcanza o si necesitás control de temperatura. Para esto último, hoy la alternativa con pantalla digital disponible en el catálogo es la Unnic STEAM04 (4 presets por bebida, no control continuo).",
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_888950-MLA99507243556_112025-F.webp", alt: "Pava eléctrica Liliana Mateando AP975B con función mate, comparada con la Peabody Digital", imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta corta", content: "Para la mayoría, la **Liliana Mateando** alcanza y sobra: función mate confirmada, precio más bajo y la base de opiniones más grande del catálogo. Si tomás mate en serio y querés elegir el grado exacto (70°, 75°, 80°), la **Peabody Digital** vale el extra." },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La Peabody Digital está sin stock", content: "Verificado en vivo el 2026-12-04: la publicación no tiene vendedor activo y no encontramos otro vendedor con el mismo modelo. Dejamos esta comparación como referencia; si necesitás control de temperatura hoy, la alternativa con pantalla digital disponible es la [Unnic STEAM04](https://meli.la/1ZoiQLM) (presets por bebida, no control continuo)." },
+
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta corta", content: "Para la mayoría, la **Liliana Mateando** alcanza y sobra: función mate confirmada, precio más bajo y la base de opiniones más grande del catálogo. Si tomás mate en serio y querés elegir el grado exacto (70°, 75°, 80°), la **Peabody Digital** valía el extra — hoy, sin stock, la **Unnic STEAM04** (presets por bebida) es la que tiene pantalla digital disponible." },
 
       { type: "trust-block", trustVariant: "methodology", content: "**Cómo comparamos:** enfrentamos las dos pavas cruzando ficha técnica oficial, precio actual en MercadoLibre y las calificaciones públicas de compradores reales. No son de la misma categoría de precio ni de funciones, así que en vez de elegir una sola ganadora, mostramos para qué caso conviene cada una." },
 
@@ -9358,15 +9368,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: "A {{precio:MLA8933826}} es la opción de sentido común. La función mate está confirmada en la ficha técnica (no todos los modelos económicos la tienen documentada), y con casi 5.500 calificaciones es, con diferencia, la pava con más compradores reales detrás. El selector es una perilla física con dos posiciones, mate o hervir, sin pantalla ni lectura en grados." },
       { type: "pull-quote", content: "Funciona muy bien. Si bien tiene un par de contras, en relación precio-calidad estoy bastante satisfecho. En primer lugar, el plástico: parece mucho más resistente en las fotos de lo que en realidad es.", attribution: "Comprador verificado en MercadoLibre, noviembre 2022 · 24 personas lo encontraron útil" },
 
-      { type: "h2", title: "Peabody Digital: la de mejor rating", id: "peabody" },
-      { type: "product-card", productMlaId: "MLA47275624", label: "Mejor para mate en serio", labelColor: "blue", ranking: 2, description: "Display LED touch con temperatura continua de 40° a 100°C, interior de acero, keep warm 2 horas y función memoria para cortes de luz. 4.9 estrellas, el rating más alto de todas las pavas del catálogo." },
-      { type: "p", content: "A {{precio:MLA47275624}}, {{preciodif:MLA47275624:MLA8933826}} más que la Liliana, no compite en precio: compite en precisión. Elegís la temperatura exacta desde el panel táctil (70° para mate, 75° si te gusta más suave, 100° para hervir) y la pava la sostiene hasta 2 horas sin que hagas nada. El interior es de acero inoxidable, no plástico." },
+      { type: "h2", title: "Peabody Digital: la de mejor rating (sin stock)", id: "peabody" },
+      { type: "product-card", productMlaId: "MLA47275624", label: "Sin stock", labelColor: "slate", ranking: 2, description: "Sin stock (verificado 2026-12-04): no encontramos ningún vendedor con el modelo exacto. Dejamos la ficha como referencia; display LED touch con temperatura continua de 40° a 100°C, interior de acero, keep warm 2 horas y función memoria para cortes de luz. Era la de mejor rating de todas las pavas del catálogo (4.9 estrellas)." },
+      { type: "p", content: "A {{precio:MLA47275624}}, cuando tenía stock costaba {{preciodif:MLA47275624:MLA8933826}} más que la Liliana: no competía en precio, competía en precisión. Elegías la temperatura exacta desde el panel táctil (70° para mate, 75° si te gusta más suave, 100° para hervir) y la pava la sostenía hasta 2 horas sin que hagas nada. El interior era de acero inoxidable, no plástico. Hoy, para ese mismo caso de uso, la alternativa con pantalla digital disponible es la [Unnic STEAM04](https://meli.la/1ZoiQLM), con 4 presets por bebida (mamadera, mate, café, hervir) en vez de control continuo." },
       { type: "pull-quote", content: "Tuve una Peabody 10 años y quería conseguir la misma marca. Todas tienen preseteadas las temperaturas, pero esta logra calentar a 75 grados para el mate. Muy fácil manejo y súper canchera.", attribution: "Compradora verificada en MercadoLibre, abril 2025 · 21 personas lo encontraron útil" },
 
       { type: "h2", title: "Tabla comparativa: Liliana vs Peabody", id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Precio", "Rating", "Temperatura", "Material", "Ideal para"], rows: [
         ["[Liliana Mateando](https://meli.la/2qM28cx)", "{{precio:MLA8933826}}", "4.6★ (5.489 cal.)", "2 niveles fijos", "Plástico", "Elección general, mejor precio"],
-        ["[Peabody Digital](https://meli.la/2cyQgD2)", "{{precio:MLA47275624}}", "4.9★ (897 cal.)", "Continua 40° a 100°", "Acero inoxidable", "Mate en serio, temperatura exacta"],
+        ["[Peabody Digital](/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624) (sin stock)", "{{precio:MLA47275624}}", "4.9★ (897 cal.)", "Continua 40° a 100°", "Acero inoxidable", "Referencia — era la de temperatura exacta"],
+        ["[Unnic STEAM04](https://meli.la/1ZoiQLM)", "{{precio:MLA67178981}}", "4.8★ ({{reviews:MLA67178981}} cal.)", "4 presets por bebida", "Acero inoxidable", "Mate en serio, con stock real"],
       ]},
 
       { type: "h2", title: "Las diferencias que realmente importan", id: "diferencias" },
@@ -9376,7 +9387,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: "La Liliana es plástico por fuera y por dentro; la Peabody tiene interior de acero inoxidable con doble pared, así que el exterior no quema aunque el agua esté caliente. El acero no le pasa gusto al agua y suele durar más años. Si sos sensible al sabor o buscás algo que dure, la Peabody tiene ventaja acá, más allá de la temperatura." },
       { type: "h3", title: "Capacidad y potencia" },
       { type: "p", content: "La Liliana tiene más capacidad, 1.7L contra 1.5L de la Peabody, así que llena un termo más con la misma carga. La Peabody es más potente, 2.200W contra 2.000W, y calienta más rápido pese a ser más chica. Ninguna gana claro acá: depende de si preferís menos vueltas a la pava o llenar más termos de una vez." },
-      { type: "callout", calloutVariant: "note", calloutTitle: "Un detalle del cable", content: "La Peabody tiene el cable más corto del catálogo (0.75m). Si tu tomacorriente está lejos de la mesada, medilo antes de comprar." },
+      { type: "callout", calloutVariant: "note", calloutTitle: "Un detalle del cable", content: "La Peabody (sin stock) tenía el cable más corto del catálogo (0.75m) — un dato a tener en cuenta si volviera a aparecer. La Liliana y la Unnic no tienen ese problema." },
 
       { type: "h2", title: "¿A quién le recomiendo la Liliana Mateando?", id: "recomendada-liliana" },
       { type: "list", items: [
@@ -9385,30 +9396,32 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         "No te importa que el cuerpo sea plástico en vez de acero",
         "Buscás algo simple: una perilla, dos posiciones, sin pantalla",
       ]},
-      { type: "h2", title: "¿A quién le recomiendo la Peabody Digital?", id: "recomendada-peabody" },
+      { type: "h2", title: "¿A quién le recomendaba la Peabody Digital? (sin stock)", id: "recomendada-peabody" },
+      { type: "p", content: "La Peabody está sin stock, pero el perfil de uso sigue siendo útil para decidir entre la Liliana y la Unnic STEAM04 (la alternativa con pantalla digital disponible hoy):" },
       { type: "list", items: [
         "Tomás mate en serio y notás si el agua está a 70° o a 85°",
         "Preferís interior de acero antes que plástico",
-        "Te sirve el keep warm para no recalentar cada rato",
-        "Te preocupan los cortes de luz y querés que la pava retome sola",
+        "Te sirve el keep warm para no recalentar cada rato (dato no confirmado en la Unnic)",
+        "Te preocupan los cortes de luz y querés que la pava retome sola (dato no confirmado en la Unnic)",
       ]},
 
       { type: "h2", title: "Veredicto: cuál comprar", id: "veredicto" },
-      { type: "verdict", content: "Para la mayoría, la **Liliana Mateando** a {{precio:MLA8933826}}: función mate confirmada, precio más bajo y la base de opiniones más grande del catálogo. Si el mate es serio en tu casa y querés elegir el grado exacto con acero inoxidable y keep warm, la **Peabody Digital** a {{precio:MLA47275624}} es la mejor pava del sitio para eso, avalada por el rating más alto de todas las pavas del catálogo (4.9★)." },
+      { type: "verdict", content: "Para la mayoría, la **Liliana Mateando** a {{precio:MLA8933826}}: función mate confirmada, precio más bajo y la base de opiniones más grande del catálogo. Si el mate es serio en tu casa y querés elegir la temperatura desde una pantalla, la **Peabody Digital** era la mejor pava del sitio para eso (4.9★, el rating más alto del catálogo), pero está sin stock. Hoy, para ese caso, la alternativa con pantalla disponible es la **Unnic STEAM04** a {{precio:MLA67178981}}, con 4 presets por bebida en vez de control continuo." },
       { type: "p", content: "¿Ninguna de las dos te convence del todo? En la [guía completa de pavas eléctricas](/guias/pava-electrica) están las siete opciones que comparamos, incluida una de acero a mejor precio y una premium con doble pared." },
     ],
     faq: [
       { question: "¿La Liliana Mateando tiene función mate de verdad?", answer: "Sí, está confirmada en la ficha técnica oficial, a diferencia de otros modelos económicos donde hay inconsistencia entre ficha y manual. Tiene 2 niveles: uno para mate y otro para hervir, sin lectura en grados." },
-      { question: "¿Vale la pena pagar más por la Peabody Digital?", answer: "Depende de cuánto te importe el grado exacto. La Peabody deja elegir la temperatura entre 40° y 100° y la mantiene hasta 2 horas; la Liliana tiene un preset fijo. Si tomás mate a diario y notás la diferencia, sí vale el extra." },
-      { question: "¿Cuál dura más, la Liliana o la Peabody?", answer: "La Peabody tiene interior de acero inoxidable, que suele durar más que el plástico de la Liliana y no le pasa gusto al agua. Ninguna de las dos tiene garantía extendida más allá de la estándar del vendedor." },
-      { question: "¿Cuál tiene mejor rating, Liliana o Peabody?", answer: "La Peabody Digital tiene 4.9 estrellas, el rating más alto del catálogo de pavas. La Liliana Mateando tiene 4.6 estrellas, pero sobre una base mucho más grande: {{reviews:MLA8933826}} calificaciones contra {{reviews:MLA47275624}}." },
-      { question: "¿Alguna de las dos tiene keep warm?", answer: "Solo la Peabody Digital, hasta 2 horas. La Liliana no mantiene la temperatura: una vez que corta, tenés que volver a calentar si pasó mucho tiempo." },
-      { question: "¿Cuál conviene si tengo cortes de luz frecuentes?", answer: "La Peabody tiene función memoria: si se va la luz o levantás la jarra, recuerda tu configuración durante 30 minutos. La Liliana no tiene esa función." },
+      { question: "¿Todavía se puede comprar la Peabody Digital de esta comparativa?", answer: "No: se quedó sin stock (verificado el 2026-12-04), sin otro vendedor con el mismo modelo exacto. Dejamos la comparación como referencia; hoy la alternativa con pantalla digital disponible es la [Unnic STEAM04](https://meli.la/1ZoiQLM), con presets por bebida en vez de control continuo." },
+      { question: "¿Cuál dura más, la Liliana o la Peabody?", answer: "La Peabody (sin stock) tenía interior de acero inoxidable, que suele durar más que el plástico de la Liliana y no le pasa gusto al agua. Ninguna de las dos tenía garantía extendida más allá de la estándar del vendedor." },
+      { question: "¿Cuál tenía mejor rating, Liliana o Peabody?", answer: "La Peabody Digital (sin stock) tenía 4.9 estrellas, el rating más alto del catálogo de pavas. La Liliana Mateando tiene 4.6 estrellas, pero sobre una base mucho más grande: {{reviews:MLA8933826}} calificaciones contra {{reviews:MLA47275624}}." },
+      { question: "¿Alguna tiene keep warm?", answer: "La Peabody Digital (sin stock) tenía keep warm hasta 2 horas. La Liliana no mantiene la temperatura: una vez que corta, tenés que volver a calentar si pasó mucho tiempo. La Unnic, la alternativa con stock, no confirma esa función en su ficha." },
+      { question: "¿Cuál conviene si tengo cortes de luz frecuentes?", answer: "La Peabody (sin stock) tenía función memoria: si se iba la luz o levantabas la jarra, recordaba la configuración durante 30 minutos. La Liliana no tiene esa función, y la Unnic tampoco la confirma en su ficha." },
     ],
     internalLinksTitle: "Pavas eléctricas relacionadas",
     internalLinks: [
       { label: "Ver Liliana Mateando en MercadoLibre", href: "https://meli.la/2qM28cx" },
-      { label: "Ver Peabody Digital en MercadoLibre", href: "https://meli.la/2cyQgD2" },
+      { label: "Ver Peabody Digital (sin stock)", href: "/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624" },
+      { label: "Ver Unnic STEAM04 (pantalla con presets, disponible)", href: "https://meli.la/1ZoiQLM" },
       { label: "Pava eléctrica", href: "/guias/pava-electrica" },
       { label: "Pava con control de temperatura: ¿la necesitás?", href: "/guias/pava-electrica-control-temperatura" },
       { label: "Pava Liliana: ¿cuál de las 4?", href: "/guias/pava-electrica-liliana" },
@@ -9460,7 +9473,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
           heading: "Liliana AP175B Mateando — {{precio:MLA8933826}}",
           paragraphs: [
             "Plástico, 1.7L, 2000W, función mate con 2 niveles (80°C mate / 100°C hervir), corte automático, doble visor de agua, filtro extraíble, sistema de apertura con traba.",
-            "Seleccionás mate y el agua llega a 80° exactos y se mantiene ahí. No tenés que hervir y esperar. {{preciodif:MLA47275624:MLA8933826}} más barata que la [Peabody](https://meli.la/2cyQgD2), que también tiene función mate.",
+            "Seleccionás mate y el agua llega a 80° exactos y se mantiene ahí. No tenés que hervir y esperar. {{preciodif:MLA47275624:MLA8933826}} más barata que la [Peabody](/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624) (sin stock), que también tenía función mate.",
           ],
           ctas: [{ label: "Ver en MercadoLibre", href: "https://meli.la/2qM28cx" }],
         },
@@ -9507,11 +9520,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         content:
           "[Philips](https://meli.la/2kpg1Zr) es {{preciodif:MLA24601443:MLA8933826}} más cara, tiene acero completo y dura 4-5 años (vs 2-3 años Liliana). Pero NO tiene función mate. Si querés función mate: Liliana. Si querés durabilidad: Philips.",
       },
-      { type: "h3", title: "vs Peabody PE-DK2200N" },
+      { type: "h3", title: "vs Peabody PE-DK2200N (sin stock)" },
       {
         type: "p",
         content:
-          "[Peabody](https://meli.la/2cyQgD2) es {{preciodif:MLA47275624:MLA8933826}} más cara, tiene control continuo 40-100° y pantalla digital. Si tomás té verde a 70° o blanco a 60°: Peabody vale el extra. Si solo tomás mate a 80° y agua a 100°: los 2 niveles de Liliana alcanzan.",
+          "La [Peabody PE-DK2200N](/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624) está sin stock (verificado el 2026-12-04, sin otro vendedor con el mismo modelo). Cuando tenía stock costaba {{preciodif:MLA47275624:MLA8933826}} más, con control continuo 40-100° y pantalla digital — tenía sentido para té verde a 70° o blanco a 60°. Hoy, para eso, la alternativa con pantalla digital disponible es la [Unnic STEAM04](https://meli.la/1ZoiQLM) (4 presets por bebida). Si solo tomás mate a 80° y agua a 100°: los 2 niveles de Liliana alcanzan.",
       },
       { type: "h2", title: "Función mate: ¿realmente la usás?" },
       {
@@ -9573,7 +9586,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: "Ver Liliana AP152 (acero más barata)", href: "https://meli.la/1QMfKob" },
       { label: "Ver Liliana AP992B Safeheat", href: "/producto/pava-electrica-liliana-aap992n-safeheat-negro-mla54676373" },
       { label: "Ver Philips HD9350 (acero completo)", href: "https://meli.la/2kpg1Zr" },
-      { label: "Ver Peabody PE-DK2200N (digital)", href: "https://meli.la/2cyQgD2" },
+      { label: "Ver Peabody PE-DK2200N (digital, sin stock)", href: "/producto/pava-electrica-peabody-digital-40-100-c-y-funcion-mate-mla47275624" },
       { label: "Pava Peabody: ¿vale el digital?", href: "/guias/pava-electrica-peabody" },
       { label: "Pava Philips: ¿vale la pena?", href: "/guias/pava-electrica-philips" },
       { label: "Liliana vs Peabody: cuál conviene", href: "/guias/liliana-vs-peabody-pava-electrica" },

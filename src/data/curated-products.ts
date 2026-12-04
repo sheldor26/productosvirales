@@ -34133,15 +34133,24 @@ La garantía es de 2 años, que Philips cubre a través de su red de service ofi
     relatedProducts: ['MLA49747515', 'MLA11145436', 'MLA47275624', 'MLA47183370'],
   },
   {
+    // Sin stock real verificado en vivo el 2026-12-04 (Chrome logueado de Juan): la ficha
+    // catálogo /p/MLA47275624 muestra "Este producto no está disponible. Elige otra variante.",
+    // sin selector de variantes visible, sin buybox ni botón de compra ("Ir a la compra" no
+    // lleva a ningún formulario). Búsqueda de swap de vendedor (REGLA 2026-10-31) sin resultado:
+    // ningún listado de MercadoLibre vende el modelo exacto PE-DK2200N (digital touch, control
+    // continuo 40-100°C) — las búsquedas por "peabody dk2200n" y "peabody pava digital
+    // temperatura mate" devuelven solo el PE-DK1850 (4 niveles fijos, ya está en el catálogo
+    // como producto aparte, MLA14263533) y modelos sin control continuo de temperatura. No hay
+    // sucesor claro de Peabody con las mismas features. Ver docs/productos-sin-stock.md.
     id: 'MLA47275624',
     title: 'Pava Eléctrica Peabody Digital — 40–100°C y Función Mate',
     brand: "Peabody",
     badge: 'viral',
     price: 78699,
     priceUpdated: "2026-11-02",
-    priceLastChecked: "2026-11-02",
-    priceVerifiedAt: "2026-11-02",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-04",
+    priceVerifiedAt: "2026-12-04",
+    priceStatus: "out_of_stock",
     originalPrice: 99999,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_739806-MLA99584711790_122025-F.webp',
@@ -34159,9 +34168,10 @@ La garantía es de 2 años, que Philips cubre a través de su red de service ofi
     condition: 'new',
     freeShipping: false,
     rating: 4.9,
-    reviewCount: 1466,
+    reviewCount: 1608,
     soldQuantity: 1000,
     pastelColor: 'var(--pastel-coral)',
+    visibility: 'deprioritized',
     description: 'Pava eléctrica Peabody con display LED y panel touch, temperatura regulable de 40°C a 100°C, función mate, keep warm hasta 2 horas, función memoria (recuerda configuración 30 min ante cortes de luz), interior acero inoxidable, doble pared, Termostato Strix, 1.5L, 2200W.',
     pros: [
       '4.9⭐ con {{reviews:MLA47275624}} calificaciones: el mejor rating de todas las pavas del catálogo',
