@@ -7564,9 +7564,59 @@ export const socialPosts: SocialPost[] = [
     imageUrl:
       "https://http2.mlstatic.com/D_NQ_NP_2X_861372-MLA120193627567_102026-F.webp",
     affiliateUrl: "https://meli.la/2bkfiC8",
-    newPrice: "1499999",
+    newPrice: "2427075",
     oldPrice: "3069999",
-    offPct: "51",
+    offPct: "20",
     postedAt: "2026-12-03T11:51:00-03:00",
+  },
+  {
+    title: "Consola Nintendo Switch OLED + Super Mario Bros. Wonder",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_813812-MLA118587329809_102026-F.webp",
+    affiliateUrl: "https://meli.la/27Ky4i7",
+    newPrice: "775753",
+    oldPrice: "775753",
+    offPct: "0",
+    postedAt: "2026-12-03T19:55:00-03:00",
+  },
+  {
+    title: "Consola Nintendo Switch 2 + Mario Kart World + 3 meses de Online",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_860675-MLA118776527077_102026-F.webp",
+    affiliateUrl: "https://meli.la/1Gpd9Rf",
+    newPrice: "1599999",
+    oldPrice: "1599999",
+    offPct: "0",
+    postedAt: "2026-12-03T20:22:00-03:00",
+  },
+  {
+    title: "Consola Nintendo Switch 2 + EA Sports FC 27 (juego descargable)",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_891780-MLA118776556471_102026-F.webp",
+    affiliateUrl: "https://meli.la/2Y6a6mK",
+    newPrice: "1599999",
+    oldPrice: "1599999",
+    offPct: "0",
+    postedAt: "2026-12-03T20:22:00-03:00",
+  },
+  {
+    title: "Consola Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 meses de Online",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_870257-MLA118460300957_092026-F.webp",
+    affiliateUrl: "https://meli.la/2kRwyXF",
+    newPrice: "1599999",
+    oldPrice: "1599999",
+    offPct: "0",
+    postedAt: "2026-12-03T20:22:00-03:00",
+  },
+  {
+    title: "Aire Acondicionado Split Inverter Sansei Frio Calor 3225 Frigorias",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_786406-MLA114186789596_082026-F.webp",
+    affiliateUrl: "https://meli.la/1rL8p2M",
+    newPrice: "729999",
+    oldPrice: "1138999",
+    offPct: "35",
+    postedAt: "2026-12-04T09:08:00-03:00",
   },
 ];
