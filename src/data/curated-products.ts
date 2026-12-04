@@ -25277,9 +25277,9 @@ Si el rating de 2.8⭐ te genera dudas o no te hace falta el mecanismo de palanc
     description: 'Transforma tu espacio con el Ventilador Retráctil de Techo Novohome NH-VTR, una combinación perfecta de funcionalidad y diseño moderno. Con un elegante color blanco y aspas transparentes, este ventilador se integra armoniosamente en cualquier ambiente, aportando un toque contemporáneo a tu hogar. Su',
     badge: 'viral',
     seoTitle: "Ventilador de Techo Retráctil Novohome NH-VTR LED",
-    metaDescription: 'Ventilador retráctil Novohome NH-VTR: 4 aspas transparentes, 6 velocidades, luz LED 3 tonos, 20dB y control remoto. 4.8⭐ con más de 1.600 compradores.',
+    metaDescription: 'Ventilador retráctil Novohome NH-VTR: 4 aspas transparentes, 6 velocidades, luz LED 3 tonos, 20dB y control remoto. {{rating:MLA54423759}}⭐ con {{reviews:MLA54423759}} compradores.',
     ogTitle: 'Ventilador Retráctil de Techo Novohome NH-VTR con Luz LED | ProductosVirales',
-    ogDescription: '4 aspas transparentes retráctiles, 6 velocidades, luz LED fría/cálida/neutra, 20dB y control remoto. Modo verano e invierno. 4.8⭐ con más de 1.600 compradores.',
+    ogDescription: '4 aspas transparentes retráctiles, 6 velocidades, luz LED fría/cálida/neutra, 20dB y control remoto. Modo verano e invierno. {{rating:MLA54423759}}⭐ con {{reviews:MLA54423759}} compradores.',
     h1: 'Novohome NH-VTR: el ventilador retráctil de techo con luz LED que desaparece cuando no lo usás',
     pros: [
       'Aspas transparentes que se retraen automáticamente',
@@ -25342,7 +25342,7 @@ El NH-VTR requiere instalación eléctrica en techo. No es un aparato enchufable
 
 El temporizador permite programar el apagado automático tanto de la luz como del ventilador, lo que es útil para usarlo mientras te dormís sin dejar el aparato encendido toda la noche.
 
-Si querés comparar con otras opciones del segmento, mirá el [Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885) y el [Iluma retráctil](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614). El [Peabody PE-VTRDC425B](/producto/ventilador-de-techo-peabody-pe-vtrdc425b-42-retractil-cantidad-de-aspas-3-estruc-mla43536904) era el premium del grupo, pero hoy no se consigue: queda solo como referencia.`,
+Si querés comparar con otras opciones del segmento, mirá el [Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885) y el [Iluma retráctil](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614). El ventilador Peabody de este grupo cambió de modelo: el PE-VTRDC425B quedó discontinuado y hoy la marca vende el [PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519), con motor DC y control remoto programable, aunque sale bastante más caro que este Novohome.`,
     specs: [
       { label: 'Marca / Modelo', value: 'Novohome / NH-VTR' },
       { label: 'Voltaje', value: '220V / 50-60 Hz' },
@@ -25589,9 +25589,9 @@ Si querés comparar con otras opciones del catálogo, mirá el [Etheos retrácti
     description: 'Ventilador de techo retráctil con luz LED   - Potencia máxima combinada: 100 W - Luz LED (frío - cálido - neutro) - 6 velocidades - Medidas desplegado: 120 cm - Silencioso - Cuatro aspas retráctiles de acrílico transparente - Plafón LED de 50 cm de diámetro - Motor bobinado de cobre - Bajo consumo -',
     badge: 'trending',
     seoTitle: "Ventilador de Techo Retráctil Etheos 100W LED",
-    metaDescription: 'Etheos GVTI-VTR negro: ventilador retráctil de techo de 1,2m, 100W, luz LED 3 tonos, remote completo con dimmer y modo nocturno. 4.8⭐ con más de 1.600 compradores.',
+    metaDescription: 'Etheos GVTI-VTR negro: ventilador retráctil de techo de 1,2m, 100W, luz LED 3 tonos, remote completo con dimmer y modo nocturno. {{rating:MLA44033885}}⭐ con {{reviews:MLA44033885}} compradores.',
     ogTitle: 'Ventilador Retráctil de Techo Etheos Negro 100W con Luz LED | ProductosVirales',
-    ogDescription: 'El único retráctil negro del catálogo: 1,2m de diámetro, 100W, luz LED fría/cálida/neutra con dimmer, modo nocturno, modos verano/invierno y 2 barrales. 4.8⭐ con más de 1.600 compradores.',
+    ogDescription: 'El único retráctil negro del catálogo: 1,2m de diámetro, 100W, luz LED fría/cálida/neutra con dimmer, modo nocturno, modos verano/invierno y 2 barrales. {{rating:MLA44033885}}⭐ con {{reviews:MLA44033885}} compradores.',
     h1: 'Etheos GVTI-VTR: el ventilador retráctil negro de 1,2 metros con el remote más completo del segmento',
     pros: [
       '1,2 m de diámetro (el más grande del catálogo)',
@@ -25600,7 +25600,7 @@ Si querés comparar con otras opciones del catálogo, mirá el [Etheos retrácti
       '100 W — alta potencia para ambientes grandes',
       'Modo verano/invierno con botones F/R separados',
       '2 barrales extensores incluidos',
-      'Más de 1.600 calificaciones, el mayor volumen entre los retráctiles del catálogo',
+      '{{reviews:MLA44033885}} calificaciones reales, con {{rating:MLA44033885}} estrellas de promedio',
     ],
     cons: [
       'Nivel de ruido sin dato real (ficha dice 0 dB por error)',
@@ -25613,7 +25613,7 @@ Si querés comparar con otras opciones del catálogo, mirá el [Etheos retrácti
 
 En el segmento de ventiladores retráctiles argentinos, todos los modelos disponibles son blancos. El Etheos GVTI-VTRN es la excepción. Con estructura negro mate, anillo exterior de diseño con estrías horizontales y plafón LED de 50 cm de diámetro, se integra de forma diferente en techos blancos: no desaparece sino que se convierte en un elemento visual del ambiente.
 
-Para dormitorios, living rooms o estudios con paleta oscura, industrial o minimalista, esa diferencia importa tanto como las especificaciones técnicas. Con 4.8 estrellas y más de 1.600 calificaciones —el mayor volumen de reseñas en el catálogo— el Etheos tiene suficiente historial de compradores para evaluar con confianza.
+Para dormitorios, living rooms o estudios con paleta oscura, industrial o minimalista, esa diferencia importa tanto como las especificaciones técnicas. Con {{rating:MLA44033885}} estrellas y {{reviews:MLA44033885}} calificaciones reales, el Etheos tiene suficiente historial de compradores para evaluar con confianza.
 
 ## 1,2 metros de diámetro: el más grande del catálogo
 
@@ -25681,7 +25681,7 @@ Completá el panorama con el [Iluma retráctil](/producto/ventilador-de-techo-re
       { question: '¿Cuánto ruido hace?', answer: 'La ficha de MercadoLibre dice 0 dB, lo que es un error de carga — es técnicamente imposible. No hay dato real disponible del fabricante para este modelo. Si el nivel de ruido es crítico, el Novohome NH-VTR del mismo catálogo tiene 20-33 dB documentados.' },
       { question: '¿Las aspas son de plástico o de acrílico?', answer: 'Hay una discrepancia: la ficha ML dice plástico y la descripción técnica dice acrílico transparente. Acrílico es un tipo de plástico, pero de mayor calidad. Las imágenes muestran aspas transparentes de aspecto similar al de otros modelos del catálogo que usan acrílico. Consultar al vendedor para confirmar el material exacto.' },
       { question: '¿Incluye dos barrales?', answer: 'Sí. Incluye barrales extensores de 10 cm y 20 cm para adaptar la altura de instalación al techo disponible.' },
-      { question: '¿Qué diferencia tiene con el Peabody PE-VTRDC425B?', answer: 'Las principales diferencias: Etheos es negro y tiene mayor diámetro (1,2 m vs 1,07 m del Peabody). El Peabody tiene motor DC y declara 170 m³/min de caudal, además de memoria de último modo. El Etheos tiene 100W de potencia (vs 72W del Peabody). El Peabody es bastante más caro ({{precio:MLA43536904}} contra {{precio:MLA44033885}} del Etheos) y hoy su publicación figura como no disponible.' },
+      { question: '¿Qué diferencia tiene con el Peabody PE-VTRDC410B?', answer: 'Las principales diferencias: Etheos es negro y tiene mayor diámetro (1,2 m vs 1,07 m del Peabody). El Peabody PE-VTRDC410B (el modelo que la marca vende hoy, sucesor del PE-VTRDC425B discontinuado) tiene motor DC y control remoto programable. El Etheos tiene 100W de potencia. El Peabody es más caro ({{precio:MLA45342519}} contra {{precio:MLA44033885}} del Etheos).' },
     ],
     relatedProducts: ['MLA54423759', 'MLA66266614', 'MLA11828901'],
     structuredData: {
@@ -25756,12 +25756,12 @@ Completá el panorama con el [Iluma retráctil](/producto/ventilador-de-techo-re
       'Compatible 50/60 Hz (cualquier zona de Argentina)',
     ],
     cons: [
-      '{{reviews:MLA66266614}} calificaciones: mucho menos volumen que el Etheos, el retráctil más probado, pero ya no es una base mínima',
+      '{{reviews:MLA66266614}} calificaciones: mucho menos volumen que el Novohome, el retráctil más probado hoy, pero ya no es una base mínima',
       'Potencia total no especificada en ficha ML',
       'Sin datos de ruido en dB',
       'Discrepancia en temporizador (1H mencionado, no visible en remote)',
     ],
-    verdict: 'Uno de los retráctiles con motor DC más accesibles del catálogo, y hoy incluso más barato que los clásicos de palas metálicas, que subieron fuerte. Tiene todo lo técnico que importa: motor DC, aspas reversibles y LED tricolor. La contra es el volumen de reseñas: apenas 62.',
+    verdict: 'Uno de los retráctiles con motor DC más accesibles del catálogo, y hoy incluso más barato que los clásicos de palas metálicas, que subieron fuerte. Tiene todo lo técnico que importa: motor DC, aspas reversibles y LED tricolor. La contra es el volumen de reseñas: apenas {{reviews:MLA66266614}}.',
     articleBody: `## Por qué este producto tiene sentido (y por qué con reservas)
 
 Hay una pregunta que aparece bastante seguido en foros de MercadoLibre sobre ventiladores retráctiles: "¿hay alguno que no cueste una fortuna?"
@@ -25772,7 +25772,7 @@ El Iluma Zenith responde eso con un precio de alrededor de {{precio:MLA66266614}
 
 El Zenith es un ventilador de techo con cuatro aspas de acrílico transparente que se pliegan contra el plafón central cuando no están en uso. En modo retráctil parece un plafonnier redondo blanco. Cuando se abren, el diámetro de cobertura llega a 1,07 metros — igual al [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759), el más económico del grupo.
 
-El motor es de corriente continua (DC), que es el mismo tipo que usa el [Peabody](/producto/ventilador-de-techo-peabody-pe-vtrdc425b-42-retractil-cantidad-de-aspas-3-estruc-mla43536904), aunque a menor potencia. La ficha técnica confirma eficiencia energética A+ y compatibilidad con red eléctrica de 50Hz y 60Hz, lo que lo hace apto para cualquier zona de Argentina sin adaptadores.
+El motor es de corriente continua (DC), que es el mismo tipo que usa el [Peabody PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519), aunque a menor potencia. La ficha técnica confirma eficiencia energética A+ y compatibilidad con red eléctrica de 50Hz y 60Hz, lo que lo hace apto para cualquier zona de Argentina sin adaptadores.
 
 Las aspas son reversibles. El control remoto tiene un botón específico de "inversión positiva" que cambia la dirección del giro: modo verano para bajar el aire frío, modo invierno para recircular el aire caliente que queda atrapado en el techo. Esto está confirmado en la ficha de ML con el campo "Con aspas reversibles: Sí".
 
@@ -25800,7 +25800,7 @@ Los valores exactos de cada preset pueden variar — se recomienda pedir al vend
 
 El Zenith no compite con el Peabody ni con el Etheos en features avanzadas. Su público natural es alguien que tiene un techo de altura estándar (2,4m–2,7m) en dormitorio o living de tamaño medio, quiere el look "aspas ocultas" sin pagar el salto de precio del Peabody, prioriza el motor DC pero no necesita aplicación ni Wi-Fi, y no tiene restricciones de frecuencia de red.
 
-Para un dormitorio de matrimonio o un espacio de hasta 18–20m², el diámetro de 1,07m es adecuado. En ambientes más grandes, el Etheos (1,2m de cobertura) es la opción; el Peabody también entraba por caudal declarado, pero hoy no se consigue.
+Para un dormitorio de matrimonio o un espacio de hasta 18–20m², el diámetro de 1,07m es adecuado. En ambientes más grandes, el Etheos (1,2m de cobertura) es la opción.
 
 ## Lo que no sabemos todavía
 
@@ -25831,9 +25831,9 @@ Con {{reviews:MLA66266614}} calificaciones, hay cosas que todavía no se pueden 
       { question: '¿Funciona en redes de 60Hz?', answer: 'Sí. La ficha técnica especifica "Frecuencia: 50Hz / 60Hz", por lo que es compatible con la frecuencia eléctrica de cualquier zona de Argentina.' },
       { question: '¿Cuántas temperaturas de luz tiene?', answer: 'Tres según los infographics del producto: luz fría (~6000K), neutra (~4000K) y cálida (~2700K). El control remoto tiene botones para 3000K y 6500K como extremos, con dimmer para graduar la intensidad. Verificar con el vendedor si los tres presets son ajustes separados o si la temperatura neutra requiere dimmer.' },
       { question: '¿Tiene temporizador?', answer: 'Sí, aunque hay una discrepancia: la descripción menciona 1H, 2H y 4H, pero los botones visibles en el control remoto muestran solo 2H y 4H. Consultar al vendedor si el temporizador de 1 hora está disponible.' },
-      { question: '¿Qué diferencia hay entre el Iluma Zenith y el Novohome NH-VTR?', answer: 'Los precios están cerca, con el Novohome algo por debajo ({{precio:MLA54423759}} contra {{precio:MLA66266614}} del Iluma). El Novohome tiene muchísimo más respaldo de opiniones (1.661 contra 62 del Iluma) y especifica hasta 33dB de ruido; el Iluma no tiene datos de ruido en la ficha. Ambos tienen 1,07m de diámetro y 6 velocidades, pero no son equivalentes en papel: el Iluma declara motor DC en su ficha técnica y el Novohome no declara el tipo de motor. Si necesitás el DC por escrito, el Iluma; si te alcanza con el ruido declarado y querés respaldo de compradores, el Novohome.' },
+      { question: '¿Qué diferencia hay entre el Iluma Zenith y el Novohome NH-VTR?', answer: 'Los precios están cerca, con el Novohome algo por debajo ({{precio:MLA54423759}} contra {{precio:MLA66266614}} del Iluma). El Novohome tiene muchísimo más respaldo de opiniones ({{reviews:MLA54423759}} contra {{reviews:MLA66266614}} del Iluma) y especifica hasta 33dB de ruido; el Iluma no tiene datos de ruido en la ficha. Ambos tienen 1,07m de diámetro y 6 velocidades, pero no son equivalentes en papel: el Iluma declara motor DC en su ficha técnica y el Novohome no declara el tipo de motor. Si necesitás el DC por escrito, el Iluma; si te alcanza con el ruido declarado y querés respaldo de compradores, el Novohome.' },
       { question: '¿Tiene control por aplicación o Wi-Fi?', answer: 'No. El campo "Con Wi-Fi: No" está confirmado en la ficha de ML. El control es exclusivamente por control remoto físico.' },
-      { question: '¿Para qué tamaño de habitación es adecuado?', answer: 'Para ambientes de hasta 18–20m² con altura de techo estándar (2,4–2,7m). Con 1,07m de diámetro es similar al Novohome. Para habitaciones más grandes, el Etheos (1,2m) es la opción; el Peabody también entraba por caudal declarado, pero hoy no se consigue.' },
+      { question: '¿Para qué tamaño de habitación es adecuado?', answer: 'Para ambientes de hasta 18–20m² con altura de techo estándar (2,4–2,7m). Con 1,07m de diámetro es similar al Novohome. Para habitaciones más grandes, el Etheos (1,2m) es la opción.' },
     ],
     relatedProducts: ['MLA54423759', 'MLA44033885', 'MLA11828901'],
     structuredData: {
@@ -69237,7 +69237,7 @@ Comprala si querés entrar a la gama profesional gastando lo mínimo, o como seg
     description: "Ventilador de techo Liliana VTHI513: el clásico argentino de 3 palas metálicas con luz, 1,4 m de diámetro (el más grande de la guía) y más de 2.000 calificaciones. Contra honesta repetida en reseñas: el soporte de techo incluido es malo, conviene comprar uno aparte.",
     seoTitle: "Ventilador de Techo Liliana: el clásico, ¿conviene?",
     metaDescription: "Ventilador de techo Liliana VTHI513: 3 palas de metal, luz, 1,4 m de diámetro y más de 2.000 calificaciones. Precio real, pros y contras.",
-    verdict: "El Liliana VTHI513 sirve si querés el ventilador de techo de siempre: palas metálicas, mucho caudal de aire (funciona bien incluso con techos de 5 metros, reporta una reseña), luz incluida y marca nacional con service, y el mayor diámetro de nuestra guía (1,4 m). No es la opción económica: hoy es el más caro de la guía, subió fuerte y se compra por el caudal, no por el precio. No sirve si esperás silencio absoluto o un soporte de techo decente: las reseñas coinciden en comprar el soporte aparte (sale unos pocos miles de pesos) y en que se escucha el viento.",
+    verdict: "El Liliana VTHI513 sirve si querés el ventilador de techo de siempre: palas metálicas, mucho caudal de aire (funciona bien incluso con techos de 5 metros, reporta una reseña), luz incluida y marca nacional con service, y el mayor diámetro de nuestra guía (1,4 m). No es la opción económica que supo ser: subió fuerte y hoy ya no es la más barata de la guía, se compra por el caudal, no por el precio. No sirve si esperás silencio absoluto o un soporte de techo decente: las reseñas coinciden en comprar el soporte aparte (sale unos pocos miles de pesos) y en que se escucha el viento.",
     pros: [
       "Palas metálicas y marca nacional con service y repuestos en el país",
       "Palas metálicas de 1,4 m de diámetro: gran caudal de aire, probado en techos altos según reseñas",
@@ -69252,7 +69252,7 @@ Comprala si querés entrar a la gama profesional gastando lo mínimo, o como seg
     ],
     articleBody: `## Qué es y para quién
 
-El Liliana VTHI513 es el ventilador de techo argentino de toda la vida: 3 palas de metal, 1,4 metros de diámetro (el más grande de nuestra guía), luz con interruptor y llave de pared. Hoy es el más caro de nuestra guía, así que se compra por el diámetro, no por el precio. Sin control remoto ni luces de colores: caudal de aire puro, aunque hoy al precio más alto de la guía.
+El Liliana VTHI513 es el ventilador de techo argentino de toda la vida: 3 palas de metal, 1,4 metros de diámetro (el más grande de nuestra guía), luz con interruptor y llave de pared. Ya no es la opción barata que fue, así que se compra por el diámetro, no por el precio. Sin control remoto ni luces de colores: caudal de aire puro, a un precio que hoy está en línea con el resto de la guía.
 
 ## Lo bueno
 
@@ -69345,7 +69345,7 @@ Compralo si querés un clásico serio para dormitorio o living, con regulación 
       { question: "¿Qué necesito para instalar el Axel con luz independiente?", answer: "Tres cables entre la llave de pared y el ventilador (fase para el motor, fase para la luz y neutro), no los 2 habituales. Es el dato clave de una reseña de instalación: si tu pared tiene solo 2 cables, la luz y el motor van a prender juntos, o necesitás pasar un cable más." },
       { question: "¿Es silencioso?", answer: "En velocidades bajas sí, según las reseñas: en velocidad 1-2 alcanza para una habitación y casi no se escucha. A velocidad máxima, como todo clásico de palas metálicas, se hace notar." },
       { question: "¿Se puede instalar sin un electricista?", answer: "Varias reseñas lo instalaron por su cuenta \"con un poquito de maña\". Si no estás cómodo con electricidad, un instalador lo resuelve rápido; el punto de atención es el tercer cable para la luz." },
-      { question: "¿Qué diferencia tiene con el Liliana?", answer: "El Axel tiene 4 palas y 5 velocidades (regulación más fina, más silencioso en bajas); el Liliana tiene mayor diámetro (1,4 m contra 1,2 m), aunque hoy cuesta más que el Axel. Para dormitorio, el Axel; para mover el máximo aire en ambientes grandes, el Liliana." },
+      { question: "¿Qué diferencia tiene con el Liliana?", answer: "El Axel tiene 4 palas y 5 velocidades (regulación más fina, más silencioso en bajas); el Liliana tiene mayor diámetro (1,4 m contra 1,2 m), aunque hoy sale un poco menos que el Axel. Para dormitorio, el Axel; para mover el máximo aire en ambientes grandes, el Liliana." },
     ],
   },
   {
@@ -69475,21 +69475,21 @@ Compralo para el quincho, el galpón o el taller: potencia bruta con certificaci
       { rating: 5, country: "Argentina", date: "2026-01", text: "Re bueno!! Tira mucho viento, si vas a poner en un lugar alto es aconsejable usar un caño más largo o unirlo al que trae porque es corto, sería bueno que traigan uno largo y uno lo corta.", useful: 1 },
       { rating: 5, country: "Argentina", date: "2026-02", text: "Materiales: tomó dos personas instalarlo. Potencia: 3 potencias. Bastante bien. No tenemos ventanas y el calor se acumula...", useful: 1 },
     ],
-    description: "Ventilador de techo industrial Protalia: 3 aspas de metal, 1,2 m, 3 velocidades y luz LED integrada con interruptor propio. 4.7 estrellas en 63 calificaciones. Para galpones, quinchos y talleres. Contra de reseña: el caño de montaje incluido es corto para techos altos.",
+    description: "Ventilador de techo industrial Protalia: 3 aspas de metal, 1,2 m, 3 velocidades y luz LED integrada con interruptor propio. {{rating:MLA57722520}} estrellas en {{reviews:MLA57722520}} calificaciones. Para galpones, quinchos y talleres. Contra de reseña: el caño de montaje incluido es corto para techos altos.",
     seoTitle: "Ventilador Industrial Protalia: ¿el del quincho?",
-    metaDescription: "Ventilador de techo industrial Protalia: aspas de metal, luz LED con interruptor y 4.7 de calificación. Para galpón, quincho o taller. Pros y contras.",
-    verdict: "El Protalia industrial sirve si el destino es un quincho, galpón, taller o ambiente abierto: formato industrial (aspas de metal, sin adornos) con el precio más bajo de la guía y, a diferencia de otros industriales, trae luz LED con su propio interruptor. 4.7 de calificación en 63 opiniones, con el consenso de que mueve mucho aire y es silencioso. No sirve si tu techo es alto: una reseña avisa que el caño de montaje que trae es corto y conviene comprar uno más largo o empalmarlo.",
+    metaDescription: "Ventilador de techo industrial Protalia: aspas de metal, luz LED con interruptor y {{rating:MLA57722520}} de calificación. Para galpón, quincho o taller. Pros y contras.",
+    verdict: "El Protalia industrial sirve si el destino es un quincho, galpón, taller o ambiente abierto: formato industrial (aspas de metal, sin adornos) con el precio más bajo de la guía y, a diferencia de otros industriales, trae luz LED con su propio interruptor. {{rating:MLA57722520}} de calificación en {{reviews:MLA57722520}} opiniones, con el consenso de que mueve mucho aire y es silencioso. No sirve si tu techo es alto: una reseña avisa que el caño de montaje que trae es corto y conviene comprar uno más largo o empalmarlo.",
     pros: [
       "Formato industrial: mueve aire en serio en ambientes abiertos, quinchos y galpones",
       "El más barato de la guía, y a diferencia de otros industriales trae luz LED con interruptor propio",
-      "4.7 de calificación, con reseñas que destacan que es silencioso y no oscila",
+      "{{rating:MLA57722520}} de calificación, con reseñas que destacan que es silencioso y no oscila",
       "Construcción íntegramente en metal, con pocas piezas plásticas según una reseña",
       "24 meses de garantía de fábrica",
     ],
     cons: [
       "El caño de montaje incluido es corto: para techos altos hay que comprar uno más largo o empalmarlo, avisa una reseña",
       "Instalarlo tomó dos personas, según una reseña",
-      "Base de calificaciones chica (63), aunque casi toda en 5 estrellas",
+      "Base de calificaciones chica ({{reviews:MLA57722520}}), aunque casi toda en 5 estrellas",
       "Sin control remoto (interruptor de pared)",
     ],
     articleBody: `## Qué es y para quién
@@ -69511,7 +69511,7 @@ Compralo para el quincho, el galpón o el taller: potencia bruta al mejor precio
       { question: "¿El Protalia industrial trae luz?", answer: "Sí, trae una luz LED integrada con su propio interruptor, algo poco común en el formato industrial (la mayoría, como el clásico Kent de esta guía, no traen luz)." },
       { question: "¿El caño de montaje que trae alcanza para cualquier techo?", answer: "No siempre: una reseña avisa que para techos altos el caño incluido es corto y conviene comprar uno más largo o empalmarlo al que viene." },
       { question: "¿Sirve para un dormitorio?", answer: "Puede, pero no es su rol: es un industrial pensado para quinchos, galpones y ambientes abiertos. Para dormitorio conviene un clásico o un retráctil silencioso." },
-      { question: "¿Por qué tiene pocas calificaciones?", answer: "Es un producto de nicho (industrial) con menos rotación que los hogareños. Su calidad de calificación compensa: 4.7 con la enorme mayoría en 5 estrellas." },
+      { question: "¿Por qué tiene pocas calificaciones?", answer: "Es un producto de nicho (industrial) con menos rotación que los hogareños. Su calidad de calificación compensa: {{rating:MLA57722520}} con la enorme mayoría en 5 estrellas." },
     ],
   },
   {
@@ -116459,7 +116459,7 @@ const curatedProductsReemplazosOct31: Product[] = [
     // incluido y programable, que el 425B no declaraba. Sourceado en vivo
     // (reviewCount real: 2862).
     id: 'MLA45342519',
-    title: 'Ventilador De Techo Peabody PE-VTRDC410B — 42", Motor DC, Con Luz LED, 6 Velocidades',
+    title: 'Ventilador De Techo Peabody PE-VTRDC410B 42", Motor DC, Con Luz LED, 6 Velocidades',
     canonicalName: 'Ventilador de Techo Peabody PE-VTRDC410B',
     brand: 'Peabody',
     price: 249899,
