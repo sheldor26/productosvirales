@@ -5768,17 +5768,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h3", title: `2. BGH BP35WCEW — la marca con garantía` },
       { type: "product-card", productMlaId: "MLA61656125", label: "Marca con garantía", labelColor: "blue", ranking: 2, description: `Frío/calor de BGH, con garantía y service oficial en el país. 4.8 estrellas, el rating más alto de la comparativa.` },
       { type: "p", content: `Si preferís una marca con garantía y service reconocido en Argentina, el BGH BP35WCEW es la opción. Es **frío/calor**, de instalación simple según las reseñas, y comparte el **rating más alto** de esta guía ({{rating:MLA61656125}}) con el Philco, a alrededor de {{precio:MLA61656125:k}}. Un comprador reporta que enfrió un cuarto de 6x3,5 metros en media hora.` },
-      { type: "p", content: `Contra honesta: como todo portátil, hace ruido, y varias reseñas coinciden en que el frío rinde bien para una habitación, no para un ambiente grande. La base de opiniones (117) es más chica que la del Philco, aunque sólida.` },
+      { type: "p", content: `Contra honesta: como todo portátil, hace ruido, y varias reseñas coinciden en que el frío rinde bien para una habitación, no para un ambiente grande. La base de opiniones ({{reviews:MLA61656125}}) es más chica que la del Philco, aunque sólida.` },
 
       { type: "h3", title: `3. Sansei SAP26HC9AN — el más económico` },
-      { type: "product-card", productMlaId: "MLA61382173", label: "El más económico", labelColor: "amber", ranking: 3, description: `El precio más bajo de esta comparativa, frío/calor con 2.279 frigorías. 4.6 estrellas en más de 790 calificaciones.` },
-      { type: "p", content: `Si tu prioridad es el precio, el Sansei SAP26HC9AN es el más barato de esta guía por bastante margen, frío/calor con 2.279 frigorías, alrededor de {{precio:MLA61382173:k}}. Un punto a favor que confirma la ficha oficial del importador (Newsan): no requiere drenaje manual, se autoevapora, así que no tenés que estar vaciando un tanque de agua cada tanto. Enfría bien la zona frente a la salida de aire y tiene más de 790 opiniones de respaldo.` },
+      { type: "product-card", productMlaId: "MLA61382173", label: "El más económico", labelColor: "amber", ranking: 3, description: `El precio más bajo de esta comparativa, frío/calor con 2.279 frigorías. {{rating:MLA61382173}} estrellas en {{reviews:MLA61382173}} calificaciones.` },
+      { type: "p", content: `Si tu prioridad es el precio, el Sansei SAP26HC9AN es el más barato de esta guía (le gana al BGH por apenas {{preciodif:MLA61382173:MLA61656125}}), frío/calor con 2.279 frigorías, alrededor de {{precio:MLA61382173:k}}. Un punto a favor que confirma la ficha oficial del importador (Newsan): no requiere drenaje manual, se autoevapora, así que no tenés que estar vaciando un tanque de agua cada tanto. Enfría bien la zona frente a la salida de aire y tiene {{reviews:MLA61382173}} opiniones de respaldo.` },
       { type: "p", content: `Lo honesto: es de los más ruidosos de esta comparativa (una reseña lo compara con "un jumbo jet aterrizando"), la ficha declara 65 dB, y una reseña detallada marca que la función swing de las rejillas no siempre se abre sola pese a tenerla. Si el ruido no te importa demasiado y buscás el precio más bajo, cumple.` },
 
       { type: "h3", title: `4. RCA AAPR12XP — con deshumidificación` },
-      { type: "product-card", productMlaId: "MLA15183460", label: "Con deshumidificación", labelColor: "blue", ranking: 4, description: `Frío/calor con funciones de deshumidificación y ventilación aparte. 4.5 estrellas en 45 calificaciones, aunque con base de opiniones chica.` },
+      { type: "product-card", productMlaId: "MLA15183460", label: "Con deshumidificación", labelColor: "blue", ranking: 4, description: `Frío/calor con funciones de deshumidificación y ventilación aparte. {{rating:MLA15183460}} estrellas en {{reviews:MLA15183460}} calificaciones, aunque con base de opiniones chica.` },
       { type: "p", content: `Si además de climatizar querés deshumidificar o solo ventilar sin enfriar, el RCA AAPR12XP suma esas funciones aparte, con 3,5 kW de refrigeración y 3,3 kW de calefacción, a alrededor de {{precio:MLA15183460:k}}. Una reseña detallada da una regla práctica útil: calculá unas **100 frigorías por metro cuadrado** de tu ambiente.` },
-      { type: "p", content: `Es un producto con menos historial (45 calificaciones) frente al Philco de esta guía. Necesita la ventana a un metro o menos de distancia para la manguera. Si valorás las funciones extra y no te importa el respaldo menor, es una buena opción.` },
+      { type: "p", content: `Es un producto con menos historial ({{reviews:MLA15183460}} calificaciones) frente al Philco de esta guía. Necesita la ventana a un metro o menos de distancia para la manguera. Si valorás las funciones extra y no te importa el respaldo menor, es una buena opción.` },
 
       { type: "h3", title: `5. Surrey Smart Wi-Fi — el inteligente` },
       { type: "product-card", productMlaId: "MLA54689994", label: "El inteligente", labelColor: "purple", ranking: 5, description: `Frío/calor con control por app de celular, el único Wi-Fi de esta comparativa. {{rating:MLA54689994}} estrellas en {{reviews:MLA54689994}} calificaciones.` },
@@ -5787,7 +5787,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Tabla comparativa: por frigorías, extras y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Wi-Fi`, `Ideal para`], rows: [
-        [`[Sansei SAP26HC9AN](https://meli.la/2cghgHg)`, `{{precio:MLA61382173}}`, `Frío/Calor, 2.279 fg`, `No`, `El más económico`],
+        [`[Sansei SAP26HC9AN](https://meli.la/1N368W9)`, `{{precio:MLA61382173}}`, `Frío/Calor, 2.279 fg`, `No`, `El más económico`],
         [`[Philco PHP35HC7API](https://meli.la/1M4kNgw)`, `{{precio:MLA45423359}}`, `Frío/Calor, 3.010 fg`, `No`, `El más vendido y probado`],
         [`[BGH BP35WCEW](https://meli.la/1qEuMix)`, `{{precio:MLA61656125}}`, `Frío/Calor`, `No`, `Marca con garantía en el país`],
         [`[RCA AAPR12XP](https://meli.la/1GTgrki)`, `{{precio:MLA15183460}}`, `Frío/Calor, 3.010 fg`, `No`, `Con deshumidificación y ventilación`],
@@ -5805,18 +5805,18 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Cuánto cuesta un aire acondicionado portátil en Argentina`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA61382173:k}}:** el [Sansei SAP26HC9AN](https://meli.la/2cghgHg), el más económico (aunque ruidoso).`,
+        `**Alrededor de {{precio:MLA61382173:k}}:** el [Sansei SAP26HC9AN](https://meli.la/1N368W9), el más económico (aunque ruidoso).`,
         `**Alrededor de {{precio:MLA45423359:k}}:** el [Philco PHP35HC7API](https://meli.la/1M4kNgw), el más vendido y con más respaldo de opiniones.`,
         `**Alrededor de {{precio:MLA61656125:k}}:** el [BGH BP35WCEW](https://meli.la/1qEuMix), con garantía y service oficial en el país.`,
         `**Alrededor de {{precio:MLA15183460:k}}:** el [RCA AAPR12XP](https://meli.la/1GTgrki), con deshumidificación y ventilación aparte.`,
-        `**Alrededor de {{precio:MLA54689994:k}}:** el [Surrey Smart](https://meli.la/2uLXmbD), el más caro por sumar Wi-Fi y control por app.`,
+        `**Alrededor de {{precio:MLA54689994:k}}:** el [Surrey Smart](https://meli.la/2uLXmbD), con Wi-Fi y control por app, el único de esta guía con esa función.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál aire acondicionado portátil comprar`, id: "veredicto" },
       { type: "verdict", content: `Para la mayoría, el **Philco PHP35HC7API**: frío/calor, 3.010 frigorías y el más probado del mercado, con más de 1.200 opiniones. Si preferís una **marca con garantía** reconocida en el país, el **BGH BP35WCEW**. Si el **precio** es lo que más pesa, el **Sansei SAP26HC9AN**, aunque es de los más ruidosos. Si querés **deshumidificación y ventilación** extra, el **RCA AAPR12XP**. Y si te importa el **control por Wi-Fi**, el **Surrey Smart**. El error a evitar: comprar un portátil de pocas frigorías para un ambiente grande, o esperar que sea silencioso: ninguno lo es.` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor aire acondicionado portátil en Argentina?`, answer: `El más recomendable para la mayoría es un portátil frío/calor de unas 3.000 frigorías. Por ventas y opiniones, ese lugar lo ocupa el [Philco PHP35HC7API](https://meli.la/1M4kNgw): frío/calor, 3.010 frigorías y el más probado, con más de 1.200 calificaciones. Si preferís una marca con garantía en el país, el [BGH BP35WCEW](https://meli.la/1qEuMix); si el precio es tu prioridad, el [Sansei SAP26HC9AN](https://meli.la/2cghgHg).` },
+      { question: `¿Cuál es el mejor aire acondicionado portátil en Argentina?`, answer: `El más recomendable para la mayoría es un portátil frío/calor de unas 3.000 frigorías. Por ventas y opiniones, ese lugar lo ocupa el [Philco PHP35HC7API](https://meli.la/1M4kNgw): frío/calor, 3.010 frigorías y el más probado, con más de 1.200 calificaciones. Si preferís una marca con garantía en el país, el [BGH BP35WCEW](https://meli.la/1qEuMix); si el precio es tu prioridad, el [Sansei SAP26HC9AN](https://meli.la/1N368W9).` },
       { question: `¿Cuántas frigorías necesito para mi ambiente?`, answer: `Una regla práctica: calculá unas 100 frigorías por metro cuadrado. Los modelos de esta guía van de 2.279 a 3.010 frigorías, buenos para una habitación o un living chico a mediano. Para un ambiente grande, un solo portátil suele quedar corto.` },
       { question: `¿Un aire acondicionado portátil hace mucho ruido?`, answer: `Sí, todos hacen ruido: llevan el compresor adentro del mismo mueble, a diferencia de un split que lo tiene afuera. El nivel varía bastante entre modelos: el Sansei de esta guía es de los más ruidosos (65 dB declarados), mientras que otros tienen quejas menores.` },
       { question: `¿Necesita instalación fija como un split?`, answer: `No, es su ventaja principal: se mueve con ruedas y solo necesita sacar una manguera de evacuación por una ventana con el kit que incluye. No hace falta perforar paredes ni instalar una unidad externa.` },
