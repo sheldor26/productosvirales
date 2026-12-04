@@ -5005,7 +5005,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Es el JBL que recomendamos para la mayoría que quiere una vincha. La Tune 520BT da **más de 50 horas de batería**, el sonido JBL y la comodidad del formato de vincha, a alrededor de $77.000. Sin cancelación de ruido, pero para escuchar música y hablar con autonomía enorme, cumple de sobra y es la más accesible de la línea.` },
       { type: "p", content: `Si no necesitás cancelación, es la compra lógica: das con lo esencial de JBL en vincha por el menor precio. Para subir un escalón de sonido, la 720BT; para cancelación, la 770NC.` },
 
-      { type: "pull-quote", content: `"Se escucha muy bien, lo uso para ir al gimnasio y no se caen ni escucho el ruido de fondo. Tenía los 510 antes y la batería duraba un montón, espero lo mismo de estos."`, attribution: `Opinión verificada en MercadoLibre` },
+      { type: "pull-quote", content: `"Compré dos, uno para mi hija y otro para mí: sonido excelente, resistente, la batería dura muchísimo y el sistema de plegado hace que lo puedas guardar fácil en la cartera o mochila. De los auriculares me parece el mejor, no es de los más económicos pero lo vale."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `2. JBL Tune 720BT — la vincha mejorada` },
       { type: "product-card", productMlaId: "MLA24519483", label: "Vincha mejorada", labelColor: "blue", ranking: 2, description: `Mejor sonido que la 520BT, la vincha Tune más elegida. 4.8 estrellas en más de 27.000 calificaciones.` },
