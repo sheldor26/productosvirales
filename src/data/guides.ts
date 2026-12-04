@@ -8931,7 +8931,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         question: "¿Las ofertas de Hot Sale son reales?",
         answer:
-          "Algunas sí, otras no. Verificá el historial de precios en 'Evolución de precio' en MercadoLibre.",
+          "Algunas sí, otras no: es común que suban el precio antes del Hot Sale y lo \"bajen\" después a lo mismo de siempre. En la ficha de cada producto de este sitio mostramos el seguimiento real de precio (\"¿Cómo viene el precio?\"), con el historial de los últimos meses: si el precio de \"oferta\" coincide con lo que ya costaba antes de la supuesta suba, no es un descuento real.",
       },
       {
         question: "¿Conviene comprar en cuotas?",
@@ -9107,7 +9107,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       {
         type: "p",
         content:
-          "Hot Sale (mayo): descuentos reales 10-20%. [Black Friday/Cyber Monday](/guias/hogar/black-friday-cybermonday-argentina) (noviembre): 15-25%. Trampa en ambos: inflan precio antes y luego \"descuentan\" a precio normal. Cómo verificar: usar \"Evolución de precio\" en la publicación. Si el precio subió antes de la fecha y \"bajó\" justo a lo que estaba, no es un descuento real.",
+          "Hot Sale (mayo): descuentos reales 10-20%. [Black Friday/Cyber Monday](/guias/hogar/black-friday-cybermonday-argentina) (noviembre): 15-25%. Trampa en ambos: inflan precio antes y luego \"descuentan\" a precio normal. Cómo verificar: en las fichas de producto de este sitio mostramos el seguimiento real de precio de los últimos meses. Si el precio subió antes de la fecha y \"bajó\" justo a lo que estaba, no es un descuento real.",
       },
 
       { type: "h2", title: "Veredicto: cuándo comprar acá", id: "veredicto" },
