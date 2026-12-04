@@ -1428,7 +1428,7 @@ export const guides: Guide[] = [
     ],
     internalLinks: [
       { label: `Qué Insta360 comprar: 6 opciones comparadas`, href: `/guias/tech/insta360-cual-comprar` },
-      { label: `Qué DJI comprar: 5 modelos comparados`, href: `/guias/tech/dji-cual-comprar` },
+      { label: `Qué DJI comprar: 4 modelos comparados`, href: `/guias/tech/dji-cual-comprar` },
       { label: `GoPro HERO13 Black: ficha y opiniones`, href: `/producto/camara-deportiva-gopro-hero13-black-mla47374183` },
       { label: `GoPro HERO12 Black: ficha y opiniones`, href: `/producto/camara-deportiva-gopro-hero12-black-mla27104632` },
       { label: `GoPro MAX2: ficha y opiniones`, href: `/producto/camara-360-gopro-max2-mla57726638` },
@@ -1588,7 +1588,7 @@ export const guides: Guide[] = [
     internalLinks: [
       { label: `Qué Insta360 comprar: 6 opciones comparadas`, href: `/guias/tech/insta360-cual-comprar` },
       { label: `Qué GoPro comprar: los 6 modelos comparados`, href: `/guias/tech/gopro-cual-comprar` },
-      { label: `Qué DJI comprar: 5 modelos comparados`, href: `/guias/tech/dji-cual-comprar` },
+      { label: `Qué DJI comprar: 4 modelos comparados`, href: `/guias/tech/dji-cual-comprar` },
       { label: `Qué Osmo Pocket comprar: Pocket 3 o Pocket 4`, href: `/guias/tech/osmo-pocket-cual-comprar` },
       { label: `Cámara instantánea: cuál comprar`, href: `/guias/tech/camara-instantanea` },
       { label: `GoPro HERO13 Black: ficha y opiniones`, href: `/producto/camara-deportiva-gopro-hero13-black-mla47374183` },
@@ -6036,7 +6036,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "table", headers: [`Modelo`, `Precio`, `Interior / exterior`, `Movimiento`, `Ideal para`], rows: [
         [`[Gadnic SX39](https://meli.la/2Kod5MG)`, `{{precio:MLA18711640}}`, `Ambos (IP66)`, `Motorizada con seguimiento`, `La todoterreno más vendida`],
         [`[Geotek doble lente](https://meli.la/1GQsniy)`, `{{precio:MLA43877246}}`, `Exterior (IP66)`, `Doble vista, seguimiento`, `Frente, patio y cochera`],
-        [`[TP-Link Tapo C210](https://meli.la/2XP2zp1)`, `{{precio:MLA19663400}}`, `Interior`, `Motorizada 360°`, `La mejor imagen y app`],
+        [`[TP-Link Tapo C210](https://meli.la/163zVTJ)`, `{{precio:MLA19663400}}`, `Interior`, `Motorizada 360°`, `La mejor imagen y app`],
         [`[Ezviz H1C](https://meli.la/1fGvF6y)`, `{{precio:MLA26988384}}`, `Interior`, `Fija`, `Empezar gastando poco`],
         [`[Kit 3 Geotek](https://meli.la/1Ctzici)`, `{{precio:MLA48013621}}`, `Exterior (IP66)`, `Motorizadas`, `Toda la casa sin mensualidad`],
         [`[Ezviz TY1](https://meli.la/11ACYPJ)`, `{{precio:MLA37794717}}`, `Interior`, `Motorizada, detección humana`, `Menos falsas alarmas`],
@@ -6059,7 +6059,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "list", items: [
         `**Alrededor de {{precio:MLA26988384:k}}:** la mini de interior, la [Ezviz H1C](https://meli.la/1fGvF6y), la forma más barata de empezar.`,
         `**Alrededor de {{precio:MLA37794717:k}}:** motorizada de interior con detección humana, la [Ezviz TY1](https://meli.la/11ACYPJ).`,
-        `**Alrededor de {{precio:MLA19663400:k}}:** la mejor imagen y app para interior, la [Tapo C210](https://meli.la/2XP2zp1) (2K).`,
+        `**Alrededor de {{precio:MLA19663400:k}}:** la mejor imagen y app para interior, la [Tapo C210](https://meli.la/163zVTJ) (2K).`,
         `**Alrededor de {{precio:MLA43877246:k}}:** la especialista de exterior, la [Geotek doble lente](https://meli.la/1GQsniy).`,
         `**Alrededor de {{precio:MLA18711640:k}}:** la más vendida y todoterreno, la [Gadnic SX39](https://meli.la/2Kod5MG) (apta interior y exterior).`,
         `**Alrededor de {{precio:MLA48013621:k}}:** el [kit de 3 Geotek](https://meli.la/1Ctzici) para toda la casa, la más cara pero menos que 3 sueltas.`,
@@ -6070,7 +6070,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "verdict", content: `Para la mayoría, la **Gadnic SX39**: motorizada con seguimiento, apta interior y exterior, y el respaldo de {{reviews:MLA18711640}} compradores. Para **exterior**, la **Geotek doble lente** (dos vistas y aguante probado). Para **interior con la mejor imagen y app**, la **TP-Link Tapo C210** ({{rating:MLA19663400}}, 2K real). Para **empezar barato**, la **Ezviz H1C**. Para **toda la casa sin mensualidad**, el **kit de 3 Geotek**. Y si tu problema son las falsas alarmas, la **Ezviz TY1** con detección de figura humana. El error a evitar: olvidarte de comprar la micro-SD, sin la cual ninguna graba.` },
     ],
     faq: [
-      { question: `¿Cuál es la mejor cámara de seguridad en Argentina?`, answer: `La más elegida en Argentina es una cámara motorizada con seguimiento y sin abono mensual: por ventas, ese lugar lo ocupa la [Gadnic SX39](https://meli.la/2Kod5MG) (apta exterior IP66, {{reviews:MLA18711640}} calificaciones). Por calificación, la [TP-Link Tapo C210](https://meli.la/2XP2zp1) ({{rating:MLA19663400}}, 2K real) para interior. Para exterior exigente, la [Geotek doble lente](https://meli.la/1GQsniy).` },
+      { question: `¿Cuál es la mejor cámara de seguridad en Argentina?`, answer: `La más elegida en Argentina es una cámara motorizada con seguimiento y sin abono mensual: por ventas, ese lugar lo ocupa la [Gadnic SX39](https://meli.la/2Kod5MG) (apta exterior IP66, {{reviews:MLA18711640}} calificaciones). Por calificación, la [TP-Link Tapo C210](https://meli.la/163zVTJ) ({{rating:MLA19663400}}, 2K real) para interior. Para exterior exigente, la [Geotek doble lente](https://meli.la/1GQsniy).` },
       { question: `¿Las cámaras de seguridad Wi-Fi necesitan abono mensual?`, answer: `Las de esta guía, no: graban en una memoria micro-SD local y se ven desde la app gratis. Es la gran diferencia con los servicios de alarma con monitoreo, que cobran mensualidad.` },
       { question: `¿Las cámaras vienen con memoria para grabar?`, answer: `No, ninguna. Sin una micro-SD comprada aparte, la cámara muestra en vivo pero no graba. Presupuestá una tarjeta clase 10 por cámara; con 64 GB tenés unos 4 días de grabación continua en Full HD, según una reseña de la Tapo C210.` },
       { question: `¿Qué cámara sirve para exterior?`, answer: `Las que tienen IP66 confirmado en la ficha: la [Gadnic SX39](https://meli.la/2Kod5MG), la [Geotek doble lente](https://meli.la/1GQsniy) y el [kit de 3 Geotek](https://meli.la/1Ctzici). Las de interior (Tapo C210, Ezviz H1C y TY1) no resisten la intemperie. El detalle modelo por modelo está en nuestra guía de [cámaras de seguridad exterior](/guias/seguridad/camara-de-seguridad-exterior).` },
