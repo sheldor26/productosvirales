@@ -4610,3 +4610,17 @@ Re-medir: los 3 fixes ~2026-12-17 (4 semanas). El diagnóstico agregado de CTR, 
 **Lección reforzada:** el bug de "copy heredado que ya no es cierto" no se limita al producto que cambió — se propaga a cualquier ficha o guía que lo mencione de pasada para hacer una comparación (Caliber citando el ruido de Femmto, Gunax citando su motor, dos guías citando el precio del M2 cervical como referencia de rango). Cada ronda de auditoría que agregó un auditor nuevo (Grok) encontró una clase de hallazgo que los anteriores no habían visto, aunque hubiera leído el mismo diff: vale la pena correr los tres hasta el final en vez de parar en el primer GO.
 
 **Verificación:** `npm run guides:check` (8 checks) en verde en cada ronda, `npm run build` OK (1451 páginas, incluida la nueva, verificado además contra el build de producción con `next start` por el gotcha del dev server), `npm run lint` sin errores nuevos.
+
+## Bordeadora eléctrica: claims desactualizados en el pilar y 2 fichas (deuda de las guías satélite) — 2026-12-04
+
+**Origen:** al crear las 2 guías satélite nuevas (`bordeadora-tramontina`, `bordeadora-gamma`) quedó fuera de alcance corregir el pilar `bordeadora-electrica` y las fichas de la Tramontina 1500 W (MLA9096807) y la AP1000T (MLA9075289), que tenían claims ya desactualizados.
+
+**1. "Casi cuatro veces la segunda" (opiniones de la Tramontina 1500 W).** Con los datos reales (28.590 vs 17.466 en ese momento) el cálculo daba 1,6x, no 4x — probablemente arrastrado de una corrida de Bright Data vieja. Reformulado en los 5 lugares donde aparecía (pilar: párrafo del ranking #1 y FAQ; ficha MLA9096807: verdict, articleBody y FAQ) usando el patrón `{{reviews:MLA9096807}} opiniones, bastante por encima de las {{reviews:MLA9075289}} de la segunda`, sin multiplicador fijo que se desactualice solo cuando cambien los conteos.
+
+**2. "La mejor puntuada" para la AP1000T (MLA9075289).** Hoy empata en 4.7 con la Tramontina 1500 W y la Black+Decker GL1000, no es única. Reformulado a "empata la nota más alta ... y es la más barata de las tres" en los 9 lugares donde aparecía (pilar: label de product-card y párrafo; ficha MLA9075289: description, seoTitle, metaDescription, verdict, pros, articleBody ×3, FAQ).
+
+**3. Reseñas sin refrescar desde 2026-08-17.** Verificadas en vivo (Chrome real de Juan, el navegador interno quedó bloqueado con account-verification) contra las fichas de MLA9075289, Gamma G3079AR (MLA19812920) y Daewoo DALBC-20WH (MLA53401442): los ratings no cambiaron (4.7/4.1/4.4), los conteos sí (17.466→18.760, 1.065→1.067, 2.830→2.848). `reviewCount` y `reviewsSampledAt` actualizados en `curated-products.ts`; no se tocaron precios (fuera del alcance pedido).
+
+**Lo que seguía siendo cierto y no se tocó:** la Gamma G3079AR sigue siendo la más barata, la Black+Decker la más cara, y la Gamma G3081AR la de menos opiniones.
+
+**Verificación:** `npm run guides:check` (8 checks, uno por uno) en verde, `npx tsc --noEmit` (el único error que tira, en `SeguirMlCard.tsx` por un import de imagen faltante, es preexistente y ajeno a este cambio — confirmado sin diff en ese archivo), `npm run build` OK (1455 páginas), y revisión visual en `npm run dev` del pilar y de la ficha de la AP1000T: los tokens resuelven bien y el texto nuevo se ve como se esperaba.
