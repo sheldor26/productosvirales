@@ -65357,7 +65357,7 @@ Comprá el Philco PHP35HC7API si querés un portátil frío/calor confiable para
     cons: [
       "Es ruidoso, como la mayoría de los portátiles de este tipo (varias reseñas lo marcan)",
       "El frío no alcanza para espacios grandes, solo para una habitación",
-      "Base de opiniones más chica (137) que el Philco de esta guía",
+      "Base de opiniones más chica ({{reviews:MLA61656125}}) que el Philco de esta guía",
       "Ficha sin frigorías publicadas: guiate por la potencia (3.500 W) y las reseñas de uso real",
     ],
     articleBody: `## Qué es y para quién
@@ -65432,7 +65432,7 @@ Comprá el BGH BP35WCEW si valorás la garantía y el service de una marca recon
     cons: [
       "Base de opiniones bastante más chica ({{reviews:MLA54689994}}) que el Philco o el BGH de esta guía",
       "El kit de instalación en la ventana resulta incómodo según una reseña ('un garrón la parte del tubo')",
-      "Es más caro que las otras dos opciones de esta guía",
+      "Cuesta más que el BGH de esta guía, aunque sale menos que el Philco",
       "Al ser una marca con menos historial en el sitio, conviene confirmar el service disponible antes de comprar",
     ],
     articleBody: `## Qué es y para quién
@@ -65445,7 +65445,7 @@ Las reseñas lo describen como práctico y fácil de mover, y destacan que sirve
 
 ## La contra real
 
-Es un producto más nuevo en el catálogo, con una base de opiniones bastante más chica ({{reviews:MLA54689994}}) que el Philco (más de 1.200) o el BGH ({{reviews:MLA61656125}}): el respaldo de ventas todavía se está construyendo. Una reseña detallada marca que el kit para instalar el tubo en la ventana es "un garrón", así que la instalación puede requerir más paciencia que en otros modelos. También es el más caro de los tres.
+Es un producto más nuevo en el catálogo, con una base de opiniones bastante más chica ({{reviews:MLA54689994}}) que el Philco (más de 1.200) o el BGH ({{reviews:MLA61656125}}): el respaldo de ventas todavía se está construyendo. Una reseña detallada marca que el kit para instalar el tubo en la ventana es "un garrón", así que la instalación puede requerir más paciencia que en otros modelos. Cuesta más que el BGH, aunque menos que el Philco, los otros dos de esta guía.
 
 ## Para quién sí y para quién no
 
@@ -66221,9 +66221,9 @@ Estuche físico coleccionable con la portada oficial, un código para canjear la
     metaDescription: "Aire acondicionado portátil Sansei SAP26HC9AN: el más económico, frío/calor. Precio real, pros, contras y para quién conviene.",
     verdict: "El Sansei SAP26HC9AN sirve si tu prioridad es el precio más bajo de esta comparativa, para un ambiente chico a mediano. No sirve si el ruido es un problema para vos: varias reseñas lo describen como notablemente ruidoso, incluso en la velocidad mínima.",
     pros: [
-      "El más económico de esta comparativa por bastante margen",
+      "El más económico de esta comparativa",
       "Enfría bien la zona frente a la salida de aire, según las reseñas",
-      "Frío/calor con más de 790 calificaciones de respaldo",
+      "Frío/calor con {{reviews:MLA61382173}} calificaciones de respaldo",
       "Fácil de instalar, con control remoto incluido",
     ],
     cons: [
@@ -66238,7 +66238,7 @@ El Sansei SAP26HC9AN es el aire acondicionado portátil más económico de esta 
 
 ## Lo bueno
 
-Por lejos, es la opción más barata de esta guía. Las reseñas confirman que enfría bien la zona directamente frente a la salida de aire, y viene con control remoto y panel digital con temporizador. Con más de 790 calificaciones, tiene un respaldo sólido pese a ser el más económico.
+Es la opción más barata de esta guía, aunque por poco margen sobre el BGH. Las reseñas confirman que enfría bien la zona directamente frente a la salida de aire, y viene con control remoto y panel digital con temporizador. Con {{reviews:MLA61382173}} calificaciones, tiene un respaldo sólido pese a ser el más económico.
 
 ## La contra real
 
@@ -66287,16 +66287,19 @@ Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usar
       { label: "Función sueño", value: "Sí" },
       { label: "Wi-Fi", value: "No" },
       { label: "Panel de control", value: "Electrónico, con pantalla digital" },
+      { label: "Peso", value: "32,5 kg" },
+      { label: "Eficiencia energética", value: "A" },
+      { label: "Filtro", value: "Lavable" },
     ],
     relatedProducts: ["MLA45423359", "MLA61382173"],
     priceUpdated: "2026-10-07",
     priceLastChecked: "2026-12-04",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-07-06",
-    description: "Aire acondicionado portátil RCA AAPR12XP: frío/calor con función deshumidificación y ventilación además de climatizar. Una reseña detallada da la regla práctica de 100 frigorías por m² para calcular qué necesitás. Contra honesta: todavía con pocas calificaciones (45).",
+    description: "Aire acondicionado portátil RCA AAPR12XP: frío/calor con función deshumidificación y ventilación además de climatizar. Una reseña detallada da la regla práctica de 100 frigorías por m² para calcular qué necesitás. Contra honesta: todavía con pocas calificaciones ({{reviews:MLA15183460}}).",
     seoTitle: "Aire Acondicionado RCA AAPR12XP: opinión honesta",
     metaDescription: "Aire acondicionado portátil RCA AAPR12XP: frío/calor, deshumidificación y ventilación. Precio real, pros, contras y para quién conviene.",
-    verdict: "El RCA AAPR12XP sirve si además de frío/calor querés funciones de deshumidificación y ventilación en el mismo equipo, con una potencia sólida (3,5 kW). No sirve si preferís ir a lo más probado: todavía tiene pocas calificaciones (45) frente al Philco de esta guía.",
+    verdict: "El RCA AAPR12XP sirve si además de frío/calor querés funciones de deshumidificación y ventilación en el mismo equipo, con una potencia sólida (3,5 kW). No sirve si preferís ir a lo más probado: todavía tiene pocas calificaciones ({{reviews:MLA15183460}}) frente al Philco de esta guía.",
     pros: [
       "Suma funciones de deshumidificación y ventilación, además de frío y calor",
       "Una reseña detallada explica el ciclo del compresor (5 min comprimiendo, 10 min solo ventilador silencioso) y da una regla práctica: 100 frigorías por m² de ambiente",
