@@ -7619,4 +7619,44 @@ export const socialPosts: SocialPost[] = [
     offPct: "35",
     postedAt: "2026-12-04T09:08:00-03:00",
   },
+  {
+    title: "Lavarropas Automatico Gafa Digifit Blanco 6.5kg",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_797115-MLA121833144795_112026-F.webp",
+    affiliateUrl: "https://meli.la/1QEGBnJ",
+    newPrice: "498999",
+    oldPrice: "665443",
+    offPct: "25",
+    postedAt: "2026-12-04T09:34:00-03:00",
+  },
+  {
+    title: "Joystick Sony DualSense Edge PS5 Blanco",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_915932-MLA99925683685_112025-F.webp",
+    affiliateUrl: "https://meli.la/14QRUZN",
+    newPrice: "409999",
+    oldPrice: "616999",
+    offPct: "33",
+    postedAt: "2026-12-04T18:50:00-03:00",
+  },
+  {
+    title: "Smart TV Noblex 75 pulgadas 4K Google TV DV75X8580",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_829456-MLA99524474450_122025-F.webp",
+    affiliateUrl: "https://meli.la/2H6Yy1Y",
+    newPrice: "1319999",
+    oldPrice: "2112999",
+    offPct: "37",
+    postedAt: "2026-12-04T19:16:00-03:00",
+  },
+  {
+    title: "Tablet Lenovo Idea Tab 11 pulgadas 8GB 256GB 5G con teclado y lapiz",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_679112-MLA110163642592_042026-F.webp",
+    affiliateUrl: "https://meli.la/2cLi4f9",
+    newPrice: "799999",
+    oldPrice: "1799999",
+    offPct: "55",
+    postedAt: "2026-12-04T19:45:00-03:00",
+  },
 ];
