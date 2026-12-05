@@ -1,4 +1,6 @@
+import "server-only"; // candado: injectLivePrices importa el catálogo vía products.ts; solo-server
 import type { Guide, GuideSection } from "./types";
+import { injectLivePrices } from "./price-token";
 
 export function slugify(text: string): string {
   return text
@@ -38,5 +40,8 @@ export function getTocItems(guide: Guide): Array<{ id: string; title: string }> 
   const withIds = ensureSectionIds(guide);
   return withIds.sections
     .filter((s) => s.type === "h2" && s.id && s.title)
-    .map((s) => ({ id: s.id!, title: s.title! }));
+    // El título de una sección puede llevar tokens de precio igual que en
+    // SectionRenderer (GuideRenderer.tsx); sin esto el TOC mostraba el token
+    // crudo ("{{preciodif:...}}") mientras el H2 del body ya lo resolvía.
+    .map((s) => ({ id: s.id!, title: injectLivePrices(s.title!) }));
 }
