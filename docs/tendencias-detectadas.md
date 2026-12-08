@@ -6,6 +6,89 @@
 > convertir en guía o ficha. Entradas nuevas arriba.
 
 
+## 2026-12-01
+
+### Perfumes árabes (15 posts únicos de 15 recibidos)
+
+- 6 cheap inspired by fragrances that are actually good lol #cologne #fragrance #perfume
+  - 175.600 likes · 6.392 shares · 66.700 guardados · 641 comentarios
+  - https://www.tiktok.com/@noeldeyzel_fragrance/video/7623062581971848461
+- The Best Mens Arabian Fragrances For Compliments 💨 #fragrance #fragrancetok #arabianfragrance #cologne #perfume
+  - 174.300 likes · 9.935 shares · 56.900 guardados · 1.756 comentarios
+  - https://www.tiktok.com/@nose.diver/video/7577405632228183304
+- My Thobe is a little small 😅 #cologne #fragrance #perfume
+  - 169.800 likes · 9.067 shares · 19.500 guardados · 2.215 comentarios
+  - https://www.tiktok.com/@noeldeyzel_fragrance/video/7702132303232765197
+- Here are the must-try fragrances that belong in every collection. Featuring fragrances from Lattafa, Afnan, Armaf, Maison Alhambra, French A
+  - 78.300 likes · 6.911 shares · 53.100 guardados · 279 comentarios
+  - https://www.tiktok.com/@fragrancebodega/video/7671020408769940749
+- Los ÚNICOS 5 perfumes árabes que valen la pena (para mi) #perfume #parfum #fragtok #perfumesarabes #fragancias
+  - 59.400 likes · 3.113 shares · 28.500 guardados · 327 comentarios
+  - https://www.tiktok.com/@pedritoacorrea/video/7709320139799317781
+- 🔥 The Ultimate Arabic Fragrance Ranking👀 Some of these are absolute masterpieces. Others offer insane performance for the price 💎 If you'
+  - 53.300 likes · 3.078 shares · 13.900 guardados · 1.204 comentarios
+  - https://www.tiktok.com/@zpch_perfumes/video/7662747110776802593
+- Top 10 Arabic perfumes for women Which one deserves the 1 spot on your list? Save this guide for your next fragrance pick. #Lattafa #Armaf #
+  - 31.500 likes · 3.261 shares · 21.100 guardados · 171 comentarios
+  - https://www.tiktok.com/@bloomsy.nl/video/7690312070927011105
+- Top 5 Best Affordable Budget Friendly Middle Eastern Arabic Fragrances! #cologne #perfume #perfumetiktok #fragrance #fragrancetiktok @Rasasi
+  - 19.300 likes · 1.144 shares · 8.451 guardados · 327 comentarios
+  - https://www.tiktok.com/@ezekielea7/video/7631644120116645142
+
+### Freidora de aire (12 posts únicos de 12 recibidos)
+
+- air fryer breakfast toast crispy toast, melty cheese, savory mortadella, fresh tomato and a runny egg, all made right in the air fryer layer
+  - 780.000 likes · 98.700 shares · 205.700 guardados · 2.382 comentarios
+  - https://www.tiktok.com/@easyairfryerrecip/video/7675032524103421217
+- 🌮 Easy Air Fryer Chicken Fajitas Save and follow for more quick and easy recipes. Perfect for a busy weeknight dinner! Ingredients: Chicken
+  - 353.800 likes · 127.900 shares · 238.200 guardados · 1.184 comentarios
+  - https://www.tiktok.com/@doubleoskitchen/video/7651993347594128662
+- Air fryer s'mores because we wanted a campfire snack in our pjs 🍫🤎 I used our @Cosmo Appliances air fryer to get the marshmallows golden a
+  - 194.000 likes · 105.500 shares · 73.700 guardados · 412 comentarios
+  - https://www.tiktok.com/@vansandsach/video/7706999291063127310
+- Airfryer no es peligrosa si la usas bien. 🔌🔥 Sigue estos tips y cocina con tranquilidad. 💡 #airfryerrecipes #airfryertips #cocinasaludabl
+  - 169.300 likes · 80.700 shares · 41.700 guardados · 1.520 comentarios
+  - https://www.tiktok.com/@recetas_saludables360/video/7539781246134619448
+- ✨¿Sabías que tu freidora de aire puede hacer mucho más que papitas? 🍟🔥 Aprende recetas fáciles, rápidas y deliciosas que te van a ahorrar 
+  - 119.200 likes · 38.000 shares · 36.500 guardados · 615 comentarios
+  - https://www.tiktok.com/@recetaconairfrayer/video/7548246170192317702
+- ASMR setting up my ninja crispi pro in 'rose quartz' 🌸 the most stunning air fryer ever! 🤩 love how it looks in my kitchen & cooks everyth
+  - 103.100 likes · 18.000 shares · 17.000 guardados · 218 comentarios
+  - https://www.tiktok.com/@nadismit/video/7631678729692941581
+- Hear that? That's the sound of perfectly crisp meals and easy cleanup. 🔥 With dishwasher-safe baskets and Dual Zone cooking, the NEW Ninja 
+  - 26.600 likes · 12.000 shares · 6.821 guardados · 498 comentarios
+  - https://www.tiktok.com/@ninjakitchen/video/7653941272524115231
+- Toy happy #airfryer #young
+  - 11.400 likes · 3.594 shares · 2.203 guardados · 117 comentarios
+  - https://www.tiktok.com/@kim__yerimm/video/7584619356143848724
+
+### Aspiradora robot (15 posts únicos de 15 recibidos)
+
+- Set up my personal house cleaner with me! 🫧 200 off until Feb 16! @Roborock #roborock #saros10 #robotvacuum #robotvacuumcleaner #roborockpa
+  - 1.800.000 likes · 435.200 shares · 362.200 guardados · 10.200 comentarios
+  - https://www.tiktok.com/@sam.shan.shops/video/7471045522086710534
+- They climb stairs now... 😳 @Dreame UK The Dreame X60 Pro Ultra Complete is certainly not your normal robot... 🤖 check it out through the l
+  - 118.500 likes · 45.500 shares · 28.000 guardados · 824 comentarios
+  - https://www.tiktok.com/@thejunglebadger/video/7668762108334525718
+- robotic vacuum, robo vacuum, robot vacuum #robotcleaner #mopvaccum #robot #robotcleaner #robotvacuumcleaner #clean #room #usa_tiktok #tiktok
+  - 125.700 likes · 39.800 shares · 25.700 guardados · 1.039 comentarios
+  - https://www.tiktok.com/@eufynewborn/video/7494892101616831775
+- Hoy la encuentran a casi mitad de precio! El link está en mi bio. #dreame #dreametech #dreamex40ultra #cleantok #cleanhome #cleaningmotivati
+  - 65.500 likes · 19.200 shares · 19.600 guardados · 590 comentarios
+  - https://www.tiktok.com/@donka.malena/video/7485816759187115310
+- Costco has the Roborock Vacuum + Mop and it's on sale right now for $120 off until 5/3! 👀 @RoborockUS @Costco Wholesale It vacuums AND mops
+  - 3.248 likes · 2.450 shares · 1.577 guardados · 31 comentarios
+  - https://www.tiktok.com/@costco.savvy/video/7629494075657440525
+- Who cleans better robot vacuums that mop combo units with mop roller or spinning mop pads Eufy e25 Ecovacs x9 or Mova p10pro Roborock Saros 
+  - 4.348 likes · 1.137 shares · 1.966 guardados · 130 comentarios
+  - https://www.tiktok.com/@justadadvideos/video/7533702381398215966
+- Sólo puede aspirar. Puede fregar solo o aspirar y fregar juntos ✨#laresar#dealsforyoudays #robot #vacuummop #vacuumtherapy #barredora#Lamejo
+  - 3.294 likes · 1.180 shares · 1.145 guardados · 35 comentarios
+  - https://www.tiktok.com/@cmjvsidss5214/video/7536237312988990775
+- Legit life changing! #tiktokshopblackfriday #featuredshopcreatorchallenge #EBHVShortVideoBFCMChallenge #booktok #robotvacuum
+  - 2.686 likes · 786 shares · 1.125 guardados · 57 comentarios
+  - https://www.tiktok.com/@kaylavashti/video/7711063057388096782
+
 ## 2026-11-24
 
 ### Perfumes árabes (15 posts únicos de 15 recibidos)
