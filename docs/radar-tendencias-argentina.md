@@ -8,6 +8,10 @@
 > Entradas nuevas arriba.
 
 
+## 2026-11-18
+
+_No se pudo leer la página esta vez._
+
 ## 2026-11-11
 
 _No se pudo leer la página esta vez._
