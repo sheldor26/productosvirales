@@ -6,6 +6,89 @@
 > convertir en guía o ficha. Entradas nuevas arriba.
 
 
+## 2026-12-08
+
+### Perfumes árabes (15 posts únicos de 15 recibidos)
+
+- Este es el mejor perfume para hombre del mundo entero, amber oud es un lujo y nosotros tenemos la alternativa con una alta concentración 💯 
+  - 278.700 likes · 9.439 shares · 55.800 guardados · 1.325 comentarios
+  - https://www.tiktok.com/@perfumes.amada/video/7486240673134382391
+- The Best Mens Arabian Fragrances For Compliments 💨 #fragrance #fragrancetok #arabianfragrance #cologne #perfume
+  - 174.300 likes · 9.945 shares · 57.000 guardados · 1.755 comentarios
+  - https://www.tiktok.com/@nose.diver/video/7577405632228183304
+- Los ÚNICOS 5 perfumes árabes que valen la pena (para mi) #perfume #parfum #fragtok #perfumesarabes #fragancias
+  - 69.500 likes · 3.814 shares · 33.800 guardados · 373 comentarios
+  - https://www.tiktok.com/@pedritoacorrea/video/7709320139799317781
+- 🔥 The Ultimate Arabic Fragrance Ranking👀 Some of these are absolute masterpieces. Others offer insane performance for the price 💎 If you'
+  - 54.200 likes · 3.132 shares · 14.200 guardados · 1.213 comentarios
+  - https://www.tiktok.com/@zpch_perfumes/video/7662747110776802593
+- Top 10 Arabic perfumes for women Which one deserves the 1 spot on your list? Save this guide for your next fragrance pick. #Lattafa #Armaf #
+  - 33.500 likes · 3.469 shares · 22.500 guardados · 177 comentarios
+  - https://www.tiktok.com/@bloomsy.nl/video/7690312070927011105
+- Es un amor de perfume 😍 #khamrahqahwa #perfumesarabes #fragancias #enparati #lujo
+  - 37.400 likes · 8.114 shares · 6.206 guardados · 260 comentarios
+  - https://www.tiktok.com/@sam200285/video/7604657597911911701
+- Top 10 Middle Eastern Fragrances for Men! #mensfragrance #affordablefragrances #fragrancereview #bestmensfragrance @FBFragrances @Khadlaj Pe
+  - 28.100 likes · 2.162 shares · 15.500 guardados · 234 comentarios
+  - https://www.tiktok.com/@curlyscents/video/7704831508401458462
+- 🔥 Perfumes árabes que no huelen “común”… huelen a presencia. Duración, proyección y aromas que destacan donde sea que llegues. ✨ 📍Disponib
+  - 41.400 likes · 4.334 shares · 5.085 guardados · 160 comentarios
+  - https://www.tiktok.com/@gftrendperfumeria/video/7637984045124554005
+
+### Freidora de aire (12 posts únicos de 12 recibidos)
+
+- (sin descripción)
+  - 5.600.000 likes · 1.300.000 shares · 275.900 guardados · 44.500 comentarios
+  - https://www.tiktok.com/@itsazyo/video/7640381597576891670
+- 🌮 Easy Air Fryer Chicken Fajitas Save and follow for more quick and easy recipes. Perfect for a busy weeknight dinner! Ingredients: Chicken
+  - 355.900 likes · 128.900 shares · 240.200 guardados · 1.187 comentarios
+  - https://www.tiktok.com/@doubleoskitchen/video/7651993347594128662
+- Air fryer s’mores because we wanted a campfire snack in our pjs 🍫🤎 I used our @Cosmo Appliances air fryer to get the marshmallows golden a
+  - 235.000 likes · 125.000 shares · 89.100 guardados · 472 comentarios
+  - https://www.tiktok.com/@vansandsach/video/7706999291063127310
+- Airfryer no es peligrosa si la usas bien. 🔌🔥 Sigue estos tips y cocina con tranquilidad. 💡 #airfryerrecipes #airfryertips #cocinasaludabl
+  - 170.200 likes · 80.900 shares · 42.000 guardados · 1.525 comentarios
+  - https://www.tiktok.com/@recetas_saludables360/video/7539781246134619448
+- sígueme para más recetas para vagos 🙂‍↕️🍳 #recetasparavagos #cocinar #recetasfaciles #recetasrapidas #quecomoenundia
+  - 60.700 likes · 22.700 shares · 45.700 guardados · 167 comentarios
+  - https://www.tiktok.com/@raquelgonla/video/7572528633026235670
+- ASMR setting up my ninja crispi pro in ‘rose quartz’ 🌸 the most stunning air fryer ever! 🤩 love how it looks in my kitchen & cooks everyth
+  - 103.400 likes · 18.100 shares · 17.100 guardados · 218 comentarios
+  - https://www.tiktok.com/@nadismit/video/7631678729692941581
+- Not sure if they air fryer is repairable after this. #smores #marshmallow #nasti2k #foodhacks
+  - 67.800 likes · 7.726 shares · 8.263 guardados · 1.480 comentarios
+  - https://www.tiktok.com/@nasti_2k/video/7656513126686330134
+- Love Letter to my Air Fryer 🙂‍↔️🫶🏻 #airfryerrecipes #potatoes #airfryerpotatoes #yummy #dinnerinspo
+  - 21.200 likes · 1.147 shares · 2.507 guardados · 99 comentarios
+  - https://www.tiktok.com/@luca.kress7/video/7697706162250157345
+
+### Aspiradora robot (12 posts únicos de 12 recibidos)
+
+- Set up my personal house cleaner with me! 🫧 200 off until Feb 16! @Roborock #roborock #saros10 #robotvacuum #robotvacuumcleaner #roborockpa
+  - 1.800.000 likes · 435.600 shares · 362.500 guardados · 10.500 comentarios
+  - https://www.tiktok.com/@sam.shan.shops/video/7471045522086710534
+- I feel like I have a new job as a cleaning inspector. Love you @Sharkninja.uk
+  - 484.400 likes · 159.900 shares · 17.300 guardados · 2.308 comentarios
+  - https://www.tiktok.com/@aiden_london/video/7696524569691147542
+- They climb stairs now... 😳 @Dreame UK The Dreame X60 Pro Ultra Complete is certainly not your normal robot... 🤖 check it out through the l
+  - 118.900 likes · 45.700 shares · 28.200 guardados · 825 comentarios
+  - https://www.tiktok.com/@thejunglebadger/video/7668762108334525718
+- Wer kennts?#probierenmitkarina #probiersen
+  - 173.700 likes · 35.700 shares · 6.016 guardados · 2.485 comentarios
+  - https://www.tiktok.com/@karina2you/video/7712119496034520359
+- Hoy la encuentran a casi mitad de precio! El link está en mi bio. #dreame #dreametech #dreamex40ultra #cleantok #cleanhome #cleaningmotivati
+  - 65.700 likes · 19.200 shares · 19.700 guardados · 596 comentarios
+  - https://www.tiktok.com/@donka.malena/video/7485816759187115310
+- Anzeige | LET’S CLEAN MY HOME WITH THE DREAME X50 Ultra Extreme Kraft: Hohe Saugleistung für tadellose Ergebnisse (ein Druck von 20.000 Pa) 
+  - 57.000 likes · 7.680 shares · 11.600 guardados · 509 comentarios
+  - https://www.tiktok.com/@mo.ve1/video/7485676901642685718
+- Nightmare… #robotvacuumcleaner
+  - 15.300 likes · 2.096 shares · 2.270 guardados · 217 comentarios
+  - https://www.tiktok.com/@healthyshopdeals/video/7709602618275941654
+- 🤖💗My little Shark Matrix robot does it ALL 😭🫧 vacuums, mops, and I can literally send her back to dock to empty herself… like ok miss in
+  - 11.100 likes · 1.604 shares · 1.491 guardados · 98 comentarios
+  - https://www.tiktok.com/@giniglow/video/7626047854116867341
+
 ## 2026-10-12
 
 ### Perfumes árabes _(se cortó por el límite de tiempo del workflow — muestra parcial)_ (0 posts únicos de 0 recibidos)
