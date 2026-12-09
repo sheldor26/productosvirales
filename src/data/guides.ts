@@ -5140,7 +5140,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: `Auriculares Xiaomi en Argentina: los Redmi Buds y si valen la pena`,
     directAnswer: `El auricular Xiaomi que domina las ventas en Argentina es el **[Redmi Buds 6 Play](/producto/auriculares-inalambricos-xiaomi-redmi-buds-6-play-negro-mla39962085)** (alrededor de {{precio:MLA39962085:k}}): el más vendido del país por lejos, con más de 209.000 calificaciones. Es in-ear, sin cancelación activa de ruido. Si preferís vincha, comparamos más abajo con la [Sony WH-CH520](/producto/auriculares-inalambricos-bluetooth-sony-wh-ch520-negro-mla23138487); si necesitás cancelación, la JBL Tune 770NC.`,
     publishedDate: "2026-07-26",
-    updatedDate: "2026-07-26",
+    updatedDate: "2026-12-09",
     hasDisclosure: true,
     readingTime: 6,
     standfirst: `Cuando alguien busca "auriculares Xiaomi" en Argentina, la respuesta corta es un solo modelo: el Redmi Buds 6 Play, a alrededor de {{precio:MLA39962085:k}} y con más calificaciones que cualquier otro auricular del catálogo. Te contamos qué trae, qué resigna y cuándo conviene otra marca.`,
@@ -5160,7 +5160,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Xiaomi vende auriculares de varias gamas en el mundo, pero en MercadoLibre Argentina el que tiene ventas y opiniones masivas es el **Redmi Buds 6 Play**: in-ear económico, con más de 209.000 calificaciones, la base más grande de cualquier auricular del sitio, de cualquier marca. Si buscás "auriculares Xiaomi" pensando en otro modelo de gama más alta, no vas a encontrar ficha con volumen de ventas verificable para eso en este catálogo: este es el punto de referencia real de la marca hoy.` },
 
       { type: "h2", title: `Redmi Buds 6 Play: qué trae y qué resigna`, id: "redmi-buds" },
-      { type: "product-card", productMlaId: "MLA39962085", label: "El Xiaomi más vendido", labelColor: "green", description: `In-ear inalámbricos baratísimos, con bluetooth 5.4. 4.8 estrellas en más de 209.000 calificaciones: los auriculares más vendidos de Argentina, por lejos.` },
+      { type: "product-card", productMlaId: "MLA39962085", label: "El Xiaomi más vendido", labelColor: "green", description: `In-ear inalámbricos baratísimos, con bluetooth 5.4. {{rating:MLA39962085}} estrellas en más de 209.000 calificaciones: los auriculares más vendidos de Argentina, por lejos.` },
       { type: "p", content: `Su punto fuerte es el precio y el respaldo: a alrededor de {{precio:MLA39962085:k}}, son **los auriculares más vendidos de Argentina por amplio margen**, con más de 209.000 opiniones, un número que no tiene ningún otro auricular del catálogo. Bluetooth 5.4, hasta 36 horas de batería con el estuche y resistencia IPX4 al sudor y la lluvia liviana. Para uso diario, llamadas, música en la calle y el gimnasio, cumplen de sobra.` },
       { type: "p", content: `Lo que resignan: **no tienen cancelación activa de ruido** (solo reducción de ruido en las llamadas, no ANC), son in-ear (no vincha) y, si tenés iPhone, perdés el modo de baja latencia pensado para Android/Xiaomi. Un dato curioso a favor: dentro de toda la línea Redmi Buds 6 de Xiaomi, el Play es el único modelo con modo de baja latencia, ni siquiera los más caros lo traen.` },
 
@@ -5175,7 +5175,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         [`[JBL Tune 770NC](https://meli.la/1MbtocY)`, `{{precio:MLA53285777}}`, `Vincha`, `Sí, activa`, `Aislarte del ruido`],
       ] },
 
-      { type: "h2", title: `Cuánto cuesta un auricular Xiaomi en Argentina [julio 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta un auricular Xiaomi en Argentina [diciembre 2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA39962085:k}}:** el [Redmi Buds 6 Play](https://meli.la/1LqPkFR), el único modelo Xiaomi con volumen de ventas real en este catálogo.`,
         `**Si preferís vincha:** la [Sony WH-CH520](https://meli.la/2t24mSB) cuesta más, pero suma comodidad y más batería.`,
@@ -14870,7 +14870,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     metaDescription: `Review del Suono Airfryer Digital 10 litros en Argentina: la de mayor capacidad individual del mercado, para familias grandes y cocinar en volumen.`,
     h1: `Suono Airfryer Digital 10L: La Freidora Grande para Cuando Cocinás en Volumen`,
     publishedDate: "2026-06-26",
-    updatedDate: "2026-07-08",
+    updatedDate: "2026-12-09",
     hasDisclosure: true,
     standfirst: `Análisis de la Suono 10L, de las más grandes del mercado: qué cocina bien, qué perdés frente a Atma o Philips, y qué comprar mientras está sin stock.`,
     quickPicks: [
@@ -14882,7 +14882,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     sections: [
       { type: "image", src: "/images/freidoras/suono-airfryer-digital-10l.webp", alt: `Suono Airfryer Digital freidora de aire 10 litros Argentina` },
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Actualmente sin stock en Mercado Libre", content: `Confirmamos en vivo que esta Suono 10L está agotada. Mientras no repongan, la [Philips PHNA35100 9L](https://meli.la/15VAU5a) es la alternativa disponible con capacidad similar, doble canasta y mejor distribución de aire (la Kanji Home 8L que sugeríamos acá antes duplicó su precio en agosto de 2026 y dejó de ser una alternativa accesible). El resto de este análisis queda como referencia de qué esperar si la Suono vuelve a stock.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Actualmente sin stock en Mercado Libre", content: `Confirmamos en vivo que esta Suono 10L está agotada. Mientras no repongan, la [Philips PHNA35100 9L](https://meli.la/15VAU5a) es la alternativa disponible con capacidad similar, doble canasta y mejor distribución de aire (la [Kanji Home 8L](/producto/freidora-de-aire-kanji-home-8-litros-10-funciones-canasta-antiadherente-kjh-1700-mla42113760) que sugeríamos acá antes duplicó su precio en agosto de 2026 y dejó de ser una alternativa accesible). El resto de este análisis queda como referencia de qué esperar si la Suono vuelve a stock.` },
       { type: "h2", title: `Especificaciones: el tamaño es el factor` },
       { type: "p", content: `10 litros es mucho. Para contexto: la Atma estándar es 8L. Con 10L, estamos hablando de cocinar para 6-8 personas sin problema, o cocinar para 4 haciendo un volumen importante de una vez.` },
       { type: "p", content: `La potencia es 2200W, alta para el tamaño. Pantalla digital, controles digitales, selector de temperatura (150-400°C) y tiempo.` },
@@ -14907,7 +14907,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Precio: el factor crítico` },
       { type: "p", content: `Cuando estaba en stock, la Suono de 10L costaba {{precio:MLA54106293}}, más cara que la Atma FR246AWP de 6L ({{precio:MLA39932833}}).` },
       { type: "p", content: `¿Vale la pena pagar más por 2 litros extra de una marca con menos historial en electrodomésticos? Es una pregunta incómoda.` },
-      { type: "p", content: `La Peabody Doble Piso (dos cestas de 6.5L y 3.5L) costaba similar y da más versatilidad (dos cocciones simultáneas), pero también está sin stock ahora mismo.` },
+      { type: "p", content: `La [Peabody Doble Piso](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810) (dos cestas de 6.5L y 3.5L) costaba similar y da más versatilidad (dos cocciones simultáneas), pero también está sin stock ahora mismo.` },
       { type: "h2", title: `Comparación Suono vs alternativas grandes` },
       { type: "p", content: `Suono 10L ({{precio:MLA54106293}}): un grande. Poco historial, servicio técnico débil. Sin stock.` },
       { type: "p", content: `Atma FR246AWP 6L ({{precio:MLA39932833}}): robusto, servicio técnico sólido, con ventana. 4L menos, pero disponible.` },
@@ -33472,26 +33472,26 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `Gadnic tiene productos con 4.1 estrellas y productos con {{reviews:MLA18961711}} opiniones a 4.8. No es una respuesta de sí o no: es una respuesta por categoría.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_634516-MLA99583747574_122025-F.jpg`,
     h1: `¿Es buena la marca Gadnic? Lo que dicen 36 productos con datos reales`,
-    directAnswer: `Sí, en general: Gadnic es una marca argentina de electro económico (importa y distribuye, con página oficial en gadnic.com.ar y 12 meses de garantía con service técnico nacional) que rinde mejor de lo que su precio hace pensar en varias categorías. Su masajeador cervical **[Gadnic Cedro](https://meli.la/21bCTeS)** tiene **4.8 estrellas en {{reviews:MLA18961711}} opiniones**, de las bases de calificaciones más grandes de todo el catálogo de MercadoLibre Argentina, y su equipo de alta frecuencia **[Gadnic LF60](https://meli.la/2a6LCX1)** suma {{reviews:MLA26522167}} más. Pero no es pareja: es una marca generalista, no especializada, y eso se nota en que el peor producto de la línea (un asiento masajeador para auto) quedó en 4.1 estrellas y hoy queda en la última unidad, de un vendedor sin historial de ventas. La respuesta correcta no es "sí" o "no": es "depende de qué categoría", y acá te mostramos cuál.`,
+    directAnswer: `Sí, en general: Gadnic es una marca argentina de electro económico (importa y distribuye, con página oficial en gadnic.com.ar y 12 meses de garantía con service técnico nacional) que rinde mejor de lo que su precio hace pensar en varias categorías. Su masajeador cervical **[Gadnic Cedro](https://meli.la/21bCTeS)** tiene **{{rating:MLA18961711}} estrellas en {{reviews:MLA18961711}} opiniones**, de las bases de calificaciones más grandes de todo el catálogo de MercadoLibre Argentina, y su equipo de alta frecuencia **[Gadnic LF60](https://meli.la/2a6LCX1)** suma {{reviews:MLA26522167}} más. Pero no es pareja: es una marca generalista, no especializada, y eso se nota en que el peor producto de la línea (un [asiento masajeador para auto](https://meli.la/1SggsoG)) quedó en {{rating:MLA19712537}} estrellas y hoy queda en la última unidad, de un vendedor sin historial de ventas. La respuesta correcta no es "sí" o "no": es "depende de qué categoría", y acá te mostramos cuál.`,
     publishedDate: "2026-09-07",
-    updatedDate: "2026-09-07",
+    updatedDate: "2026-12-09",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Gadnic aparece en casi cualquier búsqueda de electro económico en Argentina, y la pregunta se repite: ¿es una marca confiable o solo barata? Analizamos los 36 productos Gadnic vigentes en nuestro catálogo (de masajeadores a robots aspiradora) con su rating y cantidad real de opiniones en MercadoLibre, sin promediar categorías que no tienen nada que ver entre sí.`,
     quickPicks: [
-      { productMlaId: "MLA18961711", label: "El más confiable de la marca", labelColor: "green", tagline: `Masajeador Cedro: 4.8★ en {{reviews:MLA18961711}} opiniones, de las bases más grandes del sitio` },
+      { productMlaId: "MLA18961711", label: "El más confiable de la marca", labelColor: "green", tagline: `Masajeador Cedro: {{rating:MLA18961711}}★ en {{reviews:MLA18961711}} opiniones, de las bases más grandes del sitio` },
       { productMlaId: "MLA62126950", label: "Mejor en limpieza del hogar", labelColor: "blue", tagline: "Robot aspiradora AC800 con mapeo LiDAR y base autolimpiante" },
-      { productMlaId: "MLA26522167", label: "Mejor en cuidado personal", labelColor: "purple", tagline: `Alta frecuencia LF60: 4.8★ en {{reviews:MLA26522167}} opiniones` },
+      { productMlaId: "MLA26522167", label: "Mejor en cuidado personal", labelColor: "purple", tagline: `Alta frecuencia LF60: {{rating:MLA26522167}}★ en {{reviews:MLA26522167}} opiniones` },
       { productMlaId: "MLA28743686", label: "Mejor para el día a día", labelColor: "slate", tagline: "Cargador portátil de 25.000 mAh, el Gadnic más vendido en tech" },
     ],
     intro: [
       `"Gadnic es buena marca" y "Gadnic es confiable" son de las búsquedas que más crecen sobre electro económico en Argentina, y tiene sentido: aparece en casi cualquier categoría (masajeadores, robots aspiradora, cámaras, proyectores, sillones, difusores) a precios bastante más bajos que las marcas internacionales, y esa combinación genera desconfianza antes de comprar.`,
-      `La respuesta corta, después de mirar los 36 productos Gadnic que tenemos vigentes en el catálogo (más 6 que quedaron deprioritizados): **depende de la categoría, no de la marca como bloque único**. Es una marca argentina que importa y distribuye (no fabrica), con página oficial en gadnic.com.ar y 12 meses de garantía con service técnico a nivel nacional. Eso le da un respaldo que no tienen las marcas genéricas sin nombre. Pero al vender en tantos rubros distintos, el nivel varía: hay productos con casi 29.000 opiniones a 4.8 estrellas, y hay uno que quedó en 4.1 y hoy sobrevive de un vendedor sin historial, con una sola unidad en stock.`,
+      `La respuesta corta, después de mirar los 36 productos Gadnic que tenemos vigentes en el catálogo (más 6 que quedaron deprioritizados): **depende de la categoría, no de la marca como bloque único**. Es una marca argentina que importa y distribuye (no fabrica), con página oficial en gadnic.com.ar y 12 meses de garantía con service técnico a nivel nacional. Eso le da un respaldo que no tienen las marcas genéricas sin nombre. Pero al vender en tantos rubros distintos, el nivel varía: hay productos con casi 29.000 opiniones a {{rating:MLA18961711}} estrellas, y hay uno que quedó en {{rating:MLA19712537}} y hoy sobrevive de un vendedor sin historial, con una sola unidad en stock.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_634516-MLA99583747574_122025-F.jpg", alt: `Masajeador cervical Gadnic Cedro, el producto Gadnic con más opiniones de todo el catálogo`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Sí, en general: Gadnic es marca argentina con página oficial (gadnic.com.ar) y 12 meses de garantía con service técnico nacional, y varios de sus productos están entre los mejor calificados de su categoría en todo MercadoLibre Argentina. Pero es generalista, no especializada: el rating varía fuerte según el rubro. Su **[masajeador Cedro](https://meli.la/21bCTeS)** tiene 4.8★ en {{reviews:MLA18961711}} opiniones; su asiento masajeador para auto quedó en 4.1★ y hoy queda última unidad, de un vendedor sin historial de ventas. Conviene mirar el producto puntual, no la marca en abstracto.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Sí, en general: Gadnic es marca argentina con página oficial (gadnic.com.ar) y 12 meses de garantía con service técnico nacional, y varios de sus productos están entre los mejor calificados de su categoría en todo MercadoLibre Argentina. Pero es generalista, no especializada: el rating varía fuerte según el rubro. Su **[masajeador Cedro](https://meli.la/21bCTeS)** tiene {{rating:MLA18961711}}★ en {{reviews:MLA18961711}} opiniones; su [asiento masajeador para auto](https://meli.la/1SggsoG) quedó en {{rating:MLA19712537}}★ y hoy queda última unidad, de un vendedor sin historial de ventas. Conviene mirar el producto puntual, no la marca en abstracto.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo evaluamos:** relevamos los 36 productos Gadnic con stock activo hoy en nuestro catálogo (más 6 que quedaron deprioritizados, incluidos igual para que el panorama sea completo), en 7 categorías distintas: cuidado personal y masajeadores, robots aspiradora, hogar, tech, cocina, climatización y música/audio. Para cada uno tomamos el rating y la cantidad de calificaciones reales de MercadoLibre, sin promediarlos entre categorías que no compiten entre sí (un masajeador y una guitarra no se comparan). Los datos de marca (garantía, sitio oficial, origen) salen de gadnic.com.ar y de las fichas técnicas oficiales de MercadoLibre, nunca inventados. Los precios se revisan periódicamente contra MercadoLibre.` },
 
@@ -33502,21 +33502,21 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Los números de Gadnic, categoría por categoría`, id: "los-numeros" },
 
       { type: "h3", title: `Cuidado personal y masajeadores: el punto más fuerte de la marca` },
-      { type: "product-card", productMlaId: "MLA18961711", label: "El más confiable de la marca", labelColor: "green", ranking: 1, description: `Masajeador cervical shiatsu de 8 nodos con calor infrarrojo. 4.8 estrellas en {{reviews:MLA18961711}} calificaciones: una de las bases de opiniones más grandes de todo MercadoLibre Argentina, no solo de Gadnic.` },
-      { type: "p", content: `Acá es donde Gadnic más se destaca. El **[Cedro](https://meli.la/21bCTeS)** es, con diferencia, su producto más probado: {{reviews:MLA18961711}} calificaciones reales a 4.8 estrellas, un volumen que compite de igual a igual con cualquier producto masivo del catálogo, sin importar la marca. El resto de la línea de masajeadores sostiene el nivel: el cervical-lumbar de 8 nodos tiene {{reviews:MLA19043353}} calificaciones a {{rating:MLA19043353}}, y la pistola Gunax {{reviews:MLA22138401}} a {{rating:MLA22138401}}. El detalle completo, modelo por modelo, está en la [guía de masajeador Gadnic](/guias/masajeador-gadnic).` },
+      { type: "product-card", productMlaId: "MLA18961711", label: "El más confiable de la marca", labelColor: "green", ranking: 1, description: `Masajeador cervical shiatsu de 8 nodos con calor infrarrojo. {{rating:MLA18961711}} estrellas en {{reviews:MLA18961711}} calificaciones: una de las bases de opiniones más grandes de todo MercadoLibre Argentina, no solo de Gadnic.` },
+      { type: "p", content: `Acá es donde Gadnic más se destaca. El **[Cedro](https://meli.la/21bCTeS)** es, con diferencia, su producto más probado: {{reviews:MLA18961711}} calificaciones reales a {{rating:MLA18961711}} estrellas, un volumen que compite de igual a igual con cualquier producto masivo del catálogo, sin importar la marca. El resto de la línea de masajeadores sostiene el nivel: el [cervical-lumbar de 8 nodos](https://meli.la/1KvJsz4) tiene {{reviews:MLA19043353}} calificaciones a {{rating:MLA19043353}}, y la [pistola Gunax](https://meli.la/16Cf8XR) {{reviews:MLA22138401}} a {{rating:MLA22138401}}. El detalle completo, modelo por modelo, está en la [guía de masajeador Gadnic](/guias/masajeador-gadnic).` },
       { type: "p", content: `El equipo de alta frecuencia facial **[LF60](https://meli.la/2a6LCX1)** repite el patrón: {{reviews:MLA26522167}} calificaciones a {{rating:MLA26522167}} estrellas, uno de los productos de belleza en casa mejor calificados del sitio, sea de la marca que sea.` },
 
       { type: "h3", title: `Robots aspiradora: buen nivel, con la LiDAR como punta` },
-      { type: "product-card", productMlaId: "MLA62126950", label: "Mejor en limpieza del hogar", labelColor: "blue", ranking: 2, description: `Robot aspiradora con mapeo LiDAR 360°, base autolimpiante y depósito de 3,2 litros. 4.8 estrellas en {{reviews:MLA62126950}} calificaciones.` },
-      { type: "p", content: `Gadnic tiene una línea completa de robots aspiradora, de entrada a LiDAR, y el rating se sostiene arriba de 4.6 en toda la línea: el de 3 modos tiene {{reviews:MLA42045783}} calificaciones a {{rating:MLA42045783}} (el más probado de todos), el AspiRob {{reviews:MLA36838658}} a {{rating:MLA36838658}}, y el **[AC800 con LiDAR](https://meli.la/2UjN3FV)** suma mapeo por láser y base que se limpia sola, a {{rating:MLA62126950}} estrellas en {{reviews:MLA62126950}} opiniones. Comparamos toda la línea en la [guía de robot aspiradora Gadnic](/guias/robot-aspiradora-gadnic).` },
+      { type: "product-card", productMlaId: "MLA62126950", label: "Mejor en limpieza del hogar", labelColor: "blue", ranking: 2, description: `Robot aspiradora con mapeo LiDAR 360°, base autolimpiante y depósito de 3,2 litros. {{rating:MLA62126950}} estrellas en {{reviews:MLA62126950}} calificaciones.` },
+      { type: "p", content: `Gadnic tiene una línea completa de robots aspiradora, de entrada a LiDAR, y el rating se sostiene arriba de 4.6 en toda la línea: el [de 3 modos](https://meli.la/2WGATBu) tiene {{reviews:MLA42045783}} calificaciones a {{rating:MLA42045783}} (el más probado de todos), el [AspiRob](https://meli.la/2mPhJwy) {{reviews:MLA36838658}} a {{rating:MLA36838658}}, y el **[AC800 con LiDAR](https://meli.la/2UjN3FV)** suma mapeo por láser y base que se limpia sola, a {{rating:MLA62126950}} estrellas en {{reviews:MLA62126950}} opiniones. Comparamos toda la línea en la [guía de robot aspiradora Gadnic](/guias/robot-aspiradora-gadnic).` },
 
       { type: "h3", title: `Tech del día a día: sólido, sin sorpresas` },
-      { type: "product-card", productMlaId: "MLA28743686", label: "Mejor para el día a día", labelColor: "slate", ranking: 3, description: `Cargador portátil de 25.000 mAh con carga rápida y doble entrada (micro USB y USB-C). 4.6 estrellas en {{reviews:MLA28743686}} calificaciones.` },
-      { type: "p", content: `En productos de uso diario sin mucha vuelta, como el **[cargador portátil de 25.000 mAh](https://meli.la/1SyyXcw)**, Gadnic cumple sin destacarse ni fallar: {{reviews:MLA28743686}} calificaciones a {{rating:MLA28743686}} estrellas, un nivel típico de un power bank correcto de gama media. El humidificador ultrasónico HM20B sostiene el mismo patrón, con {{reviews:MLA28531856}} calificaciones a {{rating:MLA28531856}}.` },
+      { type: "product-card", productMlaId: "MLA28743686", label: "Mejor para el día a día", labelColor: "slate", ranking: 3, description: `Cargador portátil de 25.000 mAh con carga rápida y doble entrada (micro USB y USB-C). {{rating:MLA28743686}} estrellas en {{reviews:MLA28743686}} calificaciones.` },
+      { type: "p", content: `En productos de uso diario sin mucha vuelta, como el **[cargador portátil de 25.000 mAh](https://meli.la/1SyyXcw)**, Gadnic cumple sin destacarse ni fallar: {{reviews:MLA28743686}} calificaciones a {{rating:MLA28743686}} estrellas, un nivel típico de un power bank correcto de gama media. El [humidificador ultrasónico HM20B](https://meli.la/31qDsFS) sostiene el mismo patrón, con {{reviews:MLA28531856}} calificaciones a {{rating:MLA28531856}}.` },
 
       { type: "h2", title: `Dónde tener cuidado con Gadnic`, id: "donde-cuidado" },
-      { type: "p", content: `Ser honestos con lo bueno implica serlo también con lo flojo. El **asiento masajeador para auto y hogar** de la marca quedó en **4.1 estrellas sobre {{reviews:MLA19712537}} calificaciones**, el rating más bajo de todo lo que relevamos de Gadnic, y hoy sobrevive con una sola unidad en stock, vendida por un vendedor sin historial de ventas en MercadoLibre. No lo escondemos: es la prueba de que "es Gadnic" no es garantía automática en todos los rubros.` },
-      { type: "p", content: `El otro matiz honesto: varios productos Gadnic todavía tienen pocas opiniones (la barra de sonido Nova 160, por ejemplo, suma {{reviews:MLA69595880}}), así que el respaldo de datos es más chico que en sus categorías estrella. Un rating de 4.7 u 4.8 con pocas decenas de opiniones pesa menos que uno con miles, aunque el número final se parezca. Y como la mayoría de sus productos son de origen chino rebrandeado (normal en este segmento, no un secreto), la calidad real depende siempre del modelo puntual: no asumas que porque un producto Gadnic te fue bien, todos los demás van a rendir igual.` },
+      { type: "p", content: `Ser honestos con lo bueno implica serlo también con lo flojo. El **[asiento masajeador para auto y hogar](https://meli.la/1SggsoG)** de la marca quedó en **{{rating:MLA19712537}} estrellas sobre {{reviews:MLA19712537}} calificaciones**, el rating más bajo de todo lo que relevamos de Gadnic, y hoy sobrevive con una sola unidad en stock, vendida por un vendedor sin historial de ventas en MercadoLibre. No lo escondemos: es la prueba de que "es Gadnic" no es garantía automática en todos los rubros.` },
+      { type: "p", content: `El otro matiz honesto: varios productos Gadnic todavía tienen pocas opiniones (la [barra de sonido Nova 160](https://meli.la/2wZjJ8p), por ejemplo, suma {{reviews:MLA69595880}}), así que el respaldo de datos es más chico que en sus categorías estrella. Un rating de 4.7 u 4.8 con pocas decenas de opiniones pesa menos que uno con miles, aunque el número final se parezca. Y como la mayoría de sus productos son de origen chino rebrandeado (normal en este segmento, no un secreto), la calidad real depende siempre del modelo puntual: no asumas que porque un producto Gadnic te fue bien, todos los demás van a rendir igual.` },
 
       { type: "h2", title: `Tabla comparativa: los productos Gadnic mejor calificados`, id: "tabla-comparativa" },
       { type: "table", headers: [`Producto`, `Categoría`, `Precio`, `Rating`, `Opiniones`], rows: [
@@ -33532,17 +33532,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cómo elegir dentro del catálogo Gadnic`, id: "como-elegir" },
       { type: "p", content: `Si estás por comprar algo de Gadnic, la pregunta correcta no es "¿es buena la marca?" sino "¿es bueno este producto puntual?". Empezá siempre por rating **y** cantidad de opiniones juntos: un 4.8 con miles de opiniones es un dato sólido, un 4.8 con apenas un puñado todavía no dice casi nada. Priorizá sus categorías con más volumen probado (masajeadores, robots aspiradora, alta frecuencia), y si el producto que te interesa tiene pocas calificaciones, leé el texto de esas reseñas antes de decidir, no te quedes solo con las estrellas.` },
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Un dato, no un veredicto de marca", content: `Que el asiento masajeador para auto haya quedado en 4.1 estrellas no significa que "Gadnic sea mala marca": significa que ESE producto puntual rindió peor que el resto de su catálogo. Es exactamente el mismo criterio que aplicamos con cualquier otra marca del sitio: juzgamos el producto, no generalizamos a partir de un solo caso.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Un dato, no un veredicto de marca", content: `Que el [asiento masajeador para auto](https://meli.la/1SggsoG) haya quedado en {{rating:MLA19712537}} estrellas no significa que "Gadnic sea mala marca": significa que ESE producto puntual rindió peor que el resto de su catálogo. Es exactamente el mismo criterio que aplicamos con cualquier otra marca del sitio: juzgamos el producto, no generalizamos a partir de un solo caso.` },
 
       { type: "h2", title: `Veredicto: ¿comprar productos Gadnic?`, id: "veredicto" },
-      { type: "verdict", content: `Sí, con criterio de producto puntual, no de marca en bloque. Gadnic es una marca argentina real, con página oficial, garantía de 12 meses y service técnico nacional, y en varias categorías (cuidado personal, robots aspiradora) tiene algunos de los productos mejor calificados de todo MercadoLibre Argentina, con el **[masajeador Cedro](https://meli.la/21bCTeS)** como el caso más claro: 4.8 estrellas en casi 29.000 opiniones. Al mismo tiempo, es una marca generalista que vende en rubros muy distintos, y eso hace que el nivel no sea parejo: antes de comprar cualquier producto Gadnic, mirá su rating y su cantidad de opiniones puntuales, no la reputación general de la marca.` },
+      { type: "verdict", content: `Sí, con criterio de producto puntual, no de marca en bloque. Gadnic es una marca argentina real, con página oficial, garantía de 12 meses y service técnico nacional, y en varias categorías (cuidado personal, robots aspiradora) tiene algunos de los productos mejor calificados de todo MercadoLibre Argentina, con el **[masajeador Cedro](https://meli.la/21bCTeS)** como el caso más claro: {{rating:MLA18961711}} estrellas en casi 29.000 opiniones. Al mismo tiempo, es una marca generalista que vende en rubros muy distintos, y eso hace que el nivel no sea parejo: antes de comprar cualquier producto Gadnic, mirá su rating y su cantidad de opiniones puntuales, no la reputación general de la marca.` },
     ],
     faq: [
       { question: `¿Es argentina la marca Gadnic?`, answer: `Sí, es una marca argentina que importa y distribuye productos (no los fabrica), con página oficial en gadnic.com.ar. La mayoría de sus productos son de origen chino con marca propia puesta encima, algo habitual en este segmento y no exclusivo de Gadnic.` },
       { question: `¿Gadnic tiene garantía?`, answer: `Sí, 12 meses de garantía con service técnico propio a nivel nacional, según su propia ficha técnica y su sitio oficial. Es uno de los pocos respaldos reales en una categoría llena de productos genéricos sin marca reconocible.` },
-      { question: `¿Cuál es el mejor producto de Gadnic?`, answer: `Por volumen de opiniones y rating, el [masajeador cervical Cedro](https://meli.la/21bCTeS): 4.8 estrellas en {{reviews:MLA18961711}} calificaciones, una de las bases más grandes de todo MercadoLibre Argentina. En robots aspiradora, el [AC800 con LiDAR](https://meli.la/2UjN3FV) es la punta de la línea.` },
+      { question: `¿Cuál es el mejor producto de Gadnic?`, answer: `Por volumen de opiniones y rating, el [masajeador cervical Cedro](https://meli.la/21bCTeS): {{rating:MLA18961711}} estrellas en {{reviews:MLA18961711}} calificaciones, una de las bases más grandes de todo MercadoLibre Argentina. En robots aspiradora, el [AC800 con LiDAR](https://meli.la/2UjN3FV) es la punta de la línea.` },
       { question: `¿Gadnic es buena marca o es mejor comprar otra?`, answer: `Depende de la categoría, no hay una respuesta única. En masajeadores y robots aspiradora, Gadnic compite de igual a igual con marcas mucho más conocidas. En otras categorías con menos historial de ventas, conviene mirar el rating y la cantidad de opiniones del producto puntual antes de decidir, en vez de asumir el mismo nivel en todo el catálogo.` },
-      { question: `¿Hay algún producto Gadnic que no convenga?`, answer: `El asiento masajeador para auto y hogar quedó con el rating más bajo de la marca (4.1 estrellas sobre {{reviews:MLA19712537}} calificaciones) y hoy queda última unidad, vendida por un perfil sin historial de ventas. No es representativo del resto del catálogo, pero es el ejemplo real de que la calidad varía según el modelo.` },
+      { question: `¿Hay algún producto Gadnic que no convenga?`, answer: `El [asiento masajeador para auto y hogar](https://meli.la/1SggsoG) quedó con el rating más bajo de la marca ({{rating:MLA19712537}} estrellas sobre {{reviews:MLA19712537}} calificaciones) y hoy queda última unidad, vendida por un perfil sin historial de ventas. No es representativo del resto del catálogo, pero es el ejemplo real de que la calidad varía según el modelo.` },
       { question: `¿Los productos Gadnic son originales o truchos?`, answer: `Son originales de la marca Gadnic: no son una falsificación de otra marca, sino productos genéricos fabricados en China con la marca Gadnic puesta por el importador argentino, un modelo de negocio legal y muy común en electro económico. La confusión frecuente es pensar que "no fabrica" significa "es trucho", y no es lo mismo.` },
       { question: `¿Dónde comprar productos Gadnic en Argentina?`, answer: `Mayormente por MercadoLibre, donde tiene catálogo amplio con vendedores oficiales y stock actualizado, además de su sitio gadnic.com.ar para consultar specs. Comprar por MercadoLibre suma además la protección de compra de la plataforma sobre la garantía del fabricante.` },
     ],
@@ -35668,16 +35668,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Cochecito de bebé: cuál comprar en Argentina y qué mirar antes [2026]`,
     directAnswer: `Para la mayoría conviene el **[Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932)** (alrededor de {{precio:MLA14984932:k}}): liviano y el más elegido por lejos, aunque **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, el **[Mega Baby Travel System](/producto/cochecito-mega-baby-travel-system-con-huevito-0-a-36-meses-mla57256006)**, que incluye huevito a buen precio. Si buscás un 3 en 1 completo con ruedas grandes, el **[Cosco Muum](/producto/cochecito-cosco-travel-system-muum-3-en-1-con-huevito-y-moises-mla66213768)**. Y si querés el paquete de accesorios más completo, el **[Gadnic Mawe Traful](/producto/cochecito-gadnic-mawe-traful-3-en-1-con-huevito-moises-y-accesorios-mla66789390)**.`,
     publishedDate: "2026-09-09",
-    updatedDate: "2026-09-09",
-    sitemapLastmod: "2026-09-09",
+    updatedDate: "2026-12-09",
+    sitemapLastmod: "2026-12-09",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Un cochecito de bebé va de {{precio:MLA14984932:k}} a {{precio:MLA66789390:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **tipo (paragüitas, travel system o 3 en 1), edad recomendada y respaldo de reseñas**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Bebés](/categoria/bebes).`,
     quickPicks: [
       { productMlaId: "MLA14984932", label: "El más elegido", labelColor: "green", tagline: "Cartan STL150: liviano (6,6 kg), pero no sirve para recién nacidos" },
-      { productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", tagline: "Mega Baby: travel system con huevito, empata con Cosco como el mejor calificado" },
+      { productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", tagline: "Mega Baby: travel system con huevito, empata con el Gadnic Mawe como el mejor calificado" },
       { productMlaId: "MLA66213768", label: "El 3 en 1 premium", labelColor: "purple", tagline: "Cosco Muum: ruedas grandes, moisés y huevito" },
-      { productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", tagline: "Gadnic Mawe: el paquete de accesorios más completo, y el más caro" },
+      { productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", tagline: "Gadnic Mawe: el paquete de accesorios más completo de esta comparativa" },
     ],
     intro: [
       `Elegir un **cochecito de bebé** parece una decisión de marca y termina siendo una de edad. "Cochecito", "travel system" y "3 en 1" no son sinónimos: cada uno sirve para una etapa distinta, y confundirlos es la forma más común de comprar algo que no le sirve a tu bebé en el momento que lo necesitás.`,
@@ -35716,8 +35716,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La aclaración que hay que hacer sí o sí: **no incluye huevito y su ficha lo recomienda desde los 6 meses**, no sirve para trasladar a un recién nacido dormido desde el auto.` },
 
       { type: "h3", title: `2. Mega Baby Travel System` },
-      { type: "product-card", productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", ranking: 2, description: "Travel system con huevito, de 0 a 36 meses. Empatado con el Cosco Muum como el mejor calificado de los cuatro, {{rating:MLA57256006}}." },
-      { type: "p", content: `A diferencia del Cartan, este **sí incluye huevito** y sirve desde el nacimiento hasta los 36 meses. Con {{rating:MLA57256006}} empata como la mejor calificación de esta comparativa (junto con el Cosco), y cuesta bastante menos que las opciones 3 en 1.` },
+      { type: "product-card", productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", ranking: 2, description: "Travel system con huevito, de 0 a 36 meses. Empatado con el Gadnic Mawe como el mejor calificado de los cuatro, {{rating:MLA57256006}}." },
+      { type: "p", content: `A diferencia del Cartan, este **sí incluye huevito** y sirve desde el nacimiento hasta los 36 meses. Con {{rating:MLA57256006}} empata como la mejor calificación de esta comparativa (junto con el Gadnic Mawe), y cuesta bastante menos que las opciones 3 en 1.` },
       { type: "pull-quote", content: `"Me encantó! Seré madre primeriza, y este coche es lo más cómodo y delicado que pude encontrar. Liviano y fácil de armar."`, attribution: `Compradora del Mega Baby Travel System, calificación 5/5` },
       { type: "p", content: `La contra real: **no es 3 en 1**, así que no trae moisés independiente. Si necesitás que el bebé duerma en una cuna separada del huevito, el Cosco o el Gadnic de esta comparativa cumplen mejor esa función.` },
 
@@ -35728,10 +35728,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real, según otro comprador: **"el punto más importante, que es donde se monta el huevo o la cama para el bebé, es de plástico y siempre queda con un ligero movimiento"**. Es una observación puntual, no generalizada en el resto de las reseñas, pero vale saberla antes de comprar.` },
 
       { type: "h3", title: `4. Gadnic Mawe Traful` },
-      { type: "product-card", productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", ranking: 4, description: "3 en 1 con huevito, moisés y el paquete de accesorios más completo. El más caro de esta comparativa." },
+      { type: "product-card", productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", ranking: 4, description: "3 en 1 con huevito, moisés y el paquete de accesorios más completo. Uno de los más caros de esta comparativa." },
       { type: "p", content: `Es el que **más accesorios trae de fábrica**: cubrepiés, mosquitero, portavasos y moisés desmontable, además del huevito, sistema de suspensión y mango regulable en altura.` },
       { type: "pull-quote", content: `"Espectacular. Aún mejor de lo que se ve. Práctico. Viene con un bolso de bebé, el mosquitero y el cobertor para la lluvia, también un cambiador para viaje."`, attribution: `Compradora del Gadnic Mawe Traful, calificación 5/5` },
-      { type: "p", content: `Es también **el más caro de esta comparativa**, y su ficha no declara varios datos técnicos (peso propio, posiciones de reclinado, medidas) que las otras tres sí incluyen. Conviene confirmarlos con el vendedor si son importantes para vos.` },
+      { type: "p", content: `Es también **uno de los más caros de esta comparativa**, junto con el Cosco Muum, y su ficha no declara varios datos técnicos (peso propio, posiciones de reclinado, medidas) que las otras tres sí incluyen. Conviene confirmarlos con el vendedor si son importantes para vos.` },
 
       { type: "h2", title: `Cómo elegir tu cochecito de bebé`, id: "como-elegir" },
       { type: "h3", title: `1. Definí primero la edad de tu bebé, no el precio` },
@@ -35745,10 +35745,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "list", items: [
         `**Alrededor de {{precio:MLA14984932:k}}:** el [Cartan STL150](https://meli.la/2xs7FXW), el más barato, para bebés de 6 meses en adelante.`,
         `**Alrededor de {{precio:MLA57256006:k}}:** el [Mega Baby Travel System](https://meli.la/2NrM7zL), con huevito, la mejor opción para recién nacidos por precio.`,
-        `**Alrededor de {{precio:MLA66213768:k}} a {{precio:MLA66789390:k}}:** los 3 en 1 [Cosco Muum](https://meli.la/2NTPiEt) y [Gadnic Mawe](https://meli.la/1Jo7ufS), con huevito y moisés incluidos.`,
+        `**Alrededor de {{precio:MLA66213768:k}} y {{precio:MLA66789390:k}}:** los 3 en 1 [Cosco Muum](https://meli.la/2NTPiEt) y [Gadnic Mawe](https://meli.la/1Jo7ufS), con huevito y moisés incluidos, en un rango de precio parecido entre sí.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, el **Cartan STL150**: liviano, barato y el más elegido por lejos, sabiendo que **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, el **Mega Baby Travel System**, con huevito y empatado con el Cosco Muum como la mejor calificación de esta comparativa, a un precio bastante menor que las opciones 3 en 1. Si buscás un 3 en 1 completo con ruedas grandes para calles irregulares, el **Cosco Muum**, con la salvedad de que la pieza del huevito es de plástico y puede moverse un poco. Y si querés el paquete de accesorios más completo de una sola vez, el **Gadnic Mawe Traful**, el más caro del grupo.` },
+      { type: "verdict", content: `Para la mayoría, el **Cartan STL150**: liviano, barato y el más elegido por lejos, sabiendo que **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, el **Mega Baby Travel System**, con huevito y empatado con el Gadnic Mawe como la mejor calificación de esta comparativa, a un precio bastante menor que las opciones 3 en 1. Si buscás un 3 en 1 completo con ruedas grandes para calles irregulares, el **Cosco Muum**, con la salvedad de que la pieza del huevito es de plástico y puede moverse un poco. Y si querés el paquete de accesorios más completo de una sola vez, el **Gadnic Mawe Traful**, uno de los más caros del grupo.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
@@ -35892,14 +35892,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Taladro percutor: cuál comprar en Argentina y qué mirar antes [2026]`,
     directAnswer: `Para la mayoría conviene el **[LUSQTOFF RML850-7](/producto/taladro-percutor-lusqtoff-rml850-7-850-w-sds-plus-13-mm-mla21206777)** (alrededor de {{precio:MLA21206777:k}}): 850 W, SDS Plus y el más elegido por lejos. Si necesitás algo sin cable, el **[LUSQTOFF ATL18-8B](/producto/taladro-percutor-inalambrico-lusqtoff-atl18-8b-18v-2-baterias-mla16033177)**, con 2 baterías incluidas. Si buscás marca premium, el **[Makita HP1630](/producto/taladro-percutor-makita-hp1630-710-w-13-mm-mla15388004)**, comparado favorablemente contra un Dewalt por un comprador real. Y si querés el kit más completo, el **[TOTAL 800W](/producto/rotomartillo-total-800-w-sds-plus-con-maletin-y-accesorios-mla14063419)**, con maletín y accesorios incluidos.`,
     publishedDate: "2026-09-09",
-    updatedDate: "2026-09-09",
-    sitemapLastmod: "2026-09-09",
+    updatedDate: "2026-12-09",
+    sitemapLastmod: "2026-12-09",
     hasDisclosure: true,
     readingTime: 9,
-    standfirst: `Un taladro percutor va de {{precio:MLA16033177:k}} a {{precio:MLA15388004:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **potencia, sistema de encastre, si es a cable o inalámbrico y respaldo de reseñas**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
+    standfirst: `Un taladro percutor va de {{precio:MLA21206777:k}} a {{precio:MLA15388004:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **potencia, sistema de encastre, si es a cable o inalámbrico y respaldo de reseñas**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
     quickPicks: [
       { productMlaId: "MLA21206777", label: "El más elegido", labelColor: "green", tagline: "LUSQTOFF RML850-7: 850 W, SDS Plus, {{reviews:MLA21206777}} opiniones" },
-      { productMlaId: "MLA16033177", label: "El inalámbrico", labelColor: "blue", tagline: "LUSQTOFF ATL18-8B: 18V con 2 baterías, el más barato" },
+      { productMlaId: "MLA16033177", label: "El inalámbrico", labelColor: "blue", tagline: "LUSQTOFF ATL18-8B: 18V con 2 baterías y cargador incluidos" },
       { productMlaId: "MLA15388004", label: "El premium", labelColor: "purple", tagline: "Makita HP1630: comparado contra un Dewalt del mismo precio, y ganó" },
       { productMlaId: "MLA14063419", label: "El que más trae", labelColor: "amber", tagline: "TOTAL 800W: maletín, mechas y cinceles incluidos" },
     ],
@@ -35925,7 +35925,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Comparativa rápida: los 4 frente a frente`, id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Potencia", "Encastre", "Cable/batería", "Ideal para"], rows: [
         ["[LUSQTOFF RML850-7](https://meli.la/17TBuNq)", "850 W", "SDS Plus", "Con cable", "La mayoría: potencia y el más elegido"],
-        ["[LUSQTOFF ATL18-8B](https://meli.la/2GXFMqW)", "36 W (motor a batería)", "Mandril 10 mm", "Inalámbrico, 2 baterías", "Sin cable, el más barato"],
+        ["[LUSQTOFF ATL18-8B](https://meli.la/2GXFMqW)", "36 W (motor a batería)", "Mandril 10 mm", "Inalámbrico, 2 baterías", "Sin cable, libertad de movimiento"],
         ["[Makita HP1630](https://meli.la/2KtE9mV)", "710 W", "Mandril 13 mm", "Con cable", "Marca premium, mejor terminación"],
         ["[TOTAL 800W](https://meli.la/2wnN6gD)", "800 W", "SDS Plus", "Con cable", "El kit más completo de accesorios"],
       ] },
@@ -35940,8 +35940,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real: **hay que ajustar el mango sin forzarlo**. El mismo comprador aclara que la máquina en sí sigue siendo un "10", y que el problema fue puntual del mango.` },
 
       { type: "h3", title: `2. LUSQTOFF ATL18-8B` },
-      { type: "product-card", productMlaId: "MLA16033177", label: "El inalámbrico", labelColor: "blue", ranking: 2, description: "El único inalámbrico de esta comparativa, con 2 baterías de 18V y cargador incluidos. El más barato del grupo." },
-      { type: "p", content: `Es el **único inalámbrico de esta comparativa**, con 2 baterías de 18V y cargador incluidos, y también el más barato del grupo. Rinde bien para madera y atornillado según compradores.` },
+      { type: "product-card", productMlaId: "MLA16033177", label: "El inalámbrico", labelColor: "blue", ranking: 2, description: "El único inalámbrico de esta comparativa, con 2 baterías de 18V y cargador incluidos." },
+      { type: "p", content: `Es el **único inalámbrico de esta comparativa**, con 2 baterías de 18V y cargador incluidos. Rinde bien para madera y atornillado según compradores.` },
       { type: "pull-quote", content: `"Excelente bicho, doble baterías que duran muy bien [...] la use para hormigón y tardó un poquito pero de diez! y para madera tanto taladro como atornillador excelente 11 puntos."`, attribution: `Comprador del LUSQTOFF ATL18-8B, calificación 5/5` },
       { type: "p", content: `La contra real: su mandril es de **10 mm**, más chico que los 13 mm de las tres opciones con cable de esta comparativa, lo que limita el grosor de mecha que podés usar.` },
 
@@ -35967,12 +35967,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cuánto cuesta un taladro percutor en Argentina`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA16033177:k}} a {{precio:MLA21206777:k}}:** las dos [LUSQTOFF](https://meli.la/17TBuNq), inalámbrica y con cable, muy cerca en precio.`,
+        `**Alrededor de {{precio:MLA21206777:k}} a {{precio:MLA16033177:k}}:** las dos [LUSQTOFF](https://meli.la/17TBuNq), con cable e inalámbrica, muy cerca en precio.`,
         `**Alrededor de {{precio:MLA14063419:k}}:** el [TOTAL 800W](https://meli.la/2wnN6gD), con el kit de accesorios más completo.`,
         `**Alrededor de {{precio:MLA15388004:k}}:** el [Makita HP1630](https://meli.la/2KtE9mV), la opción de marca premium y la más cara del grupo.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, el **LUSQTOFF RML850-7**: 850 W, SDS Plus y el más elegido por lejos. Compralo sabiendo que hay que ajustar el mango sin forzarlo. Si necesitás algo sin cable, el **LUSQTOFF ATL18-8B**, el más barato del grupo, con la salvedad de su mandril más chico (10 mm). Si buscás marca premium, el **Makita HP1630**, comparado favorablemente contra un Dewalt del mismo precio por un comprador real, aunque es el más caro. Y si querés el kit más completo de una sola vez, el **TOTAL 800W**, con maletín y accesorios incluidos, sabiendo que rinde menos que equipos de mayor energía de impacto en demolición pesada.` },
+      { type: "verdict", content: `Para la mayoría, el **LUSQTOFF RML850-7**: 850 W, SDS Plus y el más elegido por lejos. Compralo sabiendo que hay que ajustar el mango sin forzarlo. Si necesitás algo sin cable, el **LUSQTOFF ATL18-8B**, con la salvedad de su mandril más chico (10 mm). Si buscás marca premium, el **Makita HP1630**, comparado favorablemente contra un Dewalt del mismo precio por un comprador real, aunque es el más caro. Y si querés el kit más completo de una sola vez, el **TOTAL 800W**, con maletín y accesorios incluidos, sabiendo que rinde menos que equipos de mayor energía de impacto en demolición pesada.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
