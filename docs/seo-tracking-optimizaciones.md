@@ -1,5 +1,36 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-09 — Backlog tier-90, lote J: 8 guías vencidas (5 con hallazgos reales)
+
+Origen: continuación del backlog tier-90 (90+ días desde `updatedDate`) que cerró el 2026-12-04 con los lotes A-I (79 guías). 5 días después, 8 guías nuevas cruzaron el umbral de 90 días; se priorizaron por clics+impresiones del último snapshot de GSC (#86, 10/11-12/05) y se repartieron en 4 agentes en paralelo. `gadnic` reaparece en este lote pese a haberse tocado el 2026-12-08 en esta misma sesión porque ese cambio fue solo título/meta (no cuenta como refresh de contenido, correctamente).
+
+**`gadnic`** (silo marcas, 108 clics/11.512 impr, 93 días vencida) — 2 tipos de hallazgo:
+- 7 productos mencionados en prosa sin link al afiliado (regla "todo producto mencionado debe linkear"): cervical-lumbar de 8 nodos, pistola Gunax, aspiradora de 3 modos, AspiRob, humidificador HM20B, asiento masajeador para auto, barra de sonido Nova 160. Las 7 URLs verificadas contra `affiliateUrl` vigente en `curated-products.ts`.
+- ~15 ratings tipeados a mano junto a `{{reviews:ID}}` (ya correctos hoy, pero violaban la regla de tokens y quedarían stale) → `{{rating:ID}}` en directAnswer, intro, callout, 3 quickPicks/product-cards, prosa, warning, veredicto y FAQ.
+- Sin hallazgos de precio (es un roundup de marca, no comparativa) ni de stock (el único `deprioritized`, el asiento masajeador, ya estaba tratado como caso negativo). `updatedDate` → 2026-12-09.
+
+**`auriculares-xiaomi`** (silo audio, 2/700, 136 días) — 1 rating hardcodeado → token (`{{rating:MLA39962085}}`, seguía siendo 4.8 pero tokenizado por regla) y fecha de H2 vencida `[julio 2026]` → `[diciembre 2026]`. El "más de 209.000" aproximado se dejó tal cual (sigue siendo cierto, 262.484 real). `updatedDate` → 2026-12-09.
+
+**`cochecito-de-bebe`** (silo bebes, 20/1.120, 91 días) — 2 hallazgos:
+- Empate de rating mal atribuido: la guía decía que el Mega Baby "empata con el Cosco Muum" (4.8 vs 4.9, no empatan); el que sí empata en 4.9 es el Gadnic Mawe. Corregido en 4 lugares.
+- Superlativo "el Gadnic Mawe es el más caro" ya no se sostiene con los precios de hoy, pero la causa es que el precio del Cosco Muum no se verifica desde hace 70+ días (stale), no un cambio real de mercado — se suavizó a "uno de los más caros" en vez de invertir la afirmación con un dato igual de poco confiable. `updatedDate`/`sitemapLastmod` → 2026-12-09.
+- Pendiente: Cosco Muum sin precio nuevo desde 2026-09-30, Mega Baby desde 2026-09-14 — conviene reverificar en vivo antes de confiar en cualquier comparación de precio entre los 4. `curated-products.ts` (fuera de alcance) repite el mismo error de atribución en las fichas del Mega Baby y el Cosco.
+
+**`taladro-percutor`** (silo hogar-jardin, 5/983, 91 días) — hallazgo grande: la guía afirmaba en 7 lugares que el LUSQTOFF ATL18-8B (inalámbrico) era "el más barato del grupo". Cruzando contra 27 snapshots de `price-history.json` (14/09 a hoy), el RML850-7 es el más barato en 25 de 27 fechas — el ATL18-8B solo fue más barato en dos anomalías puntuales (28/09, 7/10). El error estaba desde el lanzamiento de la guía (9/9), no es drift reciente. Corregido en quickPicks, standfirst, tabla, product-card, prosa, lista de precios y veredicto. `updatedDate`/`sitemapLastmod` → 2026-12-09.
+- Pendiente fuera de alcance: `curated-products.ts` (ficha propia del MLA16033177) repite el mismo "el más barato del grupo" en description, verdict, pros, articleBody y una FAQ — queda para una sesión de fichas (`docs/fichas.md`).
+
+**`suono-airfryer-review`** (sin silo, 9/1.010, 154 días — la más vieja del lote) — 2 productos mencionados varias veces en prosa sin link (Kanji Home 8L, Peabody Doble Piso, ambos `deprioritized`/sin stock, consistente con el framing de la guía). Agregado el link a la ficha en la primera mención de cada uno. `updatedDate` → 2026-12-09.
+- Pendiente: precio del Kanji Home sin actualizar desde 2026-11-16 (23 días), historial volátil — conviene reverificar en el próximo ciclo de Bright Data.
+
+**Sin hallazgos reales, no se tocó nada (ni contenido ni fecha):**
+- `conservadora` (116 días): los 5 productos ya tokenizados, specs correctas, superlativo de precio ("de Mor 12L a Vöhler") verificado contra 39 fechas de `price-history.json`, se sostiene en el 100% del historial. Pendiente de verificación en vivo (no bloqueante): Termolar 32L sin chequeo desde 24/11, Vöhler desde 25/11.
+- `hy300-vs-hy320` (151 días): los 2 productos, specs y superlativo implícito de precio se sostienen en todo el historial; ya todo tokenizado.
+- `papel-aluminio-freidora-de-aire` (111 días): ya bien tokenizada, sin afirmaciones de precio ni stock para cruzar.
+
+**Verificación mecánica:** `npm run guides:check` (8 checks, en verde salvo 7 links de slug canónico rotos en `aire-acondicionado-portatil` — trabajo sin commitear de otra sesión, no relacionado con este lote), `npx tsc --noEmit` y `npm run build` (1455 páginas) en verde. `guides:check` bajó el techo de reseñas hardcodeadas de 565 a 550 gracias a las tokenizaciones de este lote (`check-hardcoded-reviews.cjs --bajar` pendiente de correr).
+
+**Trío AI-OS:** pendiente — los cambios son acotados (links y tokens, más 2 superlativos corregidos con cruce de datos verificable), no reescrituras sustanciales. Evaluar si corresponde una pasada antes de la próxima ronda.
+
 ## 2026-12-04 — `aire-acondicionado-portatil`: superlativos de precio rotos, link viejo del Sansei y reseñas hardcodeadas
 
 Origen: hallazgos detectados al crear 2 guías satélite nuevas del silo climatización, verificados contra `curated-products.ts` y la ficha del Surrey. Independiente del hallazgo del Philco en este mismo pilar, tratado aparte.
@@ -4636,3 +4667,144 @@ Re-medir: los 3 fixes ~2026-12-17 (4 semanas). El diagnóstico agregado de CTR, 
 **Lo que seguía siendo cierto y no se tocó:** la Gamma G3079AR sigue siendo la más barata, la Black+Decker la más cara, y la Gamma G3081AR la de menos opiniones.
 
 **Verificación:** `npm run guides:check` (8 checks, uno por uno) en verde, `npx tsc --noEmit` (el único error que tira, en `SeguirMlCard.tsx` por un import de imagen faltante, es preexistente y ajeno a este cambio — confirmado sin diff en ese archivo), `npm run build` OK (1455 páginas), y revisión visual en `npm run dev` del pilar y de la ficha de la AP1000T: los tokens resuelven bien y el texto nuevo se ve como se esperaba.
+
+## Silo ventiladores de techo: 2 satélites nuevas del pilar `ventilador-de-techo` — 2026-12-04
+
+**Origen:** pedido de Juan de expandir categorías con una sola guía. El pilar `ventilador-de-techo` traía 17.270 impresiones / 480 clicks / pos. 4,7 en 28 días (GSC, snapshot 2026-12-04) y era la única guía de la categoría. Modo CREAR de `optimizador-guias-pv`.
+
+**Keywords (Keyword Planner, Argentina, 2026-12-04).** Ubersuggest no estuvo disponible en la sesión (MCP sin autorizar), así que la validación fue solo con Keyword Planner:
+
+| Ángulo | Volumen/mes (KWP AR) | Decisión |
+|---|---|---|
+| ventilador de techo con control remoto | 1.300 (+ "con luz y control remoto" 1.000, + variantes ~300) | **Elegida** |
+| ventilador de techo silencioso | 260 (+ "con luz silenciosos" 110, "para dormitorio" 70, "silencioso para dormitorio" 40, "dormitorio"/"para habitacion" 30 c/u) | **Elegida** |
+| ventilador de techo industrial | 260 + 50 | Descartada: un solo producto activo (Protalia), guía flaca |
+| cuánto consume un ventilador de techo | 90 + 30 + 20 + 20 | Descartada por ahora: informativa, 3 de 7 fichas sin potencia declarada, no hay tarifa verificable en pesos. Candidata para una tanda futura |
+| ventilador de techo dc / motor dc | 40 + 20 + 10s (210 "ventilador de techo motor", ambigua) | Descartada: solo 2 productos DC confirmados |
+| "retráctil" y "con luz" | — | Ya descartadas el 2026-07-26 por canibalización con el pilar (ver arriba) |
+
+**Canibalización chequeada antes de escribir** (`gsc.py query-pages`): el pilar aparece para "con control remoto" (9 impr, pos 1,9), "con luz y control remoto" (17 impr, pos 4,6) y "silencioso" (2 impr, pos 3), con cobertura de datos ~28% (NO VERIFICABLE del todo). Volúmenes reales de 1.300/1.000 contra 9-17 impresiones indican que el pilar no captura esas búsquedas. Ni el title, ni el H1 ni la meta del pilar apuntan a "control remoto" o "silencioso". Codex y Gemini confirmaron por separado que no hay canibalización estructural.
+
+| Slug | Creada | Keyword objetivo | Baseline GSC |
+|---|---|---|---|
+| `ventilador-techo-control-remoto` | 2026-12-04 (publishedDate hoy, temporada alta) | ventilador de techo con control remoto / con luz y control remoto | Guía nueva, 0 |
+| `ventilador-techo-silencioso` | 2026-12-04 (publishedDate hoy) | ventilador de techo silencioso / para dormitorio | Guía nueva, 0 |
+
+**Productos:** los 6 del pilar más el **Peabody PE-VTRDC410B (MLA45342519)**, que está activo en el catálogo (`visibility: normal`, 4.9 en 2.852 opiniones, motor DC) pero NO figura en el pilar. Es el único otro retráctil DC confirmado además del Iluma.
+
+**Enlazado hub-and-spoke (verificado en el HTML renderizado con `next dev`):** cada satélite linkea al pilar (intro, H3 de cómo elegir, FAQ e internalLinks) y a la otra satélite. El pilar suma 3 links contextuales (H3 "El formato" y FAQ del retráctil hacia control remoto; párrafo de motor AC/DC hacia silencioso) y 2 entradas en internalLinks. Pilar: solo `sitemapLastmod` a 2026-12-04; title/H1/slug/updatedDate intactos (freeze de top 5).
+
+**Trío auditor (2 rondas hasta GO/GO de Codex y Gemini; Grok sin saldo, error 402):**
+- Ronda 1: NO-GO de los dos. Reales y corregidos: elisiones en citas sin marcar "(...)" y sin fecha; una cita del Axel sin respaldo textual en el catálogo (eliminada); superlativos no demostrables ("temporizador más largo de los cuatro" cuando 2 no declaran duración, "los cuatro más elegidos"); "el caudal lo define el diámetro"; motor DC presentado como "garantía" de silencio; Axel llamado "AC" sin que la ficha lo declare; "3 tonos" atribuidos al Peabody sin respaldo en ficha; explicación técnica errónea de "0 dB".
+- Ronda 2: GO/GO. Mejoras opcionales aplicadas después (sin datos nuevos, solo bajan claims): generalización del dimmer, "ordenamos por ruido" a "evaluamos", "mayor caudal" del Liliana a "mayor diámetro", frase neutra de rango de precios al inicio de cada H2 de precios.
+
+**Re-medición:** 2-3 semanas para indexación (`site:` o cobertura GSC), ~4 semanas para impresiones/posición contra baseline 0. Ojo: es temporada alta, pico nov-dic.
+
+## Silo bordeadoras eléctricas: 2 satélites nuevas del pilar `bordeadora-electrica` — 2026-12-04
+
+**Por qué:** el pilar `bordeadora-electrica` era la única guía de la categoría, con 8.663 impresiones y 162 clicks en 28 días, posición media 4,7 (snapshot GSC del 2026-12-04). Pedido de Juan: sumar ángulos a categorías con una sola guía.
+
+**Keywords validadas con Keyword Planner (AR):**
+
+| Ángulo | Volumen/mes | Decisión |
+|---|---|---|
+| bordeadora tramontina / tramontina 1500w | 480 + 480 (+ 90 "eléctrica tramontina 1500w", 50 "ap1500t") | **Elegida.** 2 Tramontina en catálogo (1500 W y AP1000T) |
+| bordeadora gamma / gamma 1000w / gamma 300w | 210 + 70 + 50 (+ 50 "eléctrica gamma") | **Elegida.** 2 Gamma eléctricas en catálogo (G3081AR y G3079AR) |
+| bordeadora a batería | 1.600 | Descartada por catálogo: hay 1 sola inalámbrica (Daewoo). Candidata fuerte si se importan 2-3 inalámbricas más |
+| bordeadora black and decker | 1.600 | Descartada: 1 solo modelo en catálogo (GL1000); la ficha ya cubre esa intención |
+| marcas de bordeadoras | 40 + 40 + 20 (GSC: ~260 impr en variantes, pos 5-10 en el pilar) | Descartada por ahora: se superpone con las dos satélites de marca y faltan Stihl/Einhell en catálogo |
+| bordeadora potente / eléctrica potente / 1500w | 10 + 40 + 70 | Descartada: las búsquedas de 1500 W son de la Tramontina (canibaliza la satélite) |
+| para pasto alto, liviana, vs cortadora, nafta vs eléctrica | 0 | Descartadas: sin volumen |
+
+**Canibalización chequeada antes de escribir** (`gsc.py query-pages`): el pilar aparece para "bordeadora tramontina" (1 impr, pos 4), "tramontina 1500w" (6 impr, pos 3,8) y "gamma 300w" (1 impr, pos 5), cobertura ~17% (NO VERIFICABLE del todo). Con 480 búsquedas/mes contra 1-6 impresiones, el pilar no captura las búsquedas de marca.
+
+| Slug | Creada | Keyword objetivo | Baseline GSC |
+|---|---|---|---|
+| `bordeadora-tramontina` | 2026-12-04 (publishedDate hoy) | bordeadora tramontina / tramontina 1500w | Guía nueva, 0 |
+| `bordeadora-gamma` | 2026-12-04 (publishedDate hoy) | bordeadora gamma / gamma 1000w / gamma 300w | Guía nueva, 0 |
+
+**Productos:** solo los 6 del catálogo del pilar. Tramontina: las dos Tramontina + Gamma G3081AR (alternativa con arnés) + Daewoo (alternativa sin cable). Gamma: las dos Gamma + Tramontina 1500 W y Black+Decker GL1000 (alternativas a la G3081AR).
+
+**Enlazado hub-and-spoke (verificado en el HTML del build):** cada satélite linkea al pilar (intro, trust-block, cómo elegir e internalLinks) y a la otra satélite. El pilar suma 2 links contextuales (final del párrafo de la AP1000T hacia Tramontina; final del párrafo de la G3079AR hacia Gamma) y 2 entradas en internalLinks. Pilar: solo `sitemapLastmod` a 2026-12-04; title/H1/slug sin tocar.
+
+**Trío auditor (2 rondas hasta GO/GO de Codex y Gemini; Grok sin saldo, error 402):**
+- Ronda 1: Codex NO-GO en las dos, Gemini GO. Reales y corregidos: "con cualquiera de las dos tardás lo mismo" (igualdad de rendimiento sin dato, quedó "mismo ancho nominal por pasada"); la cita "Tengo que correr la tanza muy seguido" presentada como consumo rápido de tanza de 1 mm (quedó acotada a lo que dice la reseña); "no obliga a agacharse" del eje recto. Mejoras aplicadas: fechas de relevamiento en dos citas, "hoy" en superlativos de precio, fila de modelo y nota en la tabla Tramontina, FAQ "¿es buena?" (Tramontina) y "¿inalámbrica o a nafta?" (Gamma), género neutro donde la reseña no lo revela.
+- Ronda 2: GO/GO. Mejoras opcionales aplicadas después (solo bajan claims): "casi la misma bordeadora" a "comparten casi todo lo que declaran sus fichas", el tornillo de la chapita como experiencia reportada y no como consejo, ergonomía de la G3079AR menos categórica, oraciones puente bajo los H2 de ranking y cómo elegir.
+
+**Re-medición:** 2-3 semanas para indexación (`site:` o cobertura GSC), ~4 semanas para impresiones/posición contra baseline 0.
+
+## Silo aire acondicionado portátil: 2 satélites nuevas del pilar `aire-acondicionado-portatil` — 2026-12-04
+
+**Por qué:** el pilar `aire-acondicionado-portatil` era la única guía de la categoría, con 9.209 impresiones y 89 clicks en 28 días, posición media 5,2 (snapshot GSC del 2026-12-04, período 05/11 a 02/12). Pedido de Juan: sumar ángulos a categorías con una sola guía. Modo CREAR de `optimizador-guias-pv`.
+
+**Keywords validadas con Keyword Planner (AR, español, 2026-12-04).** Ubersuggest no estuvo disponible (MCP sin autorizar), así que la validación fue solo con Keyword Planner:
+
+| Ángulo | Volumen/mes (KWP AR) | Decisión |
+|---|---|---|
+| precio aire acondicionado portátil | 1.000 + "precio de aire acondicionado portátil" 880 + "aire portátil precio" 590 + "precio de aire portátil" 320 (+ "barato" 90, "frío calor precio" 70 + 70, "económico" 40) | **Elegida.** 5 productos en catálogo con 3 franjas reales de precio. Patrón ya usado en el sitio (`pava-electrica-precio`, `robot-aspiradora-precio-argentina`) |
+| calcular frigorías / cuántas frigorías por m² | "cómo calcular las frigocalorías" 1.000, "aire acondicionado calcular frigorías" 880, "cuántas frigorías por metro cuadrado" 590, "cálculos de frigorías" 390 (+ "portátil 3000 frigorías" 210 + 90, "portátil 3500 frigorías" 210 + 90) | **Elegida.** 4 modelos con frigorías declaradas (3 de 3.010 y 1 de 2.279) más el BGH sin frigorías publicadas |
+| aire acondicionado portátil philco / aire portátil philco | 3.600 + 2.900 (+ 480 "frío calor philco") | Descartada por catálogo: 1 solo Philco. Candidata fuerte si se importan más modelos Philco (en KWP aparece también el PHP32HA3AN) |
+| aire acondicionado portátil surrey / aire portátil surrey | 2.400 + 1.300 | Descartada por catálogo: 1 solo Surrey |
+| aire portátil frío calor / aire acondicionado portátil frío calor | 2.400 + 1.600 | Descartada por canibalización: los 5 productos del pilar son frío/calor y el pilar ya es esa guía (GSC: el pilar aparece en pos. 1,5 para "aire acondicionado portatil frio calor") |
+| aire acondicionado portátil inverter | 880 + 880 + 210 | Descartada: ningún portátil inverter en catálogo |
+| sin salida al exterior / sin tubo | 320 + 210 + 210 + 170 | Descartada: ningún producto del catálogo encaja (todos llevan manguera) |
+| mini aire acondicionado portátil | 1.000 + 880 | Descartada: es otra categoría (enfriadores evaporativos chicos), sin productos |
+| son buenos los aires portátiles / ventajas y desventajas / vs split | 140 (+ variantes de 10-40) | Descartada por canibalización: el pilar ya rankea pos. 1,1 para "son buenos los aires acondicionados portatiles" |
+| cómo instalar aire acondicionado portátil / tubo / salida | 210 + 170 + 110 + 70 + 70 (+ tubo 110 + 90 + 70) | Descartada por ahora: guía de pasos que necesita el manual del fabricante para no inventar instrucciones. Candidata para una tanda futura |
+| silencioso / para dormitorio | 90 + 90 | Descartada: solo 1 modelo con dB declarados en catálogo |
+
+**Canibalización chequeada antes de escribir** (`gsc.py query-pages`): el pilar aparece para "precio aire acondicionado portatil" (3 impr, pos 3,3, junto con la ficha del Sansei: 1 impr) y "aire acondicionado portatil precio" (4 impr, pos 3,8), cobertura ~23% (NO VERIFICABLE del todo). Para "cuántas frigorías necesito", "cuántas frigorías por metro cuadrado", "3000 frigorías" y "calcular frigorías" no hay datos (0 impresiones o bajo el umbral). Con ~2.800 búsquedas/mes de precio contra 3-4 impresiones, el pilar no captura esa intención. Codex y Gemini confirmaron por separado que no hay canibalización entre las dos satélites ni con el pilar.
+
+| Slug | Creada | Keyword objetivo | Baseline GSC |
+|---|---|---|---|
+| `aire-acondicionado-portatil-precio` | 2026-12-04 (publishedDate hoy) | precio aire acondicionado portátil / aire portátil precio | Guía nueva, 0 |
+| `frigorias-aire-acondicionado-portatil` | 2026-12-04 (publishedDate hoy) | calcular frigorías / cuántas frigorías por m² / portátil 3000 frigorías | Guía nueva, 0 |
+
+**Productos:** solo los 5 del pilar (Philco PHP35HC7API, BGH BP35WCEW, Surrey Smart Wi-Fi, Sansei SAP26HC9AN, RCA AAPR12XP), verificados en vivo con el Chrome de Juan el 2026-12-04 (los 5 con publicación activa). Precio: franjas entrada (Sansei y BGH, casi empatados), media (Surrey) y alta (RCA); el Philco queda "sin franja fija" con callout porque su URL de catálogo hoy redirige a otra publicación (PHP35HC7AN, MLA63185494) a un precio muy distinto del catálogo (ver hallazgos abajo). Frigorías: regla de 100 fg/m² (dormitorio), 120 (living) y +30% por sol, con fuente externa citada (guía técnica de Bosch Home Comfort) y adaptada al hemisferio sur (norte/oeste en vez de sur/oeste); los m² de cada modelo se presentan como máximos teóricos y la recomendación va con margen.
+
+**Enlazado hub-and-spoke (verificado en el HTML del build):** cada satélite linkea al pilar (intro, cuerpo e internalLinks; 5 y 4 links) y a la otra satélite (5 links cada una). El pilar suma 3 links contextuales (oración al final del H3 "Las frigorías, según tu ambiente", oración al final de la FAQ de frigorías y párrafo nuevo al final del H2 "Cuánto cuesta") y 2 entradas al principio de internalLinks. Pilar: solo `sitemapLastmod` a 2026-12-04; title/H1/slug/updatedDate sin tocar (freeze de top 5, pos. 5,2).
+
+**Trío auditor (2 rondas hasta GO/GO de Codex y Gemini; Grok sin saldo, error 402):**
+- Ronda 1: Gemini GO en las dos; Codex NO-GO en las dos. Reales y corregidos: (precio) presentar la deshumidificación como diferencial exclusivo del RCA cuando las fichas de los baratos no acreditan que no la tengan y un comprador del Philco usa el modo deshumidificador; (frigorías) "de ahí a unos 30 m², andá a uno de 3.010" sin margen y mezclando dormitorio con living (a 120 fg/m², 30 m² piden 3.600 fg). Se rehízo con máximos teóricos por tipo de ambiente y recomendación con margen. Mejoras aplicadas: "el más vendido/el más elegido" a "el de más opiniones", aclaración 3.500 W vs 3.500 frigorías, 100 W por persona = ~86 fg, links de producto en FAQ a la ficha interna, oraciones puente antes de las tablas.
+- Ronda 2: GO/GO. Mejoras opcionales aplicadas después (solo bajan claims): piso de precio acotado a "los modelos que relevamos", "el más probado" a "el de más opiniones", menor capacidad acotada a los que publican frigorías, cómo combinar living + sol (156 fg/m²), H2 de precio diferenciado del pilar, FAQ de 3,5 kW con la variante 3.500 frigorías en la pregunta.
+
+**Verificación:** `npm run guides:check` (8 checks), `npx tsc --noEmit` y `npm run build` en verde en cada ronda.
+
+**Re-medición:** 2-3 semanas para indexación (`site:` o cobertura GSC), ~4 semanas para impresiones/posición contra baseline 0. Es temporada alta de aires (dic-feb).
+
+## Silo cocinas a gas: 2 satélites nuevas del pilar `cocina-a-gas` — 2026-12-04
+
+**Por qué:** el pilar `cocina-a-gas` era la única guía de la categoría, con 7.102 impresiones, 97 clicks y posición media 6,0 en 28 días (snapshot GSC del 2026-12-04). Pedido de Juan: sumar ángulos a categorías con una sola guía. Modo CREAR de `optimizador-guias-pv`.
+
+**Keywords validadas con Keyword Planner (AR, español, 2026-12-04).** Ubersuggest no estuvo disponible (MCP sin autorizar), así que la validación fue solo con Keyword Planner:
+
+| Ángulo | Volumen/mes (KWP AR) | Decisión |
+|---|---|---|
+| cocina gas envasado / multigas / a garrafa | "cocina gas envasado" 3.600, "cocina multigas" 1.600, "cocina multigas que significa" 720, "cocina multigas que es" 390, "cocina para gas envasado" 390, "cocina a garrafa" 390, "cocinas a gas envasado baratas" 320, "precio de cocina a gas envasado" 260, "cocina gas butano" 210, "cocina garrafa" 170, "cocina para garrafa" 170 | **Elegida.** 5 de las 6 cocinas del catálogo declaran "Es convertible a GLP: Sí" |
+| cocina drean / drean cocinas | 4.400 + 720 (+ "cocinas drean precio" 140, "cocina drean multigas" 90) | **Elegida.** 2 Drean en catálogo (CD5603AN0 y CD5617AI0) + Florencia y Siam como alternativas, mismo patrón que `bordeadora-tramontina` |
+| cocina escorial / escorial candor | 9.900 + 2.900 (+ 590 + 590 + 590 "cocina candor") | Descartada por catálogo: 1 sola Escorial (Candor S2). Candidata más fuerte del silo si se importan 2-3 Escorial más (Master Style 1.300, Master Classic 720, Palace 590 aparecen en KWP) |
+| precio cocinas a gas | "precios de cocinas a gas" 1.300, "precios de cocinas a gas natural" 720, "precio cocina a gas" 590, "cocinas a gas precios" 480, "cocina a gas natural precios" 480 (+ variantes) | Descartada por ahora: con solo 6 productos sería casi un duplicado de la tabla y del "cuánto cuesta" del pilar, que ya aparece en pos. 3 para "precio cocina a gas" |
+| cocina 50 cm / angosta | "cocina de 50 cm de ancho" 480, "cocina 50 cm" 320, "cocina angosta" 170 | Descartada: solo la Siam baja de 50 cm (Escorial 51, Usman 52) |
+| cocina industrial | "cocina morelli industrial" 1.000, "cocina industrial 4 hornallas precio" 260 | Descartada: 1 sola industrial (Usman) y las búsquedas son de otra marca (Morelli) |
+| cocina a gas natural | 2.400 | Descartada por canibalización: es la misma intención genérica del pilar |
+| anafe a gas | 14.800 | Fuera de alcance: otra categoría, sin productos en catálogo |
+
+**Canibalización chequeada antes de escribir** (`gsc.py query-pages`, snapshot #84): el pilar aparece para "cocina multigas" (4 impr, pos 4), "cocina gas envasado" (1 impr, pos 3), "drean cocinas" (1 impr, pos 5) y "precio cocina a gas" (1 impr, pos 3), cobertura ~35% (NO VERIFICABLE del todo). "cocina a garrafa", "cocina para garrafa", "cocina multigas que significa", "cocina drean" y "cocina drean multigas": sin datos. Con 1.600-4.400 búsquedas/mes contra 1-4 impresiones, el pilar no captura esas intenciones. Codex y Gemini confirmaron por separado que no hay canibalización entre las satélites ni con el pilar.
+
+| Slug | Creada | Keyword objetivo | Baseline GSC |
+|---|---|---|---|
+| `cocina-multigas` | 2026-12-04 (publishedDate hoy) | cocina multigas / cocina gas envasado / cocina a garrafa / qué significa multigas | Guía nueva, 0 |
+| `cocina-drean` | 2026-12-04 (publishedDate hoy) | cocina drean / drean cocinas | Guía nueva, 0 |
+
+**Productos:** solo los 6 del pilar, los 6 con publicación activa y stock verificados en vivo con el Chrome de Juan el 2026-12-04, y los 6 meli.la apuntan al producto correcto. Fichas de las dos Drean releídas en vivo campo por campo (tapa, termostato, temporizador, cajón parrilla, alimentación, color) para la tabla mano a mano. Multigas: Drean CD5603AN0, Florencia 5518F, Siam Essential, Drean CD5617AI0 y Usman (la Escorial queda afuera con callout porque declara "Es convertible a GLP: No"). Drean: las dos Drean + Florencia (sin enchufe) y Siam (hueco angosto).
+
+**Enlazado hub-and-spoke (verificado en el HTML del build):** cocina-multigas linkea 7 veces al pilar y 4 a cocina-drean; cocina-drean linkea 7 veces al pilar y 5 a cocina-multigas; el pilar linkea 4 veces a cada satélite (frase al final del párrafo de conversión del H2 "Gas natural o garrafa", frase al final del H2 de air fryer, y 2 entradas al principio de internalLinks). Pilar: solo `sitemapLastmod` a 2026-12-04; title/H1/slug/updatedDate sin tocar.
+
+**Trío auditor (3 rondas hasta GO/GO de Codex y Gemini; Grok sin saldo, error 402):**
+- Ronda 1: Codex GO en multigas y NO-GO en drean; Gemini GO en multigas y NO-GO en drean. Reales y corregidos: "air fryer y grill eléctrico: solo en la CD5617AI0" y la FAQ de diferencias presentaban grill y termostato como exclusivos cuando la ficha de la CD5603AN0 simplemente no los publica. Falso positivo documentado: Gemini pidió cambiar el hero `-F.webp` por el `-O.webp` del catálogo; `-F` está permitido por docs/guias.md y se verificó con GET (36 KB, mayor que la `-O`). Mejoras aplicadas: "no querés resignar nada" acotado a "si tenés enchufe cerca", cómo llegan los picos según el texto literal de cada reseña, "la cuenta no cierra" suavizado, intro de Drean sin asumir que el lector duda solo entre dos, aclaración electrónico vs automático, regulador y conexión de garrafa, H2 de ranking "multigas y convertibles a garrafa".
+- Ronda 2: Gemini GO/GO; Codex GO en multigas y NO-GO en drean por atribuir la función de aire a la ficha técnica (la ficha dice "Con freidora: No"; la función sale del título y de los compradores). Corregido separando en la tabla "Grill" y "Función de aire" y sumando "Cajón parrilla".
+- Ronda 3: GO/GO. Retoques opcionales después (solo acotan): "las dos que comparamos" en FAQ de medidas y de enchufe, la Siam en el veredicto con su ancho exacto.
+
+**Verificación:** `npm run guides:check` (8 checks), `npx tsc --noEmit` y `npm run build` en verde en cada ronda (el primer build falló por la descarga de Google Fonts, el reintento pasó).
+
+**Re-medición:** 2-3 semanas para indexación (`site:` o cobertura GSC), ~4 semanas para impresiones/posición contra baseline 0.
