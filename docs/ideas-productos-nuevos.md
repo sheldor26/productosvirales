@@ -5,6 +5,24 @@
 > toca el catálogo. Entradas nuevas arriba.
 
 
+## 2026-12-08
+
+### Freidora de aire (ML) [ml] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Aspiradora robot (ML) [ml] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Kitchen & Dining bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Home & Kitchen bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
 ## 2026-10-13
 
 ### Freidora de aire (ML) [ml] (15 productos)
