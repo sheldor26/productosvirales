@@ -141,11 +141,23 @@ export default function EnlacesPage() {
   const sorted = [...socialPosts].sort(
     (a, b) => new Date(b.postedAt).getTime() - new Date(a.postedAt).getTime()
   );
-  const recentPosts = sorted.filter((post) => {
+  // Un link, una tarjeta: al repostear un producto, las entradas viejas solo
+  // repetían precios desactualizados. Gana el posteo más reciente que ya salió;
+  // una fecha futura solo se muestra si ese link no tiene ninguna pasada.
+  const seenLinks = new Set<string>();
+  const unique = [
+    ...sorted.filter((post) => msSincePosted(post.postedAt) >= 0),
+    ...sorted.filter((post) => msSincePosted(post.postedAt) < 0),
+  ].filter((post) => {
+    if (seenLinks.has(post.affiliateUrl)) return false;
+    seenLinks.add(post.affiliateUrl);
+    return true;
+  });
+  const recentPosts = unique.filter((post) => {
     const ms = msSincePosted(post.postedAt);
     return ms >= 0 && ms < DAY_MS;
   });
-  const olderPosts = sorted.filter((post) => {
+  const olderPosts = unique.filter((post) => {
     const ms = msSincePosted(post.postedAt);
     return ms < 0 || ms >= DAY_MS;
   });

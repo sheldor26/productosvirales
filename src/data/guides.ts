@@ -318,7 +318,7 @@ export const guides: Guide[] = [
 
       { type: "h3", title: `Guitarra eléctrica Femmto EG001, azul` },
       { type: "product-card", productMlaId: "MLA25602058", label: "La otra versión", labelColor: "blue", ranking: 2, description: `Mismo modelo que la anterior, con la ficha declarando funda incluida. {{rating:MLA25602058}} estrellas en {{reviews:MLA25602058}} calificaciones.` },
-      { type: "p", content: `Es la misma guitarra, el mismo amplificador y, según la descripción, los mismos accesorios que la versión negra. La diferencia es que en esta versión el campo estructurado de la ficha SÍ declara funda incluida, sin la contradicción que tiene la negra. Cuesta {{preciodif:MLA25602058:MLA17375288}} más.` },
+      { type: "p", content: `Es la misma guitarra, el mismo amplificador y, según la descripción, los mismos accesorios que la versión negra. La diferencia es que en esta versión el campo estructurado de la ficha SÍ declara funda incluida, sin la contradicción que tiene la negra. Hoy cuesta lo mismo que la negra: {{precio:MLA25602058}}.` },
       { type: "callout", calloutVariant: "warning", calloutTitle: "La misma publicación se contradice a sí misma", content: `La versión negra tiene un problema puntual: su ficha técnica estructurada declara que no incluye funda, pero la descripción de esa misma publicación lista una funda de poliéster 600D entre lo que trae. Es una contradicción real, no una diferencia entre colores. Antes de comprar cualquiera de las dos, si te importa la funda, confirmalo directamente con el vendedor.` },
 
       { type: "p", content: `**El tramo del medio: formas de cuerpo reconocibles**` },
@@ -396,11 +396,11 @@ export const guides: Guide[] = [
       { type: "h3", title: `Si el sonido pesado es la prioridad` },
       { type: "p", content: `Los humbucker rinden mejor con distorsión que los single coil. El [Jackson JS11](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) y la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441) los tienen de fábrica; la [Ibanez GRX40](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) suma uno solo, combinado con dos simple coil para más versatilidad.` },
 
-      { type: "verdict", content: `Una guitarra eléctrica nueva con stock en Argentina arranca en **{{precio:MLA17375288}}** con la **[Femmto EG001 negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288)**, que es la más barata de las dos Femmto que traen amplificador incluido. La **[versión azul](/producto/guitarra-electrica-femmto-eg001-con-amplificador-mla25602058)** es la misma guitarra por {{preciodif:MLA25602058:MLA17375288}} más, y su ficha no tiene la contradicción sobre la funda que tiene la negra. A partir de {{precio:MLA40731408:k}} aparecen formas de cuerpo reconocibles, con la **[Parquer ST300](/producto/guitarra-electrica-stratocaster-parquer-st300-con-funda-mla40731408)** como la Stratocaster más accesible. Ahí mismo entran las marcas internacionales: el **[Jackson JS11](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700)** es el que mejor balancea rating y volumen de opiniones entre ellas. Sea cual sea, **fijate si la publicación declara amplificador incluido**: en seis de las ocho no lo hace, así que probablemente haya que sumarlo aparte.` },
+      { type: "verdict", content: `Una guitarra eléctrica nueva con stock en Argentina arranca en **{{precio:MLA17375288}}** con la **[Femmto EG001 negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288)**, que es la más barata de las dos Femmto que traen amplificador incluido. La **[versión azul](/producto/guitarra-electrica-femmto-eg001-con-amplificador-mla25602058)** es la misma guitarra al mismo precio, y su ficha no tiene la contradicción sobre la funda que tiene la negra. A partir de {{precio:MLA40731408:k}} aparecen formas de cuerpo reconocibles, con la **[Parquer ST300](/producto/guitarra-electrica-stratocaster-parquer-st300-con-funda-mla40731408)** como la Stratocaster más accesible. Ahí mismo entran las marcas internacionales: el **[Jackson JS11](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700)** es el que mejor balancea rating y volumen de opiniones entre ellas. Sea cual sea, **fijate si la publicación declara amplificador incluido**: en seis de las ocho no lo hace, así que probablemente haya que sumarlo aparte.` },
     ],
     faq: [
       { question: `¿Cuánto sale una guitarra eléctrica en Argentina?`, answer: `De las ocho que verificamos con stock nacional, la más barata es la [Femmto EG001 negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) a {{precio:MLA17375288}} y la más cara la [Yamaha Pacifica](/producto/guitarra-electrica-yamaha-pacifica-pac012-mla23214055) a {{precio:MLA23214055}}. A partir de {{precio:MLA40731408:k}} aparecen formas de cuerpo reconocibles como Stratocaster, y desde el Jackson JS11 (a {{precio:MLA17488700:k}}) entran las marcas internacionales: Jackson, Epiphone, Ibanez y Yamaha.` },
-      { question: `¿Cuál es la diferencia entre las dos Femmto EG001?`, answer: `Ninguna en el instrumento: mismo modelo, mismo amplificador MA-5 de 5 W, y según la descripción de las dos publicaciones, los mismos accesorios, incluida una funda de poliéster 600D. Donde sí difieren es en un campo de la ficha técnica: la [versión azul](/producto/guitarra-electrica-femmto-eg001-con-amplificador-mla25602058) declara que incluye funda, y la [versión negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) declara que no, lo cual contradice a la descripción de esa misma publicación. La diferencia de precio ({{preciodif:MLA25602058:MLA17375288}}) parece ser solo una cuestión de color, no de qué trae la caja.` },
+      { question: `¿Cuál es la diferencia entre las dos Femmto EG001?`, answer: `Ninguna en el instrumento: mismo modelo, mismo amplificador MA-5 de 5 W, y según la descripción de las dos publicaciones, los mismos accesorios, incluida una funda de poliéster 600D. Donde sí difieren es en un campo de la ficha técnica: la [versión azul](/producto/guitarra-electrica-femmto-eg001-con-amplificador-mla25602058) declara que incluye funda, y la [versión negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) declara que no, lo cual contradice a la descripción de esa misma publicación. Hoy están al mismo precio, así que es solo una cuestión de color, no de qué trae la caja.` },
       { question: `¿Todas las guitarras eléctricas traen amplificador?`, answer: `No. De las ocho que comparamos, **solo las dos Femmto EG001** declaran traer amplificador incluido. El resto (Parquer, Jackson, las dos Epiphone, la Ibanez y la Yamaha) no lo listan, así que hay que sumarlo aparte o usar un pedal multiefectos con salida de auriculares.` },
       { question: `¿Qué necesito comprar además de la guitarra eléctrica?`, answer: `Las otras seis no listan amplificador incluido en su publicación, así que si no elegís una de las dos [Femmto EG001](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288), probablemente necesites sumar uno, o un pedal con salida de auriculares. También conviene sumar una funda: la [Femmto negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) tiene una contradicción sobre este punto en su propia ficha, y la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441), la [Ibanez](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) y la [Yamaha](/producto/guitarra-electrica-yamaha-pacifica-pac012-mla23214055) declaran explícitamente que no la incluyen, y el [Jackson](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) y la [Epiphone Melody Maker](/producto/guitarra-electrica-epiphone-les-paul-melody-maker-mla17473751) simplemente no la listan.` },
       { question: `¿Qué diferencia hay entre una Stratocaster y una Les Paul?`, answer: `La forma del cuerpo y el tipo de puente. La Stratocaster, como la [Parquer ST300](/producto/guitarra-electrica-stratocaster-parquer-st300-con-funda-mla40731408), tiene dos cortes y puente con palanca de trémolo. La Les Paul, como la [Epiphone Melody Maker](/producto/guitarra-electrica-epiphone-les-paul-melody-maker-mla17473751), tiene un solo corte, es más pesada y usa puente fijo, sin palanca. La SG, como la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441), es una versión más liviana de la Les Paul con el mismo tipo de puente fijo.` },
@@ -1716,6 +1716,13 @@ export const guides: Guide[] = [
       { label: `Bambu Lab A1 Combo: ficha y opiniones`, href: `/producto/impresora-3d-bambu-lab-a1-combo-con-ams-lite-256x256x256-mm-mla69826952` },
     ],
   },
+
+  // Guía satélite impresora-3d-precio — silo tech
+  // Keyword validada: Ubersuggest "impresora 3d precio" 1900-5400/mes.
+  // Catalogo real 4/4. Angulo: temperatura maxima de cama no sube en
+  // linea recta (100->100->CAE a 80 (A1 mini, mas cara que las 2
+  // Creality)->vuelve a 100 (A1 Combo, la mas cara)).
+
   // ─────────────────────────────────────────────────────────
   // PILAR microondas — silo cocina (/guias/cocina/...) — STAGED
   // ─────────────────────────────────────────────────────────
@@ -1839,6 +1846,7 @@ export const guides: Guide[] = [
     internalLinksTitle: "Más para la cocina",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // PILAR horno-electrico — silo cocina (/guias/cocina/...) — STAGED
   // ─────────────────────────────────────────────────────────
@@ -1953,6 +1961,15 @@ export const guides: Guide[] = [
     ],
     internalLinksTitle: "Más para la cocina",
   },
+
+  // Guía satélite horno-electrico-precio — silo cocina
+  // Keyword validada: Ubersuggest "horno electrico precio" 6600-8100/mes
+  // (el numero mas alto de la cola este tramo). Catalogo real 4 (el
+  // pilar tiene 5 productMlaId pero MLA18193159 es en realidad el
+  // producto #1 del pilar microondas, solo aparece de referencia
+  // cruzada, no es uno de los 4 hornos rankeados). Angulo: el de mayor
+  // capacidad (Bonn, 70L) no es ni el mas caro ni el segundo mas caro
+  // -> los dos que cuestan mas tienen menos litros.
 
   // ─────────────────────────────────────────────────────────
   // COMPARATIVO horno-electrico-vs-microondas — silo cocina — STAGED
@@ -2703,14 +2720,14 @@ export const guides: Guide[] = [
     ogDescription: `De la más elegida a la premium que dura. Alpina, Circle Line, Cougar y Corsair comparadas por material, prestaciones y precio real de MercadoLibre. La guía honesta.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_929992-MLA100025507743_122025-F.jpg`,
     h1: `Silla gamer: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría, la mejor silla gamer es la **Alpina PRE-FT055** (alrededor de {{precio:MLA47084299:k}}): la más elegida de esta comparativa y de las más accesibles, con más de 1.800 opiniones. Si querés el precio más bajo o poder estirar las piernas sin levantarte, la Circle Line CL-GC001 es además la más barata de las cinco y la única con apoya pies. Si pesás cerca de 100 kg o pasás muchas horas sentado, conviene la Cougar Armor Elite; y si el cuero sintético te da calor, la Cougar Fusion EX de tela.`,
+    directAnswer: `Para la mayoría, la mejor silla gamer es la **Alpina PRE-FT055** (alrededor de {{precio:MLA47084299:k}}): la más elegida de esta comparativa y de las más accesibles, con más de 2.400 opiniones. Si querés el precio más bajo o poder estirar las piernas sin levantarte, la Circle Line CL-GC001 es además la más barata de las cinco y la única con apoya pies. Si pesás cerca de 100 kg o pasás muchas horas sentado, conviene la Cougar Armor Elite; y si el cuero sintético te da calor, la Cougar Fusion EX de tela.`,
     publishedDate: "2026-07-01",
     updatedDate: "2026-11-23",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Una silla gamer va de {{precio:MLA51876967:k}} a {{precio:MLA16171813:k}}, y la diferencia no es solo la marca: es el material, lo que soporta y cuánto te va a durar. Te mostramos cuál conviene según tu peso, tu presupuesto y cuántas horas te sentás, comparando las más vendidas de Argentina (Alpina, Circle Line, Cougar, Corsair) con precios reales de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA47084299", label: "La más elegida", labelColor: "green", tagline: "Alpina PRE-FT055: la más elegida y de las más accesibles, más de 1.800 opiniones" },
+      { productMlaId: "MLA47084299", label: "La más elegida", labelColor: "green", tagline: "Alpina PRE-FT055: la más elegida y de las más accesibles, más de 2.400 opiniones" },
       { productMlaId: "MLA26019250", label: "La premium que dura", labelColor: "purple", tagline: "Cougar Armor Elite: calidad premium, soporta 120 kg, 4.9 estrellas" },
       { productMlaId: "MLA69124616", label: "La más fresca (tela)", labelColor: "blue", tagline: "Cougar Fusion EX: tapizado de tela, no se calienta en verano" },
       { productMlaId: "MLA51876967", label: "La del apoya pies", labelColor: "amber", tagline: "Circle Line CL-GC001: hoy el precio más bajo de las cinco, además de la única con apoya pies retráctil y apoyacabezas" },
@@ -2733,8 +2750,8 @@ export const guides: Guide[] = [
       { type: "h2", title: `Las mejores sillas gamer 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Alpina PRE-FT055 — la más elegida` },
-      { type: "product-card", productMlaId: "MLA47084299", label: "La más elegida", labelColor: "green", ranking: 1, description: `La más elegida de esta comparativa y de las más accesibles: ergonómica, reclinable, en cuero sintético. 4.6 estrellas en más de 1.800 calificaciones.` },
-      { type: "p", content: `Si querés una silla gamer que cumpla sin gastar de más, es esta. La Alpina PRE-FT055 es **la más elegida de esta comparativa** (más de 1.800 opiniones, el volumen más alto de las cinco) y de las más accesibles, a alrededor de {{precio:MLA47084299:k}} (hoy la Circle Line sale un poco menos, ver más abajo). Reclinable, giratoria y con apoyabrazos, en cuero sintético. Para el día a día de laburo, estudio o jugar, cumple y el armado es simple.` },
+      { type: "product-card", productMlaId: "MLA47084299", label: "La más elegida", labelColor: "green", ranking: 1, description: `La más elegida de esta comparativa y de las más accesibles: ergonómica, reclinable, en cuero sintético, soporta hasta 150 kg. 4.6 estrellas en más de 2.400 calificaciones.` },
+      { type: "p", content: `Si querés una silla gamer que cumpla sin gastar de más, es esta. La Alpina PRE-FT055 es **la más elegida de esta comparativa** (más de 2.400 opiniones) y de las más accesibles, a alrededor de {{precio:MLA47084299:k}} (hoy la Circle Line sale un poco menos, ver más abajo). Reclinable, giratoria y con apoyabrazos, en cuero sintético. Para el día a día de laburo, estudio o jugar, cumple y el armado es simple.` },
       { type: "p", content: `Lo honesto: es la de rating más bajo de la comparativa (4.6 contra 4.7 y 4.9 de las otras), y en esta franja de precio la gomaespuma es justa y las costuras no son las más robustas, así que con uso intensivo de años puede ceder. No es una silla "de por vida", pero por lo que sale y la cantidad de gente conforme, es la entrada más segura.` },
       
 
@@ -2762,7 +2779,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Tabla comparativa: por material, peso y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Material`, `Soporta`, `Ideal para`], rows: [
-        [`[Alpina PRE-FT055](https://meli.la/2CJ8LqU)`, `{{precio:MLA47084299}}`, `Cuero sintético`, `No declarado`, `La más elegida`],
+        [`[Alpina PRE-FT055](https://meli.la/2CJ8LqU)`, `{{precio:MLA47084299}}`, `Cuero sintético`, `150 kg`, `La más elegida`],
         [`[Circle Line CL-GC001](https://meli.la/2K8JpdU)`, `{{precio:MLA51876967}}`, `Cuero sintético`, `No declarado`, `La única con apoya pies`],
         [`[Cougar Fusion EX](https://meli.la/1drE2G6)`, `{{precio:MLA69124616}}`, `Tela (fresca)`, `Uso intensivo`, `No transpirar / verano`],
         [`[Cougar Armor Elite](https://meli.la/1Z2hdW6)`, `{{precio:MLA26019250}}`, `Cuero PVC transpirable`, `Hasta 120 kg`, `Premium que dura`],
@@ -2807,6 +2824,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para tu setup gamer",
   },
+
 
   // ─────────────────────────────────────────────────────────
   // SATÉLITE auriculares-gamer — silo gaming — STAGED
@@ -2933,6 +2951,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva auriculares-gamer-precio — satélite de precio del
+  // pilar auriculares-gamer (silo gaming). Origen: research de
+  // a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // Demanda vía GSC propio: 908 impresiones, pos 12.9 — señal más
+  // fuerte de toda la sesión. Eje: entre los inalámbricos, la
+  // batería no escala con el precio (el G435 cuesta casi el doble
+  // que el Redragon y dura menos cargado). HyperX Cloud excluido
+  // por precio stale (price-history sin actualizar desde 2026-08-10).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // SATÉLITE teclado-gamer — silo gaming — STAGED
   // ─────────────────────────────────────────────────────────
   {
@@ -3051,6 +3080,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para tu setup gamer",
   },
+
 
   // ─────────────────────────────────────────────────────────
   // SATÉLITE teclado-mecanico-60 — silo gaming — STAGED
@@ -3531,6 +3561,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     internalLinksTitle: "Más para tu setup gamer",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // SATÉLITE escritorio-gamer — silo gaming
   // ─────────────────────────────────────────────────────────
@@ -3661,7 +3692,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     readingTime: 10,
     standfirst: `Un joystick para PC puede ser plug-and-play total o darte dolores de cabeza con Steam, y la diferencia no está en el precio: está en si es XInput o DirectInput. Te contamos qué mirar de verdad, comparando los más vendidos de Argentina con specs verificadas contra el fabricante y precios reales de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA15152700", label: "El más vendido", labelColor: "green", tagline: "Redragon Saturn G807: con cable, {{reviews:MLA15152700}} opiniones, el más barato" },
+      { productMlaId: "MLA15152700", label: "El más vendido", labelColor: "green", tagline: "Redragon Saturn G807: con cable, {{reviews:MLA15152700}} opiniones, precio de entrada" },
       { productMlaId: "MLA27921678", label: "El mejor puntuado", labelColor: "purple", tagline: "Harrow Pro G808 Pro: inalámbrico o cable, 4.8 estrellas" },
       { productMlaId: "MLA15152152", label: "La compra segura", labelColor: "amber", tagline: "Logitech F310: con cable, XInput documentado oficialmente" },
       { productMlaId: "MLA34724207", label: "El más completo", labelColor: "blue", tagline: "Redragon Juno G818: Bluetooth, touchpad, altavoz, hasta 24h" },
@@ -3674,7 +3705,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_794640-MLA99500561342_112025-F.jpg", alt: `Joystick Redragon Saturn G807, el joystick para PC más vendido de Argentina`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, el **Redragon Saturn G807** resuelve todo: con cable, switch XInput/DirectInput confirmado y el más barato de la guía. Si querés **inalámbrico**, el **Harrow G808** es el más vendido de esa categoría y el **Harrow Pro G808 Pro** el mejor puntuado (4.8 estrellas). Si preferís la marca con soporte técnico documentado, el **Logitech F310** (con cable) o el **F710** (inalámbrico). Y si querés el que más funciones trae (Bluetooth, touchpad, altavoz), el **Redragon Juno G818**. Si el presupuesto no es problema y querés cero dudas de compatibilidad, el **control oficial de Xbox** es literalmente el estándar XInput.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, el **Redragon Saturn G807** resuelve todo: con cable, switch XInput/DirectInput confirmado y prácticamente al mismo precio que el F310, en la franja más económica de la guía. Si querés **inalámbrico**, el **Harrow G808** es el más vendido de esa categoría y el **Harrow Pro G808 Pro** el mejor puntuado (4.8 estrellas). Si preferís la marca con soporte técnico documentado, el **Logitech F310** (con cable) o el **F710** (inalámbrico). Y si querés el que más funciones trae (Bluetooth, touchpad, altavoz), el **Redragon Juno G818**. Si el presupuesto no es problema y querés cero dudas de compatibilidad, el **control oficial de Xbox** es literalmente el estándar XInput.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los joysticks para PC con más ventas y opiniones reales en MercadoLibre Argentina y verificamos las especificaciones (compatibilidad XInput/DirectInput, tipo de conexión, batería, alcance) contra la página oficial del fabricante y, cuando no había página oficial clara, contra manuales y reviews técnicas independientes. Cuando el fabricante no publica un dato con claridad (como la autonomía exacta de batería en varios modelos Redragon), lo decimos explícitamente en vez de inventar una cifra. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
@@ -3686,7 +3717,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Los mejores joysticks para PC 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Redragon Saturn G807 — el más vendido` },
-      { type: "product-card", productMlaId: "MLA15152700", label: "El más vendido", labelColor: "green", ranking: 1, description: `Con cable, switch XInput/DirectInput confirmado por el fabricante, compatible con PS3. 4.6 estrellas en {{reviews:MLA15152700}} calificaciones, el más vendido y barato de la guía.` },
+      { type: "product-card", productMlaId: "MLA15152700", label: "El más vendido", labelColor: "green", ranking: 1, description: `Con cable, switch XInput/DirectInput confirmado por el fabricante, compatible con PS3. 4.6 estrellas en {{reviews:MLA15152700}} calificaciones, el más vendido de la guía y de los más económicos.` },
       { type: "p", content: `El Saturn G807 es, por lejos, el joystick con más ventas y reseñas de esta guía: {{reviews:MLA15152700}} calificaciones. Tiene switch físico XInput/DirectInput confirmado en el sitio oficial de Redragon, así que Steam y los juegos modernos lo reconocen sin drama en modo XInput. Con cable, vibración, unos 300 gramos de peso y compatible con PS3 según el fabricante, ronda los {{precio:MLA15152700}}.` },
       { type: "p", content: `Lo honesto: Redragon lo sacó de su catálogo oficial vigente (no es un modelo "activo" de la marca, aunque funciona igual), y varios compradores reportan que a veces hay que habilitar manualmente la opción de joystick genérico en Steam la primera vez. Tampoco es compatible con PS4. Es un joystick pensado para uso casual (1-2 horas por día): con uso diario intensivo el botón más presionado puede aflojarse con el tiempo. Para el precio y el respaldo que tiene, sigue siendo la entrada más segura de la guía.` },
       { type: "pull-quote", content: `"Muy cómodo, muy buena relación calidad precio. Estéticamente me parece horrible, pero en funcionamiento, comodidad y calidad es un 10/10."`, attribution: `Opinión verificada en MercadoLibre` },
@@ -3724,7 +3755,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Tabla comparativa: conexión, compatibilidad y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Conexión`, `XInput/DirectInput`, `Ideal para`], rows: [
-        [`[Redragon Saturn G807](/producto/joystick-redragon-saturn-g807-negro-mla15152700)`, `{{precio:MLA15152700}}`, `Cable`, `Confirmado`, `El más barato y vendido`],
+        [`[Redragon Saturn G807](/producto/joystick-redragon-saturn-g807-negro-mla15152700)`, `{{precio:MLA15152700}}`, `Cable`, `Confirmado`, `El más vendido`],
         [`[Redragon Harrow G808](/producto/joystick-inalambrico-redragon-harrow-g808-negro-mla15086696)`, `{{precio:MLA15086696}}`, `Inalámbrico (dongle 2,4 GHz)`, `Confirmado`, `Inalámbrico más vendido`],
         [`[Harrow Pro G808 Pro](/producto/gamepad-redragon-harrow-pro-wireless-g808pro-joystick-pc-ps3-negro-mla27921678)`, `{{precio:MLA27921678}}`, `Inalámbrico o cable`, `Confirmado`, `Mejor puntuado (4.8)`],
         [`[Logitech F310](/producto/logitech-gamepad-f310-joystick-gaming-juegos-azul-negro-mla15152152)`, `{{precio:MLA15152152}}`, `Cable`, `Confirmado (oficial)`, `Compra segura de marca`],
@@ -3745,14 +3776,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Cuánto cuesta un joystick para PC en Argentina [2026]`, id: "precios" },
       { type: "list", items: [
-        `**{{precio:MLA15152700:k}} a {{precio:MLA15152152:k}}:** la franja económica. El [Redragon Saturn G807](/producto/joystick-redragon-saturn-g807-negro-mla15152700) (el más barato y vendido) y el [Logitech F310](/producto/logitech-gamepad-f310-joystick-gaming-juegos-azul-negro-mla15152152) (la marca segura).`,
+        `**{{precio:MLA15152700:k}} a {{precio:MLA15152152:k}}:** la franja económica, con los dos modelos prácticamente al mismo precio. El [Redragon Saturn G807](/producto/joystick-redragon-saturn-g807-negro-mla15152700) (el más vendido) y el [Logitech F310](/producto/logitech-gamepad-f310-joystick-gaming-juegos-azul-negro-mla15152152) (la marca segura).`,
         `**{{precio:MLA27921678:k}} a {{precio:MLA15108369:k}}:** los inalámbricos. El [Harrow Pro G808 Pro](/producto/gamepad-redragon-harrow-pro-wireless-g808pro-joystick-pc-ps3-negro-mla27921678) (mejor puntuado) y el [Harrow G808](/producto/joystick-inalambrico-redragon-harrow-g808-negro-mla15086696) o el [Logitech F710](/producto/joystick-inalambrico-logitech-g-f710-plata-negro-mla15108369) según si preferís más ventas o más marca.`,
         `**{{precio:MLA34724207:k}} o más:** el más completo en funciones. El [Redragon Juno G818](/producto/joystick-gamepad-redragon-juno-g818-usb-wireless-ps4-pc-mla34724207), con Bluetooth, touchpad y altavoz.`,
         `**{{precio:MLA12384031:k}} o más:** la opción premium. El [control oficial de Xbox](/producto/joystick-inalambrico-ex600001-microsoft-xbox-negro-mla12384031), el propio estándar XInput, sin dudas de compatibilidad.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál joystick para PC comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **Redragon Saturn G807**: el más vendido, el más barato y con XInput/DirectInput confirmado por el fabricante. Si querés cortar el cable, el **Harrow G808** (más vendido) o el **Harrow Pro G808 Pro** (mejor puntuado, 4.8 estrellas). Si preferís la marca con soporte técnico documentado, el **Logitech F310** con cable o el **F710** inalámbrico. Si buscás el que más funciones trae, el **Redragon Juno G818** (Bluetooth, touchpad, altavoz), sabiendo que su compatibilidad con PS4 por Bluetooth no está confirmada de forma independiente. Y si el presupuesto no es problema y querés cero dudas de compatibilidad, el **control oficial de Xbox**: es literalmente el estándar XInput. El error a evitar: comprar sin fijarte si tiene XInput, y para consola, no dar por sentada la compatibilidad que promete el título de la publicación.` },
+      { type: "verdict", content: `Para la mayoría, el **Redragon Saturn G807**: el más vendido, prácticamente al mismo precio que el F310, y con XInput/DirectInput confirmado por el fabricante. Si querés cortar el cable, el **Harrow G808** (más vendido) o el **Harrow Pro G808 Pro** (mejor puntuado, 4.8 estrellas). Si preferís la marca con soporte técnico documentado, el **Logitech F310** con cable o el **F710** inalámbrico. Si buscás el que más funciones trae, el **Redragon Juno G818** (Bluetooth, touchpad, altavoz), sabiendo que su compatibilidad con PS4 por Bluetooth no está confirmada de forma independiente. Y si el presupuesto no es problema y querés cero dudas de compatibilidad, el **control oficial de Xbox**: es literalmente el estándar XInput. El error a evitar: comprar sin fijarte si tiene XInput, y para consola, no dar por sentada la compatibilidad que promete el título de la publicación.` },
     ],
     faq: [
       { question: `¿Cuál es el mejor joystick para PC en Argentina?`, answer: `Para la mayoría, el [Redragon Saturn G807](/producto/joystick-redragon-saturn-g807-negro-mla15152700): el más vendido de la categoría (más de 8.000 calificaciones), con cable y XInput/DirectInput confirmado. Si querés inalámbrico, el [Harrow Pro G808 Pro](/producto/gamepad-redragon-harrow-pro-wireless-g808pro-joystick-pc-ps3-negro-mla27921678) es el mejor puntuado (4.8 estrellas); si preferís marca con soporte oficial, el [Logitech F310](/producto/logitech-gamepad-f310-joystick-gaming-juegos-azul-negro-mla15152152). Si el presupuesto no es problema, el [control oficial de Xbox](/producto/joystick-inalambrico-ex600001-microsoft-xbox-negro-mla12384031) elimina cualquier duda de compatibilidad.` },
@@ -3775,6 +3806,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para tu setup gamer",
   },
+
 
   // ─────────────────────────────────────────────────────────
   // Sub-silo Joystick (dentro de gaming) — joystick-xbox
@@ -3930,8 +3962,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "pull-quote", content: `"10 puntos, los chicos lo usan en la tv, en la pc, en el celu, muy bueno!!! la bateria dura bastante, la sensibilidad de los botones excelente, para el mk11 en la pc una maravilla, nada que ver al joystick viejo que tenía. Los chicos lo usan en juegos de autos en la tv y en el celu en freefire y otros juegos q ni conosco."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `3. GameSir Cyclone2 Bundle — el más completo` },
-      { type: "product-card", productMlaId: "MLA52360869", label: "El más completo", labelColor: "purple", ranking: 3, description: `Sticks Hall Effect, giroscopio de 6 ejes, Android e iOS confirmados oficialmente. El soporte de celular no está incluido ni en la versión Bundle. {{rating:MLA52360869}} estrellas.` },
-      { type: "p", content: `El gamepad más avanzado de esta guía: sticks y gatillos Hall Effect (sin drift), sensor de movimiento de 6 ejes y compatibilidad oficial confirmada por GameSir con Android e iOS, además de PC, Steam y Nintendo Switch. La versión "Bundle" de esta publicación suma una base de carga. Ronda los {{precio:MLA52360869:k}}.` },
+      { type: "product-card", productMlaId: "MLA52360869", label: "El más completo", labelColor: "purple", ranking: 3, description: `Sticks Mag-Res TMR, gatillos Hall Effect, giroscopio de 6 ejes, Android e iOS confirmados oficialmente. El soporte de celular no está incluido ni en la versión Bundle. {{rating:MLA52360869}} estrellas.` },
+      { type: "p", content: `El gamepad más avanzado de esta guía: sticks Mag-Res TMR y gatillos Hall Effect (sin drift), sensor de movimiento de 6 ejes y compatibilidad oficial confirmada por GameSir con Android e iOS, además de PC, Steam y Nintendo Switch. La versión "Bundle" de esta publicación suma una base de carga. Ronda los {{precio:MLA52360869:k}}.` },
       { type: "p", content: `Ojo con una confusión común: a pesar del nombre "Bundle", el soporte de celular NO viene incluido, ni en esta versión; lo que suma es la base de carga. GameSir tampoco publica una cifra oficial de horas de batería, solo la capacidad (860 mAh); la cifra de "10 horas" que circula está citada por un medio especializado, no por el fabricante directamente.` },
 
       { type: "h3", title: `4. T-Dagger Scorpio — muy vendido, con una letra chica` },
@@ -3988,6 +4020,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para tu setup gamer",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva joystick-para-celular-precio — satélite de precio
+  // del pilar joystick-para-celular (silo gaming). Origen: research
+  // de a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // Demanda vía GSC propio ("joystick para celular" 75 impr, pos
+  // 11.6) tras agotarse Ubersuggest y Keyword Planner. Eje: el
+  // soporte de celular no escala con el precio (el más barato es el
+  // único que lo trae incluido de fábrica; el T-Dagger, más caro,
+  // ni confirma compatibilidad celular por su fabricante).
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Sub-silo Joystick (dentro de gaming) — joystick-ps5 (flagship)
@@ -4550,6 +4593,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     internalLinksTitle: "Más sobre audio",
   },
 
+  // SATÉLITE parlantes-precio (silo audio) — patrón "escalera única con
+  // segmento marcado + eje honesto en rating, no en specs técnicas no
+  // comparables entre tipos" (precedente: casco-de-moto-precio /
+  // motosierra-precio). 6 productos = ranking completo del pilar
+  // `parlantes`, no solo los 4 de quickPicks. Origen: research de
+  // ab3735fc320ef99b3, verificado independientemente 2026-12-11.
+
   // SATÉLITE parlante-jbl (silo audio)
   {
     slug: "parlante-jbl",
@@ -4961,6 +5011,16 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más sobre audio",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva auriculares-inalambricos-precio — satélite de precio
+  // del pilar auriculares-inalambricos (silo audio). Origen: research
+  // propio 2026-12-11. "auriculares inalambricos precio" 1.000/mes
+  // (rango 880-1600/mes). Eje central: la batería por carga no sube con
+  // el precio (los Samsung Galaxy Buds3 Pro, los más caros, declaran
+  // la MISMA autonomía con ANC que los Lenovo LivePod, 9,6 veces más
+  // baratos).
+  // ─────────────────────────────────────────────────────────
 
   // SATÉLITE auriculares-jbl (silo audio)
   {
@@ -5735,6 +5795,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     directAnswer: `El más vendido de esta comparativa es el **Sansei SAP26HC9AN** (alrededor de {{precio:MLA61382173:k}}): frío/calor, el precio más bajo y el que más opiniones suma. Si tu ambiente es más grande y preferís más frigorías, el **Philco PHP35HC7AN** (3.010 fg) rinde mejor. Si priorizás service oficial y garantía, el BGH BP35WCEW; y para manejarlo por app, el Surrey Smart Wi-Fi.`,
     publishedDate: "2026-07-12",
     updatedDate: "2026-09-21",
+    sitemapLastmod: "2026-12-04",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Un aire acondicionado portátil enfría o calienta sin instalación fija: lo movés con ruedas y sacás una manguera por la ventana. Te mostramos cuál conviene según tu ambiente, comparando los más vendidos de Argentina (Sansei, Philco, BGH, RCA, Surrey) por frigorías, ruido y precio real de MercadoLibre.`,
@@ -5796,7 +5857,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Cómo elegir tu aire acondicionado portátil`, id: "como-elegir" },
       { type: "h3", title: `1. Las frigorías, según tu ambiente` },
-      { type: "p", content: `Los modelos de esta guía van de 2.279 a 3.010 frigorías, pensados para una habitación o un living chico a mediano. Una regla práctica: calculá unas 100 frigorías por metro cuadrado de tu ambiente. Para un espacio grande, un solo portátil suele quedar corto: en ese caso, conviene un split fijo. Medí el tamaño real de tu ambiente antes de comprar, no te guíes solo por el precio.` },
+      { type: "p", content: `Los modelos de esta guía van de 2.279 a 3.010 frigorías, pensados para una habitación o un living chico a mediano. Una regla práctica: calculá unas 100 frigorías por metro cuadrado de tu ambiente. Para un espacio grande, un solo portátil suele quedar corto: en ese caso, conviene un split fijo. Medí el tamaño real de tu ambiente antes de comprar, no te guíes solo por el precio. Si querés hacer la cuenta paso a paso, con ajustes por sol y una tabla por metros cuadrados, mirá cuántas frigorías necesita un aire acondicionado portátil.` },
       { type: "p", content: `Y si al hacer la cuenta ves que el gasto no se justifica para los pocos días de calor fuerte que tenés, el escalón de abajo es mover aire en vez de enfriarlo: un [ventilador de pie](/guias/climatizacion/ventilador-de-pie) sale una fracción y consume mucho menos, aunque baja la sensación térmica sin bajar la temperatura del ambiente.` },
       { type: "h3", title: `2. Frío/calor o solo frío` },
       { type: "p", content: `Los cinco modelos de esta guía son frío/calor, así que sirven todo el año: enfrían en verano y calientan en invierno con el mismo equipo. Un solo-frío suele salir más barato, pero en invierno queda guardado sin uso. Si tu presupuesto da, frío/calor es la mejor relación de uso anual.` },
@@ -5811,6 +5872,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `**Alrededor de {{precio:MLA15183460:k}}:** el [RCA AAPR12XP](https://meli.la/1GTgrki), con deshumidificación y ventilación aparte.`,
         `**Alrededor de {{precio:MLA54689994:k}}:** el [Surrey Smart](https://meli.la/2uLXmbD), con Wi-Fi y control por app, el único de esta guía con esa función.`,
       ] },
+      { type: "p", content: `El desglose por franja, con qué cambia al gastar más y cuándo vale la pena, está en nuestra guía de aire acondicionado portátil: precio y cuánto conviene gastar.` },
 
       { type: "h2", title: `Veredicto: cuál aire acondicionado portátil comprar`, id: "veredicto" },
       { type: "verdict", content: `El más vendido de esta comparativa es el **Sansei SAP26HC9AN**: frío/calor, el precio más bajo y el que más opiniones suma, aunque es de los más ruidosos. Si tu ambiente es más grande o preferís más frigorías, el **Philco PHP35HC7AN** (3.010 fg) rinde mejor. Si preferís una **marca con garantía** reconocida en el país, el **BGH BP35WCEW**. Si querés **deshumidificación y ventilación** extra, el **RCA AAPR12XP**. Y si te importa el **control por Wi-Fi**, el **Surrey Smart**. El error a evitar: comprar un portátil de pocas frigorías para un ambiente grande, o esperar que sea silencioso: ninguno lo es.` },
@@ -5834,6 +5896,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más sobre climatización",
   },
+
+  // SATÉLITE aire-acondicionado-portatil-precio (silo climatizacion, pilar: aire-acondicionado-portatil)
+
+  // SATÉLITE frigorias-aire-acondicionado-portatil (silo climatizacion, pilar: aire-acondicionado-portatil)
 
   // ─────────────────────────────────────────────────────────
   // PILAR balanza-digital — silo salud-bienestar — STAGED
@@ -5932,6 +5998,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `**Alrededor de {{precio:MLA60038492:k}}:** la que se recarga por USB, la [Noga NG-B01](https://meli.la/1xGT4Bq).`,
         `**Alrededor de {{precio:MLA19147005:k}} a {{precio:MLA65535495:k}}:** con análisis corporal, la [Femmto BCS15](/producto/balanza-digital-con-bluetooth-femmto-bcs15-para-bano-medidor-de-grasa-corporal-y-mla19147005) o la [Utile UT-1108](https://meli.la/2GzBmsp) (esta última con mayor capacidad, 200 kg).`,
         `**Alrededor de {{precio:MLA15286360:k}}:** la marca médica reconocida, la [Omron HN-289](/producto/balanza-digital-omron-premium-hn-289-silky-grey-hasta-150-kg-mla15286360) (quedan pocas unidades).`,
+        `Ver el desglose completo por franja de precio, incluida la Xiaomi Mi S400, en nuestra guía de precios de balanza digital.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál balanza digital comprar`, id: "veredicto" },
@@ -5954,6 +6021,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para tu salud en casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // SATÉLITE balanza-digital-precio — silo salud-bienestar — STAGED
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // PILAR camara-de-seguridad — silo seguridad — STAGED
@@ -6092,6 +6163,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
     internalLinksTitle: "Más para equipar tu casa",
   },
+
   {
     slug: "camara-de-seguridad-exterior",
     category: "seguridad",
@@ -6837,6 +6909,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     internalLinksTitle: "Más de tech",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // PILAR licuadora — diseño best-of (ver docs/guias.md)
   // ─────────────────────────────────────────────────────────
@@ -6955,6 +7028,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { question: `¿Sirve una licuadora portátil como única licuadora de la casa?`, answer: `No. La [Ninja Blast](https://meli.la/1CTc5Xx) es excelente para un batido individual (gym, oficina, viaje) y tiene el rating más alto del catálogo (4.9), pero son 50 W y 530 mL: no licúa para varios ni hace preparaciones grandes. Como única licuadora, conviene una de vaso; la portátil es el complemento perfecto.` },
     ],
     internalLinks: [
+      { label: "Licuadora: precio en Argentina", href: "/guias/licuadora-precio" },
       { label: "Licuadora Oster: cuál comprar y cuál evitar", href: "/guias/licuadora-oster" },
       { label: "Licuadora Atma: la mejor relación precio", href: "/guias/licuadora-atma" },
       { label: "Licuadora Philips: potencia de gama media", href: "/guias/licuadora-philips" },
@@ -7388,6 +7462,132 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: "Licuadora Philips: potencia de gama media", href: "/guias/licuadora-philips" },
     ],
     internalLinksTitle: "Seguí comparando licuadoras",
+  },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva licuadora-precio — satélite de precio del pilar licuadora
+  // Origen: research propio 2026-12-10. "precio licuadora" 3.600/mes
+  // (Keyword Planner). Sin canibalización real: el pilar solo tiene 1
+  // impresión visible (pos 3,00, NO VERIFICABLE) contra esa demanda.
+  // Eje central: el precio no sigue la potencia ni el material de la
+  // jarra (Liliana, la más barata, tiene más W que la Atma; Atma y
+  // Philips cuestan lo mismo pero una es vidrio y la otra el doble de
+  // potencia). Sin silo (igual que el pilar licuadora y sus satélites
+  // de marca, que tampoco lo tienen).
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "licuadora-precio",
+    category: "licuadoras",
+    title: `Licuadora: precio en Argentina [2026]`,
+    seoTitle: `Licuadora: Precio en Argentina y Qué Suma Cada Modelo [2026]`,
+    metaDescription: `Cuánto cuesta una licuadora en Argentina: precios reales de 5 modelos, y por qué pagar más no siempre suma potencia.`,
+    ogTitle: `Licuadora: precio en Argentina`,
+    ogDescription: `Liliana, Atma, Philips y Oster comparadas por precio real de MercadoLibre: dos cuestan exactamente lo mismo y no te dan lo mismo, y la más barata tiene más potencia que una que cuesta bastante más.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_654240-MLA99514945598_112025-F.jpg`,
+    h1: `Licuadora: precio en Argentina y qué suma cada escalón [2026]`,
+    directAnswer: `Entre las 5 licuadoras que comparamos en MercadoLibre Argentina, el precio va de {{precio:MLA20951762:k}} (la **[Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762)**, la más barata) a {{precio:MLA59377328:k}} (la **[Oster Xtreme Mix](/producto/licuadora-oster-xtreme-mix-de-1500-w-con-jarra-de-vidrio-mla59377328)**, la más cara). Pero el precio no sigue ni la potencia ni el material de la jarra: la Liliana, la más barata, tiene más potencia (600 W) que la **[Atma Pro](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634)**, que cuesta {{preciodif:MLA20951762:MLA19693634}} más y tiene solo 500 W. Y al mismo precio exacto de {{precio:MLA19693634:k}}, podés elegir entre la Atma (vidrio, 500 W) o la **[Philips Pro Blend](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370)** (plástico, 1.000 W, el doble de potencia).`,
+    publishedDate: "2026-12-10",
+    updatedDate: "2026-12-10",
+    sitemapLastmod: "2026-12-10",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Una licuadora va de {{precio:MLA20951762:k}} (la más barata) a {{precio:MLA59377328:k}} (la premium), pero el precio no sigue la potencia: la más barata tiene más watts que una que cuesta bastante más. Te mostramos qué suma cada escalón, dentro de nuestra [guía general de licuadora](/guias/licuadora).`,
+    quickPicks: [
+      { productMlaId: "MLA19693634", label: "Mejor relación precio", labelColor: "green", tagline: "Atma Pro: jarra de vidrio por {{precio:MLA19693634:k}}, con {{reviews:MLA19693634}} calificaciones" },
+      { productMlaId: "MLA20951762", label: "La más barata", labelColor: "slate", tagline: "Liliana AL310: desde {{precio:MLA20951762:k}}, con más potencia que la Atma" },
+      { productMlaId: "MLA50527370", label: "Mismo precio, más potencia", labelColor: "blue", tagline: "Philips Pro Blend: igual precio que la Atma, el doble de watts" },
+      { productMlaId: "MLA59377328", label: "La premium, con peros", labelColor: "purple", tagline: "Oster Xtreme Mix: 1.500 W, pero con reportes de olor a quemado" },
+    ],
+    intro: [
+      `El precio de una licuadora en Argentina no sigue ni la potencia ni el material de la jarra, y eso cambia la decisión: pagar más no siempre significa llevarte algo mejor.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las licuadoras de nuestra [guía general de licuadora](/guias/licuadora), qué suma (y qué no) cada escalón, y un par de datos concretos que vale la pena conocer antes de decidir solo por el precio.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_654240-MLA99514945598_112025-F.jpg", alt: `Licuadora Atma Pro LI8450AP con jarra de vidrio, la mejor relación precio de esta comparativa`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de las cinco licuadoras de vaso de nuestra guía general. Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: potencia, material de la jarra y, en los dos casos con el mismo precio exacto, qué prioriza cada modelo. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una licuadora`, id: "precios" },
+      { type: "table", headers: [`Franja`, `Modelo`, `Precio`, `Lo que suma`], rows: [
+        [`Entrada`, `[Liliana Blacklic AL310](https://meli.la/12cS1LU)`, `{{precio:MLA20951762}}`, `600 W, jarra de plástico y molinillo de café incluido`],
+        [`Media, jarra de vidrio`, `[Atma Pro LI8450AP](https://meli.la/1s19WgR)`, `{{precio:MLA19693634}}`, `500 W, jarra de vidrio de 1,5 L, segunda base de opiniones más grande`],
+        [`Media, mismo precio, más potencia`, `[Philips Pro Blend HR2260/90](https://meli.la/116UsZh)`, `{{precio:MLA50527370}}`, `1.000 W, jarra de plástico de 2 L, 5 velocidades más turbo`],
+        [`Media-alta, durabilidad`, `[Oster Classic BLST4655](https://meli.la/1UhsB6r)`, `{{precio:MLA17734241}}`, `700 W, jarra de vidrio grueso, encastre de metal, la base de opiniones más grande`],
+        [`Premium`, `[Oster Xtreme Mix](https://meli.la/1f25iob)`, `{{precio:MLA59377328}}`, `1.500 W, jarra de vidrio de 2 L, la más potente`],
+      ] },
+      { type: "callout", calloutVariant: "note", calloutTitle: "Mismo precio, decisiones distintas", content: `La [Atma Pro LI8450AP](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634) y la [Philips Pro Blend](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370) cuestan exactamente lo mismo ({{precio:MLA19693634}}), pero no te dan lo mismo: la Atma suma jarra de vidrio con 500 W; la Philips suma el doble de potencia (1.000 W) con jarra de plástico. Y hay otro dato que rompe la lógica de "más caro, más potente": la [Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762), la más barata de esta comparativa, tiene 600 W, más que la Atma, que cuesta {{preciodif:MLA20951762:MLA19693634}} más.` },
+
+      { type: "h2", title: `Qué te da cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Liliana Blacklic AL310 — la más barata, pero no la menos potente` },
+      { type: "product-card", productMlaId: "MLA20951762", label: "La más barata", labelColor: "slate", ranking: 1, description: `600 W, jarra de plástico y molinillo de café incluido. {{rating:MLA20951762}} estrellas en {{reviews:MLA20951762}} calificaciones.` },
+      { type: "p", content: `La [Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762) es la más barata de esta comparativa, a alrededor de {{precio:MLA20951762:k}}. Con 600 W tiene más potencia que la Atma Pro, que cuesta {{preciodif:MLA20951762:MLA19693634}} más, y de regalo trae un molinillo de café que ninguna otra de esta comparativa incluye.` },
+      { type: "p", content: `La contra real, y la queja que más se repite en las reseñas: la jarra es de plástico y frágil. Hay compradores a los que se les rompió al mes de uso.` },
+      { type: "pull-quote", content: `"Es potente aunque al mes se me rompió el vaso, es muy frágil."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h3", title: `2. Atma Pro LI8450AP — mejor relación precio, con vidrio` },
+      { type: "product-card", productMlaId: "MLA19693634", label: "Mejor relación precio", labelColor: "green", ranking: 2, description: `Jarra de vidrio de 1,5 L, 500 W. {{rating:MLA19693634}} estrellas en {{reviews:MLA19693634}} calificaciones, la segunda base de opiniones más grande de esta comparativa.` },
+      { type: "p", content: `La [Atma Pro LI8450AP](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634) cuesta alrededor de {{precio:MLA19693634:k}} y es la mejor relación precio-calidad de esta comparativa: jarra de vidrio que no se tiñe ni toma olor, cierre de seguridad y {{reviews:MLA19693634}} calificaciones, la segunda base más grande después de la Oster Classic.` },
+      { type: "p", content: `La contra real: son solo 500 W, menos potencia que la Liliana, que cuesta {{preciodif:MLA20951762:MLA19693634}} menos. El encastre es de dientes de plástico, como casi todas las de este precio.` },
+      { type: "pull-quote", content: `"Le estoy dando full uso, varios batidos al día, preparaciones densas con pulpa de tomate, y lo mejor, no se tiñe el vaso."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h3", title: `3. Philips Pro Blend HR2260/90 — mismo precio que la Atma, el doble de potencia` },
+      { type: "product-card", productMlaId: "MLA50527370", label: "Mismo precio, más potencia", labelColor: "blue", ranking: 3, description: `1.000 W, jarra de plástico de 2 L, 5 velocidades más turbo. {{rating:MLA50527370}} estrellas en {{reviews:MLA50527370}} calificaciones.` },
+      { type: "p", content: `La [Philips Pro Blend HR2260/90](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370) cuesta exactamente lo mismo que la Atma Pro ({{precio:MLA50527370:k}}), pero suma el doble de potencia (1.000 W contra 500 W), la jarra de mayor capacidad entre las de plástico (2 L, contra 1,5 L de la Liliana) y 5 velocidades más turbo y pulsar.` },
+      { type: "p", content: `La contra real: la jarra es de plástico, no de vidrio como la Atma, y puede tomar olor con el tiempo. También tiene la base de opiniones más chica de esta comparativa ({{reviews:MLA50527370}}).` },
+      { type: "pull-quote", content: `"Procesamos verduras para sopa crema, es excelente."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h3", title: `4. Oster Classic BLST4655 — un escalón arriba, por durabilidad` },
+      { type: "product-card", productMlaId: "MLA17734241", label: "La más elegida", labelColor: "amber", ranking: 4, description: `Jarra de vidrio grueso, encastre de metal, 700 W. {{rating:MLA17734241}} estrellas en {{reviews:MLA17734241}} calificaciones, la base más grande de esta comparativa.` },
+      { type: "p", content: `La [Oster Classic BLST4655](/producto/licuadora-oster-classic-blst4655-con-jarra-de-vidrio-mla17734241) cuesta alrededor de {{precio:MLA17734241:k}}, un escalón arriba de la Atma y la Philips. Lo que suma por ese salto es durabilidad: encastre de metal sobre ruleman en vez de dientes de plástico, y jarra de vidrio grueso. Con {{reviews:MLA17734241}} calificaciones, es la que tiene más respaldo de opiniones de toda esta comparativa.` },
+      { type: "p", content: `La contra real: el cable es corto, el encastre no tiene traba de seguridad, y por el formato de la jarra lo licuado se estanca en el fondo, así que hay que pausar y revolver.` },
+      { type: "pull-quote", content: `"Es la licuadora que tenía mi mamá, que tuvo mi abuela y que ahora tengo yo."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h3", title: `5. Oster Xtreme Mix — la premium, con peros reales` },
+      { type: "product-card", productMlaId: "MLA59377328", label: "La premium, con peros", labelColor: "purple", ranking: 5, description: `1.500 W, jarra de vidrio de 2 L, la más potente. {{rating:MLA59377328}} estrellas en {{reviews:MLA59377328}} calificaciones.` },
+      { type: "p", content: `La [Oster Xtreme Mix](/producto/licuadora-oster-xtreme-mix-de-1500-w-con-jarra-de-vidrio-mla59377328) es la más cara de esta comparativa, a alrededor de {{precio:MLA59377328:k}}, casi 3,8 veces lo que cuesta la Liliana. A cambio, es la más potente por lejos: 1.500 W con jarra de vidrio de 2 L que no se traba con nada.` },
+      { type: "p", content: `La contra real, y hay que decirla sin filtro: la jarra es pesadísima y cara de reponer, varias reseñas reportan olor a quemado al poco tiempo de uso, y un comprador tuvo que devolver la suya porque se quemó en el primer uso.` },
+      { type: "pull-quote", content: `"Cuando lo recibí me pareció buenísimo pero en el primer uso se quemó, lo tuve que devolver."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h2", title: `Tabla comparativa: potencia, jarra y precio`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Potencia`, `Jarra`, `Velocidades`, `Rating`], rows: [
+        [`[Liliana Blacklic AL310](https://meli.la/12cS1LU)`, `{{precio:MLA20951762}}`, `600 W`, `Plástico`, `2`, `{{rating:MLA20951762}} ({{reviews:MLA20951762}})`],
+        [`[Atma Pro LI8450AP](https://meli.la/1s19WgR)`, `{{precio:MLA19693634}}`, `500 W`, `Vidrio`, `2`, `{{rating:MLA19693634}} ({{reviews:MLA19693634}})`],
+        [`[Philips Pro Blend HR2260/90](https://meli.la/116UsZh)`, `{{precio:MLA50527370}}`, `1.000 W`, `Plástico`, `5 + turbo`, `{{rating:MLA50527370}} ({{reviews:MLA50527370}})`],
+        [`[Oster Classic BLST4655](https://meli.la/1UhsB6r)`, `{{precio:MLA17734241}}`, `700 W`, `Vidrio`, `3`, `{{rating:MLA17734241}} ({{reviews:MLA17734241}})`],
+        [`[Oster Xtreme Mix](https://meli.la/1f25iob)`, `{{precio:MLA59377328}}`, `1.500 W`, `Vidrio`, `3`, `{{rating:MLA59377328}} ({{reviews:MLA59377328}})`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el presupuesto manda, no estás perdiendo potencia` },
+      { type: "p", content: `La [Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762) es la más barata de esta comparativa y, pese a eso, tiene más potencia (600 W) que la Atma Pro, que cuesta {{preciodif:MLA20951762:MLA19693634}} más (500 W). El límite real es la jarra de plástico, que las reseñas describen como frágil.` },
+      { type: "h3", title: `Si priorizás la jarra de vidrio sin pagar el salto grande` },
+      { type: "p", content: `La [Atma Pro LI8450AP](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634) es la forma más barata de tener vidrio en esta comparativa, a {{preciodif:MLA20951762:MLA19693634}} más que la Liliana. El límite: 500 W, la potencia más baja entre las de jarra de vidrio.` },
+      { type: "h3", title: `Al mismo precio, elegís entre vidrio o potencia` },
+      { type: "p", content: `La Atma Pro y la [Philips Pro Blend](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370) cuestan exactamente lo mismo. Si preferís que la jarra no se tiña ni tome olor, la Atma; si priorizás potencia real para hielo y sopas, la Philips, con el doble de watts.` },
+      { type: "h3", title: `Si querés la apuesta más segura a largo plazo` },
+      { type: "p", content: `La [Oster Classic BLST4655](/producto/licuadora-oster-classic-blst4655-con-jarra-de-vidrio-mla17734241) cuesta más que la Atma y la Philips, pero suma el encastre de metal que evita el desgaste de los dientes de plástico, y tiene la base de opiniones más grande de esta comparativa.` },
+      { type: "h3", title: `Si necesitás potencia bruta todos los días` },
+      { type: "p", content: `La [Oster Xtreme Mix](/producto/licuadora-oster-xtreme-mix-de-1500-w-con-jarra-de-vidrio-mla59377328) es la única con 1.500 W, pensada para jugos verdes y congelados a diario. Antes de pagar casi 3,8 veces lo que cuesta la Liliana, conviene conocer los reportes reales de olor a quemado.` },
+
+      { type: "verdict", content: `Para la mayoría, la mejor relación precio-calidad es la **[Atma Pro LI8450AP](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634)**: jarra de vidrio y la segunda base de opiniones más grande, a {{precio:MLA19693634:k}}. Si el presupuesto manda, la **[Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762)** es más barata y, pese a eso, tiene más potencia, aunque con jarra de plástico frágil. Al mismo precio que la Atma, si priorizás potencia en vez de vidrio, la **[Philips Pro Blend](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370)** suma el doble de watts. Si buscás la apuesta más segura a largo plazo, la **[Oster Classic BLST4655](/producto/licuadora-oster-classic-blst4655-con-jarra-de-vidrio-mla17734241)**, con encastre de metal. Y si necesitás potencia bruta todos los días, la **[Oster Xtreme Mix](/producto/licuadora-oster-xtreme-mix-de-1500-w-con-jarra-de-vidrio-mla59377328)**, sabiendo los reportes reales de olor a quemado.` },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una licuadora en Argentina?`, answer: `Entre las cinco de esta comparativa, va de alrededor de {{precio:MLA20951762:k}} (la [Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762), la más barata) a {{precio:MLA59377328:k}} (la [Oster Xtreme Mix](/producto/licuadora-oster-xtreme-mix-de-1500-w-con-jarra-de-vidrio-mla59377328), la más cara).` },
+      { question: `¿Por qué la Atma Pro y la Philips Pro Blend cuestan lo mismo pero son tan distintas?`, answer: `Porque priorizan cosas distintas al mismo precio exacto ({{precio:MLA19693634:k}}): la [Atma Pro](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634) suma jarra de vidrio con 500 W; la [Philips Pro Blend](/producto/licuadora-philips-pro-blend-hr2260-90-de-1000-w-mla50527370) suma el doble de potencia (1.000 W) con jarra de plástico. No hay una objetivamente mejor: depende de si priorizás el material o la potencia.` },
+      { question: `¿La licuadora más barata es la menos potente?`, answer: `No. La [Liliana Blacklic AL310](/producto/licuadora-liliana-blacklic-al310-con-molinillo-de-cafe-mla20951762), la más barata de esta comparativa, tiene 600 W: más que la [Atma Pro](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634), que cuesta {{preciodif:MLA20951762:MLA19693634}} más y tiene 500 W. La contra de la Liliana es otra: la jarra de plástico, que las reseñas describen como frágil.` },
+      { question: `¿Jarra de vidrio o de plástico, cuál conviene?`, answer: `El vidrio (Atma Pro, Oster Classic, Oster Xtreme) no toma olor ni se mancha, pero pesa más. El plástico (Liliana, Philips) es más liviano, pero en la Liliana las reseñas reportan que se raja con el uso, y en la Philips puede tomar olor con el tiempo.` },
+      { question: `¿Vale la pena pagar por la Oster Xtreme Mix?`, answer: `Solo si necesitás potencia bruta (1.500 W) de forma habitual, para congelados o jugos verdes a diario. Cuesta casi 3,8 veces lo que la Liliana, y las reseñas reportan jarra pesadísima y casos de olor a quemado. Para el uso doméstico típico, la Philips Pro Blend (1.000 W) rinde de sobra por menos de la mitad.` },
+      { question: `¿Cuál es la licuadora con más reseñas de esta comparativa?`, answer: `La [Oster Classic BLST4655](/producto/licuadora-oster-classic-blst4655-con-jarra-de-vidrio-mla17734241), con {{reviews:MLA17734241}} calificaciones a {{rating:MLA17734241}} estrellas, la base más grande de las cinco.` },
+      { question: `¿Qué licuadora conviene si busco algo barato pero sin arriesgar la jarra?`, answer: `Hasta el rango de {{precio:MLA19693634:k}}, la [Atma Pro](/producto/licuadora-atma-pro-li8450ap-con-jarra-de-vidrio-mla19693634) es la única con jarra de vidrio, aunque cuesta {{preciodif:MLA20951762:MLA19693634}} más que la Liliana. Si la prioridad es no gastar de más, la Liliana funciona bien, pero conviene tratar la jarra con cuidado.` },
+    ],
+    internalLinks: [
+      { label: "Licuadoras: cuál comprar en Argentina", href: "/guias/licuadora" },
+      { label: "Licuadora Oster: cuál comprar y cuál evitar", href: "/guias/licuadora-oster" },
+      { label: "Licuadora Atma: la mejor relación precio", href: "/guias/licuadora-atma" },
+      { label: "Licuadora Philips: potencia de gama media", href: "/guias/licuadora-philips" },
+    ],
+    internalLinksTitle: "Más sobre licuadoras",
   },
 
   // ─────────────────────────────────────────────────────────
@@ -8503,6 +8703,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: "Tensiómetro digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/tensiometro-digital" },
     ],
   },
+
 
   // ═══════════════════════════════════════════════════════════
   // GRUPO: PAVA ELÉCTRICA (110K vol combinado)
@@ -11447,6 +11648,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ],
   },
 
+
   {
     slug: "pava-electrica-pequena",
     category: "pavas-electricas",
@@ -12145,7 +12347,12 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { question: `¿Hacen slushies o solo helado?`, answer: `La Atma Dolce, la Gadnic CUK MHELA009 y la Atma Frost tienen programas específicos de slushie. La Ninja CREAMi tiene función de smoothie bowl y milkshake, pero no un slushie dedicado. La Gadnic CUK MHELA011 está pensada para granizados y bebidas además de helado soft. La Westinghouse se usa sobre todo para bebidas heladas en general, sin programas por nombre.` },
       { question: `¿Sirven para hacer helado saludable, proteico o sin azúcar?`, answer: `Las de precongelado (Atma Dolce, Gadnic CUK MHELA009, Ninja CREAMi) sí: podés usar yogur, proteína en polvo o edulcorante sin restricción. Las de compresor como la Atma Frost no: el manual exige un mínimo de 6% de azúcar en los ingredientes, así que una mezcla keto o sin azúcar puede dañar la máquina.` },
     ],
+    internalLinks: [
+      { label: "Robot de cocina: cuál comprar", href: "/guias/cocina/robot-de-cocina" },
+    ],
+    internalLinksTitle: "Guías relacionadas",
   },
+
 
   {
     slug: "mejores-freidoras-de-aire-doble-canasta",
@@ -18984,6 +19191,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Guías relacionadas",
   },
+
   {
     slug: "eau-de-parfum-vs-eau-de-toilette",
     category: "perfumes-arabes",
@@ -20085,6 +20293,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { productMlaId: "MLA63784269", label: "Mejor para mascotas", labelColor: "amber", tagline: "Navegación ordenada, anti-pelos" },
     ],
   },
+
+
   {
     slug: "robot-aspiradora-precio-argentina",
     category: "aspiradoras-robot",
@@ -21777,6 +21987,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva cafetera-express-precio — satélite de precio del
+  // pilar cafetera-express (categoría cafeteras, sin silo propio,
+  // igual que el pilar). Origen: research propio 2026-12-11.
+  // "precio cafetera express" 320/mes. Eje central: los bares de
+  // presión no suben con el precio (Oster BVSTEM5501B cuesta más que
+  // la Smartlife pero tiene menos bares; la Oster Perfect Brew, la
+  // más cara, tiene los mismos 15 bares que la Ultracomb, la más
+  // barata).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // SATÉLITES cafeteras nuevos — automática + cápsulas (jun 2026)
   // ─────────────────────────────────────────────────────────
   {
@@ -21887,6 +22108,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Seguí comparando cafeteras",
   },
+
 
   {
     slug: "cafetera-de-capsulas",
@@ -23174,6 +23396,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para grooming",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // SATÉLITE maquina-de-afeitar — silo cuidado-personal (/guias/cuidado-personal/...)
   // ─────────────────────────────────────────────────────────
@@ -23528,6 +23751,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más de cuidado personal",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // SATÉLITE depiladora-electrica — silo cuidado-personal (/guias/cuidado-personal/...)
   // ─────────────────────────────────────────────────────────
@@ -23769,6 +23993,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva planchita-de-pelo-precio — satélite de precio del pilar
+  // planchita-de-pelo (silo cuidado-personal). Origen: research propio
+  // 2026-12-10. "planchita de pelo precio" 880/mes (Ubersuggest). Eje
+  // central: el ancho de placa no sube con el precio (la BaBylissPRO,
+  // la más cara, tiene placas más angostas que la Revlon, que cuesta
+  // 4,5 veces menos).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // SATÉLITE planchita-de-pelo-profesional — silo cuidado-personal — STAGED
   // Hermana de planchita-de-pelo (pilar). Ángulo: nivel profesional/salón.
   // ─────────────────────────────────────────────────────────
@@ -23978,7 +24211,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cómo elegir tu ventilador de techo`, id: "como-elegir" },
       { type: "h3", title: `1. El formato: retráctil, clásico o industrial` },
-      { type: "p", content: `El **retráctil** es lámpara y ventilador a la vez: estética moderna, luz LED regulable y control remoto, para living y dormitorio. El **clásico de palas metálicas** es caudal bruto: el Liliana de 1,4 m es imbatible en cantidad de aire, aunque hoy ya no es la opción barata que supo ser. El **industrial** es para espacios abiertos: quincho, galpón, taller, y suele ser lo más barato porque prescinde de electrónica (aunque el de esta guía sí trae luz LED). Si alquilás y no podés instalar nada en el techo, o necesitás mover el aire de ambiente en ambiente, un [ventilador de pie](/guias/climatizacion/ventilador-de-pie) resuelve sin obra y a un precio bastante más bajo.` },
+      { type: "p", content: `El **retráctil** es lámpara y ventilador a la vez: estética moderna, luz LED regulable y control remoto, para living y dormitorio. Qué maneja de verdad el control de cada modelo (dimmer, temporizador, modo invierno) lo detallamos en nuestra guía de ventilador de techo con control remoto. El **clásico de palas metálicas** es caudal bruto: el Liliana de 1,4 m es imbatible en cantidad de aire, aunque hoy ya no es la opción barata que supo ser. El **industrial** es para espacios abiertos: quincho, galpón, taller, y suele ser lo más barato porque prescinde de electrónica (aunque el de esta guía sí trae luz LED). Si alquilás y no podés instalar nada en el techo, o necesitás mover el aire de ambiente en ambiente, un [ventilador de pie](/guias/climatizacion/ventilador-de-pie) resuelve sin obra y a un precio bastante más bajo.` },
       { type: "h3", title: `2. El motor: AC o DC` },
       { type: "p", content: `Los motores **AC** son el estándar: robustos y baratos. Los **DC** consumen menos de la mitad, son más silenciosos en velocidades bajas y suman más control fino. Si el ventilador va a un dormitorio y sos sensible al ruido, el DC vale la diferencia, y hoy además no cuesta más: el Iluma de esta guía es DC y sale menos que varios AC. Ojo con un detalle: **muchos retráctiles no declaran el tipo de motor**. El [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759), por ejemplo, no lo dice en ninguna parte de su ficha, aunque sí declara 20 dB en velocidad mínima, que es el dato que en la práctica te importa. Si el tipo de motor es un requisito para vos, quedate con el que lo pone por escrito: en esta guía, el Iluma o el Peabody PE-VTRDC410B.` },
       { type: "h3", title: `3. Los dos detalles eléctricos que nadie avisa` },
@@ -24012,6 +24245,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Qué pasó con el Peabody PE-VTRDC425B que recomendaban antes?`, answer: `Quedó discontinuado: su publicación en MercadoLibre figura como no disponible y ningún vendedor lo tiene activo. Peabody vende hoy el [PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519) en ese mismo rol: motor DC, 6 velocidades y luz LED, con {{reviews:MLA45342519}} calificaciones a {{rating:MLA45342519}} estrellas, aunque sale bastante más caro que el resto de la guía. Si preferís pagar menos por el motor DC, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) cumple lo mismo a un precio más bajo.` },
     ],
     internalLinks: [
+      { label: "Ventilador de techo: precio en Argentina", href: "/guias/climatizacion/ventilador-de-techo-precio" },
       { label: "Ventilador de pie: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-pie" },
       { label: "Aire acondicionado portátil: cuál comprar", href: "/guias/climatizacion/aire-acondicionado-portatil" },
       { label: "Estufas eléctricas: cuál comprar (guía completa)", href: "/guias/climatizacion/estufas-electricas" },
@@ -24020,6 +24254,124 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más sobre climatización",
   },
+
+  {
+    slug: "ventilador-de-techo-precio",
+    category: "ventiladores-de-techo",
+    silo: "climatizacion",
+    title: `Ventilador de techo: precio en Argentina [2026]`,
+    seoTitle: `Ventilador de Techo: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta un ventilador de techo en Argentina: precios reales de 6 modelos, y por qué el segundo más barato tiene el mayor diámetro de todos.`,
+    ogTitle: `Ventilador de techo: precio en Argentina`,
+    ogDescription: `6 ventiladores de techo comparados por precio real: el segundo más barato mide 1,4 m, más que el más caro, que mide 1,2 m.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_2X_870051-MLA99466436884_112025-F.webp`,
+    h1: `Ventilador de techo: precio en Argentina [2026]`,
+    directAnswer: `Entre los 6 ventiladores de techo que comparamos en MercadoLibre Argentina, el más barato es el **[Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520)** (alrededor de {{precio:MLA57722520:k}}), y el más caro es el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)** (alrededor de {{precio:MLA44033885:k}}). Pero el diámetro no sube con el precio: el **[Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375)**, el segundo más barato, mide 1,4 m de diámetro, más que el Etheos (1,2 m), que cuesta más del doble.`,
+    publishedDate: "2026-12-10",
+    updatedDate: "2026-12-10",
+    sitemapLastmod: "2026-12-10",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Un ventilador de techo va de {{precio:MLA57722520:k}} a {{precio:MLA44033885:k}}. Te mostramos qué suma cada escalón de precio entre los 6 ventiladores de nuestra [guía general de ventilador de techo](/guias/climatizacion/ventilador-de-techo), y por qué el diámetro no sube en línea recta con el precio.`,
+    quickPicks: [
+      { productMlaId: "MLA57722520", label: "El precio más bajo", labelColor: "green", tagline: "Protalia industrial: 1,2 m, para quincho o galpón" },
+      { productMlaId: "MLA17380375", label: "El mayor diámetro de los seis", labelColor: "blue", tagline: "Liliana VTHI513: 1,4 m, a menos de la mitad del precio del Etheos" },
+      { productMlaId: "MLA11828901", label: "Clásico con 5 velocidades", labelColor: "slate", tagline: "Axel AX-VT4PL: 4 palas de metal, con luz" },
+      { productMlaId: "MLA54423759", label: "Con mejor relación precio-respaldo", labelColor: "amber", tagline: "Novohome NH-VTR: retráctil, la mayor base de opiniones de los seis" },
+      { productMlaId: "MLA66266614", label: "Con motor DC", labelColor: "purple", tagline: "Iluma Zenith: retráctil, eficiencia A+" },
+      { productMlaId: "MLA44033885", label: "El precio más alto", labelColor: "purple", tagline: "Etheos retráctil: 100 W combinados (motor + LED), dimmer y modo nocturno" },
+    ],
+    intro: [
+      `El precio de un ventilador de techo en Argentina va de {{precio:MLA57722520:k}} a {{precio:MLA44033885:k}} entre los seis que comparamos, y el diámetro no sube en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de los ventiladores de nuestra [guía general](/guias/climatizacion/ventilador-de-techo), ordenados de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_870051-MLA99466436884_112025-F.webp", alt: `Ventilador de techo, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de los seis ventiladores de techo de nuestra guía general (clásicos de palas, retráctiles e industrial). Los ordenamos de menor a mayor precio para mostrar qué suma cada escalón: diámetro, velocidades y respaldo de opiniones. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta un ventilador de techo`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Diámetro`], rows: [
+        [`[Protalia industrial](https://meli.la/235rYPV)`, `{{precio:MLA57722520}}`, `Industrial`, `1,2 m`],
+        [`[Liliana VTHI513](https://meli.la/1KwoBQf)`, `{{precio:MLA17380375}}`, `Clásico`, `**1,4 m**`],
+        [`[Axel AX-VT4PL](https://meli.la/19LHBrY)`, `{{precio:MLA11828901}}`, `Clásico`, `1,2 m`],
+        [`[Novohome NH-VTR](https://meli.la/1sBAiap)`, `{{precio:MLA54423759}}`, `Retráctil`, `**1,07 m**`],
+        [`[Iluma Zenith](https://meli.la/2j5EPn1)`, `{{precio:MLA66266614}}`, `Retráctil`, `**1,07 m**`],
+        [`[Etheos retráctil](https://meli.la/2qxbftx)`, `**{{precio:MLA44033885}}**`, `Retráctil`, `1,2 m`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "El segundo más barato es el de mayor diámetro de los seis", content: `El **[Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375)**, el segundo más barato de esta comparativa, mide 1,4 m de diámetro: el más grande de los seis, según su propia ficha. Cuesta {{preciodif:MLA17380375:MLA57722520}} más que el **[Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520)** (+16,5%), pero sigue siendo bastante más barato que los retráctiles: el **[Etheos](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)**, el más caro de los seis ({{preciodif:MLA44033885:MLA66266614}} más que el Iluma, +38,8%, el escalón más grande de los cinco tanto en pesos como en porcentaje), mide apenas 1,2 m: menos que el Liliana, que cuesta menos de la mitad. Los retráctiles (Novohome, Iluma, Etheos) priorizan compacidad cuando están plegados, no diámetro extendido.` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Protalia industrial — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA57722520", label: "El precio más bajo", labelColor: "green", description: `1,2 m, 85 W, 3 velocidades, para quincho o galpón, con luz LED integrada. {{rating:MLA57722520}} estrellas en {{reviews:MLA57722520}} calificaciones, la base más chica de los seis.` },
+      { type: "p", content: `El [Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA57722520:k}}. Pensado para quincho o galpón, tiene 1,2 m de diámetro, 85 W y 3 velocidades, con luz LED integrada.` },
+
+      { type: "h3", title: `2. Liliana VTHI513 — el mayor diámetro de los seis` },
+      { type: "product-card", productMlaId: "MLA17380375", label: "El mayor diámetro de los seis", labelColor: "blue", description: `1,4 m, el más grande de esta comparativa, 3 palas de metal con luz. Sin control remoto (llave de pared). {{rating:MLA17380375}} estrellas en {{reviews:MLA17380375}} calificaciones.` },
+      { type: "p", content: `El [Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375) suma 16,5% al precio del Protalia ({{preciodif:MLA17380375:MLA57722520}} más), a alrededor de {{precio:MLA17380375:k}}. Lo que compra: el mayor diámetro de los seis (1,4 m), más que cualquiera de los retráctiles más caros de esta comparativa. Lo que no suma: control remoto (se maneja con llave de pared) y no declara cantidad de velocidades.` },
+
+      { type: "h3", title: `3. Axel AX-VT4PL — clásico con 5 velocidades` },
+      { type: "product-card", productMlaId: "MLA11828901", label: "Clásico con 5 velocidades", labelColor: "slate", description: `1,2 m, 4 palas de metal con luz, 5 velocidades. {{rating:MLA11828901}} estrellas en {{reviews:MLA11828901}} calificaciones.` },
+      { type: "p", content: `El [Axel AX-VT4PL](/producto/ventilador-techo-axel-blanco-1-luz-4-palas-metal-5-vel-diametro-120-cm-frecuenci-mla11828901) suma 6,7% al precio del Liliana ({{preciodif:MLA11828901:MLA17380375}} más, el escalón más chico de los cinco tanto en pesos como en porcentaje), a alrededor de {{precio:MLA11828901:k}}. Suma velocidades (5 declaradas), pero resigna diámetro frente al Liliana: 1,2 m contra 1,4 m, pese a costar más.` },
+
+      { type: "h3", title: `4. Novohome NH-VTR — con mejor relación precio-respaldo` },
+      { type: "product-card", productMlaId: "MLA54423759", label: "Con mejor relación precio-respaldo", labelColor: "amber", description: `Retráctil, 1,07 m, 4 aspas transparentes, 6 velocidades, luz LED de 3 tonos, control remoto. {{rating:MLA54423759}} estrellas en {{reviews:MLA54423759}} calificaciones, la mayor base de los seis.` },
+      { type: "p", content: `El [Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) suma 7,6% al precio del Axel ({{preciodif:MLA54423759:MLA11828901}} más), a alrededor de {{precio:MLA54423759:k}}. Pasa al formato retráctil: 4 aspas transparentes, 6 velocidades, luz LED de 3 tonos y control remoto. Tiene la mayor cantidad de opiniones de los seis, aunque sin un margen tan amplio como para hablar de "por lejos".` },
+
+      { type: "h3", title: `5. Iluma Zenith — con motor DC` },
+      { type: "product-card", productMlaId: "MLA66266614", label: "Con motor DC", labelColor: "purple", description: `Retráctil, 1,07 m, motor DC, 6 velocidades, dimmer, modo noche, eficiencia A+. {{rating:MLA66266614}} estrellas en {{reviews:MLA66266614}} calificaciones, la base más chica de los retráctiles.` },
+      { type: "p", content: `El [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) suma 29,2% al precio del Novohome ({{preciodif:MLA66266614:MLA54423759}} más), a alrededor de {{precio:MLA66266614:k}}. Suma motor DC (más eficiente), dimmer, modo noche y eficiencia energética A+ declarada. Mantiene el mismo diámetro que el Novohome (1,07 m).` },
+
+      { type: "h3", title: `6. Etheos retráctil — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA44033885", label: "El precio más alto", labelColor: "purple", description: `Retráctil negro, 1,2 m, 100 W combinados de motor y luz LED (sin desglose según la ficha), 4 aspas acrílico, 6 velocidades, dimmer, modo nocturno, 2 barrales incluidos. {{rating:MLA44033885}} estrellas en {{reviews:MLA44033885}} calificaciones.` },
+      { type: "p", content: `El [Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885) suma 38,8% al precio del Iluma ({{preciodif:MLA44033885:MLA66266614}} más), a alrededor de {{precio:MLA44033885:k}}: el escalón más grande de los cinco, tanto en pesos como en porcentaje, y el más caro de esta comparativa. Vuelve a 1,2 m de diámetro (el más grande de los retráctiles, aunque menos que el Liliana) y suma 2 barrales incluidos para distintas alturas de techo.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, diámetro, tipo y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Diámetro`, `Rating`, `Opiniones`], rows: [
+        [`[Protalia industrial](https://meli.la/235rYPV)`, `{{precio:MLA57722520}}`, `Industrial`, `1,2 m`, `{{rating:MLA57722520}}`, `**{{reviews:MLA57722520}}**`],
+        [`[Liliana VTHI513](https://meli.la/1KwoBQf)`, `{{precio:MLA17380375}}`, `Clásico`, `**1,4 m**`, `{{rating:MLA17380375}}`, `{{reviews:MLA17380375}}`],
+        [`[Axel AX-VT4PL](https://meli.la/19LHBrY)`, `{{precio:MLA11828901}}`, `Clásico`, `1,2 m`, `{{rating:MLA11828901}}`, `{{reviews:MLA11828901}}`],
+        [`[Novohome NH-VTR](https://meli.la/1sBAiap)`, `{{precio:MLA54423759}}`, `Retráctil`, `**1,07 m**`, `{{rating:MLA54423759}}`, `**{{reviews:MLA54423759}}**`],
+        [`[Iluma Zenith](https://meli.la/2j5EPn1)`, `{{precio:MLA66266614}}`, `Retráctil`, `**1,07 m**`, `{{rating:MLA66266614}}`, `{{reviews:MLA66266614}}`],
+        [`[Etheos retráctil](https://meli.la/2qxbftx)`, `**{{precio:MLA44033885}}**`, `Retráctil`, `1,2 m`, `{{rating:MLA44033885}}`, `{{reviews:MLA44033885}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `El [Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520) es la entrada más barata, pensado para quincho o galpón.` },
+      { type: "h3", title: `Si priorizás el mayor diámetro` },
+      { type: "p", content: `El [Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375) tiene el mayor diámetro de los seis por un escalón de precio chico, aunque sin control remoto.` },
+      { type: "h3", title: `Si querés formato retráctil con buen respaldo` },
+      { type: "p", content: `El [Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) suma eso con la mayor base de opiniones de los seis.` },
+      { type: "h3", title: `Si necesitás el máximo en eficiencia y funciones` },
+      { type: "p", content: `El [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) suma motor DC y eficiencia A+; el [Etheos](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885), el tope de esta comparativa, suma 2 barrales y vuelve a 1,2 m de diámetro entre los retráctiles.` },
+
+      { type: "verdict", content: `Para el menor desembolso, el **[Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520)**. Si priorizás el mayor diámetro, el **[Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375)**, aunque sin control remoto. Si querés formato retráctil con buen respaldo, el **[Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759)**. Si necesitás motor DC declarado, el **[Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614)**. Y si priorizás dimmer, modo nocturno y 2 barrales, el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)**, el tope de esta comparativa (su motor es bobinado de cobre, no declara DC).` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta un ventilador de techo en Argentina?`, answer: `Entre los seis que comparamos, va de {{precio:MLA57722520:k}} (el Protalia industrial) a {{precio:MLA44033885:k}} (el Etheos retráctil). El Liliana, el Axel, el Novohome y el Iluma quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué el ventilador más caro no es el de mayor diámetro?`, answer: `Porque los retráctiles priorizan compacidad cuando están plegados, no diámetro extendido. El [Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375), un clásico de palas que cuesta mucho menos, mide 1,4 m: más que el Etheos (1,2 m), el más caro de esta comparativa.` },
+      { question: `¿Cuál es el ventilador de techo más barato de esta comparativa?`, answer: `El [Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520), a alrededor de {{precio:MLA57722520:k}}. Pensado para quincho o galpón, mide 1,2 m de diámetro.` },
+      { question: `¿Vale la pena pagar más por el Novohome en vez del Axel?`, answer: `Si priorizás el formato retráctil y respaldo, sí: el [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) suma 7,6% al precio del Axel y tiene la mayor cantidad de opiniones de esta comparativa.` },
+      { question: `¿Cuál es el ventilador de techo más caro de esta comparativa?`, answer: `El [Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885), a alrededor de {{precio:MLA44033885:k}}. Suma 2 barrales incluidos, dimmer y modo nocturno, aunque su diámetro (1,2 m) es menor que el del Liliana, que cuesta mucho menos.` },
+      { question: `¿Cuál tiene el mayor diámetro?`, answer: `El [Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375), con 1,4 m: el más grande de los seis, por delante incluso del modelo más caro de esta comparativa.` },
+      { question: `¿Todos son retráctiles?`, answer: `No. De los seis de esta comparativa, el Novohome, el Iluma y el Etheos son retráctiles. El Liliana y el Axel son clásicos de palas fijas, y el Protalia es industrial, pensado para quincho o galpón.` },
+    ],
+    internalLinks: [
+      { label: "Ventilador de techo: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-techo" },
+      { label: "Aire acondicionado portátil: cuál comprar en Argentina", href: "/guias/climatizacion/aire-acondicionado-portatil" },
+      { label: "Ventilador de pie: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-pie" },
+      { label: "Termotanque eléctrico: cuál comprar en Argentina", href: "/guias/agua-caliente/termotanque-electrico" },
+    ],
+    internalLinksTitle: "Más de climatización",
+  },
+
+  // SATÉLITE ventilador-techo-control-remoto (silo climatizacion, pilar: ventilador-de-techo)
+
+  // SATÉLITE ventilador-techo-silencioso (silo climatizacion, pilar: ventilador-de-techo)
 
   // PILAR termotanque-electrico — silo agua-caliente (/guias/agua-caliente/...) — STAGED
   {
@@ -24034,7 +24386,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `De 40 a 85 litros: comparamos los termotanques eléctricos más vendidos de Argentina por capacidad, eficiencia energética y precio real de MercadoLibre.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_672433-MLA99496742056_112025-O.webp`,
     h1: `Termotanque eléctrico: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `El mejor termotanque eléctrico para la mayoría es uno de unos 50 litros: alcanza para 2 o 3 personas y equilibra precio, consumo y capacidad. Con ese criterio, hoy en Argentina el más elegido es el **Señorial Zafiro** (alrededor de {{precio:MLA15585571:k}}): por lejos el más comprado del país, con {{reviews:MLA15585571}} opiniones. Para una persona sola, el Exahome de 40 litros es el más barato; para familia y mejor aislamiento, el Sherman de 85 litros; y si priorizás eficiencia energética, el Rheem categoría A.`,
+    directAnswer: `El mejor termotanque eléctrico para la mayoría es uno de unos 50 litros: alcanza para 2 o 3 personas y equilibra precio, consumo y capacidad. Con ese criterio, hoy en Argentina el más elegido es el **Señorial Zafiro** (alrededor de {{precio:MLA15585571:k}}): por lejos el de más calificaciones de esta comparativa, con {{reviews:MLA15585571}} opiniones. Para una persona sola, el Exahome de 40 litros es el más barato; para familia y mejor aislamiento, el Sherman de 85 litros; y si priorizás eficiencia energética, el Rheem categoría A.`,
     publishedDate: "2026-07-12",
     updatedDate: "2026-11-03",
     sitemapLastmod: "2026-11-03",
@@ -24133,6 +24485,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**Alrededor de {{precio:MLA19904759:k}}:** el [Sherman de 85 litros](https://meli.la/1UARDT7), con aislamiento y anticorrosivo de fábrica.`,
         `**Alrededor de {{precio:MLA15733526:k}}:** el premium, el [Rheem de 85 litros](https://meli.la/296jEZK), con la mejor eficiencia energética del grupo.`,
       ] },
+      { type: "p", content: `Si lo que te importa es puntualmente cuánto conviene gastar (y por qué un modelo cuesta más que otro con menos litros), el desglose completo franja por franja está en termotanque eléctrico: precio en Argentina. Y si te interesa específicamente la línea Señorial, que acá comparamos solo en su versión de 50 litros, los otros dos litrajes de la línea Zafiro están en termotanque Señorial eléctrico: qué litraje elegir.` },
 
       { type: "h2", title: `Veredicto: cuál termotanque eléctrico comprar`, id: "veredicto" },
       { type: "verdict", content: `Para la mayoría, el **Señorial Zafiro** de 50 litros: es el más vendido y calificado por lejos, liviano y de los más baratos, aunque resigna el aislamiento y el anticorrosivo extra (sí trae, como todos los de esta guía, el ánodo de magnesio estándar). Si tu familia usa mucha agua caliente seguida y querés esas dos características, el **Sherman** de 85 litros suma aislamiento, anticorrosivo y la mejor calificación promedio del grupo. Para una persona sola o un departamento chico, el **Exahome** de 40 litros es el más barato sin resignar aislamiento ni anticorrosivo. Y si priorizás la eficiencia energética a largo plazo por sobre el desembolso inicial, el **Rheem** de 85 litros es categoría A, la más alta comparada acá.` },
@@ -24160,6 +24513,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para el hogar en invierno",
   },
+
+  // SATÉLITE termotanque-electrico-precio (silo agua-caliente, pilar: termotanque-electrico)
+
+  // SATÉLITE termotanque-senorial-electrico (silo agua-caliente, pilar: termotanque-electrico)
 
   // ─────────────────────────────────────────────────────────
   // PILAR humidificador — silo climatizacion (/guias/climatizacion/...)
@@ -24709,6 +25066,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Se puede hacer yogur vegetal (de soja o almendras) en una yogurtera?`, answer: `Sí, pero no con leche vacuna: hace falta un cultivo específico para yogur vegano y, en la mayoría de los casos, un espesante adicional (agar-agar o similar) porque las leches vegetales no siempre firman de la misma forma. Ninguna de las 4 yogurteras de esta guía trae ese cultivo incluido, se consigue por separado.` },
     ],
     internalLinks: [
+      { label: "Yogurtera: precio en Argentina", href: "/guias/cocina/yogurtera-precio" },
       { label: "Microondas: cuál comprar en Argentina", href: "/guias/cocina/microondas" },
       { label: "Horno eléctrico: cuál comprar en Argentina", href: "/guias/cocina/horno-electrico" },
       { label: "Robot de cocina: cuál comprar en Argentina", href: "/guias/cocina/robot-de-cocina" },
@@ -24717,6 +25075,113 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { label: "Tostadora: cuál comprar en Argentina", href: "/guias/cocina/tostadora" },
     ],
     internalLinksTitle: "Más para tu cocina",
+  },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva yogurtera-precio — satélite de precio del pilar
+  // yogurtera (silo cocina). Origen: research de ab3735fc320ef99b3,
+  // verificado independientemente 2026-12-11. "precio yogurtera"
+  // 1.600/mes. Eje central: las 4 fichas tienen el mismo rating
+  // (4,9), así que el ángulo es reseñas (la Lüsqtoff cuesta más que
+  // la Yelmo Griego pero tiene mucha menos base) + el hallazgo ya
+  // documentado en la ficha de la Ultracomb (cuerpo de plástico
+  // pese a venderse como acero inoxidable).
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "yogurtera-precio",
+    category: "yogurteras",
+    silo: "cocina",
+    title: `Yogurtera: precio en Argentina [2026]`,
+    seoTitle: `Yogurtera: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta una yogurtera en Argentina: precios reales de 4 modelos, y por qué pagar más no siempre te da más respaldo de reseñas.`,
+    ogTitle: `Yogurtera: precio en Argentina`,
+    ogDescription: `4 yogurteras comparadas por precio real: desde {{precio:MLA17840710:k}} hasta {{precio:MLA66422019:k}}.`,
+    ogImage: `https://http2.mlstatic.com/D_Q_NP_794503-MLA113911080193_062026-F.webp`,
+    h1: `Yogurtera: precio en Argentina [2026]`,
+    directAnswer: `Entre las 4 yogurteras que comparamos en MercadoLibre Argentina, la más barata es la **[Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710)** (alrededor de {{precio:MLA17840710:k}}) y la más cara es la **[Ultracomb YG-2712V](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019)** (alrededor de {{precio:MLA66422019:k}}). Pero pagar más no te da más respaldo: la **[Lüsqtoff LQ-YT808](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821)** cuesta {{preciodif:MLA65120821:MLA42522422}} más que la **[Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422)**, pero tiene una base de reseñas mucho más chica ({{reviews:MLA65120821}} contra {{reviews:MLA42522422}}).`,
+    publishedDate: "2026-12-11",
+    updatedDate: "2026-12-11",
+    sitemapLastmod: "2026-12-11",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Una yogurtera va de {{precio:MLA17840710:k}} a {{precio:MLA66422019:k}}. Te mostramos qué suma cada escalón de precio entre las 4 de nuestra [guía general de yogurtera](/guias/cocina/yogurtera), y por qué pagar más no siempre te da más respaldo de compradores reales.`,
+    quickPicks: [
+      { productMlaId: "MLA17840710", label: "El precio más bajo", labelColor: "green", tagline: "Yelmo YG-1700: 7 frascos, la base de opiniones más grande de las 4" },
+      { productMlaId: "MLA42522422", label: "Con temporizador, para yogur griego", labelColor: "blue", tagline: "Yelmo YG-1717 Griego: 2 contenedores, apagado automático" },
+      { productMlaId: "MLA65120821", label: "Más cara, con la base más chica", labelColor: "amber", tagline: "Lüsqtoff LQ-YT808: 8 frascos, temporizador digital" },
+      { productMlaId: "MLA66422019", label: "El precio más alto", labelColor: "purple", tagline: "Ultracomb YG-2712V: 12 frascos, pero cuerpo de plástico pese al marketing" },
+    ],
+    intro: [
+      `El precio de una yogurtera en Argentina va de {{precio:MLA17840710:k}} a {{precio:MLA66422019:k}} entre las cuatro que comparamos, y el respaldo de reseñas no sube en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las yogurteras de nuestra [guía general](/guias/cocina/yogurtera), ordenadas de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta. Las 4 tienen el mismo rating (4,9 estrellas): la diferencia real está en la cantidad de reseñas, el temporizador y, en un caso, el material real del cuerpo.`,
+    ],
+    sections: [
+      { type: "image", src: `https://http2.mlstatic.com/D_Q_NP_794503-MLA113911080193_062026-F.webp`, alt: `Yogurtera Yelmo YG-1700, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de cuatro yogurteras de nuestra guía general. Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: capacidad, cantidad de frascos, temporizador y respaldo de reseñas. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una yogurtera`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Temporizador`], rows: [
+        [`[Yelmo YG-1700](https://meli.la/2kc6W5c)`, `{{precio:MLA17840710}}`, `1,2 L (7 frascos)`, `No`],
+        [`[Yelmo YG-1717 Griego](https://meli.la/1xT46yK)`, `{{precio:MLA42522422}}`, `1,5 L (2 contenedores)`, `Sí, con apagado automático`],
+        [`[Lüsqtoff LQ-YT808](https://meli.la/1LueXy3)`, `{{precio:MLA65120821}}`, `1,7 L (8 frascos)`, `Sí, digital`],
+        [`[Ultracomb YG-2712V](https://meli.la/1XFyfn4)`, `**{{precio:MLA66422019}}**`, `2,2-2,5 L (12 frascos)`, `Sí, digital con pantalla LCD`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Pagar más no te da más respaldo (y la más cara no es de acero)", content: `La **[Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821)** ({{precio:MLA65120821:k}}) cuesta {{preciodif:MLA65120821:MLA42522422}} más que la **[Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422)** ({{precio:MLA42522422:k}}), pero tiene una base de reseñas mucho más chica: {{reviews:MLA65120821}} contra {{reviews:MLA42522422}}. Y la **[Ultracomb](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019)**, la más cara de las 4, tiene menos reseñas que las dos Yelmo, que cuestan menos. Además, el manual oficial del fabricante confirma que su cuerpo es de plástico, pese a que se vende en MercadoLibre y en la página oficial de Ultracomb como "acero inoxidable".` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Yelmo YG-1700: el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA17840710", label: "El precio más bajo", labelColor: "green", description: `1,2 litros, 7 frascos de vidrio de 180 mL, sin temporizador. {{rating:MLA17840710}} estrellas en {{reviews:MLA17840710}} calificaciones, la base más grande de las 4.` },
+      { type: "p", content: `La [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA17840710:k}}. Sin temporizador ni apagado automático, pero con la base de opiniones más grande, por lejos, de las 4.` },
+
+      { type: "h3", title: `2. Yelmo YG-1717 Griego: con temporizador, para yogur griego` },
+      { type: "product-card", productMlaId: "MLA42522422", label: "Con temporizador, para yogur griego", labelColor: "blue", description: `1,5 litros, 2 contenedores grandes (en vez de frascos individuales), temporizador y apagado automático. {{rating:MLA42522422}} estrellas en {{reviews:MLA42522422}} calificaciones.` },
+      { type: "p", content: `La [Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422) suma 49,4% al precio de la [YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710) ({{preciodif:MLA42522422:MLA17840710}} más), a alrededor de {{precio:MLA42522422:k}}. Suma temporizador y apagado automático, además de 2 contenedores grandes pensados para yogur griego colado en vez de frascos individuales.` },
+
+      { type: "h3", title: `3. Lüsqtoff LQ-YT808: más cara, con la base más chica` },
+      { type: "product-card", productMlaId: "MLA65120821", label: "Más cara, con la base más chica", labelColor: "amber", description: `1,7 litros, 8 frascos de vidrio, temporizador digital (6 a 12 h) y apagado automático. {{rating:MLA65120821}} estrellas en {{reviews:MLA65120821}} calificaciones, la base más chica de las 4.` },
+      { type: "p", content: `La [Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821) suma 19,4% al precio de la [Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422) ({{preciodif:MLA65120821:MLA42522422}} más), a alrededor de {{precio:MLA65120821:k}}. Sube a 8 frascos y temporizador digital, pero tiene la base de opiniones más chica de esta comparativa.` },
+
+      { type: "h3", title: `4. Ultracomb YG-2712V: el precio más alto` },
+      { type: "product-card", productMlaId: "MLA66422019", label: "El precio más alto", labelColor: "purple", description: `2,2 a 2,5 litros (según la fuente), 12 frascos de vidrio, temporizador digital con pantalla LCD. {{rating:MLA66422019}} estrellas en {{reviews:MLA66422019}} calificaciones. El manual del fabricante confirma que el cuerpo es de plástico, no acero inoxidable como se la vende.` },
+      { type: "p", content: `La [Ultracomb](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019) suma 28,2% al precio de la [Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821) ({{preciodif:MLA66422019:MLA65120821}} más), a alrededor de {{precio:MLA66422019:k}}: la más cara de esta comparativa, casi 2,3 veces el precio de la [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710). Suma la mayor cantidad de frascos (12) y pantalla LCD, pero tiene menos reseñas que las dos Yelmo más baratas, y su cuerpo es de plástico pese a venderse como acero inoxidable.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, capacidad y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Frascos`, `Rating`, `Opiniones`], rows: [
+        [`[Yelmo YG-1700](https://meli.la/2kc6W5c)`, `{{precio:MLA17840710}}`, `1,2 L`, `7`, `{{rating:MLA17840710}}`, `{{reviews:MLA17840710}}`],
+        [`[Yelmo YG-1717 Griego](https://meli.la/1xT46yK)`, `{{precio:MLA42522422}}`, `1,5 L`, `2 contenedores`, `{{rating:MLA42522422}}`, `{{reviews:MLA42522422}}`],
+        [`[Lüsqtoff LQ-YT808](https://meli.la/1LueXy3)`, `{{precio:MLA65120821}}`, `1,7 L`, `8`, `{{rating:MLA65120821}}`, `{{reviews:MLA65120821}}`],
+        [`[Ultracomb YG-2712V](https://meli.la/1XFyfn4)`, `**{{precio:MLA66422019}}**`, `2,2-2,5 L`, `12`, `{{rating:MLA66422019}}`, `{{reviews:MLA66422019}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710) cumple lo básico, con la base de opiniones más grande de las 4.` },
+      { type: "h3", title: `Si querés hacer yogur griego colado` },
+      { type: "p", content: `La [Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422) suma temporizador y 2 contenedores grandes, pensados para ese tipo de yogur.` },
+      { type: "h3", title: `Si querés más frascos y temporizador digital` },
+      { type: "p", content: `La [Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821) o la [Ultracomb](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019) los suman, pero ninguna de las dos mejora el respaldo de reseñas de las Yelmo, que cuestan menos.` },
+
+      { type: "verdict", content: `Para el menor desembolso, la **[Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710)**: sin temporizador, pero con la base de opiniones más grande de las 4. Si querés hacer yogur griego colado, la **[Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422)** suma temporizador y 2 contenedores grandes por bastante menos que las otras dos. Si priorizás más frascos, la **[Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821)** o la **[Ultracomb](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019)** los tienen, pero tené en cuenta dos cosas: ninguna de las dos mejora el respaldo de reseñas de las Yelmo, que cuestan menos, y el cuerpo de la Ultracomb es de plástico, no acero inoxidable como sugiere su propia publicación.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una yogurtera en Argentina?`, answer: `Entre las cuatro que comparamos, va de {{precio:MLA17840710:k}} (la [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710)) a {{precio:MLA66422019:k}} (la [Ultracomb YG-2712V](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019)). La [Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422) y la [Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821) quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué la Lüsqtoff tiene menos reseñas si cuesta más que la Yelmo Griego?`, answer: `No tenemos un dato que lo explique con certeza, solo que tiene menos ventas acumuladas que la Yelmo Griego. La [Lüsqtoff](/producto/yogurtera-lusqtoff-lq-yt808-1-7-litros-con-8-frascos-de-vidrio-y-temporizador-di-mla65120821) cuesta {{preciodif:MLA65120821:MLA42522422}} más que la [Yelmo Griego](/producto/yogurtera-yelmo-yg-1717-yogur-griego-natural-20w-1-5-litros-2-contenedores-mla42522422), pero tiene {{reviews:MLA65120821}} calificaciones contra las {{reviews:MLA42522422}} de la Yelmo.` },
+      { question: `¿La Ultracomb YG-2712V es de acero inoxidable?`, answer: `No, pese a que así se vende tanto en MercadoLibre como en la página oficial de [Ultracomb](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019). El manual oficial del fabricante confirma que la cubierta es de plástico. No cambia lo que hace la yogurtera, pero no es el material que sugiere el marketing.` },
+      { question: `¿Cuál es la yogurtera más barata de esta comparativa?`, answer: `La [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710), a alrededor de {{precio:MLA17840710:k}}. 7 frascos de vidrio, sin temporizador.` },
+      { question: `¿Cuál es la yogurtera más cara de esta comparativa?`, answer: `La [Ultracomb YG-2712V](/producto/yogurtera-digital-ultracomb-yg-2712v-12-frascos-vidrio-temporizador-mla66422019), a alrededor de {{precio:MLA66422019:k}}. 12 frascos, pantalla LCD, pero cuerpo de plástico.` },
+      { question: `¿Cuál tiene más reseñas?`, answer: `La [Yelmo YG-1700](/producto/yogurtera-fabrica-de-yogurt-yelmo-yg-1700-7-jarros-tapas-de-colores-mla17840710), con {{reviews:MLA17840710}} calificaciones, la base más grande de esta comparativa por lejos.` },
+    ],
+    internalLinks: [
+      { label: "Yogurtera: cuál comprar en Argentina (pilar)", href: "/guias/cocina/yogurtera" },
+      { label: "Yogurtera Daewoo: ¿vale la pena la DYM-650?", href: "/guias/cocina/yogurtera-daewoo" },
+      { label: "Microondas: cuál comprar en Argentina", href: "/guias/cocina/microondas" },
+      { label: "Robot de cocina: cuál comprar en Argentina", href: "/guias/cocina/robot-de-cocina" },
+    ],
+    internalLinksTitle: "Más sobre pequeños electrodomésticos de cocina",
   },
 
   // SATÉLITE yogurtera-daewoo (silo cocina)
@@ -25136,6 +25601,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
   },
 
+
   // ─────────────────────────────────────────────────────────
   // SATÉLITE hy300-vs-hy320 — silo tech (/guias/tech/...)
   // Origen: expansión del pilar proyector-portatil + manuales HY300/HY320
@@ -25428,6 +25894,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para tu living",
   },
 
+  // Guía satélite chromecast-precio — silo tech
+  // Keyword validada: Ubersuggest + Keyword Planner "chromecast precio"
+  // 1000/mes (doble fuente), SD 11. Catálogo real 4 (el mínimo).
+  // Ángulo: la resolución declarada no sube en línea recta con el precio
+  // (4K->Full HD->4K real antes del tope) - verificado producto por
+  // producto, incluyendo el aviso de que el "8GB RAM" del TV Stick
+  // genérico es un dato que la propia ficha ya marca como no verificado
+  // independientemente (por eso no se usa como superlativo en este
+  // satélite, pese a ser numéricamente el más alto de los 4).
+
   // ─────────────────────────────────────────────────────────
   // PILAR tostadora — silo cocina, categoria "tostadoras"
   // Sourcing: MercadoLibre Argentina vía Bright Data, 2026-07-16.
@@ -25497,7 +25973,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "table", headers: [`Modelo`, `Precio`, `Rebanadas`, `Funciones`, `Ideal para`], rows: [
         [`[Liliana Tostler AT900](/producto/tostadora-liliana-tostler-at900-mla19479631)`, `{{precio:MLA19479631}}`, `2`, `Cancelar, Descongelar, Tostar`, `La más vendida`],
         [`[Atma To20Wp](/producto/tostadora-atma-to20wp-dos-rebanadas-color-blanco-mla20804912)`, `{{precio:MLA20804912}}`, `2`, `Cancelar, Descongelar, Recalentar`, `Mejor calificación real`],
-        [`[Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632)`, `{{precio:MLA53972632}}`, `2`, `Tostar`, `Marca reconocida, 2 años de garantía`],
+        [`[Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632)`, `{{precio:MLA53972632}}`, `2`, `Cancelar`, `Marca reconocida, 2 años de garantía`],
         [`[Daewoo DST-6593](/producto/tostadora-electrica-4-panes-ranura-ancha-daewoo-dst-6593-color-negro-mla44327756)`, `{{precio:MLA44327756}}`, `4`, `Tostar (según ficha; descongelar/recalentar según reseñas)`, `Tostar para varias personas a la vez`],
       ] },
 
@@ -25505,7 +25981,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `1. ¿Cuánta gente desayuna en tu casa?` },
       { type: "p", content: `Para 1 o 2 personas, cualquiera de las 3 tostadoras de 2 rebanadas de esta guía alcanza: la [Liliana Tostler AT900](/producto/tostadora-liliana-tostler-at900-mla19479631) (la más vendida y el precio más bajo), el [Atma To20Wp](/producto/tostadora-atma-to20wp-dos-rebanadas-color-blanco-mla20804912) (mejor calificación) o la [Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632) (marca reconocida). Si en tu casa desayunan 3 personas o más al mismo tiempo, la [Daewoo DST-6593](/producto/tostadora-electrica-4-panes-ranura-ancha-daewoo-dst-6593-color-negro-mla44327756) tuesta 4 rebanadas de una sola vez y evita hacer varias tandas.` },
       { type: "h3", title: `2. ¿Necesitás cancelar, descongelar o recalentar?` },
-      { type: "p", content: `La [Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632) de esta guía solo tuesta, sin más funciones declaradas en la ficha oficial. La [Liliana Tostler AT900](/producto/tostadora-liliana-tostler-at900-mla19479631) suma cancelar y descongelar. El [Atma To20Wp](/producto/tostadora-atma-to20wp-dos-rebanadas-color-blanco-mla20804912) tiene esas mismas dos funciones y además recalienta tostadas frías, la única de esta guía con esa función confirmada en su ficha oficial. La [Daewoo DST-6593](/producto/tostadora-electrica-4-panes-ranura-ancha-daewoo-dst-6593-color-negro-mla44327756), según reseñas reales (no la ficha oficial), también tendría descongelar y recalentar.` },
+      { type: "p", content: `La [Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632) de esta guía tiene botón de parada instantánea para cancelar, según especificaciones del fabricante, pero no suma descongelar ni recalentar. La [Liliana Tostler AT900](/producto/tostadora-liliana-tostler-at900-mla19479631) suma cancelar y descongelar. El [Atma To20Wp](/producto/tostadora-atma-to20wp-dos-rebanadas-color-blanco-mla20804912) tiene esas mismas dos funciones y además recalienta tostadas frías, la única de esta guía con esa función confirmada en su ficha oficial. La [Daewoo DST-6593](/producto/tostadora-electrica-4-panes-ranura-ancha-daewoo-dst-6593-color-negro-mla44327756), según reseñas reales (no la ficha oficial), también tendría descongelar y recalentar.` },
       { type: "h3", title: `3. ¿Marca reconocida o precio bajo?` },
       { type: "p", content: `La [Liliana Tostler AT900](/producto/tostadora-liliana-tostler-at900-mla19479631) y el [Atma To20Wp](/producto/tostadora-atma-to20wp-dos-rebanadas-color-blanco-mla20804912) de esta guía son marcas argentinas con buen respaldo de ventas y precio accesible. La [Philips HD2510/90](/producto/philips-tostadora-electrica-de-pan-650w-2-panes-6-ajustes-color-negro-hd251090-mla53972632) es la única de un fabricante global grande, a un precio bastante más alto.` },
       { type: "h3", title: `4. Cuidados básicos` },
@@ -25548,6 +26024,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía satélite tostadora-de-pan-precio — silo cocina
+  // Origen: Keyword Planner oficial, 2026-12-09. "precio tostadora
+  // electrica" (480/mes), "tostadora precio" (320/mes), "precio de
+  // tostadora" (320/mes), "precio tostadora de pan" (260/mes). GSC:
+  // datos escasos (cobertura <50% en 3 de 4 queries, NO VERIFICABLE), sin
+  // señal de canibalización. Catálogo real: 4 productos (el "5" de la
+  // cola es el falso positivo de siempre: un MLA del ogImage CDN URL).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // PILAR ventilador-de-pie — silo climatizacion, categoria "ventiladores-de-pie"
   // Origen: research de tendencias/keywords 2026-07-19, keyword
   // "ventilador de pie" (33.100/mes, Keyword Planner, estacional
@@ -25573,13 +26059,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     standfirst: `Un ventilador de pie va de {{precio:MLA19884110:k}} (el más vendido) a {{precio:MLA29273448:k}} (el de control remoto). La decisión real pasa por rating, control remoto y ruido declarado, no solo por precio. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA41606856", label: "Mejor elección general", labelColor: "green", tagline: "Peabody PE-VP1860N: el mejor calificado, con altura ajustable y 59 dB declarados" },
-      { productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", tagline: "Winco W118: 10.551 opiniones reales, el precio más bajo de esta guía" },
-      { productMlaId: "MLA29273448", label: "Con control remoto", labelColor: "blue", tagline: "Kanji Home: el único de esta guía con control remoto a precio medio" },
+      { productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", tagline: "Winco W118: {{reviews:MLA19884110}} opiniones reales, el precio más bajo de esta guía" },
+      { productMlaId: "MLA29273448", label: "Con control remoto", labelColor: "blue", tagline: "Kanji Home: el único de esta guía con control remoto" },
       { productMlaId: "MLA41701462", label: "Aspas de metal, 3 en 1", labelColor: "purple", tagline: "Liliana VP20K: pie, turbo y pared, con 2 años de garantía de fábrica" },
     ],
     intro: [
       `El ventilador de pie sigue siendo la forma más barata de refrescar un ambiente en Argentina: no consume ni una fracción de lo que gasta un aire acondicionado, y a diferencia del [ventilador de techo](/guias/climatizacion/ventilador-de-techo), se puede mover de habitación según haga falta. La decisión pasa por rating real, si trae control remoto y qué tan silencioso es en la práctica.`,
-      `En esta guía comparamos los ventiladores de pie más vendidos y mejor calificados de MercadoLibre Argentina, con las contras reales que cuentan los compradores: desde el armado hasta la base que puede rayar el piso.`,
+      `En esta guía comparamos los ventiladores de pie más vendidos y mejor calificados de MercadoLibre Argentina, con las contras reales que cuentan los compradores: desde el armado hasta la base que puede rayar el piso. Si lo que te importa es el precio, mirá nuestra guía de ventilador de pie: precio en Argentina. Y si el ruido es tu prioridad, tenés el detalle en ventilador de pie silencioso: cuál elegir.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_Q_NP_722461-MLA99925256413_112025-F.webp", alt: `Ventilador de pie Peabody PE-VP1860N, el mejor calificado de esta guía`, imageSize: "hero" },
@@ -25594,55 +26080,54 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Los mejores ventiladores de pie 2026`, id: "ranking" },
 
-      { type: "h3", title: `1. Peabody PE-VP1860N — mejor elección general` },
-      { type: "product-card", productMlaId: "MLA41606856", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `18 pulgadas, altura ajustable e inclinación. 59 dB de ruido declarado, el único dato concreto de la guía. 4.8 estrellas en 1.612 calificaciones.` },
-      { type: "p", content: `El mejor calificado de esta guía: 4.8 estrellas sobre 1.612 opiniones reales, y el único con un nivel de ruido declarado con precisión en su ficha técnica (59 dB). Suma altura ajustable, inclinación y rejilla extraíble, a alrededor de {{precio:MLA41606856:k}}.` },
+      { type: "h3", title: `1. Peabody PE-VP1860N: mejor elección general` },
+      { type: "product-card", productMlaId: "MLA41606856", label: "Mejor elección general", labelColor: "green", ranking: 1, description: `18 pulgadas, altura ajustable e inclinación. 59 dB de ruido declarado, el único dato concreto de la guía. {{rating:MLA41606856}} estrellas en {{reviews:MLA41606856}} calificaciones.` },
+      { type: "p", content: `El mejor calificado de esta guía: {{rating:MLA41606856}} estrellas sobre {{reviews:MLA41606856}} opiniones reales, y el único con un nivel de ruido declarado con precisión en su ficha técnica (59 dB). Suma altura ajustable, inclinación y rejilla extraíble, a alrededor de {{precio:MLA41606856:k}}.` },
       { type: "p", content: `La contra real: el armado es de los más criticados en las reseñas ("tenés q ser ingeniero en la nasa para armarlo", dice una), y al menos un comprador reportó una falla tras una temporada de uso.` },
       { type: "pull-quote", content: `"Tira una banda de aire en 1 y en 3 parece una turbina de avión, silencioso mal. Lo único tenés q ser ingeniero en la nasa para armarlo."`, attribution: `Opinión verificada en MercadoLibre` },
 
-      { type: "h3", title: `2. Winco W118 — el más vendido` },
-      { type: "product-card", productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", ranking: 2, description: `3 en 1 (mesa, pared y pie), 5 aspas de aluminio y función turbo. 4.5 estrellas en 10.551 calificaciones, el precio más bajo de la guía.` },
+      { type: "h3", title: `2. Winco W118: el más vendido` },
+      { type: "product-card", productMlaId: "MLA19884110", label: "El más vendido", labelColor: "slate", ranking: 2, description: `3 en 1 (mesa, pared y pie), 5 aspas de aluminio y función turbo. {{rating:MLA19884110}} estrellas en {{reviews:MLA19884110}} calificaciones, el precio más bajo de la guía.` },
       { type: "p", content: `Por lejos el más vendido de esta categoría en Argentina: {{reviews:MLA19884110}} calificaciones reales, más de cinco veces las del Peabody ({{reviews:MLA41606856}}). Suma función 3 en 1 (mesa, pared o pie) y modo turbo, a alrededor de {{precio:MLA19884110:k}}, el más barato de esta guía.` },
       { type: "p", content: `Las contras honestas: la propia ficha técnica lo declara "no silencioso" (aunque varias reseñas lo describen distinto, hay contradicción entre fuentes), sin altura ajustable y con un armado que varias reseñas describen como poco claro.` },
       { type: "pull-quote", content: `"Excelente!!! liviano, tira mucho viento!!! bien piola el viento!!! no es ruidoso!!!"`, attribution: `Opinión verificada en MercadoLibre` },
 
-      { type: "h3", title: `3. Kanji Home KJH-FH2012 — con control remoto` },
-      { type: "product-card", productMlaId: "MLA29273448", label: "Con control remoto", labelColor: "blue", ranking: 3, description: `20 pulgadas, único de la guía con control remoto incluido a precio medio. Timer y 1 año de garantía confirmados en el fabricante.` },
-      { type: "p", content: `El único de esta guía con control remoto incluido sin pagar el salto a un modelo premium, a alrededor de {{precio:MLA29273448:k}}. La página oficial de Kanji confirma además timer y 1 año de garantía, datos que la ficha de MercadoLibre no menciona.` },
+      { type: "h3", title: `3. Kanji Home KJH-FH2012: con control remoto` },
+      { type: "product-card", productMlaId: "MLA29273448", label: "Con control remoto", labelColor: "blue", ranking: 3, description: `20 pulgadas, único de la guía con control remoto incluido. Timer y 1 año de garantía confirmados en el fabricante.` },
+      { type: "p", content: `El único de esta guía con control remoto incluido, a alrededor de {{precio:MLA29273448:k}}. La página oficial de Kanji confirma además timer y 1 año de garantía, datos que la ficha de MercadoLibre no menciona.` },
       { type: "p", content: `La contra real: la base es de fundición y puede rayar pisos delicados según una reseña, y viene totalmente desarmado con instructivo flojo, igual que el resto de la categoría.` },
 
-      { type: "h3", title: `4. Liliana VP20K — aspas de metal, 3 en 1` },
-      { type: "product-card", productMlaId: "MLA41701462", label: "Aspas de metal, 3 en 1", labelColor: "purple", ranking: 4, description: `Formato pie, turbo y pared. Único de la guía con aspas de metal en vez de aluminio o plástico. 2 años de garantía de fábrica, confirmados en el sitio oficial de Liliana.` },
-      { type: "p", content: `El único ventilador de esta guía con aspas de metal en vez de aluminio o plástico, con formato turbo real y la garantía de fábrica más larga de la comparativa (2 años, confirmados en liliana.com.ar), a alrededor de {{precio:MLA41701462:k}}.` },
-      { type: "p", content: `Lo honesto: es de los más caros de esta guía, y la perilla para regular la velocidad está ubicada en el cabezal, una posición incómoda según más de una reseña.` },
+      { type: "h3", title: `4. Liliana VP20K: aspas de metal, 3 en 1` },
+      { type: "product-card", productMlaId: "MLA41701462", label: "Aspas de metal, 3 en 1", labelColor: "purple", ranking: 4, description: `Formato pie, turbo y pared. Su ficha declara aspas de metal, sin especificar el tipo (el Winco también usa un metal, el aluminio). 2 años de garantía de fábrica, confirmados en el sitio oficial de Liliana.` },
+      { type: "p", content: `Su ficha declara aspas de metal, sin especificar el tipo exacto (el Winco también usa un metal, aluminio; el resto de esta guía es de plástico). Suma también formato turbo real y la garantía de fábrica más larga de la comparativa (2 años, confirmados en liliana.com.ar), a alrededor de {{precio:MLA41701462:k}}.` },
+      { type: "p", content: `Lo honesto: compite en un rango de precio similar al del Peabody y el Kanji, que se cruza seguido entre los tres (más detalle en ventilador de pie: precio en Argentina), y la perilla para regular la velocidad está ubicada en el cabezal, una posición incómoda según más de una reseña.` },
 
       { type: "h2", title: `Tabla comparativa: rating, ruido y funciones`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Rating`, `Control remoto`, `Ideal para`], rows: [
-        [`[Peabody PE-VP1860N](https://meli.la/2P1uH4q)`, `{{precio:MLA41606856}}`, `4.8 (1.612)`, `No`, `El mejor calificado, con altura ajustable`],
-        [`[Winco W118](https://meli.la/2uhnx1r)`, `{{precio:MLA19884110}}`, `4.5 (10.551)`, `No`, `El más vendido, precio más bajo`],
-        [`[Kanji Home KJH-FH2012](https://meli.la/21YbCwr)`, `{{precio:MLA29273448}}`, `4.5 (376)`, `Sí`, `Control remoto a precio medio`],
-        [`[Liliana VP20K](https://meli.la/2WpWhbB)`, `{{precio:MLA41701462}}`, `4.6 (4.192)`, `No`, `Aspas de metal, formato 3 en 1`],
+        [`[Peabody PE-VP1860N](https://meli.la/2P1uH4q)`, `{{precio:MLA41606856}}`, `{{rating:MLA41606856}} ({{reviews:MLA41606856}})`, `No`, `El mejor calificado, con altura ajustable`],
+        [`[Winco W118](https://meli.la/2uhnx1r)`, `{{precio:MLA19884110}}`, `{{rating:MLA19884110}} ({{reviews:MLA19884110}})`, `No`, `El más vendido, precio más bajo`],
+        [`[Kanji Home KJH-FH2012](https://meli.la/21YbCwr)`, `{{precio:MLA29273448}}`, `{{rating:MLA29273448}} ({{reviews:MLA29273448}})`, `Sí`, `Control remoto`],
+        [`[Liliana VP20K](https://meli.la/2WpWhbB)`, `{{precio:MLA41701462}}`, `{{rating:MLA41701462}} ({{reviews:MLA41701462}})`, `No`, `Aspas de metal, formato 3 en 1`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu ventilador de pie`, id: "como-elegir" },
       { type: "h3", title: `¿Rating alto o volumen de reseñas?` },
       { type: "p", content: `Los cuatro de esta guía tienen entre 4.5 y 4.8 estrellas, una diferencia chica. Lo que más cambia es el volumen: el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) tiene {{reviews:MLA19884110}} opiniones, más de cinco veces las del [Peabody](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856) ({{reviews:MLA41606856}}) y mucho más que las {{reviews:MLA29273448}} del [Kanji](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448). Con más de 300 reseñas ya hay una base sólida para confiar en el rating; por debajo de eso, conviene leer los comentarios de texto antes de decidir.` },
       { type: "h3", title: `¿Control remoto o ahorro?` },
-      { type: "p", content: `Solo el [Kanji Home](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448) lo incluye entre estos cuatro, a un precio medio. Si el control remoto no es indispensable, el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) cubre lo esencial a un precio bastante menor.` },
+      { type: "p", content: `Solo el [Kanji Home](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448) lo incluye entre estos cuatro. Si el control remoto no es indispensable, el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) cubre lo esencial a un precio bastante menor.` },
       { type: "h3", title: `¿Aspas de plástico, aluminio o metal?` },
-      { type: "p", content: `Salvo el [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) (aluminio) y la [Liliana](/producto/ventilador-liliana-vp20k-3-en-1-de-pie-turbo-pared-20-3-aspas-metalicas-mla41701462) (metal), el resto de los modelos de esta guía son de plástico. La Liliana es la única con aspas de metal, lo que en teoría suma durabilidad frente al aluminio y al plástico. A cambio, es de las más caras de la guía.` },
+      { type: "p", content: `El [Winco](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110) tiene aspas de aluminio (también un metal), la [Liliana](/producto/ventilador-liliana-vp20k-3-en-1-de-pie-turbo-pared-20-3-aspas-metalicas-mla41701462) declara aspas de metal sin especificar el tipo, y el resto de los modelos de esta guía son de plástico. No hay evidencia de que el metal de la Liliana sea más durable que el aluminio: el aluminio también resiste bien. La diferencia real está en el precio: la Liliana compite en un rango similar al del Peabody y el Kanji, más alto que el Winco.` },
 
-      { type: "h2", title: `Cuánto cuesta un ventilador de pie en Argentina [julio 2026]`, id: "cuanto-cuesta" },
-      { type: "list", content: "Franjas de precio reales", items: [
-        `**Alrededor de {{precio:MLA19884110:k}}:** el [Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110), el más vendido y el más barato de esta guía.`,
-        `**Alrededor de {{precio:MLA41606856:k}} a {{precio:MLA29273448:k}}:** el [Peabody PE-VP1860N](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856) (mejor calificado) y el [Kanji Home](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448) (con control remoto).`,
-        `**Alrededor de {{precio:MLA41701462:k}}:** la [Liliana VP20K](/producto/ventilador-liliana-vp20k-3-en-1-de-pie-turbo-pared-20-3-aspas-metalicas-mla41701462), el más caro de esta guía, con aspas de metal y 2 años de garantía.`,
+      { type: "h2", title: `Cuánto cuesta un ventilador de pie en Argentina [diciembre 2026]`, id: "cuanto-cuesta" },
+      { type: "list", content: "Precios reales", items: [
+        `**Alrededor de {{precio:MLA19884110:k}}:** el [Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110), el más vendido y, con margen, el más barato de esta guía de forma consistente.`,
+        `**El Peabody PE-VP1860N (mejor calificado), el Kanji Home (con control remoto) y la Liliana VP20K (aspas de metal):** compiten en un rango de precio similar, más alto que el Winco, cuyo orden exacto cambia seguido entre los tres. El detalle completo por franja de precio está en ventilador de pie: precio en Argentina.`,
       ] },
 
       { type: "verdict", content: `Para la mayoría, el **[Peabody PE-VP1860N](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856)** es la compra más segura: el mejor rating de la guía, altura ajustable y un dato de ruido concreto que ningún otro modelo declara. Si el precio manda, el **[Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110)** tiene el mayor respaldo de compradores reales de Argentina en esta categoría. Si el control remoto pesa más que el precio, el **[Kanji Home KJH-FH2012](/producto/ventilador-de-pie-kanji-home-20-con-control-remoto-y-3-velocidades-mla29273448)**. Y si preferís aspas de metal con formato 3 en 1, la **[Liliana VP20K](/producto/ventilador-liliana-vp20k-3-en-1-de-pie-turbo-pared-20-3-aspas-metalicas-mla41701462)**.` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor ventilador de pie en Argentina?`, answer: `Para la mayoría, el [Peabody PE-VP1860N](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856): 4.8 estrellas, altura ajustable y 59 dB declarados. Si buscás el más vendido y más barato, el [Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110).` },
+      { question: `¿Cuál es el mejor ventilador de pie en Argentina?`, answer: `Para la mayoría, el [Peabody PE-VP1860N](/producto/ventilador-de-pie-peabody-pe-vp1860n-18-60w-3-paletas-estructura-negro-diametro-mla41606856): {{rating:MLA41606856}} estrellas, altura ajustable y 59 dB declarados. Si buscás el más vendido y más barato, el [Winco W118](/producto/ventilador-winco-3-en-1-de-mesa-de-pared-de-pie-w118-45-72-cm-50-hz-gris-celeste-mla19884110).` },
       { question: `¿Cuánto consume un ventilador de pie?`, answer: `Entre 60 y 110 W según el modelo de esta guía: una fracción de lo que consume un aire acondicionado. Es de las formas más baratas de refrescar un ambiente.` },
       { question: `¿Qué diferencia hay entre un ventilador de pie y uno de techo?`, answer: `El de pie se puede mover de habitación según haga falta y suele ser más barato; el [de techo](/guias/climatizacion/ventilador-de-techo) queda fijo pero cubre el ambiente completo sin ocupar piso. Si buscás cobertura permanente para un cuarto, el de techo rinde mejor; si necesitás flexibilidad, el de pie gana.` },
       { question: `¿Un ventilador de pie alcanza o conviene un aire acondicionado?`, answer: `Un ventilador mueve el aire, no lo enfría: baja la sensación térmica pero no la temperatura del ambiente. En un verano suave o de noche suele alcanzar, y consume una fracción de lo que consume un equipo de frío. Si las temperaturas de tu zona pasan holgadamente los 35 grados, ahí sí hace falta enfriar de verdad: comparamos los [aires acondicionados portátiles](/guias/climatizacion/aire-acondicionado-portatil), que no necesitan instalación fija.` },
@@ -25659,6 +26144,22 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para climatizar tu casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva ventilador-de-pie-precio — silo climatizacion, categoria "ventiladores-de-pie"
+  // Origen: expansión de silo single-guide (2026-12-09). Keyword Planner oficial:
+  // "ventilador de pie precio" 3.600/mes, "ventilador de pie barato" 390/mes.
+  // Sin fichas nuevas: usa los 4 productos ya existentes del pilar.
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva ventilador-de-pie-silencioso — silo climatizacion, categoria "ventiladores-de-pie"
+  // Origen: expansión de silo single-guide (2026-12-09). Keyword Planner oficial:
+  // "ventilador de pie silencioso" 720/mes. Enfoque de discrepancia honesta: solo
+  // el Peabody declara un dato de ruido concreto (59 dB); el Winco declara en su
+  // propia ficha "no silencioso" (con reseñas que lo contradicen); Kanji y Liliana
+  // no declaran ningún dato de ruido. No se inventa ningún número.
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva procesadora-de-alimentos — silo cocina, categoria "procesadoras"
@@ -26210,6 +26711,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva nebulizador-precio — satélite de precio del pilar
+  // nebulizador (silo salud-bienestar). Origen: research propio
+  // 2026-12-11. "nebulizador precio" 2.400/mes (pico 4.400/mes en
+  // invierno). Eje central: la capacidad no sube con el precio (el
+  // Omron NE-C801LA, 3er precio, tiene MENOS capacidad que los dos
+  // San-Up más baratos).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // Guía nueva tensiometro-digital — silo salud-bienestar,
   // categoria "tensiometros". Origen: research de silos flacos
   // 2026-07-19, keyword "tensiometro digital" (22.200/mes, Keyword
@@ -26230,8 +26740,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Tensiómetro digital: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene el **[Omron HEM-7142](/producto/omron-tensiometro-hem-7142-digital-automatico-de-brazo-color-blanco-mla24044627)** (alrededor de {{precio:MLA24044627:k}}): de brazo, la marca con más respaldo real ({{reviews:MLA24044627}} opiniones). Si buscás el precio más bajo, la [Coronet YK-BPW4](/producto/tensiometro-digital-de-muneca-medidor-de-presion-arterial-color-blanco-mla22255575), de muñeca. Si preferís la marca líder en formato compacto, el [Omron HEM-6124](/producto/tensiometro-digital-de-muneca-automatico-omron-hem-6124-gris-mla24111585). Y si querés que el tensiómetro te avise si el pulso fue irregular durante la medición, el [Microlife BP A200 AFIB](/producto/tensiometro-digital-de-brazo-microlife-bp-a200-afib-blanco-mla24533653).`,
     publishedDate: "2026-07-20",
-    updatedDate: "2026-11-02",
-    sitemapLastmod: "2026-11-02",
+    updatedDate: "2026-12-09",
+    sitemapLastmod: "2026-12-09",
     hasDisclosure: true,
     readingTime: 7,
     standfirst: `Un tensiómetro digital va de {{precio:MLA22255575:k}} (muñeca, el más económico) a {{precio:MLA24111585:k}} (muñeca, marca líder, el más caro de esta guía). La decisión real pasa por brazo o muñeca, y si necesitás una función especializada. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
@@ -26243,7 +26753,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     intro: [
       `El tensiómetro digital dejó de ser un aparato exclusivo del consultorio: cada vez más argentinos lo usan en casa para monitorear la presión con regularidad. La decisión real pasa por brazo o muñeca (el brazo suele preferirse como estándar) y si necesitás una función especializada como el aviso de pulso irregular durante la medición.`,
-      `En esta guía comparamos tensiómetros digitales vendidos en MercadoLibre Argentina, con datos técnicos objetivos de sus fichas y las contras reales que cuentan los compradores. Importante: esta guía no da consejo médico ni valida la precisión clínica de ningún modelo; consultá siempre con un profesional de la salud sobre tu monitoreo de presión arterial.`,
+      `En esta guía comparamos tensiómetros digitales vendidos en MercadoLibre Argentina, con datos técnicos objetivos de sus fichas y las contras reales que cuentan los compradores. Importante: esta guía no da consejo médico ni valida la precisión clínica de ningún modelo; consultá siempre con un profesional de la salud sobre tu monitoreo de presión arterial. Si lo que te importa es el precio, mirá nuestra guía de tensiómetro digital: precio en Argentina.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_Q_NP_866786-MLU72565713896_112023-F.webp", alt: `Tensiómetro digital de brazo Omron HEM-7142, la elección general de esta guía`, imageSize: "hero" },
@@ -26253,7 +26763,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los tensiómetros digitales con más ventas y opiniones reales en MercadoLibre Argentina. Reportamos solo datos técnicos objetivos de cada ficha (tipo, memoria, funciones declaradas); no validamos ni afirmamos precisión clínica de ningún modelo, y las citas de reseñas de profesionales de la salud se presentan como testimonios de compradores, no como recomendación médica del sitio. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
       { type: "h2", title: `¿Qué mirar antes de comprar un tensiómetro digital?`, id: "que-mirar" },
-      { type: "p", content: `Primero, **brazo o muñeca**: el brazo suele preferirse como estándar de medición; la muñeca es más compacta y barata. Segundo, la **tecnología de aviso de pulso irregular (PAD) declarada en ficha** no la tienen todos los modelos — si tu profesional de salud te indicó monitorear ese aspecto, es un dato a comparar. Tercero, la **memoria de mediciones** varía bastante entre modelos (14 a 200), útil si querés llevar un registro para compartir en tu próxima consulta.` },
+      { type: "p", content: `Primero, **brazo o muñeca**: el brazo suele preferirse como estándar de medición; la muñeca es más compacta y barata. Segundo, la **tecnología de aviso de pulso irregular (PAD) declarada en ficha** no la tienen todos los modelos: si tu profesional de salud te indicó monitorear ese aspecto, es un dato a comparar. Tercero, la **memoria de mediciones** varía bastante entre modelos (14 a 200), útil si querés llevar un registro para compartir en tu próxima consulta.` },
       { type: "p", content: `Un dato importante: ningún tensiómetro de esta guía reemplaza el diagnóstico de un profesional de la salud. Es una herramienta de monitoreo doméstico, no un dispositivo clínico.` },
 
       { type: "h2", title: `Los mejores tensiómetros digitales 2026`, id: "ranking" },
@@ -26314,6 +26824,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu salud en casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Satélite tensiometro-digital-precio — silo salud-bienestar,
+  // categoria "tensiometros". Origen: expansión de silos de un solo
+  // guide (silos-single-guide-expansion.md), 2026-12-09. Keyword
+  // "tensiometro digital precio" confirmada en Keyword Planner oficial
+  // (4.400/mes, HIGH) y en GSC (479 impresiones + variantes). Mismos 4
+  // productos del pilar (sin sumar catálogo nuevo). Se descartó un
+  // ángulo de marca (Omron) porque el pilar solo tiene 2 Omron, no
+  // alcanza profundidad de catálogo para un satélite propio.
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva termotanque-a-gas — silo agua-caliente, categoria
@@ -26419,6 +26940,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para el agua caliente de tu casa",
   },
+
+  // Guía satélite termotanque-a-gas-precio — silo agua-caliente
+  // Keyword validada: Ubersuggest "termotanque a gas precio" 390/mes estable +
+  // Keyword Planner "precio de termotanque a gas" 1.300/mes. Catálogo real 4
+  // (justo en el piso mínimo), sin canibalización (el pilar rankea hoy para la
+  // keyword principal, pos. 4 con cobertura de datos baja). Ángulos de mayor
+  // volumen descartados por catálogo insuficiente ("80/50 litros" sin producto
+  // de esa capacidad; "calefón a gas" excluiría al Sherman de acumulación,
+  // bajando el catálogo a 3).
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva cerradura-inteligente — silo seguridad, categoria
@@ -26636,6 +27166,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva cerradura-de-puerta-precio — silo seguridad, satélite
+  // del pilar cerradura-de-puerta. Origen: Prioridad 2 del backlog de
+  // expansión de silos, 2026-12-11. Demanda validada doble fuente:
+  // Ubersuggest 720/mes y Keyword Planner 720/mes (coinciden
+  // exactamente), muy por encima del piso ~300-400/mes. Catálogo: 5
+  // productos distintos ya en curated-products.ts.
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // Guía nueva smartwatch — silo tech, categoria "smartwatches".
   // Origen: research de silos flacos 2026-07-19 (2da tanda), keyword
   // "smartwatch" (33.100/mes, el mayor volumen del barrido, Keyword
@@ -26655,7 +27194,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     directAnswer: `Para la mayoría conviene el **[Xiaomi Redmi Watch 5 Lite](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227)** (alrededor de {{precio:MLA42520227:k}}): el 1° más vendido de la categoría en MercadoLibre Argentina, con GPS real. Si buscás el más económico, el **[JD Venecia Sport](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337)**. Si priorizás la mayor cantidad de funciones, el **[Amazfit Bip 6](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650)**, con asistente de voz por IA. Si tu prioridad es no cargarlo casi nunca, el **[Haylou Solar LS05S](/producto/smartwatch-haylou-solar-ls05s-reloj-inteligente-con-bateria-de-15-dias-mla24530447)**, con 15 días de batería declarados. Y si querés pagar sin contacto desde la muñeca (y tenés Android), el **[Samsung Galaxy Watch7](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572)**, el único de esta guía con NFC real.`,
     publishedDate: "2026-07-22",
     updatedDate: "2026-11-02",
-    sitemapLastmod: "2026-11-02",
+    sitemapLastmod: "2026-12-04",
     hasDisclosure: true,
     readingTime: 10,
     standfirst: `Un smartwatch va de {{precio:MLA26666337:k}} (el más económico) a {{precio:MLA38058572:k}} (con NFC). La diferencia real no es solo el precio: es si tiene GPS real (sin depender del celular), cuánta batería dura de verdad, si paga sin contacto, y qué sensores están confirmados por el fabricante. Comparamos 5 con precios reales de MercadoLibre Argentina, evitando los clones genéricos con claims de salud sin certificar.`,
@@ -26723,13 +27262,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cómo elegir tu smartwatch`, id: "como-elegir" },
       { type: "h3", title: `¿Necesitás GPS real?` },
-      { type: "p", content: `Si corrés o andas en bici sin el celular, necesitás GPS real integrado, como el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227), el [Amazfit](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) o el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) de esta guía, este último con GPS de doble frecuencia. El [JD Venecia](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337) y el [Haylou](/producto/smartwatch-haylou-solar-ls05s-reloj-inteligente-con-bateria-de-15-dias-mla24530447) no lo tienen.` },
+      { type: "p", content: `Si corrés o andas en bici sin el celular, necesitás GPS real integrado, como el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227), el [Amazfit](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) o el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) de esta guía, este último con GPS de doble frecuencia. El [JD Venecia](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337) y el [Haylou](/producto/smartwatch-haylou-solar-ls05s-reloj-inteligente-con-bateria-de-15-dias-mla24530447) no lo tienen. Si el GPS es tu prioridad, comparamos seis relojes con GPS integrado, Garmin incluidos, en nuestra guía de smartwatch con GPS.` },
       { type: "h3", title: `¿Tenés Android o iPhone?` },
       { type: "p", content: `El [Samsung Galaxy Watch7](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) de esta guía solo funciona con Android 11 o superior: si tenés iPhone, quedás afuera directamente. Las otras 4 opciones funcionan con Android e iOS.` },
       { type: "h3", title: `¿Cuánto tiempo querés pasar sin cargarlo?` },
       { type: "p", content: `Si te olvidás de cargar dispositivos, el [Haylou Solar](/producto/smartwatch-haylou-solar-ls05s-reloj-inteligente-con-bateria-de-15-dias-mla24530447) (15 días) o el [Amazfit Bip 6](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) (2 semanas confirmadas) de esta guía rinden muchísimo mejor que el resto. El [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) es el más débil acá: hasta 40 horas según la web oficial, menos de 2 días.` },
       { type: "h3", title: `¿Confiás en las mediciones de salud?` },
       { type: "p", content: `Ningún smartwatch de esta guía reemplaza un control médico. Desconfiá de cualquier función (presión arterial, por ejemplo) que no esté confirmada como sensor dedicado en la web oficial del fabricante, como pasa con el [JD Venecia](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337) y, en rigor, también con el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572): la ficha de MercadoLibre lo lista, pero la propia web de Samsung no muestra un sensor de presión arterial en su tabla de especificaciones.` },
+      { type: "h3", title: `¿Lo vas a usar para nadar?` },
+      { type: "p", content: `Para nadar hace falta una resistencia de 5 ATM o más: IP68 solo no es una certificación pensada para nadar. En esta guía, el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227) declara 50 m de resistencia, el [Amazfit Bip 6](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) 5 ATM y el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) IP68 y 5 ATM; el [JD Venecia](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337) y el [Haylou](/producto/smartwatch-haylou-solar-ls05s-reloj-inteligente-con-bateria-de-15-dias-mla24530447) solo declaran IP68. Lo explicamos a fondo en nuestra guía de smartwatch sumergible.` },
 
       { type: "h2", title: `Samsung Galaxy Watch7 vs Xiaomi Redmi Watch 5 Lite: comparación técnica`, id: "samsung-vs-xiaomi" },
       { type: "p", content: `Estos son los dos con GPS real más completos de esta guía, así que vale la pena compararlos punto por punto. Los datos de esta sección salen de las webs oficiales de [Samsung](https://www.samsung.com/co/watches/galaxy-watch/galaxy-watch7-44mm-green-bluetooth-sm-l310nzgalta/) y [Xiaomi](https://www.mi.com/es/product/redmi-watch-5-lite/specs/), no solo de la ficha de MercadoLibre, para llegar a un nivel de detalle que la publicación de venta no da.` },
@@ -26775,7 +27316,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Cuál es el mejor smartwatch en Argentina?`, answer: `Para la mayoría, el [Xiaomi Redmi Watch 5 Lite](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227): el 1° más vendido de la categoría en MercadoLibre Argentina, con GPS real integrado.` },
       { question: `¿Los smartwatches miden la presión arterial con precisión?`, answer: `No de forma confiable. La mayoría de los productos de esta guía ni siquiera tienen ese sensor confirmado por el fabricante. El [Samsung Galaxy Watch7](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) sí lo lista en su ficha oficial, pero es una medición de bienestar, no una función médica certificada. Si tu ficha menciona compradores que la usan sin confirmación oficial (como el [JD Venecia](/producto/smartwatch-jd-venecia-sport-bluetooth-llamadas-pantalla-1-96-tactil-malla-color-mla26666337)), tratalo como orientativo, no como un dato de salud.` },
       { question: `¿Cuánto dura la batería en uso real?`, answer: `Depende del modelo y de cuánto uses GPS y Bluetooth conectado. El [Amazfit Bip 6](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) tiene su batería de 2 semanas confirmada por reseñas reales; el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227) baja de 18 días declarados a 7-15 en uso real. El [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) es el más corto de esta guía: hasta 40 horas según su web oficial, menos de 2 días.` },
-      { question: `¿Necesito GPS en el reloj o alcanza con el del celular?`, answer: `Si entrenás sin llevar el celular, necesitás GPS real integrado, como el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227), el [Amazfit](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) o el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) de esta guía.` },
+      { question: `¿Necesito GPS en el reloj o alcanza con el del celular?`, answer: `Si entrenás sin llevar el celular, necesitás GPS real integrado, como el [Xiaomi](/producto/smartwatch-xiaomi-redmi-5-lite-1-96-negro-mla42520227), el [Amazfit](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650) o el [Samsung](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572) de esta guía. Las horas de GPS que declara cada uno, junto con tres Garmin, están en nuestra guía de smartwatch con GPS.` },
       { question: `¿Cuál smartwatch de esta guía tiene NFC para pagar sin contacto?`, answer: `Solo el [Samsung Galaxy Watch7](/producto/reloj-inteligente-samsung-galaxy-watch7-de-44-mm-con-bluetooth-galaxy-ai-pantall-mla38058572), confirmado por reseñas reales. Ninguna de las otras 4 opciones de esta guía tiene NFC, ni siquiera el [Amazfit Bip 6](/producto/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-1-97-color-negro-mla57802650), que es la segunda más cara.` },
       { question: `¿Por qué evitaron los smartwatches tipo "X8 Ultra" o "S8 Ultra"?`, answer: `Son clones genéricos sin marca trazable que imitan el diseño de un Apple Watch, frecuentemente con claims de salud (medición de glucosa, precisión clínica) que ningún fabricante certifica. Esta guía prioriza marcas identificables.` },
       { question: `¿Recomiendan algún anillo inteligente (Oura Ring)?`, answer: `El Oura Ring es el más conocido, pero en Argentina su stock va y viene: al momento de escribir esto está agotado otra vez. El [Amazfit Helio Ring](/producto/anillo-inteligente-amazfit-helio-ring-titanio-talle-10-mla58202122) y el [Ignix K3](/producto/anillo-inteligente-smart-ring-ignix-k3-titanio-5-atm-mla2177777792) sí tienen stock real hoy, y son los que comparamos en detalle en nuestra [guía de anillos inteligentes](/guias/tech/anillo-inteligente), con precio, batería, resistencia al agua y talles disponibles. Se venden por talle de anillo: medí el dedo antes de comprar. Si preferís medir sueño y recuperación sin pantalla pero con una base de reseñas más grande detrás, la opción sigue siendo el [WHOOP 5.0 Peak](/producto/whoop-5-0-peak-pulsera-inteligente-para-salud-y-rendimiento-mla60036543).` },
@@ -26789,6 +27330,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más tech para tu día a día",
   },
+
+  // SATÉLITE smartwatch-con-gps (silo tech, pilar: smartwatch). Creada
+  // 2026-12-04 en modo CREAR de optimizador-guias-pv. Keyword Planner AR:
+  // "smartwatch con gps" 260, "smartwatch gps" 140, "smartwatch con gps
+  // integrado" 140, "reloj inteligente con gps" 90. Solo productos del
+  // catálogo con GPS integrado confirmado (3 del pilar + 3 de reloj-garmin).
+
+  // SATÉLITE smartwatch-sumergible (silo tech, pilar: smartwatch). Creada
+  // 2026-12-04 en modo CREAR de optimizador-guias-pv. Keyword Planner AR:
+  // "reloj para natacion" 390, "smartwatch sumergible" 260, "reloj
+  // natacion" 140, "reloj para nadar" 110, "reloj inteligente sumergible"
+  // 110, "reloj smartwatch sumergible" 110, "smartwatch para natacion" 90.
+
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva reloj-garmin — silo tech, categoria "relojes-garmin".
@@ -27043,6 +27597,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para tu hidratación diaria",
   },
 
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva parrilla-electrica — silo cocina, categoria
   // "parrillas-electricas". Origen: research de silos flacos
@@ -27202,7 +27757,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. Hikvision AXHome — monitoreo por app` },
       { type: "product-card", productMlaId: "MLA43987591", label: "Monitoreo por app", labelColor: "blue", ranking: 3, description: `16 zonas, WiFi + 4G, ecosistema Hik-Connect. 4.6 estrellas, marca global reconocida en seguridad.` },
       { type: "p", content: `La opción con el respaldo de marca más grande de esta guía, a alrededor de {{precio:MLA43987591:k}}, la más cara de la comparativa.` },
-      { type: "p", content: `Lo honesto: el paso a la red 4G no es automático si se corta el WiFi, según 2 reseñas reales independientes.` },
+      { type: "p", content: `Lo honesto: según una reseña real, el paso a la red 4G no es automático si se corta el WiFi; otra reseña real todavía no probó ese escenario. Conviene probarlo apenas instalada, no asumirlo.` },
 
       { type: "h3", title: `4. Sensor solar Tuya CT80WR — para exterior sin central` },
       { type: "product-card", productMlaId: "MLA45993557", label: "Para exterior sin central", labelColor: "purple", ranking: 4, description: `Sensor + sirena + panel solar todo-en-uno, sin central. 4.4 estrellas, resistente a la intemperie.` },
@@ -27246,6 +27801,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para la seguridad de tu casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía satélite alarma-para-casa-precio — silo seguridad
+  // Origen: Keyword Planner oficial, 2026-12-09. "alarma para casa precio"
+  // + variantes (260/mes), "precio de alarmas para casa" (170/mes). Sin
+  // canibalización: gsc.py query-pages confirma que solo el pilar rankea
+  // hoy para estas queries, en posición floja (12-16, 0 clicks). Catálogo
+  // real: 4 productos (el "5" de la cola de prioridades es el falso
+  // positivo de siempre: un MLA dentro de la URL de imagen del ogImage).
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva bombilla-de-mate — silo bebidas-termicas, categoria
@@ -27595,6 +28160,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía nueva calefon-electrico-precio — satélite de precio del pilar
+  // calefon-electrico (silo agua-caliente). Origen: research propio
+  // 2026-12-11. "calefon electrico precio" 1.000-1.900/mes (pico invierno
+  // 2.900/mes). Eje central: la potencia no sube con el precio en el
+  // escalón 2→3 (la Diluvio MAX, de acero inoxidable, tiene MENOS
+  // potencia que las dos opciones más baratas, de plástico).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // Guía nueva termometro-digital — silo salud-bienestar, categoria
   // "termometros-digitales". Origen: research de silos flacos
   // 2026-07-19 (3ra tanda), keyword "termómetro digital" (9.900/mes,
@@ -27700,6 +28274,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu salud en casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva termometro-digital-precio — satélite de precio del
+  // pilar termometro-digital (silo salud-bienestar). Origen: research
+  // de a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // "termometro digital precio" 1.000/mes. Eje central: la
+  // certificación ANMAT declarada no sube con el precio (solo
+  // Citizen la declara en ficha técnica; Lepu la declara solo en la
+  // descripción del vendedor, distinción que se mantiene explícita).
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva dia-del-nino-argentina — silo nuevo "juguetes"
@@ -28632,11 +29216,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Bicicleta rodado 29: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene la **[Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468)** (alrededor de {{precio:MLA48478468:k}}): la más vendida por lejos, con {{reviews:MLA48478468}} calificaciones reales. Si priorizás precio, la **[Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437)** (alrededor de {{precio:MLA74126437:k}}), la más barata y con buena calificación. Para el mejor respaldo con rating alto, la **[Alpina 1.0 Pro](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398)**. Y para la más liviana, la **[SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959)** (aluminio, 16 kg).`,
     publishedDate: "2026-08-05",
-    updatedDate: "2026-11-10",
-    sitemapLastmod: "2026-11-10",
+    updatedDate: "2026-12-09",
+    sitemapLastmod: "2026-12-09",
     hasDisclosure: true,
     readingTime: 10,
-    standfirst: `Una bicicleta rodado 29 va de {{precio:MLA74126437:k}} (la más barata de esta comparativa) a {{precio:MLA62903959:k}} (la más cara). Comparamos 6 mountain bikes rodado 29 reales de MercadoLibre Argentina por precio, respaldo de reseñas y componentes de verdad (no lo que dice el título), con contras honestos incluidos.`,
+    standfirst: `Una bicicleta rodado 29 va de {{precio:MLA74126437:k}} (la más barata de esta comparativa) a {{precio:MLA63460526:k}} (la más cara). Comparamos 6 mountain bikes rodado 29 reales de MercadoLibre Argentina por precio, respaldo de reseñas y componentes de verdad (no lo que dice el título), con contras honestos incluidos.`,
     quickPicks: [
       { productMlaId: "MLA48478468", label: "La más elegida", labelColor: "green", tagline: "Overtech R29 Q5: {{reviews:MLA48478468}} calificaciones, lejos la más vendida de esta comparativa" },
       { productMlaId: "MLA61732398", label: "Mejor rating con respaldo", labelColor: "blue", tagline: "Alpina 1.0 Pro: {{rating:MLA61732398}} estrellas en {{reviews:MLA61732398}} opiniones, precio medio" },
@@ -28655,7 +29239,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos bicicletas rodado 29 con ventas reales en MercadoLibre Argentina, verificadas en vivo. Las ordenamos por lo que define la compra: **respaldo de reseñas** (no solo la nota, sino cuántas opiniones la sostienen), **componentes reales** cruzados contra la ficha técnica (no el título) y **precio**. Las calificaciones citadas son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
       { type: "h2", title: `Qué mirar antes de comprar una bicicleta rodado 29`, id: "que-mirar" },
-      { type: "p", content: `**Cuadro de acero o de aluminio.** El acero es más pesado (16-20 kg en esta comparativa, según la construcción) pero más barato; el aluminio pesa menos (16 kg) pero cuesta un poco más. Para uso urbano o recreativo el acero cumple perfecto; si vas a subirla escaleras o cargarla seguido, el peso se nota.` },
+      { type: "p", content: `**Cuadro de acero o de aluminio.** El acero es más pesado (16-20 kg en esta comparativa, según la construcción); el aluminio pesa menos (16 kg). El precio entre los dos materiales no sigue una regla fija y se mueve: conviene revisarlo antes de comprar en vez de asumir que uno siempre cuesta más que el otro. Para uso urbano o recreativo el acero cumple perfecto; si vas a subirla escaleras o cargarla seguido, el peso se nota.` },
       { type: "p", content: `**El cambio de velocidades, con cuidado.** Varios títulos de esta categoría mencionan "Shimano", pero la ficha técnica suele mostrar que solo una pieza es de esa marca (o ninguna); el resto es de un fabricante genérico (Sunrun, Trioblade, LTWOO). Incluso hay casos donde el vendedor declara varias marcas posibles según el stock disponible. No es necesariamente un problema, pero conviene saberlo antes de pagar de más esperando un grupo Shimano completo.` },
       { type: "p", content: `**Peso máximo soportado.** Varía entre 115 y 125 kg según el modelo en esta comparativa. Si estás cerca del límite, confirmalo antes de comprar.` },
       { type: "callout", calloutVariant: "note", calloutTitle: "Todas requieren armado", content: `Las 6 bicicletas de esta comparativa llegan desarmadas (rueda delantera, pedales y algunos ajustes por hacer). Algunas incluyen manual y otras no; revisá la ficha técnica de cada producto si preferís pagarle el armado a un mecánico.` },
@@ -28676,12 +29260,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `3. SLP 5 Pro — cambio trasero Shimano confirmado` },
       { type: "product-card", productMlaId: "MLA63460526", label: "Cambio Shimano confirmado", labelColor: "slate", ranking: 3, description: `Cuadro de acero con cambio trasero Shimano Tourney TZ31, marca fija y confirmada. {{rating:MLA63460526}} estrellas en {{reviews:MLA63460526}} calificaciones, la tercera base de reseñas más grande del grupo.` },
-      { type: "p", content: `La [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) trae **cambio trasero Shimano Tourney TZ31**, una marca fija y confirmada, en un cuadro de acero a un precio intermedio de esta comparativa (alrededor de {{precio:MLA63460526:k}}). Tiene {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas, la tercera base de reseñas más grande de esta comparativa.` },
+      { type: "p", content: `La [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) trae **cambio trasero Shimano Tourney TZ31**, una marca fija y confirmada, en un cuadro de acero, hoy al precio más alto de esta comparativa (alrededor de {{precio:MLA63460526:k}}). Tiene {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas, la tercera base de reseñas más grande de esta comparativa.` },
       { type: "p", content: `Lo honesto: el cambio **delantero** es SLP 3x7, marca propia del fabricante, no Shimano; solo el trasero lleva esa marca. Al ser de cuadro de acero, pesa 19 kg, 3 kg más que su hermana de aluminio, la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959), con el mismo cambio trasero.` },
 
       { type: "h3", title: `4. SLP 10 Pro — la más liviana` },
       { type: "product-card", productMlaId: "MLA62903959", label: "La más liviana", labelColor: "purple", ranking: 4, description: `Cuadro de aluminio, 16 kg, empata como la más liviana de esta comparativa pero es la única de aluminio. Mismo cambio trasero Shimano Tourney TZ31 que su hermana de acero. {{rating:MLA62903959}} estrellas en {{reviews:MLA62903959}} calificaciones.` },
-      { type: "p", content: `La [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959) empata con la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) como la más liviana de esta comparativa gracias a su **cuadro de aluminio (16 kg)**, pero es la única con ese material (la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) es de acero). Comparte el mismo cambio trasero Shimano Tourney TZ31 que la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526). Reseñas confirman uso de hasta 120 km semanales sin problemas mayores, a alrededor de {{precio:MLA62903959:k}}, la más cara de las 6.` },
+      { type: "p", content: `La [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959) empata con la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) como la más liviana de esta comparativa gracias a su **cuadro de aluminio (16 kg)**, pero es la única con ese material (la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) es de acero). Comparte el mismo cambio trasero Shimano Tourney TZ31 que la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526). Reseñas confirman uso de hasta 120 km semanales sin problemas mayores, a alrededor de {{precio:MLA62903959:k}}.` },
       { type: "p", content: `Lo honesto: varias reseñas avisan que los pedales de plástico de fábrica son de baja duración ("no te van a durar ni un mes") y que los cambios suelen llegar mal regulados, por lo que conviene ajustarlos antes de salir a rodar largo.` },
       { type: "pull-quote", content: `"Por el precio es excelente, aunque vino con pedales de plastico de esos que no te van a durar ni un mes (recomendable cambiarlos rapido para evitar accidentes) y mandar a que te regulen todo porque los cambios estan mal regulado."`, attribution: `Comprador verificado en MercadoLibre, opinión con 33 votos útiles` },
 
@@ -28714,27 +29298,27 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. El cambio de velocidades real, no el del título` },
       { type: "p", content: `Si te importa específicamente tener Shimano confirmado, la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) y la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959) traen Shimano Tourney TZ31 fijo en el cambio trasero. La [Overtech](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468) también tiene Shimano trasero (TY21), pero el delantero es genérico. La [Ghepard](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437) tiene manijas Shimano, sin confirmar la marca de los cambios en sí. La [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) declara varias marcas posibles según stock. La [Alpina](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398) usa Trioblade en ambos, sin marca Shimano.` },
 
-      { type: "h2", title: `Cuánto cuesta una bicicleta rodado 29 [noviembre 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta una bicicleta rodado 29 [diciembre 2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA74126437:k}}:** la más barata, la [Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437).`,
         `**Alrededor de {{precio:MLA61732398:k}}:** mejor rating con respaldo grande, la [Alpina 1.0 Pro](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398).`,
         `**Alrededor de {{precio:MLA48478468:k}}:** la más vendida, la [Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468).`,
-        `**Alrededor de {{precio:MLA63460526:k}}:** cambio Shimano trasero confirmado, la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526).`,
+        `**Alrededor de {{precio:MLA62903959:k}}:** la más liviana de cuadro de aluminio, la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959).`,
         `**Alrededor de {{precio:MLA1114038122:k}}:** la más liviana de cuadro de acero, la [Fire Bird Firebird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122).`,
-        `**Alrededor de {{precio:MLA62903959:k}}:** la más liviana (aluminio) y la más cara de esta comparativa, la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959).`,
+        `**Alrededor de {{precio:MLA63460526:k}}:** cambio Shimano trasero confirmado y hoy la más cara de esta comparativa, la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526).`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál bicicleta rodado 29 comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la **mayoría**, la **[Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468)**: lejos la más vendida y con el respaldo de reseñas más grande de la categoría. Si priorizás **precio**, la **[Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437)**, la más barata y ya con buen respaldo de reseñas. Para **rating alto con respaldo grande**, la **[Alpina 1.0 Pro](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398)**. Si te importa el **cambio Shimano confirmado** sin pagar el extra del aluminio, la **[SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526)**. Y si el **peso** es tu prioridad, la **[SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959)** de aluminio (empatada con la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) en 16 kg, aunque es la más cara de las 6). El error a evitar: dar por sentado que "dice Shimano" significa grupo completo Shimano, cuando en la mayoría de esta comparativa solo una pieza (o ninguna) lleva esa marca.` },
+      { type: "verdict", content: `Para la **mayoría**, la **[Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468)**: lejos la más vendida y con el respaldo de reseñas más grande de la categoría. Si priorizás **precio**, la **[Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437)**, la más barata y ya con buen respaldo de reseñas. Para **rating alto con respaldo grande**, la **[Alpina 1.0 Pro](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398)**. Si te importa el **cambio Shimano confirmado** en cuadro de acero, la **[SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526)**. Y si el **peso** es tu prioridad, la **[SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959)** de aluminio (empatada con la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) en 16 kg). El error a evitar: dar por sentado que "dice Shimano" significa grupo completo Shimano, cuando en la mayoría de esta comparativa solo una pieza (o ninguna) lleva esa marca.` },
     ],
     faq: [
       { question: `¿Cuál es la mejor bicicleta rodado 29 en Argentina?`, answer: `Por respaldo de reseñas, la [Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468): {{rating:MLA48478468}} estrellas en {{reviews:MLA48478468}} calificaciones, lejos la más vendida de esta comparativa. Si priorizás precio, la [Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437) ({{rating:MLA74126437}} estrellas, la más barata, ya con buen respaldo de reseñas).` },
       { question: `¿Las bicicletas rodado 29 de esta guía tienen cambio Shimano?`, answer: `Depende del modelo. La [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) y la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959) tienen Shimano Tourney TZ31 confirmado en el cambio trasero. La [Overtech](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468) tiene Shimano TY21 trasero, pero el delantero es genérico (Sunrun). La [Ghepard](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437) tiene manijas Shimano sin confirmar los cambios. La [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) declara varias marcas posibles según stock. La [Alpina](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398) no usa Shimano en ninguna pieza.` },
-      { question: `¿Qué diferencia hay entre cuadro de acero y de aluminio?`, answer: `El acero es más pesado en general (17-20 kg en esta comparativa), aunque la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) logra 16 kg en acero; el aluminio pesa menos (16 kg, caso de la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959)) pero cuesta un poco más y no se oxida. Para uso normal el acero cumple igual de bien.` },
+      { question: `¿Qué diferencia hay entre cuadro de acero y de aluminio?`, answer: `El acero es más pesado en general (17-20 kg en esta comparativa), aunque la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122) logra 16 kg en acero; el aluminio pesa menos (16 kg, caso de la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959)) y el cuadro no se oxida. El precio entre los dos materiales no sigue una regla fija: conviene revisarlo antes de comprar. Para uso normal el acero cumple igual de bien.` },
       { question: `¿Cuánto peso soportan estas bicicletas rodado 29?`, answer: `Varía entre 115 kg (la [Alpina 1.0 Pro](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398), el límite más bajo) y 125 kg (la [Overtech R29 Q5](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468), el máximo de esta comparativa). El resto soporta 120 kg.` },
       { question: `¿Llegan armadas?`, answer: `No, las 6 bicicletas de esta comparativa requieren armado (rueda delantera, pedales y ajustes) según su ficha técnica. Incluyen manual la [Alpina](/producto/bicicleta-alpina-mtb-mountain-bike-1-0-rodado-29-21-velocidades-negro-rojo-talle-mla61732398), la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) y la [SLP 10 Pro](/producto/bicicleta-slp-10-mtb-aluminio-rodado-29-freno-disco-negro-amarillo-talle-18-mla62903959); no lo incluyen la [Overtech](/producto/bicicleta-mtb-overtech-r29-q5-21v-freno-a-disco-negro-rojo-talle-l-mla48478468), la [Ghepard](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437) ni la [Fire Bird](/producto/bicicleta-mountain-bike-fire-bird-rodado-29-ltwoo-mla1114038122).` },
       { question: `¿Cuál es la bicicleta rodado 29 más barata de esta guía?`, answer: `La [Ghepard X 1.0 Gen6](/producto/bicicleta-mtb-ghepard-x-1-0-gen6-rodado-29-21v-disco-mecanico-negro-talle-m-mla74126437), a alrededor de {{precio:MLA74126437:k}}, con {{rating:MLA74126437}} estrellas y ya {{reviews:MLA74126437}} calificaciones (creció mucho desde las 90 que tenía al publicarse esta guía).` },
-      { question: `¿Vale la pena pagar más por la SLP 10 Pro de aluminio?`, answer: `Si el peso te importa y preferís aluminio (no se oxida como el acero), sí. Si no vas a cargarla seguido, la [SLP 5 Pro](/producto/bicicleta-mtb-slp-5-pro-rodado-29-21v-disco-mecanico-acero-negro-amarillo-talle-mla63460526) tiene el mismo cambio trasero Shimano Tourney TZ31 por menos plata, solo que en cuadro de acero (3 kg más).` },
+      { question: `¿Vale la pena la SLP 10 Pro de aluminio en vez de la SLP 5 Pro de acero?`, answer: `Si el peso te importa y preferís que el cuadro no se oxide, sí: la SLP 10 Pro pesa 3 kg menos. El precio entre las dos hoy es parecido (conviene revisarlo antes de comprar), así que no es una decisión de ahorrar plata sino de qué material preferís. Las dos traen el mismo cambio trasero Shimano Tourney TZ31. El detalle completo está en nuestra comparativa de bicicleta SLP rodado 29.` },
     ],
     internalLinks: [
       { label: "Ver toda la categoría Movilidad", href: "/categoria/movilidad" },
@@ -28744,6 +29328,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de movilidad",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // SATÉLITE bicicleta-rodado-29-precio (silo movilidad, pilar: bicicleta-rodado-29)
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
+  // SATÉLITE bicicleta-slp-rodado-29 (silo movilidad, pilar: bicicleta-rodado-29)
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // PILAR bicicleta rodado 26 — silo movilidad, diseño best-of (ver docs/guias.md)
@@ -28868,6 +29460,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de movilidad",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva bicicleta-rodado-26-precio — silo movilidad, satélite
+  // del pilar bicicleta-rodado-26. Origen: Prioridad 2 del backlog de
+  // expansión de silos, 2026-12-11. Demanda validada doble fuente
+  // (borderline, tomada como sostiene): Ubersuggest 320/mes, Keyword
+  // Planner 260/mes. Catálogo: 6 productos distintos ya en
+  // curated-products.ts.
+  // ─────────────────────────────────────────────────────────
+
   {
     slug: "monopatin-electrico",
     category: "monopatines",
@@ -28882,7 +29484,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Monopatín eléctrico: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene el **[Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952)** (alrededor de {{precio:MLA49998952:k}}): la mayor base de reseñas de esta comparativa y hoy también el más barato entre las opciones para adultos. Para marca internacional, el **[Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626)**. Para mayor autonomía y soporte de peso, el **[Daihatsu V200](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728)** (35 km declarados, 120 kg). Y si querés el mejor rating con buen respaldo, el **[Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780)**.`,
     publishedDate: "2026-08-06",
-    updatedDate: "2026-11-30",
+    updatedDate: "2026-12-09",
     hasDisclosure: true,
     readingTime: 10,
     standfirst: `Un monopatín eléctrico va de {{precio:MLA49998952:k}} (el más barato entre las opciones para adultos de esta comparativa) a {{precio:MLA57835728:k}} (el más caro). Comparamos monopatines eléctricos reales de MercadoLibre Argentina por precio, respaldo de reseñas y autonomía verificada contra reseñas de compradores (no solo lo que dice el título), con contras honestos incluidos.`,
@@ -28890,11 +29492,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { productMlaId: "MLA49998952", label: "La más elegida", labelColor: "green", tagline: "Gadnic KINGS221: la mayor base de reseñas de esta comparativa, y hoy también la más barata entre las opciones para adultos" },
       { productMlaId: "MLA68036626", label: "Marca internacional", labelColor: "blue", tagline: "Xiaomi 6 Lite: la marca global de electrónica de consumo más reconocible de esta comparativa, doble suspensión" },
       { productMlaId: "MLA57835728", label: "Mayor autonomía", labelColor: "purple", tagline: "Daihatsu V200: 35 km de autonomía y 120 kg de soporte de peso declarados, el máximo de esta comparativa" },
-      { productMlaId: "MLA35313780", label: "Mejor rating con respaldo", labelColor: "amber", tagline: "Logus L7: empata el mejor rating de esta comparativa, con buen respaldo de reseñas" },
+      { productMlaId: "MLA35313780", label: "Mejor rating con respaldo", labelColor: "amber", tagline: "Logus L7: empata con el Xiaomi el mejor rating entre las opciones con volumen real de reseñas de esta comparativa" },
     ],
     intro: [
       `El **monopatín eléctrico** es la alternativa más elegida para moverse distancias cortas en ciudad en Argentina: no necesita licencia de conducir en la mayoría de los municipios, se guarda plegado y evita el tránsito. Antes de salir a la calle con uno, conviene revisar la normativa de circulación de tu municipio (velocidad máxima permitida, uso de casco, por dónde puede circular), algo que varía según la ciudad.`,
       `Comparamos los monopatines eléctricos con publicación activa y buen respaldo de reseñas en MercadoLibre Argentina, por precio, respaldo de reseñas (no solo la nota, sino cuántos compradores la sostienen) y autonomía real cruzada contra lo que reportan las reseñas, no solo lo que promete el título. Un dato honesto de entrada: la autonomía y la velocidad máxima declaradas en la ficha no siempre coinciden con lo que reportan los compradores reales, sobre todo con la luz prendida o a velocidad máxima. Lo aclaramos producto por producto.`,
+      `Si lo que te importa es el precio, mirá nuestra guía de monopatín eléctrico: precio en Argentina. Y si buscás específicamente uno para vos como adulto (no para tu hijo o hija), tenés el detalle en monopatín eléctrico para adultos: cuál elegir.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_953371-MLA99453599262_112025-O.webp", alt: `Monopatín eléctrico Gadnic KINGS221, la más elegida de esta comparativa`, imageSize: "hero" },
@@ -28911,35 +29514,35 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Los mejores monopatines eléctricos de 2026`, id: "ranking" },
 
-      { type: "h3", title: `1. Gadnic KINGS221 — la más elegida` },
+      { type: "h3", title: `1. Gadnic KINGS221: la más elegida` },
       { type: "product-card", productMlaId: "MLA49998952", label: "La más elegida", labelColor: "green", ranking: 1, description: `La mayor base de reseñas de esta comparativa: {{reviews:MLA49998952}} calificaciones con {{rating:MLA49998952}} estrellas. Resistente al agua, con freno eléctrico a disco.` },
       { type: "p", content: `El [Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952) tiene la base de reseñas más grande de esta comparativa: **{{reviews:MLA49998952}} calificaciones con {{rating:MLA49998952}} estrellas**. Hoy también es el más barato entre las opciones para adultos, resistente al agua y de los más livianos entre las opciones para adultos (13,7 kg), a alrededor de {{precio:MLA49998952:k}}.` },
       { type: "p", content: `Lo honesto: varias reseñas confirman que la autonomía real baja a la mitad de la declarada (12-15 km en vez de los 24-28 km del título) si usás la luz prendida a velocidad máxima. No tiene suspensión, así que hay que tener cuidado en calles con pozos.` },
       { type: "pull-quote", content: `"Es resistente y está muy bueno. Se aconseja ajustarle los tornillos cada 5/6 usos. Al no tener suspensión tener cuidado en las ciclovías de argentina con las cunetas y pozos. Si las calles fueran lisas sería perfecto."`, attribution: `Comprador verificado en MercadoLibre, opinión con 70 votos útiles` },
 
-      { type: "h3", title: `2. Logus L7 — mejor rating con gran respaldo` },
-      { type: "product-card", productMlaId: "MLA35313780", label: "Mejor rating con respaldo", labelColor: "purple", ranking: 2, description: `Empata como el mejor rating de esta comparativa ({{rating:MLA35313780}} estrellas) con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones). Batería extraíble y bluetooth.` },
-      { type: "p", content: `El [Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780) empata como el mejor rating de esta comparativa: **{{rating:MLA35313780}} estrellas**, con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones), a alrededor de {{precio:MLA35313780:k}}. Tiene batería extraíble y bluetooth.` },
+      { type: "h3", title: `2. Logus L7: mejor rating con gran respaldo` },
+      { type: "product-card", productMlaId: "MLA35313780", label: "Mejor rating con respaldo", labelColor: "purple", ranking: 2, description: `Empata con el Xiaomi el mejor rating entre las opciones con volumen real de reseñas ({{rating:MLA35313780}} estrellas), con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones). Batería extraíble y bluetooth.` },
+      { type: "p", content: `El [Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780) empata con el Xiaomi el mejor rating entre las opciones con volumen real de reseñas: **{{rating:MLA35313780}} estrellas**, con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones), a alrededor de {{precio:MLA35313780:k}}. Tiene batería extraíble y bluetooth.` },
       { type: "p", content: `Lo honesto: declara la autonomía más baja de esta comparativa, solo 12 km, y reseñas reales confirman que la duración de batería es justamente su punto débil.` },
       { type: "pull-quote", content: `"La verdad me parece muy bueno, funciona bien y es grande lo único que cambiaría es la durabilidad de la batería, despues impecable."`, attribution: `Comprador verificado en MercadoLibre, reseña con calificación 4/5` },
 
-      { type: "h3", title: `3. Xiaomi 6 Lite — marca internacional` },
-      { type: "product-card", productMlaId: "MLA68036626", label: "Marca internacional", labelColor: "blue", ranking: 3, description: `La marca global de electrónica de consumo más reconocible de esta comparativa, con doble suspensión y freno tambor + E-ABS. Empata como el mejor rating ({{rating:MLA68036626}}), con {{reviews:MLA68036626}} calificaciones.` },
-      { type: "p", content: `El [Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626) es la marca global de electrónica de consumo más reconocible de esta comparativa, con **doble suspensión** y freno tambor + E-ABS, a alrededor de {{precio:MLA68036626:k}}. Empata como el mejor rating ({{rating:MLA68036626}} estrellas).` },
+      { type: "h3", title: `3. Xiaomi 6 Lite: marca internacional` },
+      { type: "product-card", productMlaId: "MLA68036626", label: "Marca internacional", labelColor: "blue", ranking: 3, description: `La marca global de electrónica de consumo más reconocible de esta comparativa, con doble suspensión y freno tambor + E-ABS. Empata con el Logus el mejor rating entre las opciones con volumen real de reseñas ({{rating:MLA68036626}}), con {{reviews:MLA68036626}} calificaciones.` },
+      { type: "p", content: `El [Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626) es la marca global de electrónica de consumo más reconocible de esta comparativa, con **doble suspensión** y freno tambor + E-ABS, a alrededor de {{precio:MLA68036626:k}}. Empata con el Logus el mejor rating entre las opciones con volumen real de reseñas ({{rating:MLA68036626}} estrellas); el Daihatsu tiene un rating más alto ({{rating:MLA57835728}}), pero sobre una base mucho más chica ({{reviews:MLA57835728}} calificaciones).` },
       { type: "p", content: `Lo honesto: pese a compartir motor de 500 W con la [Daihatsu](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728), declara una velocidad máxima de solo 25 km/h.` },
 
-      { type: "h3", title: `4. Daihatsu V200 — mayor autonomía` },
+      { type: "h3", title: `4. Daihatsu V200: mayor autonomía` },
       { type: "product-card", productMlaId: "MLA57835728", label: "Mayor autonomía", labelColor: "amber", ranking: 4, description: `Mayor autonomía declarada (35 km) y mayor soporte de peso (120 kg) de esta comparativa. La ficha declara 35 km/h de velocidad máxima, pero una reseña real reporta que sale limitado a 25 km/h de fábrica (dato no confirmado al 100%).` },
       { type: "p", content: `El [Daihatsu V200](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728) declara la mayor autonomía (35 km) y el mayor soporte de peso (120 kg) de esta comparativa, a alrededor de {{precio:MLA57835728:k}}.` },
-      { type: "p", content: `Lo honesto: el título y la ficha declaran 35 km/h de velocidad máxima, pero una reseña real de un comprador reporta que sale de fábrica limitado a 25 km/h, con un máximo alcanzable de 30 km/h mediante un ajuste no oficial ("menú secreto") — no confirmado al 100%. Tiene {{reviews:MLA57835728}} calificaciones, la base más chica de esta comparativa.` },
+      { type: "p", content: `Lo honesto: el título y la ficha declaran 35 km/h de velocidad máxima, pero una reseña real de un comprador reporta que sale de fábrica limitado a 25 km/h, con un máximo alcanzable de 30 km/h mediante un ajuste no oficial ("menú secreto"), un dato no confirmado al 100%. Tiene {{reviews:MLA57835728}} calificaciones, la base más chica de esta comparativa.` },
       { type: "pull-quote", content: `"Su velocidad máxima viene configurada en 25 km/h pero entrando al menú secreto (apretando los dos botoncitos a la vez) se puede aumentarle hasta 30 km/h, lo cual es bastante rápido para un monopatín."`, attribution: `Comprador verificado en MercadoLibre, reseña con calificación 5/5` },
 
       { type: "callout", calloutVariant: "note", calloutTitle: "Por qué la Philco ya no está en este ranking", content: `Hasta hace poco, la [Philco](/producto/monopatin-electrico-philco-plegable-250w-25km-color-negro-mla23535856) competía acá como una de las más baratas. Hoy su publicación quedó excluida del Programa de Afiliados de MercadoLibre (no podemos generarle un link funcional) y, al revisarla en vivo, sus 4 ofertas vigentes son de vendedores sin historial de ventas con una sola unidad cada uno, a precios que van de $650.000 a $1.250.000 según el vendedor: una oferta fragmentada e inestable, no la compra segura que era antes. La sacamos del ranking activo; la Gadnic KINGS221, que ya era la más elegida, hoy también es la más barata entre las opciones para adultos.` },
 
-      { type: "h3", title: `Black Power R32 M — ojo, es para chicos` },
+      { type: "h3", title: `Black Power R32 M: ojo, es para chicos` },
       { type: "product-card", productMlaId: "MLA49566209", label: "Para chicos, no adultos", labelColor: "slate", description: `Aparece en la categoría general "monopatín eléctrico", pero la ficha técnica lo declara para 8-13 años. No es una opción para adultos.` },
       { type: "p", content: `El [Black Power R32 M](/producto/monopatin-electrico-black-power-r32-m-negro-mla49566209) aparece en los mismos resultados de búsqueda que las demás opciones de esta comparativa, a alrededor de {{precio:MLA49566209:k}}. Pero hay un dato clave en la ficha técnica: edad mínima recomendada **8 años**, edad recomendada **8-13 años**.` },
-      { type: "p", content: `Lo honesto: no es una versión más chica o más barata para adultos, es un monopatín pensado específicamente para chicos, con menos potencia (320 W) y menos autonomía (15 km) que cualquiera de las opciones para adultos de esta comparativa. Lo incluimos para que no lo confundas si buscás uno para vos.` },
+      { type: "p", content: `Lo honesto: no es una versión más chica o más barata para adultos, es un monopatín pensado específicamente para chicos. No es una cuestión de potencia o autonomía (sus 320 W y 15 km están en el mismo rango que alguna de las opciones para adultos de esta comparativa): es la edad declarada en su ficha la que lo descarta para un adulto, no las especificaciones técnicas. Lo incluimos para que no lo confundas si buscás uno para vos.` },
 
       { type: "h2", title: `Tabla comparativa: precio, autonomía y para quién`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Motor`, `Autonomía declarada`, `Reseñas`, `Ideal para`], rows: [
@@ -28958,7 +29561,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. Para quién es, antes que nada` },
       { type: "p", content: `Si buscás uno para vos como adulto, cualquiera de las 4 opciones pensadas para ese uso sirve: [Gadnic](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952), [Xiaomi](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626), [Daihatsu](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728) o [Logus](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780). El [Black Power](/producto/monopatin-electrico-black-power-r32-m-negro-mla49566209) es la excepción de esta comparativa: su propia ficha lo declara para 8-13 años.` },
 
-      { type: "h2", title: `Cuánto cuesta un monopatín eléctrico [noviembre 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta un monopatín eléctrico [diciembre 2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA49566209:k}}:** para chicos de 8-13 años, el [Black Power R32 M](/producto/monopatin-electrico-black-power-r32-m-negro-mla49566209).`,
         `**Alrededor de {{precio:MLA49998952:k}}:** la más elegida y hoy también la más barata entre las opciones para adultos, el [Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952).`,
@@ -28968,7 +29571,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       ] },
 
       { type: "h2", title: `Veredicto: cuál monopatín eléctrico comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la **mayoría**, el **[Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952)**: la mayor base de reseñas de la categoría, y hoy también el más barato entre las opciones para adultos. Para **marca internacional** con doble suspensión, el **[Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626)**. Si necesitás **mayor autonomía**, el **[Daihatsu V200](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728)** (con la salvedad real sobre su velocidad máxima). Y si buscás **mejor rating con gran respaldo**, el **[Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780)**. El error a evitar: no confundir el **[Black Power R32 M](/producto/monopatin-electrico-black-power-r32-m-negro-mla49566209)** con una opción para adultos — su propia ficha lo declara para 8-13 años.` },
+      { type: "verdict", content: `Para la **mayoría**, el **[Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952)**: la mayor base de reseñas de la categoría, y hoy también el más barato entre las opciones para adultos. Para **marca internacional** con doble suspensión, el **[Xiaomi 6 Lite](/producto/scooter-electrico-xiaomi-6-lite-color-negro-500w-max-autonomia-25km-suspension-d-mla68036626)**. Si necesitás **mayor autonomía**, el **[Daihatsu V200](/producto/monopatin-electrico-daihatsu-v200-500w-traccion-trasera-10-15-6ah-negro-mla57835728)** (con la salvedad real sobre su velocidad máxima). Y si buscás **mejor rating con gran respaldo**, el **[Logus L7](/producto/monopatin-electrico-logus-l7-350-watts-color-plata-mla35313780)**. El error a evitar: no confundir el **[Black Power R32 M](/producto/monopatin-electrico-black-power-r32-m-negro-mla49566209)** con una opción para adultos, cuando su propia ficha lo declara para 8-13 años.` },
     ],
     faq: [
       { question: `¿Cuál es el mejor monopatín eléctrico en Argentina?`, answer: `Por respaldo de reseñas, el [Gadnic KINGS221](/producto/monopatin-electrico-gadnic-kings221-recargable-plegable-con-luz-resistente-al-ag-mla49998952): {{rating:MLA49998952}} estrellas en {{reviews:MLA49998952}} calificaciones, la mayor base de reseñas de esta comparativa, y hoy también el más barato entre las opciones para adultos.` },
@@ -28988,6 +29591,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de movilidad",
   },
+
+  // SATÉLITE monopatin-electrico-precio (silo movilidad, pilar: monopatin-electrico)
+
+  // SATÉLITE monopatin-electrico-para-adultos (silo movilidad, pilar: monopatin-electrico)
 
   // ─────────────────────────────────────────────────────────
   // PILAR bicicleta eléctrica — silo movilidad, diseño best-of (ver docs/guias.md)
@@ -29019,7 +29626,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     intro: [
       `Una **bicicleta eléctrica** (e-bike) es distinta de un [monopatín eléctrico](/guias/movilidad/monopatin-electrico): acá hablamos de una bicicleta de verdad, con cuadro, pedales y cadena, a la que se le suma un motor de asistencia y una batería. El pedaleo sigue siendo parte de la experiencia (salvo cuando el modelo trae acelerador), a diferencia del monopatín, que es una plataforma sin pedales.`,
-      `Comparamos 5 bicicletas eléctricas reales de MercadoLibre Argentina por precio, respaldo de reseñas (no solo la nota, sino cuántos compradores la sostienen y si son de Argentina) y specs de motor/batería verificadas contra la ficha técnica. Un aviso honesto de entrada: varias fichas técnicas de esta categoría tienen errores de unidad en la batería o la autonomía (horas en vez de kilómetros, mAh en vez de Ah), o diferencias entre lo que dice el título del vendedor y lo que declara la ficha técnica estructurada; lo aclaramos producto por producto en vez de repetir el dato sin chequear.`,
+      `Comparamos 5 bicicletas eléctricas reales de MercadoLibre Argentina por precio, respaldo de reseñas (no solo la nota, sino cuántos compradores la sostienen y si son de Argentina) y specs de motor/batería verificadas contra la ficha técnica. Un aviso honesto de entrada: varias fichas técnicas de esta categoría tienen errores de unidad en la batería o la autonomía (horas en vez de kilómetros, mAh en vez de Ah), o diferencias entre lo que dice el título del vendedor y lo que declara la ficha técnica estructurada; lo aclaramos producto por producto en vez de repetir el dato sin chequear. Si lo que te importa es el precio y cómo se movió cada modelo en los últimos meses, mirá nuestra guía de bicicleta eléctrica: precio en Argentina.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_785429-MLA114553770427_072026-F.webp", alt: `Bicicleta eléctrica Valentini Plegable 20, con stock inmediato en Argentina`, imageSize: "hero" },
@@ -29111,6 +29718,22 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de movilidad",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Satélite bicicleta-electrica-precio — silo movilidad, categoria
+  // "bicicletas-electricas". Origen: expansión de silos de un solo
+  // guide (silos-single-guide-expansion.md), 2026-12-09. Keyword
+  // "bicicleta electrica precio" confirmada en Keyword Planner oficial
+  // (2.900/mes, HIGH) y en GSC (2.785 impresiones + variantes, el
+  // ángulo más fuerte de todo el research de esta categoría). Mismos 5
+  // productos del pilar. Se descartó un ángulo "plegable" porque solo
+  // 2 de los 5 son plegables, no alcanza profundidad de catálogo.
+  // Historial de precios verificado: Safeway y HONEYWHALE tuvieron
+  // vuelcos de ranking en noviembre (Safeway llegó a ser más barata
+  // que la Rango por unos días; HONEYWHALE llegó a superar en precio
+  // a la MOOY M7), así que el satélite no afirma un orden fijo para
+  // esos dos, solo "con el precio de hoy".
+  // ─────────────────────────────────────────────────────────
   {
     slug: "monopatin-infantil",
     category: "monopatines-infantiles",
@@ -29328,6 +29951,21 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
+  // Guía satélite casco-bicicleta-precio — silo movilidad
+  // Keyword validada: "casco bicicleta precio" (~70/mes Ubersuggest y
+  // Keyword Planner) + variantes cercanas (90-140/mes). Sin canibalización
+  // con el pilar casco-bicicleta. Mismos 4 productos reales del pilar
+  // (Dakota, SLP WT-032, casco deportivo con ventilaciones, Abus Viantor
+  // Mips). Precio real (dic-2026): Dakota $22.234 < SLP $26.999 < casco
+  // deportivo $28.699 (los tres primeros, agrupados, apenas ~$6.500 de
+  // diferencia entre el más barato y el tercero) << Abus $174.978 (salto
+  // grande, más del triple del tercero). El SLP y el casco deportivo
+  // cuestan casi lo mismo pero priorizan cosas distintas (MTB/liviano vs.
+  // reseña real de protección en una caída) — mismo patrón "mismo precio,
+  // decisión distinta" que batidora-precio (Ultracomb/Yelmo).
+  // ─────────────────────────────────────────────────────────
+
+  // ─────────────────────────────────────────────────────────
   // PILAR zapatero — silo hogar-jardin, diseño best-of (ver docs/guias.md)
   // ─────────────────────────────────────────────────────────
   {
@@ -29347,7 +29985,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     updatedDate: "2026-12-03",
     hasDisclosure: true,
     readingTime: 8,
-    standfirst: `Un zapatero va de alrededor de {{precio:MLA55822887:k}} (los dos más baratos de esta comparativa están prácticamente empatados) a {{precio:MLA65102278:k}} (el único tipo armario con puertas). Comparamos 6 zapateros organizadores reales de MercadoLibre Argentina por precio, respaldo de reseñas y material, con contras honestos incluidos — el primer pilar de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
+    standfirst: `Un zapatero va de alrededor de {{precio:MLA65935388:k}} (el Zapatero LBS, de aluminio) a {{precio:MLA65102278:k}} (el único tipo armario con puertas). Comparamos 6 zapateros organizadores reales de MercadoLibre Argentina por precio, respaldo de reseñas y material, con contras honestos incluidos — el primer pilar de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
     quickPicks: [
       { productMlaId: "MLA55822887", label: "El más elegido", labelColor: "green", tagline: "Organizador económico: {{reviews:MLA55822887}} reseñas reales, la mayor base de esta comparativa" },
       { productMlaId: "MLA65935388", label: "Único de aluminio", labelColor: "amber", tagline: "Zapatero LBS: la única estructura de aluminio de esta comparativa, liviana y desarmable" },
@@ -29361,7 +29999,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_655783-MLA100128642201_122025-O.webp", alt: `Zapatero organizador económico, el más elegido de esta comparativa`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la **mayoría**, el **[organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887)** (el más elegido, {{reviews:MLA55822887}} reseñas). Si buscás la **única opción de aluminio**, prácticamente al mismo precio, el **[Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388)**. Para **mayor capacidad**, el **[Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119)** (27 pares). Y para **puertas cerradas**, el **[Jazak Rebatible](/producto/zapatero-rebatible-jazak-para-12-pares-mueble-organizador-de-calzado-con-2-puert-mla65102278)**.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la **mayoría**, el **[organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887)** (el más elegido, {{reviews:MLA55822887}} reseñas). Si buscás la **única opción de aluminio**, y más barata, el **[Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388)**. Para **mayor capacidad**, el **[Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119)** (27 pares). Y para **puertas cerradas**, el **[Jazak Rebatible](/producto/zapatero-rebatible-jazak-para-12-pares-mueble-organizador-de-calzado-con-2-puert-mla65102278)**.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos zapateros con ventas reales en MercadoLibre Argentina, verificados en vivo. Los ordenamos por **respaldo de reseñas** (no solo la nota, sino cuántas opiniones la sostienen), **material y capacidad** verificados contra la ficha técnica, y **precio**. Las calificaciones citadas son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
@@ -29373,8 +30011,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Los mejores zapateros de 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Organizador económico — el más elegido` },
-      { type: "product-card", productMlaId: "MLA55822887", label: "El más reseñado", labelColor: "green", ranking: 1, description: `La mayor base de reseñas de esta comparativa: {{reviews:MLA55822887}} calificaciones. Plástico liviano, 8 pares en estantes. En precio está prácticamente empatado con el Zapatero LBS, que es de aluminio.` },
-      { type: "p", content: `El [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887) es el más elegido de esta comparativa: **{{reviews:MLA55822887}} calificaciones reales y {{rating:MLA55822887}} estrellas**, la mayor base de reseñas de las 6 opciones, a alrededor de {{precio:MLA55822887:k}}. Estantes para 8 pares, estructura de plástico liviano. En precio está prácticamente empatado con el Zapatero LBS: hoy los separan {{preciodif:MLA55822887:MLA65935388}} y, según el día, uno u otro sale unos pesos menos, así que ahí la decisión pasa por el material, no por lo que gastás.` },
+      { type: "product-card", productMlaId: "MLA55822887", label: "El más reseñado", labelColor: "green", ranking: 1, description: `La mayor base de reseñas de esta comparativa: {{reviews:MLA55822887}} calificaciones. Plástico liviano, 8 pares en estantes. Cuesta más que el Zapatero LBS, que es de aluminio.` },
+      { type: "p", content: `El [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887) es el más elegido de esta comparativa: **{{reviews:MLA55822887}} calificaciones reales y {{rating:MLA55822887}} estrellas**, la mayor base de reseñas de las 6 opciones, a alrededor de {{precio:MLA55822887:k}}. Estantes para 8 pares, estructura de plástico liviano. Hoy cuesta {{preciodif:MLA55822887:MLA65935388}} más que el Zapatero LBS, así que si el precio manda, el LBS sale más barato aunque sea de aluminio y no de plástico.` },
       { type: "p", content: `Lo honesto: la ficha promete "materiales resistentes", pero al menos una reseña real con 55 votos útiles avisa que es frágil ante golpes.` },
       { type: "pull-quote", content: `"Es 100% plastico para sorpresa de nadie. Lo cromado es pintado. Ante el mínimo golpe o algo se va a romper... Cumple su función, estéticamente agradable, súper frágil y de mala calidad, pero vale 2 mangos. Lo recomiendo."`, attribution: `Comprador verificado en MercadoLibre, reseña con 55 votos útiles` },
 
@@ -29424,8 +30062,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Cuánto cuesta un zapatero [2026]`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA55822887:k}}:** el más elegido, el [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887). Hoy lo separan {{preciodif:MLA55822887:MLA65935388}} del LBS, así que en precio los dos están prácticamente empatados.`,
-        `**Alrededor de {{precio:MLA65935388:k}}:** el único de aluminio, el [Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388), que se disputa con el económico el lugar del más barato.`,
+        `**Alrededor de {{precio:MLA55822887:k}}:** el más elegido, el [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887). Hoy cuesta {{preciodif:MLA55822887:MLA65935388}} más que el LBS.`,
+        `**Alrededor de {{precio:MLA65935388:k}}:** el más barato de esta comparativa y el único de aluminio, el [Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388).`,
         `**Alrededor de {{precio:MLAU3149919167:k}}:** único de tela, el [Zapatero de Tela](/producto/zapatero-estante-organizador-de-tela-8-estantes-9-niveles-mlau3149919167).`,
         `**Alrededor de {{precio:MLA47671231:k}}:** diseño industrial, el [Jazak con Asiento](/producto/organizador-zapatero-jazak-3-niveles-con-asiento-mla47671231).`,
         `**Alrededor de {{precio:MLA69809119:k}}:** mejor rating y mayor capacidad, el [Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119).`,
@@ -29433,10 +30071,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       ] },
 
       { type: "h2", title: `Veredicto: cuál zapatero comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la **mayoría**, el **[organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887)**: el mejor respaldo de reseñas reales de esta comparativa. Si buscás la **única opción de aluminio**, prácticamente al mismo precio, el **[Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388)**. Para **mayor capacidad**, el **[Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119)** (27 pares, mejor rating). Y si querés el calzado **detrás de puertas cerradas**, el **[Jazak Rebatible](/producto/zapatero-rebatible-jazak-para-12-pares-mueble-organizador-de-calzado-con-2-puert-mla65102278)**, aunque a un precio bastante más alto.` },
+      { type: "verdict", content: `Para la **mayoría**, el **[organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887)**: el mejor respaldo de reseñas reales de esta comparativa. Si buscás la **única opción de aluminio**, y más barata, el **[Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388)**. Para **mayor capacidad**, el **[Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119)** (27 pares, mejor rating). Y si querés el calzado **detrás de puertas cerradas**, el **[Jazak Rebatible](/producto/zapatero-rebatible-jazak-para-12-pares-mueble-organizador-de-calzado-con-2-puert-mla65102278)**, aunque a un precio bastante más alto.` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor zapatero en Argentina?`, answer: `Por respaldo de reseñas, el [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887): {{reviews:MLA55822887}} calificaciones reales, la mayor base de esta comparativa. Si buscás la única opción de aluminio, prácticamente al mismo precio, el [Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388).` },
+      { question: `¿Cuál es el mejor zapatero en Argentina?`, answer: `Por respaldo de reseñas, el [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887): {{reviews:MLA55822887}} calificaciones reales, la mayor base de esta comparativa. Si buscás la única opción de aluminio, y más barata, el [Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388).` },
       { question: `¿Cuántos pares de zapatos entran en un zapatero?`, answer: `Varía mucho según el modelo: desde 8 pares en el [organizador económico](/producto/organizador-de-calzado-zapatero-zapatillas-botinero-estantes-negro-mla55822887) o el [Zapatero LBS](/producto/organizador-zapatero-lbs-zapatillas-botinero-estantes-desarmable-todo-negro-alum-mla65935388) hasta 27 pares en el [Metal 8 Pisos](/producto/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos-mla69809119). Confirmá el número exacto en la ficha técnica antes de comprar.` },
       { question: `¿Cuál zapatero conviene si quiero puertas cerradas?`, answer: `El [Jazak Rebatible](/producto/zapatero-rebatible-jazak-para-12-pares-mueble-organizador-de-calzado-con-2-puert-mla65102278) es la única opción con puertas de esta comparativa — madera MDF real, aunque es la más cara.` },
       { question: `¿El zapatero "con asiento" sirve para sentarse?`, answer: `No. Pese al nombre, tanto la ficha oficial de MercadoLibre como reseñas reales confirman que el [Jazak con Asiento](/producto/organizador-zapatero-jazak-3-niveles-con-asiento-mla47671231) no es apto para el peso de una persona.` },
@@ -29455,6 +30093,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva tacho-de-basura — silo hogar-jardin (existente, con
   // zapatero, estantería flotante, lámpara de pie, mesa ratona y
@@ -30086,15 +30725,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `De la centrífuga clásica a la que no necesita balde: 4 mopas comparadas por respaldo real de reseñas, con las contras honestas de cada una.`,
     ogImage: `https://http2.mlstatic.com/D_Q_NP_792010-MLA91126285388_092025-F.webp`,
     h1: `Mopa: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069)** (alrededor de {{precio:MLAU3394839069:k}}): la más vendida de esta comparativa, con {{reviews:MLAU3394839069}} opiniones. Si priorizás el precio entre las que usan balde, la **[Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597)** (alrededor de {{precio:MLA72094597:k}}), la más económica de las tres con balde y con ruedas. Si buscás algo sin balde para el día a día, la **[ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297)** (alrededor de {{precio:MLA34015297:k}}), con sistema de rociado. Y si buscás la opción más probada por compradores reales, la **[Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067)** (alrededor de {{precio:MLA47004067:k}}), con {{reviews:MLA47004067}} opiniones.`,
+    directAnswer: `Para la mayoría conviene la **[Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069)** (alrededor de {{precio:MLAU3394839069:k}}): la más vendida de esta comparativa, con {{reviews:MLAU3394839069}} opiniones, y hoy la opción con balde más económica disponible. Si buscás algo sin balde para el día a día, la **[ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297)** (alrededor de {{precio:MLA34015297:k}}), con sistema de rociado. Si preferís la opción más probada por compradores reales, la **[Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067)** (alrededor de {{precio:MLA47004067:k}}), con {{reviews:MLA47004067}} opiniones. La **Santech**, que solía ser la más económica con balde, está momentáneamente sin stock (verificado el 2026-12-09).`,
     publishedDate: "2026-09-28",
-    updatedDate: "2026-11-10",
+    updatedDate: "2026-12-09",
     hasDisclosure: true,
     readingTime: 7,
     standfirst: `Hay mopas desde {{precio:MLA34015297:k}} hasta {{precio:MLA47004067:k}}, con sistemas que van del balde centrífugo clásico al rociador que no necesita agua cargada. Comparamos 4 publicaciones con respaldo real de compradores de MercadoLibre Argentina, con las contras que no siempre cuentan.`,
     quickPicks: [
-      { productMlaId: "MLAU3394839069", label: "La más vendida", labelColor: "green", tagline: "Hogar Actual: balde y tambor de acero inoxidable" },
-      { productMlaId: "MLA72094597", label: "La más económica con balde", labelColor: "blue", tagline: "Santech: con ruedas, el precio más bajo entre las de balde" },
+      { productMlaId: "MLAU3394839069", label: "La más vendida", labelColor: "green", tagline: "Hogar Actual: balde y tambor de acero inoxidable, la opción con balde más económica disponible" },
       { productMlaId: "MLA34015297", label: "Sin balde", labelColor: "purple", tagline: "ST Smart Tech: rociador incorporado, sin cargar agua" },
       { productMlaId: "MLA47004067", label: "La más elegida", labelColor: "amber", tagline: "Shopping Digital: la base de opiniones más grande" },
     ],
@@ -30105,7 +30743,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_Q_NP_792010-MLA91126285388_092025-F.webp", alt: `Balde mopa centrífugo Hogar Actual, la más vendida de esta comparativa`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene la **Hogar Actual**, la más vendida con {{reviews:MLAU3394839069}} opiniones. Si priorizás el precio entre las de balde, la **Santech**, con ruedas. Para algo sin balde, la **ST Smart Tech**, con rociador incorporado. Y para la opción más probada, la **Shopping Digital**, con {{reviews:MLA47004067}} opiniones.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene la **Hogar Actual**, la más vendida con {{reviews:MLAU3394839069}} opiniones y hoy la opción con balde más económica disponible. Para algo sin balde, la **ST Smart Tech**, con rociador incorporado. Y para la opción más probada, la **Shopping Digital**, con {{reviews:MLA47004067}} opiniones. La **Santech** está momentáneamente sin stock (verificado el 2026-12-09).` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos 4 mopas con ventas y calificaciones reales en la categoría Lampazos y Mopas de MercadoLibre Argentina, mirando sistema de limpieza, materiales y qué dicen las reseñas de compradores reales, con las contras incluidas. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
@@ -30122,10 +30760,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Tiene la insignia de más vendido de MercadoLibre y la base de opiniones más consolidada entre las mopas de tipo centrífugo: {{reviews:MLAU3394839069}} calificaciones a {{rating:MLAU3394839069}} estrellas. Balde y tambor de acero inoxidable, a alrededor de {{precio:MLAU3394839069:k}}.` },
       { type: "p", content: `Lo honesto: una reseña real avisa que la publicación promete 4 repuestos de mopa pero llegaron solo 2 — conviene confirmar antes de comprar.` },
 
-      { type: "h3", title: `2. Santech — la más económica con balde` },
-      { type: "product-card", productMlaId: "MLA72094597", label: "La más económica con balde", labelColor: "blue", ranking: 2, description: `Balde con ruedas, mango largo, 2 mopas de repuesto lavables. {{rating:MLA72094597}} estrellas en {{reviews:MLA72094597}} calificaciones.` },
+      { type: "h3", title: `2. Santech — sin stock (verificado 2026-12-09)` },
+      { type: "product-card", productMlaId: "MLA72094597", label: "Sin stock (verificado 2026-12-09)", labelColor: "blue", ranking: 2, description: `Balde con ruedas, mango largo, 2 mopas de repuesto lavables. {{rating:MLA72094597}} estrellas en {{reviews:MLA72094597}} calificaciones. Momentáneamente sin stock en MercadoLibre.` },
       { type: "pull-quote", content: `El palo es re largo. Tuve varias mopas y todas eran cortitas y te daba dolor de cintura. Esta me gusta mucho más.`, attribution: `— Compradora verificada en MercadoLibre` },
-      { type: "p", content: `Es la más económica entre las tres mopas con balde de esta comparativa (la ST Smart Tech, sin balde, cuesta un poco menos), a alrededor de {{precio:MLA72094597:k}}, con ruedas propias en el balde (igual que el Hogar Actual). Varias reseñas destacan el mango más largo que el de otras mopas.` },
+      { type: "p", content: `Cuando tenía stock, era la más económica entre las tres mopas con balde de esta comparativa (la ST Smart Tech, sin balde, cuesta un poco menos), a alrededor de {{precio:MLA72094597:k}}, con ruedas propias en el balde (igual que el Hogar Actual). Varias reseñas destacan el mango más largo que el de otras mopas. Verificado en vivo el 2026-12-09: la publicación está momentáneamente sin stock ("no disponible, elegí otra variante"), por eso hoy la opción con balde más económica disponible es la Hogar Actual.` },
       { type: "p", content: `Lo honesto: su base de opiniones ({{reviews:MLA72094597}}) es más chica que la del Hogar Actual o el Shopping Digital, y el mango no es regulable en altura.` },
 
       { type: "h3", title: `3. ST Smart Tech — sin balde` },
@@ -30141,11 +30779,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo honesto: varias reseñas avisan que el secado no es perfecto (el agua limpia se mezcla con la sucia en el balde), y una reseña real reportó que el mango se rompió con uso normal.` },
 
       { type: "h2", title: `Tabla comparativa: mopas`, id: "tabla-comparativa" },
-      { type: "table", headers: [`Modelo`, `Precio`, `Sistema`, `Balde`, `Ideal para`], rows: [
-        [`[Hogar Actual](https://meli.la/1qxsCSo)`, `{{precio:MLAU3394839069}}`, `Centrífuga redonda`, `Acero inoxidable`, `La más vendida`],
-        [`[Santech](https://meli.la/2FM7o3x)`, `{{precio:MLA72094597}}`, `Centrífuga redonda`, `Plástico, con ruedas`, `Más barata con balde`],
-        [`[ST Smart Tech](https://meli.la/1yfT7Ee)`, `{{precio:MLA34015297}}`, `Spray, plana`, `Sin balde`, `Mantenimiento rápido`],
-        [`[Shopping Digital](https://meli.la/2DAY3E3)`, `{{precio:MLA47004067}}`, `Plana`, `Plástico`, `Más opiniones reales`],
+      { type: "table", headers: [`Modelo`, `Precio`, `Sistema`, `Balde`, `Stock`, `Ideal para`], rows: [
+        [`[Hogar Actual](https://meli.la/1qxsCSo)`, `{{precio:MLAU3394839069}}`, `Centrífuga redonda`, `Acero inoxidable`, `Disponible`, `La más vendida`],
+        [`[Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597)`, `{{precio:MLA72094597}}`, `Centrífuga redonda`, `Plástico, con ruedas`, `Sin stock (2026-12-09)`, `Más barata con balde, cuando hay stock`],
+        [`[ST Smart Tech](https://meli.la/1yfT7Ee)`, `{{precio:MLA34015297}}`, `Spray, plana`, `Sin balde`, `Disponible`, `Mantenimiento rápido`],
+        [`[Shopping Digital](https://meli.la/2DAY3E3)`, `{{precio:MLA47004067}}`, `Plana`, `Plástico`, `Disponible`, `Más opiniones reales`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu mopa`, id: "como-elegir" },
@@ -30161,16 +30799,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `4. Material del balde` },
       { type: "p", content: `El [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069) tiene balde y tambor de acero inoxidable; el [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067), de plástico. No cambia la función inmediata, pero el acero suele durar más con uso frecuente.` },
 
-      { type: "h2", title: `Cuánto cuesta una mopa en Argentina [noviembre 2026]`, id: "precios" },
+      { type: "h2", title: `Cuánto cuesta una mopa en Argentina [diciembre 2026]`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA72094597:k}}:** la [Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597), la más económica entre las de balde de esta guía.`,
-        `**Alrededor de {{precio:MLAU3394839069:k}}:** la [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069), la más vendida.`,
         `**Alrededor de {{precio:MLA34015297:k}}:** la [ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297), sin balde.`,
+        `**Alrededor de {{precio:MLAU3394839069:k}}:** la [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069), la más vendida y hoy la opción con balde más económica disponible.`,
         `**Alrededor de {{precio:MLA47004067:k}}:** la [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067), la más cara y con más opiniones.`,
+        `La [Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597), que solía ser la más económica entre las de balde a {{precio:MLA72094597:k}}, está momentáneamente sin stock (verificado el 2026-12-09).`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál mopa comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, la **[Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069)**: la más vendida, con balde de acero inoxidable y buen respaldo de opiniones, aunque conviene confirmar la cantidad real de repuestos incluidos. Si priorizás el precio entre las de balde, la **[Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597)**, con ruedas y mango largo. Si buscás algo rápido para el día a día sin balde, la **[ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297)**, sabiendo que no reemplaza una limpieza profunda. Y si preferís la opción más probada por miles de compradores reales, la **[Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067)**, aunque el secado no es perfecto y es la más cara de las 4.` },
+      { type: "verdict", content: `Para la mayoría, la **[Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069)**: la más vendida, con balde de acero inoxidable, buen respaldo de opiniones y hoy la opción con balde más económica disponible, aunque conviene confirmar la cantidad real de repuestos incluidos. Si buscás algo rápido para el día a día sin balde, la **[ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297)**, sabiendo que no reemplaza una limpieza profunda. Si preferís la opción más probada por miles de compradores reales, la **[Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067)**, aunque el secado no es perfecto y es la más cara de las 4. La **Santech**, que solía ser la más económica entre las de balde, está momentáneamente sin stock (verificado el 2026-12-09).` },
     ],
     faq: [
       { question: `¿Cuál es la mopa más vendida de MercadoLibre Argentina?`, answer: `De esta comparativa, la [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069): tiene la insignia de más vendido y {{reviews:MLAU3394839069}} opiniones, la base más grande entre las de tipo centrífugo.` },
@@ -30179,7 +30817,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Cuál es la mopa con más opiniones reales?`, answer: `La [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067), con {{reviews:MLA47004067}} calificaciones, muy por encima de las otras 3 de esta comparativa.` },
       { question: `¿El balde de las mopas es de acero o plástico?`, answer: `Depende del modelo: el [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069) tiene balde y tambor de acero inoxidable; el [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067) y el [Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597), de plástico. La [ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297) no usa balde.` },
       { question: `¿Conviene la mopa sin balde para limpieza a fondo?`, answer: `No del todo: varias reseñas reales de la [ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297) avisan que si el piso tiene manchas pegadas, hay que refregar con el paño y la mano. Para limpieza profunda, una mopa con balde tradicional rinde mejor.` },
-      { question: `¿Cuál es la mejor mopa para limpiar el piso?`, answer: `Para la mayoría, la [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069), con balde de acero y la base de opiniones más grande entre las de tipo centrífugo. Pero depende de qué piso y qué uso le des: para limpieza diaria rápida sin cargar balde, la [ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297) con rociador incorporado. Para una limpieza más a fondo, con más volumen de agua, cualquiera de las tres con balde centrífugo o escurridor (Hogar Actual, [Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597) o [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067)) rinde mejor.` },
+      { question: `¿Cuál es la mejor mopa para limpiar el piso?`, answer: `Para la mayoría, la [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-4-mopas-repuesto-mlau3394839069), con balde de acero y la base de opiniones más grande entre las de tipo centrífugo. Pero depende de qué piso y qué uso le des: para limpieza diaria rápida sin cargar balde, la [ST Smart Tech](/producto/mopa-trapeador-spray-rociador-giratoria-360-lampazo-lv-s02-smart-tech-mla34015297) con rociador incorporado. Para una limpieza más a fondo, con más volumen de agua, la Hogar Actual o la [Shopping Digital](/producto/trapeador-mopa-con-balde-escurridor-mas-4-repuestos-crema-mla47004067) (con balde) rinden mejor; la [Santech](/producto/set-mopa-centrifuga-360-balde-mas-2-mopas-con-ruedas-santech-celeste-mla72094597) también, pero está momentáneamente sin stock (verificado el 2026-12-09).` },
     ],
     internalLinks: [
       { label: "Cómoda: cuál comprar en Argentina", href: "/guias/hogar-jardin/comoda" },
@@ -30191,6 +30829,24 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+  // Guía satélite mopa-precio — silo hogar-jardin
+  // Origen: Keyword Planner oficial, 2026-12-09. "mopa centrifuga" (6.600/mes)
+  // y "mopa con balde" (1.000/mes) tienen demanda real pero catálogo
+  // insuficiente para una satélite propia (solo 2 de los 4 productos son
+  // centrífuga; 3 de los 4 tienen balde, bajo el piso de 4+ que usa este
+  // sitio) — descartadas. "mopa sin balde" (40/mes) descartada por demanda
+  // baja Y por tener solo 1 producto (ST Smart Tech). Ángulo elegido:
+  // precio ("mopa precio" 260/mes oficial), con catálogo real: las 4 fichas
+  // ya citadas en el pilar.
+  // Nota importante (2026-12-09): la Santech (MLA72094597), que tenía el
+  // precio más bajo entre las de balde y la calificación más alta de las
+  // cuatro, está verificada en vivo SIN STOCK ("no disponible, elegí otra
+  // variante" en MercadoLibre). Por eso NO es el quickPick #1 ni la
+  // recomendación "para la mayoría" del verdict (sería recomendar como
+  // primera opción algo que hoy no se puede comprar): se la menciona en
+  // toda la guía con nota explícita de stock, pero el rol de líder pasa a
+  // la Hogar Actual (única opción con balde completo disponible hoy).
+  // ─────────────────────────────────────────────────────────
   // Guía nueva tabla-planchar — silo hogar-jardin (existente, con mopa,
   // escurridor-de-platos, tacho-de-basura, zapatero). Origen: backlog
   // 2026-08-15, "tabla de planchar" 3.600/mes, SERP sin comparador
@@ -30211,10 +30867,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Tabla de planchar: cuál comprar en Argentina y cuál conviene [2026]`,
     directAnswer: `Para la mayoría conviene la **[Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586)** (alrededor de {{precio:MLA1816196586:k}}): la más vendida de esta comparativa, con insignia MÁS VENDIDO y {{reviews:MLA1816196586}} opiniones. Si necesitás una tabla de pie, grande, para sábanas y prendas grandes, la **[Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085)** (alrededor de {{precio:MLA66594085:k}}). Si te importa tener dónde apoyar la plancha, la **[Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681)** (alrededor de {{precio:MLAU228581681:k}}), la única con portaplancha. Y si buscás guardado además de la tabla, el **[mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276)** (alrededor de {{precio:MLAU154571276:k}}), con 2 puertas y ruedas.`,
     publishedDate: "2026-10-03",
-    updatedDate: "2026-10-03",
+    updatedDate: "2026-12-11",
     hasDisclosure: true,
     readingTime: 7,
-    standfirst: `Hay tablas de planchar desde {{precio:MLA1816196586:k}} hasta {{precio:MLAU154571276:k}}, desde una compacta de mesa hasta un mueble organizador con guardado. Comparamos 4 publicaciones con respaldo real de compradores de MercadoLibre Argentina, con las contras que no siempre cuentan.`,
+    standfirst: `Hay tablas de planchar desde {{precio:MLA1816196586:k}} hasta {{precio:MLA66594085:k}}, desde una compacta de mesa hasta un mueble organizador con guardado. Comparamos 4 publicaciones con respaldo real de compradores de MercadoLibre Argentina, con las contras que no siempre cuentan.`,
     quickPicks: [
       { productMlaId: "MLA1816196586", label: "La más vendida", labelColor: "green", tagline: "Peel para mesa: insignia MÁS VENDIDO, compacta" },
       { productMlaId: "MLA66594085", label: "La más grande", labelColor: "blue", tagline: "Peel Aluminizada XL: de pie, 145x46 cm, 5 alturas" },
@@ -30233,7 +30889,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos 4 tablas de planchar con ventas y calificaciones reales en la categoría Tablas de Planchar de MercadoLibre Argentina, mirando formato, tamaño y qué dicen las reseñas de compradores reales, con las contras incluidas. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
       { type: "h2", title: `Qué mirar antes de comprar una tabla de planchar`, id: "que-mirar" },
-      { type: "p", content: `**Formato: de mesa, de pie o mueble.** La de mesa (como la Peel compacta) se apoya sobre una superficie y no ocupa espacio propio de pie; la de pie, regulable en altura, es la más común; el formato mueble suma guardado pero también es la más grande de almacenar y la más cara.` },
+      { type: "p", content: `**Formato: de mesa, de pie o mueble.** La de mesa (como la Peel compacta) se apoya sobre una superficie y no ocupa espacio propio de pie; la de pie, regulable en altura, es la más común; el formato mueble suma guardado pero también es el más grande de almacenar.` },
       { type: "p", content: `**¿Necesitás portaplancha?** De las 4 fichas de esta comparativa, solo la Kevin Premium lo declara en su ficha técnica. También trae un accesorio para planchar mangas (manguero), aunque una reseña real avisa que ese accesorio no queda del todo firme.` },
       { type: "p", content: `**El espacio disponible.** Si vivís en un departamento chico, la tabla de mesa resuelve sin ocupar lugar de pie. Si tenés más espacio y planchás sábanas o prendas grandes, una tabla XL de pie rinde mejor.` },
 
@@ -30248,7 +30904,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `2. Peel Aluminizada XL — la más grande` },
       { type: "product-card", productMlaId: "MLA66594085", label: "La más grande", labelColor: "blue", ranking: 2, description: `Tabla de pie, 145x46 cm, 5 posiciones de altura hasta 84 cm. {{rating:MLA66594085}} estrellas en {{reviews:MLA66594085}} calificaciones.` },
       { type: "pull-quote", content: `La tabla es robusta, tamaño ideal para mí, que plancho sabanas king. Fácil de armar y de regular la altura.`, attribution: `— Compradora verificada en MercadoLibre` },
-      { type: "p", content: `Es la más grande de esta comparativa, de pie y regulable en 5 posiciones hasta 84 cm, a alrededor de {{precio:MLA66594085:k}}. Insignia MÁS VENDIDO (5° en la categoría), {{reviews:MLA66594085}} calificaciones a {{rating:MLA66594085}} estrellas.` },
+      { type: "p", content: `Es la más grande de esta comparativa, de pie y regulable en 5 posiciones hasta 84 cm, a alrededor de {{precio:MLA66594085:k}}, la más cara de las 4. Insignia MÁS VENDIDO (5° en la categoría), {{reviews:MLA66594085}} calificaciones a {{rating:MLA66594085}} estrellas.` },
       { type: "p", content: `Lo honesto: más de una reseña real reporta que llega abollada en la parte donde va la plancha por un embalaje flojo.` },
 
       { type: "h3", title: `3. Kevin Premium — con portaplancha` },
@@ -30260,7 +30916,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `4. Mosconi — con mueble` },
       { type: "product-card", productMlaId: "MLAU154571276", label: "Con mueble", labelColor: "slate", ranking: 4, description: `Mueble organizador con tabla de planchar plegable, 2 puertas y ruedas. {{rating:MLAU154571276}} estrellas en {{reviews:MLAU154571276}} calificaciones.` },
       { type: "pull-quote", content: `Cómo todo mueble para armar lleva un par de horas, un consejo: atornillar primero los dos tornillos a la tabla y luego anclar al mueble.`, attribution: `— Compradora verificada en MercadoLibre` },
-      { type: "p", content: `Es la única de esta comparativa en formato mueble: suma 2 puertas de guardado y ruedas a la tabla de planchar, a alrededor de {{precio:MLAU154571276:k}}, la más cara de las 4.` },
+      { type: "p", content: `Es la única de esta comparativa en formato mueble: suma 2 puertas de guardado y ruedas a la tabla de planchar, a alrededor de {{precio:MLAU154571276:k}}.` },
       { type: "p", content: `Lo honesto: requiere armado (un par de horas según una reseña real) y una reseña real reportó que las manijas llegaron de un tamaño distinto al de los orificios.` },
 
       { type: "h2", title: `Tabla comparativa: tablas de planchar`, id: "tabla-comparativa" },
@@ -30279,24 +30935,24 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `3. ¿Te importa tener dónde apoyar la plancha?` },
       { type: "p", content: `La [Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681) es la única con portaplancha declarado en su ficha técnica, aunque el accesorio para mangas que también trae no queda del todo firme según una reseña real.` },
       { type: "h3", title: `4. ¿Buscás guardado además de la tabla?` },
-      { type: "p", content: `El [mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276) suma 2 puertas y ruedas, pero es la más cara de esta comparativa y requiere armado.` },
+      { type: "p", content: `El [mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276) suma 2 puertas y ruedas, pero requiere armado.` },
 
       { type: "h2", title: `Cuánto cuesta una tabla de planchar en Argentina [octubre 2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA1816196586:k}}:** la [Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586), la más barata y más vendida de esta guía.`,
-        `**Alrededor de {{precio:MLA66594085:k}}:** la [Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085), de pie y la más grande.`,
         `**Alrededor de {{precio:MLAU228581681:k}}:** la [Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681), con portaplancha.`,
-        `**Alrededor de {{precio:MLAU154571276:k}}:** el [mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276), la más cara y con guardado.`,
+        `**Alrededor de {{precio:MLAU154571276:k}}:** el [mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276), con guardado.`,
+        `**Alrededor de {{precio:MLA66594085:k}}:** la [Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085), de pie, la más grande y la más cara de las 4.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál tabla de planchar comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, la **[Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586)**: la más vendida, la más barata y la que menos espacio ocupa, aunque no es regulable en altura. Si planchás sábanas o prendas grandes, la **[Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085)**, de pie y la más grande, con la salvedad de que puede llegar abollada por el embalaje. Si te importa tener dónde apoyar la plancha, la **[Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681)**, sabiendo que el accesorio para mangas no queda del todo firme. Y si buscás guardado además de la tabla, el **[mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276)**, el más caro de los 4 y el que más trabajo de armado lleva.` },
+      { type: "verdict", content: `Para la mayoría, la **[Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586)**: la más vendida, la más barata y la que menos espacio ocupa, aunque no es regulable en altura. Si planchás sábanas o prendas grandes, la **[Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085)**, de pie, la más grande y la más cara de las 4, con la salvedad de que puede llegar abollada por el embalaje. Si te importa tener dónde apoyar la plancha, la **[Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681)**, sabiendo que el accesorio para mangas no queda del todo firme. Y si buscás guardado además de la tabla, el **[mueble Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276)**, el que más trabajo de armado lleva.` },
     ],
     faq: [
       { question: `¿Cuál es la tabla de planchar más vendida de MercadoLibre Argentina?`, answer: `De esta comparativa, la [Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586): tiene la insignia MÁS VENDIDO y el 1° puesto en la categoría Tablas de Planchar, con {{reviews:MLA1816196586}} opiniones.` },
       { question: `¿Cuál es la tabla de planchar más grande de esta comparativa?`, answer: `La [Peel Aluminizada XL](/producto/tabla-planchar-aluminizada-reforzada-plegable-xl-negro-aluminizado-gris-mla66594085), de 145x46 cm, de pie y regulable en 5 posiciones hasta 84 cm.` },
       { question: `¿Alguna tabla de planchar trae portaplancha?`, answer: `Sí, la [Kevin Premium](/producto/tabla-de-planchar-metalizada-premium-4-posiciones-kevin-mlau228581681) es la única de esta comparativa que lo declara en su ficha técnica. También trae un accesorio para mangas (manguero), aunque una reseña real avisa que ese accesorio no queda del todo firme.` },
-      { question: `¿Hay alguna opción con mueble o guardado?`, answer: `Sí, el [mueble organizador Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276) suma 2 puertas y ruedas a la tabla de planchar, aunque es la más cara de esta comparativa y requiere armado.` },
+      { question: `¿Hay alguna opción con mueble o guardado?`, answer: `Sí, el [mueble organizador Mosconi](/producto/mueble-organizador-de-planchado-mosconi-tabla-de-planchar-mlau154571276) suma 2 puertas y ruedas a la tabla de planchar, aunque requiere armado.` },
       { question: `¿Qué tabla de planchar conviene para un departamento chico?`, answer: `La [Peel para mesa](/producto/tabla-de-planchar-para-mesa-con-patas-plegables-mla1816196586), que se apoya sobre cualquier mesa y se guarda con un gancho, sin ocupar lugar de pie.` },
       { question: `¿Cuánto tarda en armarse el mueble Mosconi?`, answer: `Según una reseña real, un par de horas. El mismo comprador recomienda atornillar primero los tornillos a la tabla y después anclar al mueble.` },
     ],
@@ -30309,6 +30965,21 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva tabla-planchar-precio — satélite de precio del pilar
+  // tabla-planchar (silo hogar-jardin). Origen: research de
+  // a12d0adc0d937816e, verificado independientemente 2026-12-11
+  // (post-fix del drift de precio Mosconi/Peel XL). "tabla de
+  // planchar precio" 720/mes. Eje central: la altura máxima
+  // regulable no sube con el precio (la más cara, Peel XL, regula
+  // menos alto que la Kevin, mucho más barata, que además es la
+  // única con portaplancha). Corregido un error de dirección en el
+  // % del draft original: "Kevin cuesta 66,3% menos que la Peel XL"
+  // era matemáticamente la cifra del sentido inverso (Peel XL cuesta
+  // 66,2% más que la Kevin); el % correcto en la dirección "menos"
+  // es 39,8% ((124.245-74.746)/124.245).
+  // ─────────────────────────────────────────────────────────
   // Guía nueva secador-de-piso — silo hogar-jardin (existente, con mopa,
   // escurridor-de-platos, tacho-de-basura, tabla-planchar). Origen:
   // backlog 2026-08-15, "secador de piso" 2.900/mes, SERP sin comparador
@@ -30994,6 +31665,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más de hogar y jardín",
   },
 
+  // Guía satélite reposera-precio — silo hogar-jardin
+  // Keyword validada: Ubersuggest "reposera precio" 590/mes exacto +
+  // Keyword Planner mismo término 590/mes exacto (doble fuente), con
+  // tendencia de pico de temporada (oct 480 -> nov 590 -> dic pronóstico
+  // 1.600/mes). Catálogo real 4. Ángulo: el salto de precio más grande
+  // (+102%, Exahome->Netpur) no es por mejora de material: es el único
+  // cambio de tipo de producto (silla -> cama/camastro) de la comparativa.
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva fogonero — silo hogar-jardin (existente, con pileta-pelopincho,
   // sombrilla-de-playa, conservadora, reposera). Origen: research de backlog
@@ -31235,6 +31914,23 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía satélite conservadora-precio — silo hogar-jardin
+  // Keyword validada: "conservadora precio" (~390/mes Ubersuggest+Keyword
+  // Planner, estacional: pico ~1000/mes dic-ene, piso ~110/mes invierno) +
+  // variantes por litraje que calzan con el catálogo: "conservadora 12
+  // litros" 320/mes, "conservadora 34 litros precio" 90/mes, "precio de
+  // conservadora grande" 90/mes, "conservadora chica precio" 70/mes. Sin
+  // canibalización con el pilar conservadora. Mismos 5 productos reales
+  // del pilar (Mor 12L, Termolar SUV 20L, Termolar SUV 32L, Mor 75L,
+  // Vöhler 33L eléctrica). Precio real (dic-2026): sube casi en línea con
+  // la capacidad de Mor12L a Mor75L. Ángulo: escalera real por capacidad
+  // para las 4 primeras + una excepción honesta verificada con precio/litro:
+  // la Vöhler es la más cara de las cinco pese a tener MENOS litros que la
+  // Mor 75L (la más barata por litro; Vöhler, la más cara por litro, por
+  // lejos) — no pagás capacidad, pagás no depender del hielo.
+  // ─────────────────────────────────────────────────────────
   // ─────────────────────────────────────────────────────────
   // PILAR mesa-ratona — silo hogar-jardin, diseño best-of (ver docs/guias.md)
   // Ángulo: el mercado real vende mesas chicas y sets apilables, no mesas de
@@ -31836,7 +32532,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     intro: [
       `Un **freezer vertical** es un congelador con puerta de frente, como una heladera, en vez de tapa que se levanta. Se elige por una razón concreta que casi nunca es la capacidad: **ocupa menos metro cuadrado de piso** que un horizontal de litros parecidos, y todo queda a la vista sin tener que revolver hasta el fondo.`,
-      `Comparamos 6 freezers verticales reales de MercadoLibre Argentina y los ordenamos por **cuánto cuesta cada litro**, que es la cuenta que ninguna publicación hace. La diferencia entre el mejor y el peor de esta guía es de casi un 75%: $4.172 contra $7.316 por litro. Y hay un segundo dato que conviene mirar antes que las estrellas: **sobre cuántas opiniones está calculada cada calificación**.`,
+      `Comparamos 6 freezers verticales reales de MercadoLibre Argentina y los ordenamos por **cuánto cuesta cada litro**, que es la cuenta que ninguna publicación hace. La diferencia entre el mejor y el peor de esta guía es de casi el doble: $4.172 contra $7.987 por litro. Y hay un segundo dato que conviene mirar antes que las estrellas: **sobre cuántas opiniones está calculada cada calificación**. Si lo que te importa es el precio total y qué suma cada escalón, mirá nuestra guía de freezer vertical: precio en Argentina.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_917060-MLA111276376345_052026-O.webp", alt: `Freezer vertical blanco de puerta frontal con cajones transparentes, en una cocina`, imageSize: "hero" },
@@ -31846,13 +32542,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** entramos por el ranking de más vendidos de la categoría Freezers de MercadoLibre Argentina y verificamos cada publicación en vivo, una por una: precio, stock, ficha técnica campo por campo y reseñas de compradores. **Calculamos el precio por litro de cada uno** usando la capacidad que declara la ficha técnica, no la del título, y cuando los dos números no coinciden lo decimos. Cuando un dato no está en la ficha, avisamos que no está en vez de estimarlo. Los precios se verifican automáticamente contra MercadoLibre.` },
 
       { type: "h2", title: `Qué mirar antes de comprar un freezer vertical`, id: "que-mirar" },
-      { type: "p", content: `**Cuánto pagás por litro.** Es la cuenta que ordena esta guía y ninguna publicación la hace. Va de **$4.172 el litro** en el [Siam FSI-CV181 negro](/producto/freezer-vertical-siam-fsi-cv181-151-litros-negro-6-cajones-mla50200098) a **$7.316** en el [Vondom FR55](/producto/freezer-vertical-vondom-fr55-bajo-mesada-85-litros-blanco-4-cajones-mla6071549). En esta comparativa los dos equipos de 65 litros son los más baratos en total, pero no son los que mejor rinden por litro: el Philco, uno de los dos, es el segundo peor de los seis por esa cuenta.` },
+      { type: "p", content: `**Cuánto pagás por litro.** Es la cuenta que ordena esta guía y ninguna publicación la hace. Va de **$4.172 el litro** en el [Siam FSI-CV181 negro](/producto/freezer-vertical-siam-fsi-cv181-151-litros-negro-6-cajones-mla50200098) a **$7.987** en el [Vondom FR55](/producto/freezer-vertical-vondom-fr55-bajo-mesada-85-litros-blanco-4-cajones-mla6071549). En esta comparativa los dos equipos de 65 litros son los más baratos en total, pero no son los que mejor rinden por litro: el Philco, uno de los dos, es el segundo peor de los seis por esa cuenta.` },
       { type: "p", content: `**Sobre cuántas opiniones está calculada la calificación.** MercadoLibre pone las estrellas al lado del precio sin decir cuántas opiniones hay detrás. En esta comparativa el rango va de **{{reviews:MLA75635667}} a {{reviews:MLA20038035}} opiniones**. Dos de los seis equipos muestran exactamente la misma calificación, {{rating:MLA75635667}} estrellas, pero uno la saca de {{reviews:MLA75635667}} opiniones y el otro de {{reviews:MLA20038035}}. Mismas estrellas, evidencia completamente distinta.` },
       { type: "p", content: `**El hueco, en las tres dimensiones.** Los grandes de esta guía miden entre 142 y 144 cm de alto y entre 55 y 57 de ancho. Los chicos rondan los 45 cm de ancho y 85 de alto. Y la profundidad va de 45,5 a 59 cm, así que si va abajo de una mesada, medí también el fondo.` },
       { type: "p", content: `**Cuánto espacio libre necesita alrededor.** Ninguna de las seis fichas lo publica, y es un dato que importa mucho en un equipo que se compra para meter en un hueco. Lo único que encontramos al respecto sale de una reseña, y está más abajo.` },
       { type: "p", content: `**Que ninguno es [no frost](/guias/hogar/heladera-no-frost-o-ciclica).** Los seis se descongelan a mano. Ninguna de las seis publicaciones declara tecnología no frost, así que ese es el piso de la categoría en este rango de precios.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Misma calificación, evidencia completamente distinta", content: `El equipo **más barato de esta guía muestra {{rating:MLA75635667}} estrellas**, calculadas sobre **{{reviews:MLA75635667}} opiniones**, la base más chica de los seis. Al lado, otro equipo de **exactamente la misma capacidad, 65 litros**, muestra la misma calificación, {{rating:MLA20038035}} estrellas, pero calculadas sobre **{{reviews:MLA20038035}} opiniones**, y cuesta **{{preciodif:MLA20038035:MLA75635667}} más, un 33% por encima**. La elección entre esos dos no es "el barato contra el caro": es **precio contra evidencia**, y conviene decidirla sabiendo eso. MercadoLibre muestra las dos calificaciones con las mismas estrellas y del mismo tamaño.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Misma calificación, evidencia completamente distinta", content: `El equipo **más barato de esta guía muestra {{rating:MLA75635667}} estrellas**, calculadas sobre **{{reviews:MLA75635667}} opiniones**, la base más chica de los seis. Al lado, otro equipo de **exactamente la misma capacidad, 65 litros**, muestra la misma calificación, {{rating:MLA20038035}} estrellas, pero calculadas sobre **{{reviews:MLA20038035}} opiniones**, y cuesta **{{preciodif:MLA20038035:MLA75635667}} más, un 50% por encima**. La elección entre esos dos no es "el barato contra el caro": es **precio contra evidencia**, y conviene decidirla sabiendo eso. MercadoLibre muestra las dos calificaciones con las mismas estrellas y del mismo tamaño.` },
 
       { type: "h2", title: `Los mejores freezers verticales de 2026`, id: "ranking" },
 
@@ -31865,7 +32561,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `2. Midea FC-MJ6WAR1 — la compra segura` },
       { type: "product-card", productMlaId: "MLA23435743", label: "La compra segura", labelColor: "green", ranking: 2, description: `160 litros, la mayor capacidad de la comparativa, de los mejores precios por litro y sin problemas de stock. El único que declara ruedas, con {{reviews:MLA23435743}} opiniones detrás.` },
-      { type: "p", content: `El [Midea FC-MJ6WAR1](/producto/freezer-vertical-midea-fc-mj6war1-160-litros-blanco-con-ruedas-mla23435743) sale alrededor de {{precio:MLA23435743:k}} y tiene **{{rating:MLA23435743}} estrellas en {{reviews:MLA23435743}} opiniones**. Por la cuenta que ordena esta guía queda segundo, muy cerca del primero: **$4.500 el litro**, con la mayor capacidad del grupo, 160 litros.` },
+      { type: "p", content: `El [Midea FC-MJ6WAR1](/producto/freezer-vertical-midea-fc-mj6war1-160-litros-blanco-con-ruedas-mla23435743) sale alrededor de {{precio:MLA23435743:k}} y tiene **{{rating:MLA23435743}} estrellas en {{reviews:MLA23435743}} opiniones**. Por la cuenta que ordena esta guía queda segundo, muy cerca del primero: **$4.365 el litro**, con la mayor capacidad del grupo, 160 litros.` },
       { type: "p", content: `Suma algo que suena menor y no lo es: **es el único de la comparativa que declara ruedas**. Con 42 kg encima, eso decide si podés correrlo para limpiar detrás o no. Otros dos de los seis pesan exactamente lo mismo, 42 kg, y ninguno declara ruedas. También trae puertas reversibles.` },
       { type: "p", content: `Lo honesto: la contra sale de sus propias reseñas y está confirmada desde dos lados. **El compartimento de arriba no trae estante**, así que la comida se apoya directo sobre el fondo. Dos reseñas de 4 estrellas lo señalan como su único defecto, y una de 5 estrellas lo describe sin quejarse.` },
       { type: "pull-quote", content: `"No entiendo por qué en la parte superior no hay un estante y por ende se deben apoyar los alimentos directamente sobre el diafragma. Error grave. Qué costaba poner una bandeja."`, attribution: `Comprador verificado en MercadoLibre, calificación 4/5` },
@@ -31891,23 +32587,23 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Con 45,3 cm de ancho, 82,5 de alto y **20 kg**, es el más compacto y el más liviano de los seis. Una persona sola lo mueve.` },
       { type: "p", content: `La duda con 65 litros siempre es si entra algo de verdad. Un comprador la contesta con un número concreto.` },
       { type: "pull-quote", content: `"Lo compré con dudas porque parecía bastante chico, pero pude guardar casi 30 kg entre carne, pollo, milanesas y demás. Súper recomendable para casas donde vivan hasta 3 o 4 personas."`, attribution: `Comprador verificado en MercadoLibre, calificación 5/5` },
-      { type: "p", content: `Lo honesto, y son dos cosas. La primera es la cuenta: **$7.015 el litro, el segundo peor de la comparativa**, y encima el [Siam de la misma capacidad](/producto/freezer-vertical-siam-fsi-cv065b-65-litros-blanco-45-5-cm-de-ancho-mla75635667) cuesta {{preciodif:MLA20038035:MLA75635667}} menos. La segunda es el equipamiento: su ficha declara **"No" en control de temperatura, puertas reversibles, luz interior, congelamiento rápido, ruedas y tapón de drenado**. Estás pagando por el respaldo, no por las funciones.` },
+      { type: "p", content: `Lo honesto, y son dos cosas. La primera es la cuenta: **$7.923 el litro, el segundo peor de la comparativa**, y encima el [Siam de la misma capacidad](/producto/freezer-vertical-siam-fsi-cv065b-65-litros-blanco-45-5-cm-de-ancho-mla75635667) cuesta {{preciodif:MLA20038035:MLA75635667}} menos. La segunda es el equipamiento: su ficha declara **"No" en control de temperatura, puertas reversibles, luz interior, congelamiento rápido, ruedas y tapón de drenado**. Estás pagando por el respaldo, no por las funciones.` },
 
       { type: "h3", title: `6. Vondom FR55 — el único bajo mesada` },
       { type: "product-card", productMlaId: "MLA6071549", label: "Para bajo mesada", labelColor: "purple", ranking: 6, description: `85 litros en 85,5 cm de alto, para que entre debajo de una mesada. El único con doble función: freezer o heladera.` },
       { type: "p", content: `El [Vondom FR55](/producto/freezer-vertical-vondom-fr55-bajo-mesada-85-litros-blanco-4-cajones-mla6071549) sale alrededor de {{precio:MLA6071549:k}}, con **{{rating:MLA6071549}} estrellas en {{reviews:MLA6071549}} opiniones**. Con 85,5 cm de alto es el único de la guía pensado para ir abajo de una mesada, y eso es todo su motivo de existir.` },
       { type: "p", content: `Su ficha declara **doble función**, con rango de -18 °C a 0 °C: lo usás como freezer o, subiendo la temperatura, como heladera auxiliar. Ninguno de los otros cinco declara esa posibilidad. Suma 4 cajones y **6 estantes**, la mayor cantidad de estantes del grupo.` },
-      { type: "p", content: `Lo honesto: **$7.316 el litro, el peor de la comparativa**. Y lo dicen sus propios compradores, uno de ellos dándole 5 estrellas: *"el precio comparado con otros es bastante más caro, pero vale la pena"*. Estás pagando el formato, no los litros. La otra contra la resume otra reseña: *"la única contra es que no es no frost"*, aunque agrega que igual no se le forma hielo.` },
+      { type: "p", content: `Lo honesto: **$7.987 el litro, el peor de la comparativa**. Y lo dicen sus propios compradores, uno de ellos dándole 5 estrellas: *"el precio comparado con otros es bastante más caro, pero vale la pena"*. Estás pagando el formato, no los litros. La otra contra la resume otra reseña: *"la única contra es que no es no frost"*, aunque agrega que igual no se le forma hielo.` },
       { type: "p", content: `Un dato de medición: con **57 cm de profundidad** es el segundo más hondo de los seis. Si va abajo de una mesada, medí el fondo además del alto, porque una mesada estándar ronda los 60 cm.` },
 
       { type: "h2", title: `Comparativa: los 6 freezers verticales, uno al lado del otro`, id: "comparativa" },
       { type: "table", headers: ["Modelo", "Precio", "Litros", "$ por litro", "Medidas (An x Prof x Alto)", "Peso", "Opiniones"], rows: [
         ["[Siam FSI-CV181 negro](/producto/freezer-vertical-siam-fsi-cv181-151-litros-negro-6-cajones-mla50200098)", "{{precio:MLA50200098:k}}", "151", "**$4.172**", "57 x 54,5 x 144 cm", "42 kg", "{{reviews:MLA50200098}}"],
-        ["[Midea FC-MJ6WAR1](/producto/freezer-vertical-midea-fc-mj6war1-160-litros-blanco-con-ruedas-mla23435743)", "{{precio:MLA23435743:k}}", "**160**", "$4.500", "55 x 55 x 142 cm", "42 kg", "{{reviews:MLA23435743}}"],
+        ["[Midea FC-MJ6WAR1](/producto/freezer-vertical-midea-fc-mj6war1-160-litros-blanco-con-ruedas-mla23435743)", "{{precio:MLA23435743:k}}", "**160**", "$4.365", "55 x 55 x 142 cm", "42 kg", "{{reviews:MLA23435743}}"],
         ["[Siam FSI-CV180B](/producto/freezer-vertical-siam-fsi-cv180b-153-litros-segun-ficha-blanco-ciclico-mla19620404)", "{{precio:MLA19620404:k}}", "153", "$4.778", "55 x 59 x 143 cm", "42 kg", "**{{reviews:MLA19620404}}**"],
         ["[Siam FSI-CV065B](/producto/freezer-vertical-siam-fsi-cv065b-65-litros-blanco-45-5-cm-de-ancho-mla75635667)", "{{precio:MLA75635667:k}}", "65", "$5.277", "45,5 x 45,5 x 85 cm", "23 kg", "**{{reviews:MLA75635667}}**"],
-        ["[Philco PHCV065B](/producto/freezer-vertical-philco-phcv065b-65-litros-blanco-20-kg-mla20038035)", "{{precio:MLA20038035:k}}", "65", "$7.015", "45,3 x 45,5 x 82,5 cm", "**20 kg**", "**{{reviews:MLA20038035}}**"],
-        ["[Vondom FR55 bajo mesada](/producto/freezer-vertical-vondom-fr55-bajo-mesada-85-litros-blanco-4-cajones-mla6071549)", "{{precio:MLA6071549:k}}", "85", "**$7.316**", "55 x 57 x 85,5 cm", "33 kg", "{{reviews:MLA6071549}}"],
+        ["[Philco PHCV065B](/producto/freezer-vertical-philco-phcv065b-65-litros-blanco-20-kg-mla20038035)", "{{precio:MLA20038035:k}}", "65", "$7.923", "45,3 x 45,5 x 82,5 cm", "**20 kg**", "**{{reviews:MLA20038035}}**"],
+        ["[Vondom FR55 bajo mesada](/producto/freezer-vertical-vondom-fr55-bajo-mesada-85-litros-blanco-4-cajones-mla6071549)", "{{precio:MLA6071549:k}}", "85", "**$7.987**", "55 x 57 x 85,5 cm", "33 kg", "{{reviews:MLA6071549}}"],
       ] },
       { type: "p", content: `Los litros son los que declara cada ficha técnica, no los de los títulos. El precio por litro y el orden de este ranking corresponden a los precios verificados hoy, 24/11/2026, y sirven para comparar entre sí, no como valor absoluto: los precios de la tabla se actualizan solos contra MercadoLibre, así que tanto los valores como el orden pueden volver a moverse.` },
 
@@ -31933,7 +32629,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     faq: [
       { question: "¿Cuál es el mejor freezer vertical en Argentina?", answer: "Para la mayoría, el Midea FC-MJ6WAR1 de 160 litros: tiene la mayor capacidad de la comparativa, es el único que declara ruedas y está entre los mejores precios por litro, sin antecedentes de poco stock y con {{reviews:MLA23435743}} opiniones a {{rating:MLA23435743}} de promedio. Si priorizás el precio por litro puro y aceptás el riesgo de stock, el Siam FSI-CV181 negro rinde todavía mejor. Si el espacio es el problema, el Philco de 65 litros es el más compacto y el más reseñado del grupo." },
-      { question: "¿Cuánto cuesta un freezer vertical en Argentina?", answer: "Los seis equipos comparados van de {{precio:MLA75635667}} a {{precio:MLA19620404}}. Pero el precio de lista engaña: medido por litro, el rango va de $4.172 a $7.316. Los dos equipos de 65 litros son los más baratos en total, pero no son automáticamente los mejores por litro: el Philco, uno de los dos, es el segundo peor de los seis por esa cuenta, mientras que equipos bastante más caros en total, como el Siam FSI-CV181, rinden mucho mejor por litro." },
+      { question: "¿Cuánto cuesta un freezer vertical en Argentina?", answer: "Los seis equipos comparados van de {{precio:MLA75635667}} a {{precio:MLA19620404}}. Pero el precio de lista engaña: medido por litro, el rango va de $4.172 a $7.987. Los dos equipos de 65 litros son los más baratos en total, pero no son automáticamente los mejores por litro: el Philco, uno de los dos, es el segundo peor de los seis por esa cuenta, mientras que equipos bastante más caros en total, como el Siam FSI-CV181, rinden mucho mejor por litro." },
       { question: "¿Conviene un freezer vertical u horizontal?", answer: "El horizontal rinde más litros por peso y suele salir más barato el litro, y de hecho domina el rubro: de los 20 freezers más vendidos de MercadoLibre, solo 5 son verticales. El vertical se elige porque ocupa menos metro cuadrado de piso y porque todo queda a la vista al abrir la puerta, sin tener que sacar cosas para llegar al fondo." },
       { question: "¿Qué significa que un freezer sea cíclico?", answer: "Que hay que descongelarlo a mano cada tanto, porque no tiene sistema no frost que evite la acumulación de escarcha. Ninguna de las seis publicaciones de esta comparativa declara tecnología no frost, así que en este rango de precios el deshielo manual es el piso de la categoría." },
       { question: "¿Por qué la misma calificación puede significar cosas muy distintas?", answer: "Porque las estrellas no dicen sobre cuántas opiniones están calculadas. En esta comparativa dos equipos de 65 litros muestran exactamente la misma calificación, {{rating:MLA75635667}} estrellas, pero uno la saca de {{reviews:MLA75635667}} opiniones y el otro de {{reviews:MLA20038035}}. No es que uno sea peor que el otro: simplemente hay mucha menos evidencia acumulada detrás de uno de los dos." },
@@ -31950,6 +32646,25 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de cocina",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía satélite freezer-vertical-precio — silo cocina
+  // Keyword validada: "freezer vertical precio" 210/mes + "precio de freezer
+  // vertical"/"precio freezer vertical" 170/mes cada una (Keyword Planner),
+  // consistente con GSC ("precio de freezer vertical con cajones" 148 impr,
+  // "freezer vertical precio" 36 impr + variantes). Sin canibalización:
+  // hoy solo rankea el pilar para esta keyword, posición 23, 1 impresión
+  // (gsc.py query-pages). Mismos 6 productos reales del pilar. Ángulo:
+  // franjas de precio TOTAL (no $/litro, que ya es el eje del pilar) —
+  // distinto y complementario. Se evitó cualquier claim de "orden estable"
+  // en el tiempo: los 4 modelos con historial completo (Midea, Siam
+  // FSI-CV180B, Vondom, Philco) tuvieron swings de precio de entre 21% y
+  // 56% en los últimos meses y el orden relativo entre ellos cambió más de
+  // una vez (price-history.json, verificado fecha por fecha) — en vez de
+  // afirmar estabilidad donde no la hay, se avisa la volatilidad en un
+  // callout genérico sin fechas ni claims específicos de "siempre".
+  // ─────────────────────────────────────────────────────────
+
   {
     slug: "cocina-a-gas",
     category: "cocinas",
@@ -31965,7 +32680,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     directAnswer: `Para la mayoría conviene la **[Drean CD5603AN0](/producto/cocina-drean-cd5603an0-56-cm-encendido-electronico-horno-de-74-litros-mla63018001)** (alrededor de {{precio:MLA63018001:k}}): el horno más grande de la comparativa, encendido electrónico y luz interior. Si querés gastar lo mínimo, la **[Escorial Candor S2](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509)**, que es la más vendida del rubro, **pero solo si tenés gas natural de red: su ficha declara que no convierte a garrafa**. Si el hueco es angosto, la **[Siam Essential](/producto/cocina-siam-essential-csi-cn50b-blanca-49-cm-multigas-4-hornallas-mla61348769)** de 49,3 cm.`,
     publishedDate: "2026-08-16",
     updatedDate: "2026-11-10",
-    sitemapLastmod: "2026-11-10",
+    sitemapLastmod: "2026-12-04",
     hasDisclosure: true,
     readingTime: 12,
     standfirst: `Una cocina a gas va de {{precio:MLA6056509:k}} a {{precio:MLA48950671:k}}. Comparamos 6 cocinas reales de MercadoLibre Argentina por **tipo de gas, válvulas de seguridad, horno y ancho**, con contras de reseñas verdaderas, dentro de nuestro silo de [Cocina](/categoria/cocina).`,
@@ -32002,7 +32717,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Ahora, "convertible" en la ficha no significa lo mismo en todas. Lo interesante es que los propios compradores contaron cómo les fue, y las tres experiencias son distintas.` },
       { type: "pull-quote", content: `"Me vino con pico para gas natural pero trae picos para gas envasado, los cambié y de 10 me anduvo."`, attribution: `Compradora de la Florencia 5518F, calificación 5/5` },
       { type: "pull-quote", content: `"Viene con los picos de gas natural y los de garrafa aparte. Es imposible cambiarle el piquito del horno. Hay que regularlo con el que tiene y así y todo hace renegar demasiado."`, attribution: `Comprador de la Usman Industrial, calificación 5/5` },
-      { type: "p", content: `Y en la Siam (versión plata), un tercero avisa: *"si vas a cambiar los picos, hay que tener las herramientas adecuadas"*. O sea que el campo de la ficha te dice si la conversión es posible, no si va a ser fácil. La conclusión práctica: **si vas a usar garrafa, presupuestá también al gasista**, y si podés, preguntá antes por el pico del horno, que es el que más se resiste.` },
+      { type: "p", content: `Y en la Siam (versión plata), un tercero avisa: *"si vas a cambiar los picos, hay que tener las herramientas adecuadas"*. O sea que el campo de la ficha te dice si la conversión es posible, no si va a ser fácil. La conclusión práctica: **si vas a usar garrafa, presupuestá también al gasista**, y si podés, preguntá antes por el pico del horno, que es el que más se resiste. Si cocinás con garrafa, en nuestra guía de cocina multigas comparamos solo las cinco que convierten y qué esperar de la conversión.` },
 
       { type: "h2", title: `Válvulas de seguridad: qué son y cuál no las tiene`, id: "valvulas" },
       { type: "p", content: `La **válvula de seguridad**, o termocupla, es la pieza que corta el paso del gas si la llama se apaga sola, por una corriente de aire o porque hirvió una olla encima. No es una comodidad.` },
@@ -32069,7 +32784,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         ["Encendido", "Automático", "Electrónico"],
       ] },
       { type: "p", content: `**{{preciodif:MLA48950671:MLA63018001}} de diferencia, bastante más cara**, y con **menos litros de horno**. Lo que comprás con esa plata es la función de aire y el grill eléctrico. La CD5617AI0 además declara 2 parrillas, un campo que la CD5603AN0 no publica.` },
-      { type: "p", content: `La comparación honesta: con esa diferencia comprás una [freidora de aire](/guias/mejores-freidoras-de-aire-argentina) de las que ya comparamos y te sobra bastante plata. La ventaja real de tenerla adentro del horno es que **no ocupa mesada**, que en una cocina chica no es un detalle menor. Si tu cocina tiene lugar, la cuenta no cierra. Si no lo tiene, puede cerrar.` },
+      { type: "p", content: `La comparación honesta: con esa diferencia comprás una [freidora de aire](/guias/mejores-freidoras-de-aire-argentina) de las que ya comparamos y te sobra bastante plata. La ventaja real de tenerla adentro del horno es que **no ocupa mesada**, que en una cocina chica no es un detalle menor. Si tu cocina tiene lugar, la cuenta no cierra. Si no lo tiene, puede cerrar. Las dos Drean, campo por campo, están en nuestra guía de cocina Drean.` },
 
       { type: "h2", title: `Cómo elegir tu cocina a gas`, id: "como-elegir" },
       { type: "p", content: `**Primero, mirá qué gas tenés.** Si es garrafa, la [Escorial Candor S2](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509) queda descartada por más que sea la más vendida y la más barata. Y presupuestá al gasista: la conversión no es automática.` },
@@ -32098,6 +32813,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de cocina",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva cocina-a-gas-precio — satélite de precio del pilar
+  // cocina-a-gas (silo cocina). Origen: research propio 2026-12-10.
+  // "precios de cocinas a gas" 1.300/mes, "precio cocinas a gas" 590/mes
+  // (Keyword Planner). Eje central: la capacidad del horno no sube con
+  // el precio al tope de la escalera (la Drean con air fryer, la más
+  // cara, tiene MENOS litros de horno que su hermana sin air fryer,
+  // que cuesta bastante menos).
+  // ─────────────────────────────────────────────────────────
+
+  // SATÉLITE cocina-multigas (silo cocina, pilar: cocina-a-gas)
+  // SATÉLITE cocina-drean (silo cocina, pilar: cocina-a-gas)
   {
     slug: "colchon-2-plazas",
     category: "colchones",
@@ -32222,6 +32950,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar",
   },
+
+  // Guía satélite colchon-2-plazas-precio — silo hogar-jardin
+  // Keyword validada: Ubersuggest + Keyword Planner "colchon 2 plazas
+  // precio" 880/mes exacto (doble fuente). Catálogo real 4 (el
+  // mínimo). Ángulo: el mas barato (Queen) es el mas ancho (160cm vs
+  // 140cm de los otros 3); el peso maximo declarado no sube en linea
+  // recta (110->120->CAE a 100->sube fuerte a 300kg con resortes en
+  // vez de espuma).
+
   {
     slug: "colchon-1-plaza",
     category: "colchones",
@@ -32344,6 +33081,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva colchon-1-plaza-precio — satélite de precio del pilar
+  // colchon-1-plaza (silo hogar-jardin). Origen: research propio
+  // 2026-12-11. "colchon 1 plaza precio" 1.000/mes (pico 1.300/mes).
+  // Eje central: el peso máximo soportado no sube con el precio (el
+  // Sealy Cocoon Chill soporta MENOS peso que el Fika Pocket, el más
+  // barato de los cinco).
+  // ─────────────────────────────────────────────────────────
   {
     slug: "bordeadora-electrica",
     category: "bordeadoras",
@@ -32359,7 +33105,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     directAnswer: `Para la mayoría conviene la **[Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807)** (alrededor de {{precio:MLA9096807:k}}): es la más potente de esta comparativa, la más elegida por lejos con más de 26.000 opiniones, y aun así cuesta menos que dos modelos de menor potencia. Si el jardín es chico, la **[Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920)** de 1,2 kg. Si no querés cable, la **[Daewoo inalámbrica](/producto/bordeadora-inalambrica-daewoo-dalbc-20wh-4-en-1-21v-con-ruedas-y-2-baterias-mla53401442)**, con la salvedad de que corta 15 cm.`,
     publishedDate: "2026-08-18",
     updatedDate: "2026-10-26",
-    sitemapLastmod: "2026-10-26",
+    sitemapLastmod: "2026-12-04",
     hasDisclosure: true,
     readingTime: 11,
     standfirst: `Una bordeadora eléctrica va de {{precio:MLA19812920:k}} a {{precio:MLA15841017:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina por **potencia, ancho de corte, peso, ruido declarado y si traen arnés**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
@@ -32413,7 +33159,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "product-card", productMlaId: "MLA9075289", label: "Empata la nota más alta", labelColor: "blue", ranking: 2, description: "1.000 W con el mismo corte de 28 cm y el mismo eje recto que su hermana mayor, más carrete incluido. Empata la nota más alta de la comparativa: {{rating:MLA9075289}}." },
       { type: "p", content: `**Empata la nota más alta de las seis**, junto con la Tramontina de 1.500 W y la Black+Decker GL1000, y es la más barata de las tres. Comparte lo que importa con la de 1.500 W: mismo ancho de corte, mismo eje recto, misma alimentación de tanza doble. A cambio de 500 W menos, trae **carrete incluido**, que la otra no.` },
       { type: "pull-quote", content: `"Pude cuidar de este jardín sola. Cuando la hierba está muy alta, es bueno ir cortando por encima y bajando poco a poco. A veces, el nylon se me atasca."`, attribution: `Compradora de la Tramontina AP1000T, calificación 5/5` },
-      { type: "p", content: `El atasco de tanza es la queja recurrente del rubro entero, no de este modelo en particular: otra compradora cuenta que estuvo por comprar otra marca justamente "por los comentarios reiterados de la dificultad de la tanza".` },
+      { type: "p", content: `El atasco de tanza es la queja recurrente del rubro entero, no de este modelo en particular: otra compradora cuenta que estuvo por comprar otra marca justamente "por los comentarios reiterados de la dificultad de la tanza". Si dudás entre las dos Tramontina, las comparamos campo por campo en nuestra guía de bordeadora Tramontina.` },
 
       { type: "h3", title: `3. Gamma G3081AR` },
       { type: "product-card", productMlaId: "MLA14737979", label: "Para maleza", labelColor: "purple", ranking: 3, description: "Corte de 35 cm, el más ancho de esta guía junto con la Black+Decker, y arnés incluido. Tanza de hasta 2 mm con doble salida." },
@@ -32424,7 +33170,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `4. Gamma G3079AR` },
       { type: "product-card", productMlaId: "MLA19812920", label: "La más barata", labelColor: "slate", ranking: 4, description: "300 W, 1,2 kg y corte de 22 cm. La más barata y la más liviana de las cinco que declaran peso, pensada para jardines chicos." },
       { type: "p", content: `Es **la más barata del grupo por bastante margen** y **la más liviana de las cinco que declaran peso**, con 1,2 kg. Para un patio chico o para quien no quiere cargar peso, es la opción obvia. Trae 5 tanzas de repuesto y gira a 14.000 rpm, la velocidad más alta de la guía.` },
-      { type: "p", content: `Pero hay que comprarla sabiendo qué es: **300 W y tanza de 1 mm** son los números más bajos de la comparativa, y su {{rating:MLA19812920}} es la nota más baja de las seis. Una compradora lo resume sin vueltas: "tengo que correr la tanza muy seguido". Para bordes y pasto normal cumple; para maleza, no es esta.` },
+      { type: "p", content: `Pero hay que comprarla sabiendo qué es: **300 W y tanza de 1 mm** son los números más bajos de la comparativa, y su {{rating:MLA19812920}} es la nota más baja de las seis. Una compradora lo resume sin vueltas: "tengo que correr la tanza muy seguido". Para bordes y pasto normal cumple; para maleza, no es esta. Las dos Gamma, frente a frente, están en nuestra guía de bordeadora Gamma.` },
 
       { type: "h3", title: `5. Daewoo DALBC-20WH 4 en 1` },
       { type: "product-card", productMlaId: "MLA53401442", label: "Sin cable", labelColor: "blue", ranking: 5, description: "La única inalámbrica de la comparativa: dos baterías de 21V, ruedas, cuchillas de metal y plásticas, hojas de sierra, gafas y guantes." },
@@ -32475,6 +33221,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
+
+  // SATÉLITE bordeadora-tramontina (silo hogar-jardin, pilar: bordeadora-electrica)
+  // SATÉLITE bordeadora-gamma (silo hogar-jardin, pilar: bordeadora-electrica)
   {
     slug: "cortadora-de-cesped",
     category: "cortadoras-de-cesped",
@@ -32503,11 +33253,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     intro: [
       `Elegir una **cortadora de césped** parece una decisión de potencia y termina siendo una de logística. Los watts se leen en el título; el ancho de corte y el tamaño de la bolsa están abajo en la ficha, y son los dos que deciden si cortás el jardín de una sentada o si vas a estar parando cada dos pasadas a vaciar el canasto.`,
       `Comparamos 6 cortadoras eléctricas reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **la más potente del grupo, y la de corte más ancho entre las que lo declaran, es también la que peor terminación tiene**, y lo dicen sus propios compradores.`,
+      `Si lo que te importa es el precio y qué pagás de más en cada escalón, mirá cortadora de césped: precio en Argentina.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_945377-MLA110419596733_042026-O.webp", alt: `Cortadora de césped eléctrica con bolsa recolectora sobre pasto recién cortado`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853)** es la más barata de las seis y la de mejor respaldo entre las que tienen stock hoy. La **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)**, que combinaba 40 cm de corte con la bolsa más grande (40 litros), está **sin stock** al momento de esta actualización — la dejamos en la comparativa como referencia.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853)** es la más barata de las seis y la de mejor respaldo entre las que tienen stock hoy. La **[Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)**, que combinaba 40 cm de corte con la bolsa más grande (40 litros), está **sin stock** al momento de esta actualización: la dejamos en la comparativa como referencia.` },
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "La bolsa importa tanto como el ancho de corte", content: `Es el dato que casi nadie mira y el que más define cuánto tardás. La **[Lüsqtoff](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170)** (hoy sin stock) trae **40 litros**. La **[Dibra R60](/producto/cortadora-de-cesped-electrica-dibra-r60-2100-w-corte-de-44-cm-carcasa-de-acero-mla28534744)**, que es la más cara del grupo y la de corte más ancho entre las cinco que lo declaran, trae **20 litros**: la mitad. O sea que la máquina que más pasto levanta por pasada es también la que más seguido te obliga a parar a vaciarla. Si el jardín es grande, ese detalle te cambia la tarde.` },
 
@@ -32518,7 +33269,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `**Capacidad de la bolsa.** El dato más subestimado del rubro. Va de 20 a 40 litros en esta comparativa, el doble entre una y otra. Cortar es rápido; vaciar el canasto es lo que hace largo el trabajo.` },
       { type: "p", content: `**Potencia.** De 1.200 W a 2.100 W acá. Para pasto que cortás seguido, 1.200 W alcanzan de sobra. Si dejás pasar semanas y se te crece, ahí sí se nota el motor grande.` },
       { type: "p", content: `**Peso.** Entre la más liviana de las cinco que declaran peso (8 kg) y la más pesada (19 kg) hay más del doble. Una cortadora se empuja, no se carga, pero el peso decide si podés levantarla sola para guardarla o subirla un escalón.` },
-      { type: "p", content: `**Material de la carcasa.** Cinco de las seis son de plástico y una sola de acero. El plástico no es descalificante —las reseñas de las plásticas son buenas— pero el acero aguanta mejor el golpe contra un cordón o una raíz.` },
+      { type: "p", content: `**Material de la carcasa.** Cinco de las seis son de plástico y una sola de acero. El plástico no es descalificante (las reseñas de las plásticas son buenas), pero el acero aguanta mejor el golpe contra un cordón o una raíz.` },
 
       { type: "h2", title: `Comparativa rápida: las 6 frente a frente`, id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Potencia", "Corte", "Bolsa", "Peso", "Ideal para"], rows: [
@@ -32555,7 +33306,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "product-card", productMlaId: "MLA45600416", label: "Para corte alto", labelColor: "amber", ranking: 4, description: "1.200 W y 8 kg, con altura de corte de hasta 6,8 cm: el máximo más alto de las tres que declaran ese dato. Bolsa de 30 litros." },
       { type: "p", content: `Su ventaja está en un dato que casi nadie mira: **llega hasta 6,8 cm de altura de corte**, el máximo más alto de las tres que lo declaran. Eso importa más de lo que parece, porque dejar el pasto un poco más largo le protege la raíz del sol y aguanta mejor las semanas de calor. Con **8 kg** empata como la más liviana de las cinco que declaran peso.` },
       { type: "pull-quote", content: `"La altura más baja lo deja muy corto, con esta altura se llena rápido el cesto. El cesto recoge todo."`, attribution: `Compradora de la Nebraska NEMECP1200, calificación 4/5` },
-      { type: "p", content: `Las reseñas coinciden en que el armado es fácil incluso sin abrir el manual. La salvedad de transparencia: **su ficha de ML no publica bien el ancho de corte** —repite el valor de la altura mínima, 2,8 cm— así que ese número no lo damos por bueno y no la comparamos por ancho.` },
+      { type: "p", content: `Las reseñas coinciden en que el armado es fácil incluso sin abrir el manual. La salvedad de transparencia: **su ficha de ML no publica bien el ancho de corte** (repite el valor de la altura mínima, 2,8 cm), así que ese número no lo damos por bueno y no la comparamos por ancho.` },
 
       { type: "h3", title: `5. Gamma G4950` },
       { type: "product-card", productMlaId: "MLA46949841", label: "Jardín chico", labelColor: "slate", ranking: 5, description: "1.200 W, corte de 32 cm y 8 kg. Bolsa de 25 litros, pensada para jardines chicos y medianos." },
@@ -32588,12 +33339,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**La [Lüsqtoff](https://meli.la/2pgPkhe)** (40 cm de corte y la bolsa más grande) está sin stock al 2026-12-01, por eso no entra en este orden de precios.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, la **Wadfow WEN32014**: es la más barata de la comparativa y la de mejor respaldo entre las que tienen stock hoy, asumiendo que la bolsa no queda bien sujeta. Si el jardín es chico, la **Gamma G4950** por peso. Si hay pasto salvaje y valorás el acero, la **Dibra R60**, sabiendo que los caños y el pulsador son su punto flojo. Si te importa dejar el pasto alto, la **Nebraska**. Si preferís marca conocida, la **Philco**, con el respaldo de reseñas más chico de las seis. Y si lo que buscás es la bolsa más grande junto con un corte ancho (40 cm), la **Lüsqtoff LCO-1640B** era la opción, pero está sin stock al 2026-12-01 — revisá si volvió antes de descartarla.` },
+      { type: "verdict", content: `Para la mayoría, la **Wadfow WEN32014**: es la más barata de la comparativa y la de mejor respaldo entre las que tienen stock hoy, asumiendo que la bolsa no queda bien sujeta. Si el jardín es chico, la **Gamma G4950** por peso. Si hay pasto salvaje y valorás el acero, la **Dibra R60**, sabiendo que los caños y el pulsador son su punto flojo. Si te importa dejar el pasto alto, la **Nebraska**. Si preferís marca conocida, la **Philco**, con el respaldo de reseñas más chico de las seis. Y si lo que buscás es la bolsa más grande junto con un corte ancho (40 cm), la **Lüsqtoff LCO-1640B** era la opción, pero está sin stock al 2026-12-01: revisá si volvió antes de descartarla.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
     faq: [
-      { question: `¿Cuál es la mejor cortadora de césped en Argentina?`, answer: `Por precio y respaldo entre las que tienen stock hoy, la [Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853): es la más barata de esta comparativa, con {{reviews:MLA40438853}} opiniones. La [Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170), que combinaba 40 cm de corte con la bolsa más grande (40 litros) y el mayor respaldo del grupo, está sin stock al 2026-12-01 — si vuelve a aparecer, sigue siendo la opción más completa para jardines grandes.` },
+      { question: `¿Cuál es la mejor cortadora de césped en Argentina?`, answer: `Por precio y respaldo entre las que tienen stock hoy, la [Wadfow WEN32014](/producto/cortadora-de-cesped-electrica-wadfow-wen32014-1200-w-corte-de-32-cm-bolsa-de-30-mla40438853): es la más barata de esta comparativa, con {{reviews:MLA40438853}} opiniones. La [Lüsqtoff LCO-1640B](/producto/cortadora-de-cesped-electrica-lusqtoff-lco-1640b-1600-w-corte-de-40-cm-bolsa-de-mla15257170), que combinaba 40 cm de corte con la bolsa más grande (40 litros) y el mayor respaldo del grupo, está sin stock al 2026-12-01: si vuelve a aparecer, sigue siendo la opción más completa para jardines grandes.` },
       { question: `¿Cuántos watts necesita una cortadora de césped?`, answer: `Depende de cada cuánto cortás, no del catálogo. Para un patio de casa que mantenés cada una o dos semanas, 1.200 W alcanzan de sobra. Si dejás pasar más tiempo y el pasto se te crece, o si hay maleza, conviene ir hacia 1.600 W o más. En esta comparativa el rango va de 1.200 W a 2.100 W.` },
       { question: `¿Qué tamaño de bolsa recolectora conviene?`, answer: `Cuanto más grande, menos veces parás a vaciarla, y esa es la parte que hace largo el trabajo. En esta comparativa van de 20 a 40 litros. Para un jardín chico, 25 a 30 litros alcanzan. Para superficies grandes conviene apuntar a 40, sobre todo si el pasto está alto: varias reseñas mencionan que con pasto crecido el cesto se llena mucho más rápido de lo esperado.` },
       { question: `¿A qué altura conviene cortar el césped?`, answer: `Dejarlo muy al ras expone la raíz al sol y lo hace sufrir más en verano. Por eso conviene tener posiciones altas disponibles. De las tres que declaran altura de corte en esta guía, la Nebraska llega a 6,8 cm, la Lüsqtoff a 6,5 cm y la Dibra a 5 cm. Una compradora de la Nebraska lo confirma desde el uso: en la altura más baja el pasto queda muy corto y el cesto se llena rápido.` },
@@ -32735,6 +33486,21 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para la casa",
   },
+
+  // Guía satélite secarropas-precio — silo hogar
+  // Keyword validada: Ubersuggest + Keyword Planner "secarropas precio"
+  // 4.400/mes exacto (doble fuente). Estacional inversa a reposera: pico en
+  // invierno, valle ahora pero subiendo (oct 3.600 -> nov 4.400 -> dic
+  // pronostico 1.600 por temporada baja real). Catálogo real 6 (sobre el
+  // mínimo). Ángulo: de los 5 escalones de precio, el A-655 (3er escalón)
+  // resigna capacidad por segunda vez consecutiva (Patrick->B-655 ya
+  // había bajado de 6,5 a 5,5kg a cambio de carga frontal), y es el
+  // primero que lo hace sin compensación funcional: pierde la carga
+  // frontal del B-655 y admite menos ropa mojada (4kg) que el B-655
+  // (5,5kg) Y que los dos
+  // más baratos (Drean/Patrick, 6,5kg). Dato ya marcado en la propia ficha
+  // del A-655 por un análisis previo, no una narrativa forzada.
+
   {
     slug: "lavarropas-automatico",
     category: "lavarropas",
@@ -32867,6 +33633,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para la casa",
   },
+
+  // Guía satélite lavarropas-automatico-precio — silo hogar
+  // Keyword validada: doble-fuente EXACTA (Ubersuggest 8100, Keyword
+  // Planner 8100), la demanda mas alta de todo el proyecto en esta
+  // ronda de expansion. Catalogo real 5/5. Angulo: la capacidad no sube
+  // en linea recta con el precio (el WWI16CS, segundo mas barato, carga
+  // 10kg, mas que el WNQ80AS, el mas caro, que carga solo 8kg).
   {
     slug: "heladera-no-frost",
     category: "heladeras",
@@ -33000,6 +33773,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para la casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva heladera-no-frost-precio — satélite de precio del
+  // pilar heladera-no-frost (silo hogar). Origen: research de
+  // a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // Demanda confirmada vía GSC propio ("heladera no frost" 86 impr,
+  // pos 1.5 en el pilar, snapshot #89) tras agotarse Ubersuggest y
+  // Keyword Planner. Catálogo 4/6 (se excluyeron 2 por stock sin
+  // resolver, documentado en docs/productos-sin-stock.md). Eje:
+  // la capacidad no escala con el precio (Samsung paga más que la
+  // Whirlpool y tiene 87 L menos; la Gafa, la más cara, tampoco
+  // alcanza los 386 L de la Whirlpool).
+  // ─────────────────────────────────────────────────────────
   {
     slug: "hidrolavadora",
     category: "hidrolavadoras",
@@ -33110,6 +33896,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Se le puede conectar agua caliente?`, answer: `No a estas. De las seis, cinco declaran expresamente que no son aptas para agua caliente y la restante no declara el campo. Es una limitación del segmento doméstico en general: el agua caliente puede dañar la bomba. Los equipos que la admiten son de otra categoría, industrial, y de otro precio.` },
     ],
     internalLinks: [
+      { label: "Hidrolavadora: precio en Argentina", href: "/guias/hogar-jardin/hidrolavadora-precio" },
       { label: "Compresor de aire: cuál comprar", href: "/guias/hogar-jardin/compresor-de-aire" },
       { label: "Bordeadora eléctrica: cuál comprar", href: "/guias/hogar-jardin/bordeadora-electrica" },
       { label: "Cortadora de césped: cuál comprar", href: "/guias/hogar-jardin/cortadora-de-cesped" },
@@ -33118,6 +33905,104 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { label: "Aspiradora lava tapizados: cuál comprar", href: "/guias/hogar-jardin/aspiradora-lava-tapizados" },
     ],
     internalLinksTitle: "Más para el jardín",
+  },
+
+  {
+    slug: "hidrolavadora-precio",
+    category: "hidrolavadoras",
+    silo: "hogar-jardin",
+    title: `Hidrolavadora: precio en Argentina [2026]`,
+    seoTitle: `Hidrolavadora: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta una hidrolavadora en Argentina: precios reales de 4 modelos, y por qué la segunda más barata tiene menos potencia que la más barata.`,
+    ogTitle: `Hidrolavadora: precio en Argentina`,
+    ogDescription: `4 hidrolavadoras comparadas por precio real: la segunda más barata tiene menos potencia que la más barata, que cuesta menos.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_870020-MLA110125632865_042026-O.webp`,
+    h1: `Hidrolavadora: precio en Argentina [2026]`,
+    directAnswer: `Entre las 4 hidrolavadoras que comparamos en MercadoLibre Argentina, la más barata es la **[Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544)** (alrededor de {{precio:MLA54474544:k}}), y la más cara es la **[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)** (alrededor de {{precio:MLA24093230:k}}), que también tiene la mayor potencia y presión de las cuatro, y el mayor caudal declarado entre las que lo informan. Pero en el primer escalón la potencia no sube: la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**, que cuesta más que la Pektra, tiene menos potencia (1,2 kW contra 1,4 kW de la Pektra), aunque sí suma más presión y la mayor base de opiniones de esta comparativa por lejos.`,
+    publishedDate: "2026-12-10",
+    updatedDate: "2026-12-10",
+    sitemapLastmod: "2026-12-10",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Una hidrolavadora va de {{precio:MLA54474544:k}} a {{precio:MLA24093230:k}}. Te mostramos qué suma cada escalón de precio entre las 4 hidrolavadoras de nuestra [guía general de hidrolavadora](/guias/hogar-jardin/hidrolavadora), y por qué la potencia no sube en el primer escalón.`,
+    quickPicks: [
+      { productMlaId: "MLA54474544", label: "El precio más bajo", labelColor: "green", tagline: "Pektra PKT1400: 90 bar, 1,4 kW, la presión más baja de las cuatro" },
+      { productMlaId: "MLA53151118", label: "Por lejos la mayor base de opiniones", labelColor: "blue", tagline: "Trent HLT203: 110 bar, pero menos potencia que la Pektra" },
+      { productMlaId: "MLA55764210", label: "Con ruedas", labelColor: "slate", tagline: "Tivoli HLT-100: 125 bar, 1,6 kW, manguera de 5 m" },
+      { productMlaId: "MLA24093230", label: "El precio más alto", labelColor: "purple", tagline: "Gamma Master Wash 2400: la mayor potencia y presión de las cuatro, y el mayor caudal declarado" },
+    ],
+    intro: [
+      `El precio de una hidrolavadora en Argentina va de {{precio:MLA54474544:k}} a {{precio:MLA24093230:k}} entre las cuatro que comparamos, y la potencia no sube en el primer escalón de precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las hidrolavadoras de nuestra [guía general](/guias/hogar-jardin/hidrolavadora), ordenadas de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_870020-MLA110125632865_042026-O.webp", alt: `Hidrolavadora, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de cuatro hidrolavadoras de nuestra guía general. Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: potencia, presión y respaldo de opiniones. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una hidrolavadora`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Potencia`, `Presión máxima`], rows: [
+        [`[Pektra PKT1400](https://meli.la/2jYviCu)`, `{{precio:MLA54474544}}`, `1,4 kW`, `**90 bar**`],
+        [`[Trent HLT203](https://meli.la/1ZecZao)`, `{{precio:MLA53151118}}`, `**1,2 kW**`, `110 bar`],
+        [`[Tivoli HLT-100](https://meli.la/1RWhzFa)`, `{{precio:MLA55764210}}`, `1,6 kW`, `125 bar`],
+        [`[Gamma Master Wash 2400](https://meli.la/2uMrt9c)`, `**{{precio:MLA24093230}}**`, `**1,9 kW**`, `**150 bar**`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La segunda más barata tiene menos potencia que la más barata", content: `La **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)** cuesta {{preciodif:MLA53151118:MLA54474544}} más que la **[Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544)** (+10,1%, el escalón más chico de los tres tanto en pesos como en porcentaje), pero su potencia es de 1,2 kW: menos que los 1,4 kW de la Pektra, que cuesta menos. Lo que sí suma la Trent HLT203 es presión (110 contra 90 bar) y, por lejos, la mayor base de opiniones de esta comparativa. A partir de ahí la potencia sí vuelve a subir con el precio: la Tivoli llega a 1,6 kW y la **[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)**, la más cara de las cuatro, tiene la mayor potencia y presión de esta comparativa, y el mayor caudal entre las que lo declaran (la Tivoli no lo informa).` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Pektra PKT1400 — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA54474544", label: "El precio más bajo", labelColor: "green", description: `90 bar (la presión más baja de esta comparativa), 1,4 kW, portátil, sin ruedas. {{rating:MLA54474544}} estrellas en {{reviews:MLA54474544}} calificaciones.` },
+      { type: "p", content: `La [Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA54474544:k}}. Tiene 1,4 kW de potencia y 90 bar de presión máxima, la más baja de las cuatro. No trae ruedas ni es apta para agua caliente.` },
+
+      { type: "h3", title: `2. Trent HLT203 — por lejos la mayor base de opiniones` },
+      { type: "product-card", productMlaId: "MLA53151118", label: "Por lejos la mayor base de opiniones", labelColor: "blue", description: `110 bar, 1,2 kW (la potencia más baja de esta comparativa), con depósito de espuma y apagado automático. {{rating:MLA53151118}} estrellas en {{reviews:MLA53151118}} calificaciones, por lejos la base más grande de las cuatro.` },
+      { type: "p", content: `La [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118) suma 10,1% al precio de la Pektra ({{preciodif:MLA53151118:MLA54474544}} más, el escalón más chico de los tres), a alrededor de {{precio:MLA53151118:k}}. Lo que compra: más presión (110 contra 90 bar), depósito de espuma y apagado automático. Lo que no suma: su potencia es de 1,2 kW, la más baja de las cuatro, menos que la Pektra, que cuesta menos. Tiene, por lejos, la mayor cantidad de opiniones de esta comparativa: {{reviews:MLA53151118}} calificaciones, más de 16 veces la segunda base más grande.` },
+
+      { type: "h3", title: `3. Tivoli HLT-100 — con ruedas` },
+      { type: "product-card", productMlaId: "MLA55764210", label: "Con ruedas", labelColor: "slate", description: `125 bar, 1,6 kW, manguera de 5 m, con ruedas. {{rating:MLA55764210}} estrellas en {{reviews:MLA55764210}} calificaciones, la base más chica de las cuatro.` },
+      { type: "p", content: `La [Tivoli HLT-100](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210) suma 33% al precio de la Trent HLT203 ({{preciodif:MLA55764210:MLA53151118}} más), a alrededor de {{precio:MLA55764210:k}}. Suma potencia (1,6 kW), presión (125 bar) y ruedas, algo que ni la Pektra ni la Trent HLT203 traen. No declara caudal de agua.` },
+
+      { type: "h3", title: `4. Gamma Master Wash 2400 — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA24093230", label: "El precio más alto", labelColor: "purple", description: `150 bar, 1,9 kW, 8 l/min de caudal: la mayor potencia y presión de esta comparativa, y el mayor caudal entre las que lo declaran. Con ruedas y depósito de espuma. {{rating:MLA24093230}} estrellas en {{reviews:MLA24093230}} calificaciones.` },
+      { type: "p", content: `La [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) suma 26,4% al precio de la Tivoli ({{preciodif:MLA24093230:MLA55764210}} más), a alrededor de {{precio:MLA24093230:k}}: la más cara de esta comparativa. A diferencia de los escalones anteriores, este sí suma en potencia y presión: la mayor potencia (1,9 kW) y la mayor presión (150 bar) de las cuatro, además del mayor caudal (8 l/min) entre las que lo declaran (la Tivoli no informa este dato).` },
+
+      { type: "h2", title: `Tabla comparativa: precio, potencia, presión y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Potencia`, `Presión`, `Rating`, `Opiniones`], rows: [
+        [`[Pektra PKT1400](https://meli.la/2jYviCu)`, `{{precio:MLA54474544}}`, `1,4 kW`, `**90 bar**`, `{{rating:MLA54474544}}`, `{{reviews:MLA54474544}}`],
+        [`[Trent HLT203](https://meli.la/1ZecZao)`, `{{precio:MLA53151118}}`, `**1,2 kW**`, `110 bar`, `{{rating:MLA53151118}}`, `**{{reviews:MLA53151118}}**`],
+        [`[Tivoli HLT-100](https://meli.la/1RWhzFa)`, `{{precio:MLA55764210}}`, `1,6 kW`, `125 bar`, `{{rating:MLA55764210}}`, `{{reviews:MLA55764210}}`],
+        [`[Gamma Master Wash 2400](https://meli.la/2uMrt9c)`, `**{{precio:MLA24093230}}**`, `**1,9 kW**`, `**150 bar**`, `{{rating:MLA24093230}}`, `{{reviews:MLA24093230}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544) es la entrada más barata, con 1,4 kW de potencia y 90 bar de presión.` },
+      { type: "h3", title: `Si priorizás respaldo y presión, sin importar la potencia` },
+      { type: "p", content: `La [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118) suma presión y, por lejos, la mayor base de opiniones, pero conviene saberlo antes: tiene menos potencia que la Pektra, que cuesta menos.` },
+      { type: "h3", title: `Si querés ruedas y más potencia` },
+      { type: "p", content: `La [Tivoli HLT-100](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210) suma ambas cosas sobre la Trent HLT203.` },
+      { type: "h3", title: `Si necesitás el máximo en potencia y presión` },
+      { type: "p", content: `La [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230) es la única de esta comparativa con la mayor potencia y la mayor presión a la vez, y también el mayor caudal entre las que lo declaran.` },
+
+      { type: "verdict", content: `Para el menor desembolso, la **[Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544)**. Si priorizás respaldo y presión por sobre la potencia, la **[Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118)**, aunque resigna potencia frente a la Pektra. Si querés ruedas con más potencia, la **[Tivoli HLT-100](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210)**. Y si necesitás el máximo en potencia y presión, la **[Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230)**, el tope de esta comparativa (también tiene el mayor caudal entre las que lo declaran).` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una hidrolavadora en Argentina?`, answer: `Entre las cuatro que comparamos, va de {{precio:MLA54474544:k}} (la Pektra PKT1400) a {{precio:MLA24093230:k}} (la Gamma Master Wash 2400). La Trent HLT203 y la Tivoli HLT-100 quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué la Trent HLT203 tiene menos potencia si cuesta más que la Pektra?`, answer: `Porque lo que compra ese escalón no es potencia: la [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118) suma presión y, por lejos, la mayor base de opiniones de esta comparativa. Pero en potencia llega a 1,2 kW, menos que la Pektra, que cuesta menos y tiene 1,4 kW.` },
+      { question: `¿Cuál es la hidrolavadora más barata de esta comparativa?`, answer: `La [Pektra PKT1400](/producto/hidrolavadora-pektra-pkt1400-90-bar-1-4-kw-portatil-mla54474544), a alrededor de {{precio:MLA54474544:k}}. Tiene 1,4 kW de potencia y 90 bar de presión, la más baja de las cuatro.` },
+      { question: `¿Vale la pena pagar más por la Tivoli en vez de la Trent HLT203?`, answer: `Si priorizás potencia y ruedas, sí: la [Tivoli](/producto/hidrolavadora-tivoli-hlt-100-125-bar-1-6-kw-con-ruedas-mla55764210) suma 33% al precio de la Trent HLT203 pero vuelve a subir la potencia a 1,6 kW y suma ruedas.` },
+      { question: `¿Cuál es la hidrolavadora más cara de esta comparativa?`, answer: `La [Gamma Master Wash 2400](/producto/hidrolavadora-gamma-master-wash-2400-g2518ar-150-bar-8-l-min-mla24093230), a alrededor de {{precio:MLA24093230:k}}. Es la única de las cuatro que tiene la mayor potencia y presión al mismo tiempo, y también el mayor caudal entre las que lo declaran (la Tivoli no informa este dato).` },
+      { question: `¿Cuál tiene la mayor cantidad de opiniones?`, answer: `La [Trent HLT203](/producto/hidrolavadora-trent-hlt203-110-bar-1-2-kw-con-deposito-de-espuma-mla53151118), por lejos: más de 16 veces la segunda base más grande de esta comparativa (la Pektra).` },
+      { question: `¿Todas tienen la misma presión máxima?`, answer: `No. Van de 90 bar (Pektra PKT1400) a 150 bar (Gamma Master Wash 2400, la más cara de esta comparativa).` },
+    ],
+    internalLinks: [
+      { label: "Hidrolavadora: cuál comprar en Argentina", href: "/guias/hogar-jardin/hidrolavadora" },
+      { label: "Cortadora de césped: cuál comprar en Argentina", href: "/guias/hogar-jardin/cortadora-de-cesped" },
+    ],
+    internalLinksTitle: "Más de hogar y jardín",
   },
   // Guía nueva hidrolavadora-inalambrica — spoke del pilar "hidrolavadora".
   // Origen: docs/oportunidades-guias-nuevas.md iteración 3 (2026-08-18), keyword
@@ -33231,17 +34116,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Amoladora angular: cuál comprar en Argentina [2026]`,
     seoTitle: `Amoladora Angular: Cuál Comprar en Argentina [2026]`,
-    metaDescription: `Comparamos 6 amoladoras angulares reales de MercadoLibre: la más cara sale 19% más que la más potente y declara 110 W menos.`,
+    metaDescription: `Comparamos 6 amoladoras angulares reales de MercadoLibre: la más cara sale 66,7% más que la más potente y declara 50 W menos.`,
     ogTitle: `Amoladora angular: cuál comprar en Argentina`,
     ogDescription: `6 amoladoras comparadas por potencia, velocidad, peso y respaldo real. Las seis usan el mismo disco de 115 mm, así que el diámetro no decide nada.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_767366-MLA99870233689_112025-O.webp`,
     h1: `Amoladora angular: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)**: declara 820 W, la potencia más alta de esta comparativa, y la Bosch más cara sale 19% más. Si lo que buscás es el mayor respaldo posible, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** tiene más de 37.000 opiniones. Y si el presupuesto manda, la **[Omaha AA-750](/producto/amoladora-angular-omaha-aa-750-750-w-tienda-oficial-mla22765820)** es la más barata, con más potencia que la Gamma de 500 W.`,
+    directAnswer: `Para la mayoría conviene la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)**: declara 820 W, la potencia más alta de esta comparativa, y la Bosch más cara sale 66,7% más. Si lo que buscás es el mayor respaldo posible, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** tiene más de 37.000 opiniones. Y si el presupuesto manda, la **[Omaha AA-750](/producto/amoladora-angular-omaha-aa-750-750-w-tienda-oficial-mla22765820)** es la más barata, con más potencia que la Gamma de 500 W.`,
     publishedDate: "2026-08-18",
     updatedDate: "2026-11-15",
     hasDisclosure: true,
     readingTime: 10,
-    standfirst: `Una amoladora angular va de {{precio:MLA22765820:k}} a {{precio:MLA19109935:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina campo por campo, y apareció algo que rompe la intuición: **la más potente del grupo no es la más cara, y la más cara declara 110 W menos**.`,
+    standfirst: `Una amoladora angular va de {{precio:MLA22765820:k}} a {{precio:MLA52713529:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina campo por campo, y apareció algo que rompe la intuición: **la más potente del grupo no es la más cara, y la más cara declara 50 W menos**.`,
     quickPicks: [
       { productMlaId: "MLA6067073", label: "La más potente", labelColor: "amber", tagline: "Black+Decker G720N: 820 W y sale menos que la Bosch más cara" },
       { productMlaId: "MLA19109935", label: "La más elegida", labelColor: "purple", tagline: "Bosch GWS 700: más de 37.000 opiniones y la nota más alta" },
@@ -33249,15 +34134,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { productMlaId: "MLA15402820", label: "La más liviana", labelColor: "green", tagline: "Gamma G1910KAR: 1,5 kg, el peso más bajo de las seis que lo declaran" },
     ],
     intro: [
-      `Elegir una **amoladora angular** parece una decisión de potencia y es, sobre todo, una de para qué la vas a usar. Las publicaciones ponen los vatios adelante, pero en este grupo ese número **no ordena el precio**: el modelo de más potencia no es el más caro: hay dos que declaran menos vatios y cuestan más, y la más cara del grupo declara 110 W menos que otra que cuesta bastante menos.`,
+      `Elegir una **amoladora angular** parece una decisión de potencia y es, sobre todo, una de para qué la vas a usar. Las publicaciones ponen los vatios adelante, pero en este grupo ese número **no ordena el precio**: el modelo de más potencia no es el más caro: hay tres que declaran menos vatios y cuestan más, y la más cara del grupo declara 50 W menos que otra que cuesta bastante menos.`,
       `Comparamos 6 amoladoras angulares reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Empecemos por lo que iguala a todas: **las seis usan disco de 115 mm**, así que el diámetro no decide nada acá y conviene sacarlo de la ecuación.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_767366-MLA99870233689_112025-O.webp", alt: `Amoladora angular de 115 mm con protector de disco y mango lateral` },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)** declara **820 W**, la potencia más alta de las seis, tiene **{{reviews:MLA6067073}} opiniones** y la **Bosch GWS 700 sale 19% más**. Si preferís el respaldo más grande antes que la potencia, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** acumula **{{reviews:MLA19109935}} opiniones**.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)** declara **820 W**, la potencia más alta de las seis, tiene **{{reviews:MLA6067073}} opiniones** y la **Bosch GWS 700 sale 56,8% más**. Si preferís el respaldo más grande antes que la potencia, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** acumula **{{reviews:MLA19109935}} opiniones**.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Los vatios no ordenan el precio", content: `Este es el dato que ordena la guía. La **Black+Decker declara 820 W** y sale **{{precio:MLA6067073}}**. La **Bosch GWS 700 declara 710 W** y sale **{{precio:MLA19109935}}**, un 19% más. La **Bosch GWS 770 declara 770 W** y también sale más que la Black+Decker. Si comparás solo vatios contra precio, la conclusión es clara: en este grupo la potencia más alta está en el modelo del medio de la tabla, no arriba.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Los vatios no ordenan el precio", content: `Este es el dato que ordena la guía. La **Black+Decker declara 820 W** y sale **{{precio:MLA6067073}}**. La **Bosch GWS 700 declara 710 W** y sale **{{precio:MLA19109935}}**, un 56,8% más. La **Bosch GWS 770 declara 770 W** y sale **{{precio:MLA52713529}}**, la más cara de las seis. Si comparás solo vatios contra precio, la conclusión es clara: en este grupo la potencia más alta está en el modelo del medio de la tabla, no arriba.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos de la categoría de amoladoras angulares de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-08-18: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos cinco campos que deciden la compra: **potencia**, **velocidad de rotación**, **peso**, **respaldo de opiniones** y **qué protecciones declara cada una**. Cuando un dato no está en la ficha, lo decimos en vez de estimarlo. Cuando un dato de la ficha es implausible, también lo decimos en vez de publicarlo. Y cuando algo sale de una reseña y no de la ficha, lo aclaramos. Los precios se verifican automáticamente contra MercadoLibre.` },
 
@@ -33281,14 +34166,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Las 6 amoladoras, una por una`, id: "ranking" },
 
       { type: "h3", title: `1. Black+Decker G720N` },
-      { type: "product-card", productMlaId: "MLA6067073", label: "La más potente", labelColor: "amber", ranking: 1, description: "820 W, la potencia más alta de esta comparativa, con {{reviews:MLA6067073}} opiniones. La Bosch más cara sale 19% más y declara 110 W menos." },
-      { type: "p", content: `Es la que mejor resuelve la ecuación completa: **820 W**, la potencia más alta del grupo, y **{{reviews:MLA6067073}} opiniones** de respaldo, el segundo historial más grande. Y la **Bosch GWS 700 sale 19% más** declarando 110 W menos.` },
+      { type: "product-card", productMlaId: "MLA6067073", label: "La más potente", labelColor: "amber", ranking: 1, description: "820 W, la potencia más alta de esta comparativa, con {{reviews:MLA6067073}} opiniones. La Bosch más cara sale 66,7% más y declara 50 W menos." },
+      { type: "p", content: `Es la que mejor resuelve la ecuación completa: **820 W**, la potencia más alta del grupo, y **{{reviews:MLA6067073}} opiniones** de respaldo, el segundo historial más grande. Y la **Bosch GWS 700 sale 56,8% más** declarando 110 W menos.` },
       { type: "p", content: `Es además **la única de las cuatro que declaran el campo que dice ser antipolvo**. Lo que no trae: **protección contra sobrecarga**, que su ficha declara expresamente como No. Sobre durabilidad hay ruido en las reseñas, y una opinión de alguien que hace carpintería y herrería sale al cruce de los comentarios negativos; otra cuenta que el modelo anterior de la misma línea le duró unos 14 años.` },
 
       { type: "h3", title: `2. Bosch GWS 700 Professional` },
-      { type: "product-card", productMlaId: "MLA19109935", label: "La más elegida", labelColor: "purple", ranking: 2, description: "Más de 37.000 opiniones y la nota más alta de esta comparativa. También la más cara: el doble que la Gamma de 500 W." },
+      { type: "product-card", productMlaId: "MLA19109935", label: "La más elegida", labelColor: "purple", ranking: 2, description: "Más de 37.000 opiniones y la nota más alta de esta comparativa. También cerca del tope de precio: casi el doble que la Gamma de 500 W." },
       { type: "p", content: `Su argumento es el respaldo, y es aplastante: **{{reviews:MLA19109935}} opiniones** con **{{rating:MLA19109935}}**, la nota más alta de las seis. Ninguna otra del grupo se le acerca. Suma **12.000 rpm**, la velocidad más alta de las cinco con dato comparable, y es **la única de las cuatro que declaran el campo que dice traer mango anti-vibración**.` },
-      { type: "p", content: `Ahora lo honesto: es **la más cara de esta comparativa** y sale **el doble que la Gamma de 500 W**. Declara **710 W**, menos que la Black+Decker, sobre la que sale 19% más. Acá se paga marca, terminación y respaldo, no potencia. Una opinión con 4 de 5 marca un defecto concreto: **el botón lateral se apaga con cualquier toque** e interrumpe el trabajo.` },
+      { type: "p", content: `Ahora lo honesto: es **la segunda más cara de esta comparativa** (detrás de la Bosch GWS 770) y sale **casi el doble que la Gamma de 500 W**. Declara **710 W**, menos que la Black+Decker, sobre la que sale 56,8% más. Acá se paga marca, terminación y respaldo, no potencia. Una opinión con 4 de 5 marca un defecto concreto: **el botón lateral se apaga con cualquier toque** e interrumpe el trabajo.` },
 
       { type: "h3", title: `3. Gamma G1910KAR` },
       { type: "product-card", productMlaId: "MLA15402820", label: "La más liviana", labelColor: "green", ranking: 3, description: "1,5 kg, el peso más bajo de las seis que lo declaran, y la única de las cuatro que declaran el campo que dice traer protección contra sobrecarga." },
@@ -33296,8 +34181,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Con **{{reviews:MLA15402820}} opiniones** tiene un respaldo intermedio sólido. Y acá van las dos contras, las dos de compradores: **una opinión duda de que entregue los 750 W declarados** y la compara contra otra marca de la misma potencia que le pareció más fuerte, y otra avisa que **no viene con los discos que muestra la foto**.` },
 
       { type: "h3", title: `4. Bosch GWS 770` },
-      { type: "product-card", productMlaId: "MLA52713529", label: "La Bosch de entrada", labelColor: "slate", ranking: 4, description: "770 W de la marca de referencia con más de 2.200 opiniones. Es la más pesada de las seis que declaran peso." },
-      { type: "p", content: `Es la Bosch de entrada del grupo y su argumento es la marca más el historial: **{{reviews:MLA52713529}} opiniones** con {{rating:MLA52713529}}. Declara **770 W**, menos que la Black+Decker que sale bastante menos, así que acá tampoco se está comprando potencia. Con **2,1 kg** es **la más pesada de las seis que declaran peso**.` },
+      { type: "product-card", productMlaId: "MLA52713529", label: "La más cara", labelColor: "slate", ranking: 4, description: "770 W de la marca de referencia con más de 2.200 opiniones. Es la más cara y la más pesada de las seis." },
+      { type: "p", content: `Es la Bosch tope de precio del grupo y su argumento es la marca más el historial: **{{reviews:MLA52713529}} opiniones** con {{rating:MLA52713529}}. Declara **770 W**, menos que la Black+Decker que sale bastante menos, así que acá tampoco se está comprando potencia. Con **2,1 kg** es **la más pesada de las seis que declaran peso**.` },
       { type: "p", content: `Un detalle que preferimos decir antes que esconder: **su ficha de MercadoLibre declara una velocidad imposible para una amoladora**, así que no la comparamos en ese campo en vez de publicar un número que no cierra. Sobre durabilidad, las opiniones van para los dos lados: una cuenta uso intensivo de varios años en un taller sin problemas, y otra relata que **a los 19 días se le rompió un rodamiento** y que le reembolsaron el 25%.` },
 
       { type: "h3", title: `5. Omaha AA-750 — reemplazó a la Kommberg KB-AA750` },
@@ -33318,11 +34203,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "El disco de 115 mm no diferencia nada acá", content: `Las **seis usan disco de 115 mm**, que es la medida más común del rubro doméstico. Es un empate total, así que ese número no sirve para decidir entre estas. Donde sí conviene mirar es en el diámetro de los discos de repuesto que vas a comprar después: tienen que ser de 115 mm para todas.` },
 
-      { type: "verdict", content: `Si tuviéramos que elegir una sola, la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)**: declara la potencia más alta de las seis con **820 W**, tiene **{{reviews:MLA6067073}} opiniones** de respaldo y la **Bosch más cara sale 19% más** y declara 110 W menos. Sabiendo que su ficha dice que no trae protección contra sobrecarga. Si el respaldo te pesa más que la potencia y podés pagar el doble que la más barata, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** es la más elegida por lejos de este grupo.` },
+      { type: "verdict", content: `Si tuviéramos que elegir una sola, la **[Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073)**: declara la potencia más alta de las seis con **820 W**, tiene **{{reviews:MLA6067073}} opiniones** de respaldo y la **Bosch más cara sale 66,7% más** y declara 50 W menos. Sabiendo que su ficha dice que no trae protección contra sobrecarga. Si el respaldo te pesa más que la potencia y podés pagar el doble que la más barata, la **[Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935)** es la más elegida por lejos de este grupo.` },
     ],
     faq: [
       { question: `¿Cuál es la mejor amoladora angular en Argentina?`, answer: `Depende de qué priorices. Por potencia, la [Black+Decker G720N](/producto/amoladora-angular-black-decker-g720n-820-w-la-mas-potente-mla6067073) con 820 W, la más alta de esta comparativa. Por respaldo, la [Bosch GWS 700](/producto/amoladora-angular-bosch-gws-700-professional-710-w-12-000-rpm-mla19109935) con {{reviews:MLA19109935}} opiniones y la nota más alta del grupo. Por precio, la [Omaha AA-750](/producto/amoladora-angular-omaha-aa-750-750-w-tienda-oficial-mla22765820).` },
-      { question: `¿Cuántos watts necesita una amoladora?`, answer: `Depende del uso. Hasta 600 W alcanza para cortes ocasionales y arreglos de fin de semana. De 700 W para arriba ya banca herrería liviana de forma seguida. En esta comparativa van de 500 a 820 W, y conviene saber que los vatios no ordenan el precio: la de 820 W sale menos que dos modelos de menor potencia.` },
+      { question: `¿Cuántos watts necesita una amoladora?`, answer: `Depende del uso. Hasta 600 W alcanza para cortes ocasionales y arreglos de fin de semana. De 700 W para arriba ya banca herrería liviana de forma seguida. En esta comparativa van de 500 a 820 W, y conviene saber que los vatios no ordenan el precio: la de 820 W sale menos que tres modelos de menor potencia.` },
       { question: `¿Qué diámetro de disco conviene?`, answer: `Las seis amoladoras de esta guía usan disco de 115 mm, que es la medida estándar del rubro doméstico en Argentina. Como es un empate total, ese dato no sirve para elegir entre ellas. Sí importa después, al comprar los discos de repuesto: tienen que ser de 115 mm.` },
       { question: `¿Cuánto pesa una amoladora angular?`, answer: `Las seis de esta guía declaran peso y van de 1,5 a 2,1 kg. La diferencia parece chica en papel pero se siente: la herramienta se sostiene con las dos manos a la altura del pecho, así que 600 gramos cambian bastante el cansancio en una jornada larga.` },
       { question: `¿Qué protecciones conviene que traiga?`, answer: `Es el campo peor cubierto del rubro. De las cuatro que declaran protección contra sobrecarga, solo la Gamma G1910KAR dice traerla. De las cuatro que declaran mango anti-vibración, solo la Bosch GWS 700 dice traerlo. Varias directamente no publican estos campos, así que conviene chequearlo en la ficha antes de comprar en vez de darlo por hecho.` },
@@ -33337,6 +34222,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más herramientas",
   },
+
+  // Guía satélite amoladora-precio — silo hogar-jardin
+  // Keyword validada: Ubersuggest "amoladora precio" 1900/mes. Catálogo
+  // real 6/6. Ángulo: la potencia zigzaguea con el precio; el escalón
+  // MAS GRANDE de los cinco (+55,3%, B+D->G1910KAR) resigna potencia
+  // en vez de sumarla; las dos Bosch (las mas caras) declaran menos W
+  // que la Black+Decker, que cuesta bastante menos -> ahi se paga
+  // marca, no potencia.
+
   {
     slug: "motosierra",
     category: "motosierras",
@@ -33351,14 +34245,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Motosierra: cuál comprar en Argentina y qué mirar antes [2026]`,
     directAnswer: `Primero decidí el tipo, no el precio. Si vas a **cortar leña o troncos**, necesitás nafta: la **[Omaha Tools MS58](/producto/motosierra-a-nafta-omaha-tools-ms58-58-cc-3-5-hp-antivibracion-mla34133812)** trae 58 cc y espadas compatibles de 50,8 cm. Si vas a **podar en el patio**, alcanza una a batería: la **[Lusqtoff GP40-7BK](/producto/mini-electrosierra-lusqtoff-gp40-7bk-1-4-kilos-la-mas-liviana-mla49090527)** es la más elegida del grupo y pesa 1,4 kg. Elegir mal de tipo no se arregla pagando más.`,
     publishedDate: "2026-08-20",
-    updatedDate: "2026-11-24",
+    updatedDate: "2026-12-11",
     hasDisclosure: true,
     readingTime: 11,
-    standfirst: `Una motosierra va de {{precio:MLA68340924:k}} a {{precio:MLA37011151:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina y el primer hallazgo ordena todo lo demás: **las de nafta traen 50 cm de espada y las de batería entre 10 y 18. No son la misma herramienta.**`,
+    standfirst: `Una motosierra va de {{precio:MLA62981408:k}} a {{precio:MLA37011151:k}}. Comparamos 6 modelos reales de MercadoLibre Argentina y el primer hallazgo ordena todo lo demás: **las de nafta traen 50 cm de espada y las de batería entre 10 y 18. No son la misma herramienta.**`,
     quickPicks: [
       { productMlaId: "MLA49090527", label: "La más elegida", labelColor: "amber", tagline: "Lusqtoff GP40-7BK: más de 5.800 opiniones y 1,4 kg" },
       { productMlaId: "MLA34133812", label: "La más grande", labelColor: "purple", tagline: "Omaha Tools MS58: 58 cc y espadas compatibles de 50,8 cm, para leña" },
-      { productMlaId: "MLA68340924", label: "La más barata", labelColor: "blue", tagline: "Omaha OREBRO: para ramas finas del patio" },
+      { productMlaId: "MLA68340924", label: "De las más baratas", labelColor: "blue", tagline: "Omaha OREBRO: para ramas finas del patio" },
       { productMlaId: "MLA37011151", label: "La mejor nota", labelColor: "green", tagline: "Lusqtoff MML40-9BK: la única con ajuste automático de cadena" },
     ],
     intro: [
@@ -33425,7 +34319,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Qué motosierra comprar según para qué`, id: "como-elegir" },
       { type: "p", content: `**Para cortar leña o troncos.** Necesitás nafta, no hay vuelta. La [Omaha Tools MS58](/producto/motosierra-a-nafta-omaha-tools-ms58-58-cc-3-5-hp-antivibracion-mla34133812) con 58 cc y espadas de hasta 50,8 cm es la más capaz del grupo; la [Lusqtoff PROM-52GC](/producto/motosierra-a-nafta-lusqtoff-prom-52gc-52-cc-2-5-hp-espada-de-50-cm-mla35358481) es la entrada más barata a esa categoría.` },
-      { type: "p", content: `**Para podar en el patio.** Con una a batería alcanza y sobra. La [Lusqtoff GP40-7BK](/producto/mini-electrosierra-lusqtoff-gp40-7bk-1-4-kilos-la-mas-liviana-mla49090527) es la más elegida y la más liviana de las cinco que declaran peso; la [Omaha OREBRO](/producto/electrosierra-omaha-orebro-msb-12-bateria-espada-de-10-cm-mla68340924) es la más barata si las ramas son finas.` },
+      { type: "p", content: `**Para podar en el patio.** Con una a batería alcanza y sobra. La [Lusqtoff GP40-7BK](/producto/mini-electrosierra-lusqtoff-gp40-7bk-1-4-kilos-la-mas-liviana-mla49090527) es la más elegida y la más liviana de las cinco que declaran peso; la [Omaha OREBRO](/producto/electrosierra-omaha-orebro-msb-12-bateria-espada-de-10-cm-mla68340924) es de las más baratas si las ramas son finas.` },
       { type: "p", content: `**Si vas a estar mucho rato con ella en alto.** Mirá el peso antes que la espada: hay casi cinco veces de diferencia entre la más liviana y la más pesada de las cinco que lo declaran.` },
       { type: "p", content: `**Si querés lo mejor dentro de las eléctricas.** La [Lusqtoff MML40-9BK](/producto/electrosierra-a-bateria-lusqtoff-mml40-9bk-18-v-ajuste-automatico-de-cadena-mla37011151) tiene la mejor nota del grupo y es la única que declara ajuste automático de cadena. Pagás más que por una de nafta, sabiendo que la espada es mucho más corta.` },
 
@@ -33436,7 +34330,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     faq: [
       { question: `¿Qué motosierra conviene comprar en Argentina?`, answer: `Depende de para qué. Para leña o troncos necesitás nafta: la [Omaha Tools MS58](/producto/motosierra-a-nafta-omaha-tools-ms58-58-cc-3-5-hp-antivibracion-mla34133812) trae 58 cc y espadas compatibles de 50,8 cm. Para poda de patio alcanza una a batería: la [Lusqtoff GP40-7BK](/producto/mini-electrosierra-lusqtoff-gp40-7bk-1-4-kilos-la-mas-liviana-mla49090527) es la más elegida de esta comparativa con {{reviews:MLA49090527}} opiniones. Elegir mal el tipo no se arregla pagando más.` },
       { question: `¿Motosierra a nafta o a batería?`, answer: `La diferencia real está en la espada. Las dos de nafta de esta guía traen 50 y 50,8 cm; las cuatro a batería, entre 10,16 y 18 cm. La nafta te da espada y autonomía por tanque, a cambio de peso, ruido y mantenimiento de mezcla. La batería arranca con un botón, pesa mucho menos y es silenciosa, pero está limitada por autonomía y por espada corta.` },
-      { question: `¿Qué largo de espada necesito?`, answer: `La regla práctica es que la espada sea más larga que el diámetro de lo que vas a cortar. Con 10 a 18 cm, que es el rango de las de batería de esta guía, hacés ramas: una opinión de la más barata cuenta que se la banca bien con ramas de 5 a 8 cm. Para troncos hay que ir a las de 50 cm, que en este grupo son las dos a nafta.` },
+      { question: `¿Qué largo de espada necesito?`, answer: `La regla práctica es que la espada sea más larga que el diámetro de lo que vas a cortar. Con 10 a 18 cm, que es el rango de las de batería de esta guía, hacés ramas: una opinión de la Omaha OREBRO cuenta que se la banca bien con ramas de 5 a 8 cm. Para troncos hay que ir a las de 50 cm, que en este grupo son las dos a nafta.` },
       { question: `¿Cuánto pesa una motosierra?`, answer: `De las seis de esta guía, cinco declaran peso y van de 1,4 a 6,5 kg, casi cinco veces de diferencia. Las de poda a batería están abajo y las de nafta arriba. Si vas a trabajar con los brazos en alto durante un rato largo, el peso importa más que los caballos.` },
       { question: `¿Qué seguridad conviene que traiga?`, answer: `Es el campo peor cubierto del rubro, porque cada ficha publica un subconjunto distinto. De las cuatro que declaran sistema antivibración, solo la Omaha MS58 dice traerlo. Varias declaran freno de seguridad o freno de cadena. Y la MS58 declara 115 dBA, así que la protección auditiva es obligatoria en las de nafta.` },
       { question: `¿Se puede confiar en las fichas técnicas de MercadoLibre?`, answer: `En este rubro, no del todo, y conviene saberlo. De las seis motosierras que comparamos, cuatro publican al menos un número imposible: dos declaran potencias de dos cifras en watts confundiendo el dato con el voltaje de la batería, una declara un nivel sonoro de habitación en silencio y otra una velocidad máxima de dos cifras. Cuando encontramos un dato así lo decimos y no lo usamos para comparar, en vez de repetirlo.` },
@@ -33448,6 +34342,18 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para el jardín",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva motosierra-precio — satélite de precio del pilar
+  // motosierra (silo hogar-jardin). Origen: research de
+  // ab3735fc320ef99b3, verificado independientemente 2026-12-11.
+  // "precio motosierra" 1.600/mes. Eje central: la más cara del
+  // grupo (a batería) tiene menos espada que las dos a nafta, que
+  // cuestan bastante menos; tipo marcado explícito en vez de forzar
+  // comparables entre nafta y batería. Usa los precios actuales
+  // (Delhi como la más barata) tras corregir el drift del pilar
+  // mismo (Omaha OREBRO ya no es la más barata).
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva gadnic — silo marcas, categoria "marcas"
@@ -33675,6 +34581,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para tu cocina",
   },
 
+  // Guía satélite anafe-electrico-precio — silo cocina
+  // Keyword validada: Ubersuggest "anafe electrico precio" 480/mes +
+  // Keyword Planner mismo término 390/mes + "precio de anafe eléctrico"
+  // 320/mes. Catálogo real 4 (justo en el piso mínimo), sin canibalización.
+  // Ángulo: el salto de precio NO lo explica la cantidad de hornallas (1→2
+  // hornallas es el salto más chico, +14%); el salto grande es vitrocerámica
+  // + control táctil + temporizador, con el modelo más caro volviendo a 1
+  // sola hornalla. Volumen segmentado por hornallas (110/mes cada uno) no
+  // alcanza para dos satélites separadas con este catálogo.
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva batidora — silo cocina, categoría nueva
   // Origen: research propio 2026-09-08. Keyword "batidora"
@@ -33755,7 +34671,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Tabla comparativa: potencia, batidores y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Potencia`, `Batidores`, `Rating`], rows: [
         [`[Ultracomb BM-2608R](/producto/batidora-de-mano-ultracomb-500w-5-velocidades-bm-2608r-rojo-gancho-amasado-mla51335717)`, `{{precio:MLA51335717}}`, `De mano`, `500 W`, `Metal`, `{{rating:MLA51335717}} ({{reviews:MLA51335717}})`],
-        [`[Liliana Optibat AB100](/producto/batidora-manual-optibat-ab100-de-350w-color-blanco-liliana-mla28427866)`, `{{precio:MLA28427866}}`, `De mano`, `350 W`, `Metal y plástico`, `{{rating:MLA28427866}} ({{reviews:MLA28427866}})`],
+        [`[Liliana Optibat AB100](/producto/batidora-manual-optibat-ab100-de-350w-color-blanco-liliana-mla28427866)`, `{{precio:MLA28427866}}`, `De mano`, `350 W`, `Plástico`, `{{rating:MLA28427866}} ({{reviews:MLA28427866}})`],
         [`[Yelmo BM-1608](/producto/batidora-de-mano-yelmo-electrica-bm-1608-300w-7-velocidades-mla15992328)`, `{{precio:MLA15992328}}`, `De mano`, `300 W`, `Metal`, `{{rating:MLA15992328}} ({{reviews:MLA15992328}})`],
         [`[Peabody PE-BM110P](/producto/batidora-de-mesa-peabody-pe-bm110p-1000w-4l-rosa-6-vel-frecuencia-wats-mla45462816)`, `{{precio:MLA45462816}}`, `De pie`, `1000 W`, `Metal`, `{{rating:MLA45462816}} ({{reviews:MLA45462816}})`],
       ] },
@@ -33797,6 +34713,22 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para tu cocina",
   },
 
+  // Guía satélite batidora-precio — silo cocina
+  // Origen: Keyword Planner oficial, 2026-12-10. "batidora de pie" (1.300/mes)
+  // descartada por catálogo insuficiente: solo 1 de los 4 productos (Peabody)
+  // es de pie. "batidora amasadora" (1.000/mes) descartada: ángulo ambiguo
+  // (accesorio amasador, no tipo de producto) y tampoco cubre los 4. "batidora
+  // de mano precio" (720/mes) descartada por excluir a la Peabody (de pie),
+  // bajando el catálogo a 3. "batidora de mano liliana" (480/mes) descartada,
+  // es de marca única (1 producto). Ángulo elegido: precio general ("batidora
+  // precio" 320/mes + "precio de batidoras" 480/mes + "precios de batidoras
+  // electricas" 320/mes, mismo intento sumado), con catálogo real: las 4
+  // fichas ya citadas en el pilar. Confirmado con GSC (snapshot 2026-12-07):
+  // decenas de variantes de "precio" le llegan hoy al pilar con posiciones
+  // pobres (batidora precio #43.8, precio de batidora #61.3, precios de
+  // batidoras electricas #36), consistente con que el pilar no cubre bien esa
+  // intención.
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva aspiradora-de-mano — silo hogar, categoría nueva
   // Origen: research propio 2026-09-08. Keyword "aspiradora de mano"
@@ -33819,13 +34751,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     seoTitle: `Aspiradora de Mano: Cuál Comprar en Argentina | 2026`,
     metaDescription: `Descubrí qué aspiradora de mano comprar en Argentina: la más barata, la más elegida y la inalámbrica premium. Precios reales de MercadoLibre y contras honestas.`,
     ogTitle: `Aspiradora de mano: cuál comprar en Argentina`,
-    ogDescription: `Gadnic, Electrolux y Xiaomi comparadas: con cable o inalámbricas, 2 en 1 o compactas. Precios reales de MercadoLibre y las contras que nadie cuenta.`,
+    ogDescription: `Gadnic y Electrolux comparadas: con cable o inalámbricas, 2 en 1 o compactas. Precios reales de MercadoLibre y las contras que nadie cuenta.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_928530-MLA109897100656_042026-O.webp`,
     h1: `Aspiradora de mano: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** (alrededor de {{precio:MLA45758897:k}}): 2 en 1 vertical y de mano, 600W, filtro HEPA lavable y la base de opiniones más grande entre las de cable, todas de Argentina. Si buscás la más barata e inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís la mejor calificada (con una aclaración importante sobre sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. Y si querés lo más potente e inalámbrico de gama alta, la **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**.`,
+    directAnswer: `Para la mayoría conviene la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** (alrededor de {{precio:MLA45758897:k}}): 2 en 1 vertical y de mano, 600W, filtro HEPA lavable y la base de opiniones más grande entre las de cable, todas de Argentina. Si buscás la más barata e inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís la mejor calificada (con una aclaración importante sobre sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que figuraba acá como la premium inalámbrica, dejó de estar disponible en MercadoLibre (la publicación da error 404 desde el 2026-11-15): la mencionamos más abajo como referencia, pero hoy no es una opción de compra.`,
     publishedDate: "2026-09-08",
-    updatedDate: "2026-11-11",
-    sitemapLastmod: "2026-11-11",
+    updatedDate: "2026-12-10",
+    sitemapLastmod: "2026-12-10",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Una aspiradora de mano va de {{precio:MLA38465716:k}} (la más básica e inalámbrica) a {{precio:MLA36681158:k}} (la premium); las 2 en 1 con cable rondan los {{precio:MLA45758897:k}}. La decisión real pasa por si te alcanza con cable o necesitás inalámbrica, y cuánto depósito necesitás. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
@@ -33833,7 +34765,6 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { productMlaId: "MLA45758897", label: "Mejor elección general", labelColor: "green", tagline: "Gadnic JTL60Y: 2 en 1, 600W, filtro HEPA lavable" },
       { productMlaId: "MLA38465716", label: "La más barata", labelColor: "slate", tagline: "Gadnic 9000Pa: inalámbrica, compacta, para auto y hogar" },
       { productMlaId: "MLA18781059", label: "La mejor calificada", labelColor: "blue", tagline: "Electrolux STK12: 4.9 estrellas, de la Tienda oficial" },
-      { productMlaId: "MLA36681158", label: "La premium inalámbrica", labelColor: "purple", tagline: "Xiaomi G20 Lite: 16.000 Pa, hasta 45 minutos de batería" },
     ],
     intro: [
       `La aspiradora de mano resuelve lo que un robot o una aspiradora de piso grande no hacen bien: sillones, autos, escaleras, rincones y limpiezas rápidas puntuales. La decisión real pasa por si te alcanza con una con cable (más barata, sin límite de batería) o necesitás una inalámbrica, y cuánto depósito y potencia necesitás según el uso.`,
@@ -33842,7 +34773,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_928530-MLA109897100656_042026-O.webp", alt: `Aspiradora Gadnic JTL60Y 2 en 1, vertical y de mano, la mejor elección general de esta guía`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)**: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás **el precio más bajo e inalámbrica**, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís **la mejor calificada** (con una aclaración importante sobre el origen de sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. Y para **lo más potente e inalámbrico de gama alta**, la **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, aunque con stock limitado.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)**: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás **el precio más bajo e inalámbrica**, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís **la mejor calificada** (con una aclaración importante sobre el origen de sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)** era la opción para lo más potente e inalámbrico de gama alta, pero su publicación ya no existe en MercadoLibre (404 desde el 2026-11-15): queda mencionada más abajo solo como referencia.` },
 
       { type: "callout", calloutVariant: "note", calloutTitle: "¿Buscás un robot que limpie solo?", content: `Esta guía es sobre aspiradoras que **usás vos con la mano**: para sillones, autos y rincones. Si buscás un robot que aspire el piso solo, sin que lo empujes, mirá la [guía de robot aspiradora](/guias/robot-aspiradora): son dos productos distintos para necesidades distintas.` },
 
@@ -33871,18 +34802,18 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real, y un dato honesto que hay que aclarar: es una publicación de catálogo compartido con otros países de la región, así que la gran mayoría de esas miles de opiniones son de Brasil, no de Argentina. Encontramos una reseña real de un comprador argentino: avisa que el depósito se llena rápido y el filtro se obstruye.` },
       { type: "pull-quote", content: `"Es impresionante el poder de aspirado que tiene. Es muy buena para un depto. No le doy 5 estrellas porque se llena muy rápido el recipiente y se empieza a obstruir el filtro."`, attribution: `Opinión verificada en MercadoLibre (comprador argentino)` },
 
-      { type: "h3", title: `4. Xiaomi G20 Lite — la premium inalámbrica` },
-      { type: "product-card", productMlaId: "MLA36681158", label: "La premium inalámbrica", labelColor: "purple", ranking: 4, description: `Inalámbrica de gama alta, 16.000 Pa de succión y hasta 45 minutos de batería. 4.8 estrellas en {{reviews:MLA36681158}} calificaciones, con stock limitado.` },
-      { type: "p", content: `La opción premium de esta guía: aspiradora inalámbrica de pie con **16.000 Pa** de succión declarados y batería de hasta **45 minutos**, a alrededor de {{precio:MLA36681158:k}}. Varias reseñas la comparan favorablemente contra marcas mucho más caras como Dyson.` },
-      { type: "p", content: `La contra real: es, por lejos, la más cara de esta guía, y al momento de esta nota la publicación mostraba stock muy limitado. Confirmá disponibilidad antes de decidirte.` },
+      { type: "h3", title: `Xiaomi G20 Lite — ya no disponible, era la premium inalámbrica` },
+      { type: "product-card", productMlaId: "MLA36681158", label: "Ya no disponible (404 desde 2026-11-15)", labelColor: "slate", description: `Era la opción premium inalámbrica: 16.000 Pa de succión declarados y hasta 45 minutos de batería, 4.8 estrellas en {{reviews:MLA36681158}} calificaciones. Su publicación dejó de existir en MercadoLibre.` },
+      { type: "p", content: `Era la opción premium de esta guía: aspiradora inalámbrica de pie con **16.000 Pa** de succión declarados y batería de hasta **45 minutos**. Varias reseñas la habían comparado favorablemente contra marcas mucho más caras como Dyson.` },
+      { type: "p", content: `La realidad actual: su publicación en MercadoLibre dejó de existir (error 404 desde el 2026-11-15), y no encontramos todavía la misma línea re-listada bajo otro vendedor o ID. La dejamos en esta guía como referencia, pero hoy no es una opción de compra.` },
       { type: "pull-quote", content: `"Tengo una Dyson V15 que cuesta 9 veces esta y falló con errores típicos de Dyson. Esta que vale mucho menos tiene la misma utilidad, duración y eficacia."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h2", title: `Tabla comparativa: cable, potencia y precio`, id: "tabla-comparativa" },
-      { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Cable/batería`, `Depósito`, `Rating`], rows: [
-        [`[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)`, `{{precio:MLA45758897}}`, `2 en 1`, `Cable 5 m`, `1 L`, `{{rating:MLA45758897}} ({{reviews:MLA45758897}})`],
-        [`[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)`, `{{precio:MLA38465716}}`, `De mano compacta`, `Batería, 25 min`, `530 mL`, `{{rating:MLA38465716}} ({{reviews:MLA38465716}})`],
-        [`[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)`, `{{precio:MLA18781059}}`, `2 en 1`, `Cable 6 m`, `1,2 L`, `{{rating:MLA18781059}} ({{reviews:MLA18781059}})`],
-        [`[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)`, `{{precio:MLA36681158}}`, `Vertical inalámbrica`, `Batería, 45 min`, `550 mL`, `{{rating:MLA36681158}} ({{reviews:MLA36681158}})`],
+      { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Cable/batería`, `Depósito`, `Rating`, `Stock`], rows: [
+        [`[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)`, `{{precio:MLA45758897}}`, `2 en 1`, `Cable 5 m`, `1 L`, `{{rating:MLA45758897}} ({{reviews:MLA45758897}})`, `Sí`],
+        [`[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)`, `{{precio:MLA38465716}}`, `De mano compacta`, `Batería, 25 min`, `530 mL`, `{{rating:MLA38465716}} ({{reviews:MLA38465716}})`, `Sí`],
+        [`[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)`, `{{precio:MLA18781059}}`, `2 en 1`, `Cable 6 m`, `1,2 L`, `{{rating:MLA18781059}} ({{reviews:MLA18781059}})`, `Sí`],
+        [`[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)`, `{{precio:MLA36681158}}`, `Vertical inalámbrica`, `Batería, 45 min`, `550 mL`, `{{rating:MLA36681158}} ({{reviews:MLA36681158}})`, `No, 404 desde 11/2026`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu aspiradora de mano`, id: "como-elegir" },
@@ -33897,10 +34828,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "list", content: "Franjas de precio reales", items: [
         `**Alrededor de {{precio:MLA38465716:k}}:** la [Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716), la más barata de esta guía, inalámbrica y compacta.`,
         `**Alrededor de {{precio:MLA45758897:k}} a {{precio:MLA18781059:k}}:** la [Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897) y la [Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059), las dos 2 en 1 con cable.`,
-        `**Alrededor de {{precio:MLA36681158:k}}:** la [Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158), la premium inalámbrica, la más cara de esta guía por lejos.`,
+        `**Alrededor de {{precio:MLA36681158:k}} (precio de referencia, ya no disponible):** la [Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158) era la premium inalámbrica, la más cara de esta guía por lejos, pero su publicación dejó de existir en MercadoLibre.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** es la compra más segura: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si el precio manda y querés inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)** es la más barata. Si preferís la calificación más alta, sabiendo que buena parte de sus reseñas son regionales y no solo argentinas, la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. Y si querés lo más potente e inalámbrico de gama alta, con stock limitado, la **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**.` },
+      { type: "verdict", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** es la compra más segura: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si el precio manda y querés inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)** es la más barata. Si preferís la calificación más alta, sabiendo que buena parte de sus reseñas son regionales y no solo argentinas, la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que era la opción más potente e inalámbrica de gama alta, dejó de estar disponible en MercadoLibre: si volvés a encontrarla, es una opción a tener en cuenta.` },
     ],
     faq: [
       { question: `¿Cuál es la mejor aspiradora de mano en Argentina?`, answer: `Para la mayoría, la [Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897): 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás la más barata, la [Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716).` },
@@ -33908,7 +34839,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Es lo mismo una aspiradora de mano que un robot aspiradora?`, answer: `No. La aspiradora de mano la usás vos, para sillones, auto y rincones. El robot aspiradora anda solo por el piso, sin que lo empujes. Son herramientas distintas: mirá la [guía de robot aspiradora](/guias/robot-aspiradora) si buscás esa segunda.` },
       { question: `¿Por qué algunas fichas de esta guía aclaran que las reseñas no son solo de Argentina?`, answer: `Porque la Electrolux STK12 y la Xiaomi G20 Lite son publicaciones de catálogo compartido con otros países de la región: el número de opiniones incluye compradores de Brasil, Chile, Uruguay y otros mercados. Lo aclaramos de frente para que compres con los ojos abiertos.` },
       { question: `¿Cuánto dura la batería de una aspiradora de mano inalámbrica?`, answer: `Entre 25 minutos (Gadnic 9000Pa, compacta) y 45 minutos (Xiaomi G20 Lite, premium) en los modelos de esta guía. Alcanza para una limpieza rápida completa, pero no para uso continuo por horas.` },
-      { question: `¿Vale la pena pagar por una premium como la Xiaomi G20 Lite?`, answer: `Si vas a usarla como aspiradora principal de la casa y el presupuesto te lo permite, sí: más potencia, más autonomía y accesorios completos. Para uso ocasional o de auto, la Gadnic 9000Pa (mucho más barata) alcanza.` },
+      { question: `¿Vale la pena pagar por una premium como la Xiaomi G20 Lite?`, answer: `Era una buena opción si la ibas a usar como aspiradora principal de la casa: más potencia, más autonomía y accesorios completos. Hoy no se puede comprar: su publicación dejó de estar disponible en MercadoLibre (error 404 desde el 2026-11-15). Mientras tanto, para una 2 en 1 confiable con cable, la Gadnic JTL60Y o la Electrolux STK12 de esta guía cumplen; para uso ocasional o de auto, la Gadnic 9000Pa (mucho más barata) alcanza.` },
     ],
     internalLinks: [
       { label: "Robot aspiradora: guía completa y mejores modelos", href: "/guias/robot-aspiradora" },
@@ -34145,7 +35076,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Por qué el producto más elegido de esta guía es un vaporizador y no una plancha tradicional?`, answer: `El [Atma GS2200PI](/producto/vaporizador-de-prendas-atma-gs2200pi-plancha-vertical-color-blanco-mla19888818) tiene más del triple de opiniones que cualquier plancha tradicional de esta guía. Refleja que buena parte del mercado prioriza rapidez y comodidad (planchar sin instalar tabla) por sobre un resultado perfecto en pliegues profundos.` },
       { question: `¿Vale la pena una estación de planchado como la Philips PerfectCare?`, answer: `Si planchás seguido y en volumen, sí: más potencia, tanque más grande y apagado automático de seguridad. Cuesta varias veces más que las otras opciones de esta guía y necesita su propio espacio en la mesada, así que conviene solo si el uso lo justifica.` },
       { question: `¿Cuánta potencia necesita una plancha de ropa?`, answer: `Entre 1.200 y 1.400W alcanza para uso doméstico normal. Las estaciones de planchado, pensadas para uso más intensivo, suben a 2.000W o más, como los 2.400W de la Philips PerfectCare de esta guía.` },
-      { question: `¿Qué marca de plancha de ropa es mejor en Argentina?`, answer: `No hay una sola marca mejor para todos los casos: depende de qué tipo de plancha buscás. Philco es la entrada más económica; Liliana suma vapor y termostato regulables a un precio intermedio; Atma domina claramente en volumen de opiniones con su vaporizador vertical; y Philips tiene la calificación más alta y el formato de estación completa. Conviene elegir primero el tipo de plancha que necesitás (seca, a vapor, vaporizador o estación) y después comparar marcas dentro de esa categoría.` },
+      { question: `¿Qué marca de plancha de ropa es mejor en Argentina?`, answer: `No hay una sola marca mejor para todos los casos: depende de qué tipo de plancha buscás. Philco es la entrada más económica; Liliana suma vapor regulable a un precio intermedio (las dos declaran control de temperatura en su ficha); Atma domina claramente en volumen de opiniones con su vaporizador vertical; y Philips tiene la calificación más alta y el formato de estación completa. Conviene elegir primero el tipo de plancha que necesitás (seca, a vapor, vaporizador o estación) y después comparar marcas dentro de esa categoría.` },
     ],
     internalLinks: [
       { label: "Aspiradora de mano: cuál comprar en Argentina", href: "/guias/hogar/aspiradora-de-mano" },
@@ -34155,6 +35086,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu hogar",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía satélite plancha-de-ropa-precio — silo hogar
+  // Origen: Keyword Planner oficial, 2026-12-09. "plancha a vapor"
+  // (14.800/mes) y "plancha a vapor vertical" (6.600/mes) tienen
+  // volumen enorme pero SIN catálogo real (2 y 1 producto respectivamente)
+  // — descartados. Ángulo elegido: precio, con demanda real agregada en
+  // Keyword Planner ("precio de planchas para ropa" 590/mes y variantes)
+  // y catálogo real: las 4 fichas ya citadas en el pilar. Historial de
+  // precios estable (Philco < Liliana < Atma siempre, sin vuelcos) salvo
+  // la Philips, que bajó fuerte de precio (de 417.980-445.123 a 262.199,
+  // su mínimo histórico registrado) a comienzos de diciembre 2026.
+  // ─────────────────────────────────────────────────────────
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva exprimidor — silo cocina, categoría nueva
@@ -34386,6 +35330,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para tu cocina",
   },
 
+  // Guía satélite lavavajillas-precio — silo cocina
+  // Keyword validada: Ubersuggest + Keyword Planner "lavavajillas precio"
+  // 480/mes (coinciden exacto), en el techo del piso de demanda establecido
+  // con anafe-electrico (390-480/mes). Catálogo real 4 (el mínimo).
+  // Ángulo en 2 pasos: Candy(16cub,$959999)->Drean(15cub,$999999,+4,2%)
+  // resigna capacidad por acero inox+IRAM; Drean->Whirlpool(14cub,$1879999,
+  // +88%) resigna más capacidad todavía por ruido 46dB+marca, terminando
+  // como el mas caro de los 4 con la MENOR capacidad de los 3 "de pie".
+
   // ─────────────────────────────────────────────────────────
   // Guía nueva balanza-de-cocina — silo cocina, categoría nueva
   // Origen: research propio 2026-09-08. Keyword "balanza de cocina"
@@ -34502,6 +35455,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu cocina",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva balanza-de-cocina-precio — silo cocina, satélite del
+  // pilar balanza-de-cocina. Origen: Prioridad 2 del backlog de
+  // expansión de silos, 2026-12-11. Demanda validada doble fuente
+  // (Ubersuggest y Keyword Planner coinciden exacto): 390/mes, dentro
+  // del piso ~300-400/mes. Catálogo: 4 productos distintos (el mínimo),
+  // ya en curated-products.ts.
+  // ─────────────────────────────────────────────────────────
+
   // Guía nueva picadora-de-carne — silo cocina, categoría nueva
   // Origen: research propio 2026-09-08. Keyword "picadora de carne"
   // 6.600/mes, SD 9. Sin canibalización: guides.ts/curated-products.ts
@@ -34615,6 +35578,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu cocina",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva picadora-de-carne-precio — satélite de precio del
+  // pilar picadora-de-carne (silo cocina). Origen: research de
+  // ab3735fc320ef99b3, verificado independientemente 2026-12-11.
+  // "precio picadora de carne" 390/mes. Eje: el segundo escalón de
+  // precio (Gadnic P90) paga más y rinde menos watts que el más
+  // barato del grupo. Catálogo en el piso justo (4 productos).
+  // ─────────────────────────────────────────────────────────
   // Guía nueva sarten-antiadherente — silo cocina, categoría nueva
   // Origen: research propio 2026-10-13. Keyword "sartén antiadherente"
   // Sin canibalización: cero menciones previas de "sartén" como categoría
@@ -35446,12 +36418,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     intro: [
       `Elegir una **bicicleta fija** parece una decisión de marca y termina siendo una de formato y altura. El tipo (spinning, reclinada o vertical) y el peso soportado se leen en la ficha técnica; cuánto sube el asiento no siempre está tan claro, y es lo que decide si terminás pedaleando cómodo o con las rodillas dobladas.`,
-      `Comparamos 4 bicicletas fijas reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica sobre peso soportado, tipo, volante de inercia y reseñas de compradores. Apareció algo que conviene saber antes de comprar: **una de las cuatro queda baja para personas de más de 1,70 m, y varios compradores distintos lo confirman por separado**.`,
+      `Comparamos 4 bicicletas fijas reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica sobre peso soportado, tipo, volante de inercia y reseñas de compradores. Apareció algo que conviene saber antes de comprar: **una de las cuatro queda baja para personas de más de 1,70 m, y un comprador real lo confirma en su reseña**.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_789133-MLA108646475530_032026-O.webp", alt: `Bicicleta fija de spinning con volante de inercia en un gimnasio en casa`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[NICTOM Bs01](/producto/bicicleta-fija-spinning-nictom-bs01-reforzada-120-kg-volante-6-kg-bluetooth-mla67137053)** es la mejor calificada de las cuatro, con **{{rating:MLA67137053}}** sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, volante de 6 kg (el más pesado del grupo) y Bluetooth. La contra a saber antes de comprar: un comprador avisa que el manubrio y el asiento se mueven un poco en la posición más alta.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[NICTOM Bs01](/producto/bicicleta-fija-spinning-nictom-bs01-reforzada-120-kg-volante-6-kg-bluetooth-mla67137053)** es la mejor calificada de las cuatro, con **{{rating:MLA67137053}}** sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, volante de 6 kg y Bluetooth. La contra a saber antes de comprar: un comprador avisa que el manubrio y el asiento se mueven un poco en la posición más alta.` },
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "Ojo: la app arranca en chino", content: `La **[Energy Fit Gym 8 Niveles](/producto/bicicleta-fija-spinning-energy-fit-300-kg-volante-12-kg-app-bluetooth-mla21651867)** es la más vendida de esta comparativa, con **más de 5 mil unidades** y {{rating:MLA21651867}} sobre {{reviews:MLA21651867}} opiniones. Pero tiene una sorpresa que casi nadie avisa: **la app LFIT viene configurada en chino de entrada**. Una compradora lo resolvió sacando una captura de pantalla y traduciéndola con Google hasta llegar a la configuración de idioma. No es un defecto de fabricación, pero conviene saberlo antes de abrir la caja.` },
 
@@ -35459,8 +36431,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h2", title: `Los cuatro datos que deciden la compra`, id: "que-mirar" },
       { type: "p", content: `**Tipo de bicicleta.** Spinning (posición erguida, pedaleo intenso), reclinada o recumbent (asiento tipo butaca con respaldo, ideal para cuidar la espalda) y vertical tradicional (uso hogareño liviano). En esta comparativa hay dos spinning, una recumbent y una vertical.` },
-      { type: "p", content: `**Peso máximo soportado.** Va de 100 a 150 kg en este grupo. No es solo un número de seguridad: bicicletas con mayor peso soportado suelen tener estructuras más robustas en general.` },
-      { type: "p", content: `**Volante de inercia.** Cuanto más pesado, más fluido el pedaleo y más sensación de spinning real. Acá va de 3 a 6 kg, el doble entre la más liviana y la más pesada.` },
+      { type: "p", content: `**Peso máximo soportado.** Va de 100 a 300 kg en este grupo. No es solo un número de seguridad: bicicletas con mayor peso soportado suelen tener estructuras más robustas en general.` },
+      { type: "p", content: `**Volante de inercia.** Cuanto más pesado, más fluido el pedaleo y más sensación de spinning real. Acá va de 3 a 12 kg, cuatro veces más entre la más liviana y la más pesada.` },
       { type: "p", content: `**Recorrido del asiento.** El dato que ninguna ficha declara con un número, y el que más quejas genera en las reseñas. Si medís más de 1,70 m, conviene leer las reseñas de cada modelo antes de comprar, no solo la ficha técnica.` },
 
       { type: "h2", title: `Comparativa rápida: las 4 frente a frente`, id: "tabla-comparativa" },
@@ -35476,7 +36448,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `1. NICTOM Bs01` },
       { type: "product-card", productMlaId: "MLA67137053", label: "La mejor calificada", labelColor: "green", ranking: 1, description: "Spinning reforzada a 120 kg, volante de 6 kg y Bluetooth. La mejor calificada de esta comparativa: {{rating:MLA67137053}}." },
-      { type: "p", content: `Es la **bicicleta mejor calificada de esta comparativa**, con {{rating:MLA67137053}} sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, con el volante más pesado del grupo (6 kg) y Bluetooth para conectar apps de entrenamiento. Estructura de aluminio con transmisión por correa.` },
+      { type: "p", content: `Es la **bicicleta mejor calificada de esta comparativa**, con {{rating:MLA67137053}} sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, con volante de 6 kg y Bluetooth para conectar apps de entrenamiento. Estructura de aluminio con transmisión por correa.` },
       { type: "pull-quote", content: `"Lo que sí me encanta el tamaño, es bien grande y hay mucho espacio entre el asiento y el manubrio. El peso al pedalear es mucho mayor a la que tenía antes, tuve que bajar el tiempo que hago hasta acostumbrarme, pero eso es genial."`, attribution: `Comprador de la NICTOM Bs01, calificación 4/5` },
       { type: "p", content: `La contra real, según el mismo comprador: **el manubrio y el asiento en la posición más alta se mueven un poco**, y el caño del manubrio podría ser más largo para mejor agarre. Se resuelve bajando el manubrio un escalón, según reporta.` },
 
@@ -35504,7 +36476,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `2. Si medís más de 1,70 m, leé las reseñas antes que la ficha` },
       { type: "p", content: `Ninguna ficha técnica de esta comparativa declara el recorrido máximo del asiento con un número. La única forma de saberlo es leyendo reseñas reales: en esta guía, la Body Skull tiene un reporte explícito de un comprador que no la recomienda para más de 1,70 m; la Energy Fit, en cambio, tiene reseñas positivas de compradores de 1,60 m a 1,97 m.` },
       { type: "h3", title: `3. El volante de inercia importa más de lo que parece` },
-      { type: "p", content: `Un volante más pesado da un pedaleo más fluido, parecido al de una bicicleta real. En esta comparativa va de 3 a 6 kg: si buscás sensación de spinning profesional, priorizá el volante más pesado.` },
+      { type: "p", content: `Un volante más pesado da un pedaleo más fluido, parecido al de una bicicleta real. En esta comparativa va de 3 a 12 kg: si buscás sensación de spinning profesional, priorizá el volante más pesado.` },
       { type: "h3", title: `4. Sumá trabajo de fuerza aparte del cardio` },
       { type: "p", content: `La bicicleta fija trabaja piernas y sistema cardiovascular, pero no reemplaza el trabajo de fuerza del resto del cuerpo. Un par de [mancuernas](/guias/fitness/mancuernas) en casa completa la rutina sin necesitar más equipo ni salir a un gimnasio.` },
 
@@ -35515,12 +36487,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**Alrededor de {{precio:MLA45267058:k}}:** la [Body Skull recumbent](https://meli.la/25Sx7kC), la más cara y la única reclinada de la comparativa.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, la **NICTOM Bs01**: es la mejor calificada de esta comparativa, reforzada a 120 kg y con el volante más pesado del grupo. Compralá sabiendo que el manubrio y el asiento se mueven un poco en la posición más alta. Si buscás la más vendida y la que más peso soporta, la **Energy Fit Gym 8 Niveles**, con más de 5 mil unidades y 300 kg de capacidad, aunque **la app arranca en chino** y hay que cambiarle el idioma a mano la primera vez. Si buscás cuidar la columna, la **Body Skull recumbent**, la única reclinada del grupo, no recomendada por un comprador para más de 1,70 m. Y si el presupuesto manda, la **Alpina ARG-160**, la más barata, sabiendo que algún comprador reportó ruido o una falla de armado puntual.` },
+      { type: "verdict", content: `Para la mayoría, la **NICTOM Bs01**: es la mejor calificada de esta comparativa, reforzada a 120 kg y con volante de 6 kg. Compralá sabiendo que el manubrio y el asiento se mueven un poco en la posición más alta. Si buscás la más vendida y la que más peso soporta, la **Energy Fit Gym 8 Niveles**, con más de 5 mil unidades y 300 kg de capacidad, aunque **la app arranca en chino** y hay que cambiarle el idioma a mano la primera vez. Si buscás cuidar la columna, la **Body Skull recumbent**, la única reclinada del grupo, no recomendada por un comprador para más de 1,70 m. Y si el presupuesto manda, la **Alpina ARG-160**, la más barata, sabiendo que algún comprador reportó ruido o una falla de armado puntual.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
     faq: [
-      { question: `¿Cuál es la mejor bicicleta fija en Argentina?`, answer: `Por calificación de compradores, la [NICTOM Bs01](/producto/bicicleta-fija-spinning-nictom-bs01-reforzada-120-kg-volante-6-kg-bluetooth-mla67137053): tiene {{rating:MLA67137053}} de promedio sobre {{reviews:MLA67137053}} opiniones, la nota más alta de esta comparativa. Está reforzada a 120 kg y tiene el volante más pesado del grupo (6 kg). Su contra: el manubrio y el asiento se mueven un poco en la posición más alta.` },
+      { question: `¿Cuál es la mejor bicicleta fija en Argentina?`, answer: `Por calificación de compradores, la [NICTOM Bs01](/producto/bicicleta-fija-spinning-nictom-bs01-reforzada-120-kg-volante-6-kg-bluetooth-mla67137053): tiene {{rating:MLA67137053}} de promedio sobre {{reviews:MLA67137053}} opiniones, la nota más alta de esta comparativa. Está reforzada a 120 kg y tiene volante de 6 kg. Su contra: el manubrio y el asiento se mueven un poco en la posición más alta.` },
       { question: `¿Qué tipo de bicicleta fija conviene, spinning o reclinada?`, answer: `Depende del objetivo. Spinning es mejor para entrenamiento intenso y quema calórica alta, con posición erguida. Reclinada (recumbent) es mejor si necesitás cuidar la columna o preferís una posición más relajada: en esta comparativa, la Body Skull es la única de este tipo.` },
       { question: `¿Sirve una bicicleta fija para personas altas?`, answer: `Depende del modelo, y ninguna ficha lo declara con un número. En esta comparativa, la Body Skull tiene un reporte puntual de un comprador que no la recomienda para más de 1,70 m; la Energy Fit, en cambio, tiene reseñas positivas de compradores de 1,60 m a 1,97 m. Conviene leer las reseñas de cada modelo antes de comprar.` },
       { question: `¿Cuánto peso soporta una bicicleta fija?`, answer: `En esta comparativa va de 100 a 300 kg. La Energy Fit es la que más soporta (300 kg), y la Alpina ARG-160 la que menos (100 kg).` },
@@ -35539,6 +36511,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para entrenar y cuidarte en casa",
   },
+
+  // Guía satélite bicicleta-fija-precio — silo fitness
+  // Keyword validada: Ubersuggest "bicicleta fija precio" 4.400/mes +
+  // Keyword Planner mismo término 4.400/mes exacto (doble fuente) +
+  // "precio de bicicleta fija" 720/mes. La demanda más alta de toda la
+  // sesión. Catálogo real 4 (justo en el piso mínimo), sin canibalización.
+  // Ángulo: la más cara (Body Skull, recumbent) NO es la que más peso
+  // soporta (120 kg) — eso lo tiene la Energy Fit (300 kg), que cuesta
+  // menos. Lo que se paga en la Body Skull es el asiento reclinado con
+  // respaldo, no capacidad.
   {
     slug: "rascador-para-gatos",
     category: "rascador-para-gatos",
@@ -35783,23 +36765,23 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Nivel láser: cuál comprar en Argentina [2026]`,
     seoTitle: `Nivel Láser: Cuál Comprar en Argentina [2026]`,
-    metaDescription: `Comparamos 4 niveles láser reales de MercadoLibre: el más vendido, el de Dakota, el de mayor alcance y el más económico. Contras reales de cada trípode.`,
+    metaDescription: `Comparamos 4 niveles láser reales de MercadoLibre: el más vendido, el de Dakota, el de mayor alcance y el más económico con trípode. Contras reales de cada trípode.`,
     ogTitle: `Nivel láser: cuál comprar en Argentina`,
-    ogDescription: `4 niveles láser comparados por ranking de ventas, respaldo de reseñas, alcance y precio. Uno mide 40 metros, el más barato apenas 10.`,
+    ogDescription: `4 niveles láser comparados por ranking de ventas, respaldo de reseñas, alcance y precio. Uno mide 40 metros, el de menor alcance apenas 10.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_882595-MLA115891134345_082026-O.webp`,
     h1: `Nivel láser: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene el **[Hardest FSL30-16](/producto/nivel-laser-autonivelante-360-16-lineas-luz-verde-hardest-fsl30-16-mlau3510722457)** (alrededor de {{precio:MLAU3510722457:k}}): 2° más vendido en Niveles Láser de MercadoLibre, con 360°, 16 líneas y control remoto. Si preferís la tienda con más historial de ventas, el **[Hamilton HNL50 de Dakota](/producto/nivel-laser-autonivelante-30m-laser-verde-hnl50-hamilton-mla24741822)**, con protección IP54 contra polvo y agua. Si necesitás el mayor alcance, el **[Isard de 16 líneas](/producto/nivel-laser-16-lineas-isard-con-tripode-bateria-y-maletin-mla66559596)**, con 40 metros y el kit más completo. Y si el presupuesto manda, el **[Lüsqtoff NV10L-8](/producto/nivel-laser-lusqtoff-nv10l-8-cruz-verde-10mt-con-soporte-mla68265665)**, el más económico.`,
+    directAnswer: `Para la mayoría conviene el **[Hardest FSL30-16](/producto/nivel-laser-autonivelante-360-16-lineas-luz-verde-hardest-fsl30-16-mlau3510722457)** (alrededor de {{precio:MLAU3510722457:k}}): 2° más vendido en Niveles Láser de MercadoLibre, con 360°, 16 líneas y control remoto. Si preferís la tienda con más historial de ventas, el **[Hamilton HNL50 de Dakota](/producto/nivel-laser-autonivelante-30m-laser-verde-hnl50-hamilton-mla24741822)**, con protección IP54 contra polvo y agua. Si necesitás el mayor alcance, el **[Isard de 16 líneas](/producto/nivel-laser-16-lineas-isard-con-tripode-bateria-y-maletin-mla66559596)**, con 40 metros y el kit más completo. Y si querés trípode incluido sin gastar de más, el **[Lüsqtoff NV10L-8](/producto/nivel-laser-lusqtoff-nv10l-8-cruz-verde-10mt-con-soporte-mla68265665)**, el más económico de los dos que lo incluyen.`,
     publishedDate: "2026-10-21",
     updatedDate: "2026-10-21",
     sitemapLastmod: "2026-10-21",
     hasDisclosure: true,
     readingTime: 9,
-    standfirst: `Un nivel láser va de {{precio:MLA68265665:k}} a {{precio:MLA66559596:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **ranking de ventas, respaldo de reseñas, alcance y precio**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
+    standfirst: `Un nivel láser va de {{precio:MLA24741822:k}} a {{precio:MLA66559596:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **ranking de ventas, respaldo de reseñas, alcance y precio**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar y Jardín](/categoria/hogar-jardin).`,
     quickPicks: [
       { productMlaId: "MLAU3510722457", label: "El más vendido", labelColor: "green", tagline: "Hardest FSL30-16: 2° en Niveles Láser, 360° con 16 líneas" },
       { productMlaId: "MLA24741822", label: "De Dakota", labelColor: "blue", tagline: "Hamilton HNL50 (Dakota): protección IP54 contra polvo y agua" },
       { productMlaId: "MLA66559596", label: "El de mayor alcance", labelColor: "purple", tagline: "Isard 16 líneas: 40 m, el kit más completo" },
-      { productMlaId: "MLA68265665", label: "El más económico", labelColor: "amber", tagline: "Lüsqtoff NV10L-8: el más barato de la comparativa" },
+      { productMlaId: "MLA68265665", label: "Trípode incluido, el más económico", labelColor: "amber", tagline: "Lüsqtoff NV10L-8: el más barato de los dos que incluyen trípode" },
     ],
     intro: [
       `Elegir un **nivel láser** parece una decisión de precio y termina siendo una de qué trípode y qué alcance necesitás de verdad. Los títulos de las publicaciones destacan "360°" o "16 líneas" por igual, pero el accesorio que más falla en las reseñas reales (el trípode) casi nunca aparece mencionado, y el alcance real cambia mucho más entre modelos de lo que el precio sugiere.`,
@@ -35808,7 +36790,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_882595-MLA115891134345_082026-O.webp", alt: `Nivel láser Hardest FSL30-16, 360° con 16 líneas y control remoto`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene el **[Hardest FSL30-16](https://meli.la/2ZeCA7M)**: 2° más vendido en Niveles Láser de MercadoLibre, con 360°, 16 líneas y control remoto. Si preferís la tienda con más historial, el **[Hamilton HNL50 de Dakota](https://meli.la/1uTpqXF)**, con protección IP54. Si necesitás el mayor alcance, el **[Isard de 16 líneas](https://meli.la/1J5yvq6)** (40 m). Y si el presupuesto manda, el **[Lüsqtoff NV10L-8](https://meli.la/1sz2Scv)**.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene el **[Hardest FSL30-16](https://meli.la/2ZeCA7M)**: 2° más vendido en Niveles Láser de MercadoLibre, con 360°, 16 líneas y control remoto. Si preferís la tienda con más historial, el **[Hamilton HNL50 de Dakota](https://meli.la/1uTpqXF)**, con protección IP54. Si necesitás el mayor alcance, el **[Isard de 16 líneas](https://meli.la/1J5yvq6)** (40 m). Y si querés trípode incluido sin gastar de más, el **[Lüsqtoff NV10L-8](https://meli.la/1sz2Scv)**.` },
 
       { type: "callout", calloutVariant: "warning", calloutTitle: "El trípode no siempre viene en la caja", content: `De los cuatro niveles láser de esta comparativa, dos incluyen trípode (Isard y Lüsqtoff) y dos no (Hardest y el Hamilton HNL50 de Dakota). Y traerlo tampoco garantiza que sea bueno: conviene revisar las reseñas del trípode puntual de cada publicación, no asumir que "trae trípode" alcanza.` },
 
@@ -35825,7 +36807,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         ["[Hardest FSL30-16](https://meli.la/2ZeCA7M)", "30 m", "{{precio:MLAU3510722457}}", "{{rating:MLAU3510722457}} ★ ({{reviews:MLAU3510722457}})", "2° más vendido, 360° con 16 líneas"],
         ["[Hamilton HNL50 (Dakota)](https://meli.la/1uTpqXF)", "30 m", "{{precio:MLA24741822}}", "{{rating:MLA24741822}} ★ ({{reviews:MLA24741822}})", "Protección IP54, de la tienda con más historial"],
         ["[Isard 16 líneas](https://meli.la/1J5yvq6)", "40 m", "{{precio:MLA66559596}}", "{{rating:MLA66559596}} ★ ({{reviews:MLA66559596}})", "Mayor alcance, kit más completo"],
-        ["[Lüsqtoff NV10L-8](https://meli.la/1sz2Scv)", "10 m", "{{precio:MLA68265665}}", "{{rating:MLA68265665}} ★ ({{reviews:MLA68265665}})", "Gastar lo mínimo, uso interior"],
+        ["[Lüsqtoff NV10L-8](https://meli.la/1sz2Scv)", "10 m", "{{precio:MLA68265665}}", "{{rating:MLA68265665}} ★ ({{reviews:MLA68265665}})", "Trípode incluido sin gastar de más, uso interior"],
       ] },
       { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre. Abajo está el detalle de los cuatro, en el mismo orden: qué hace bien cada uno y dónde se queda corto.` },
 
@@ -35846,9 +36828,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Mide hasta 40 metros, el alcance más largo de esta comparativa, y es el único que llega con el **kit completo**: trípode, batería recargable, cargador, control remoto y maletín con cierres metálicos. Cuesta {{precio:MLA66559596}}, el más caro de los cuatro, con {{rating:MLA66559596}} estrellas sobre una base de {{reviews:MLA66559596}} calificaciones todavía chica.` },
       { type: "pull-quote", content: `"El producto muy bueno. La valija tiene los cierres metálicos, buen punto. Los accesorios la mayoría son de plástico, a manipular con cuidado, el trípode tiene patas metálicas pero partes plásticas."`, attribution: `Comprador del Isard 16 líneas, calificación 5/5` },
 
-      { type: "h3", title: `4. Lüsqtoff NV10L-8, el más económico` },
-      { type: "product-card", productMlaId: "MLA68265665", label: "El más económico", labelColor: "amber", ranking: 4, description: "El más barato de esta comparativa. Trípode y soporte magnético incluidos, pero con el menor alcance: 10 m." },
-      { type: "p", content: `A {{precio:MLA68265665}}, es la opción más accesible de esta guía. Incluye trípode y soporte magnético, con precisión declarada de 0,8 mm (la más fina en el papel de las cuatro). Con {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas, el límite real es el alcance: apenas 10 metros, contra 30 a 40 m del resto.` },
+      { type: "h3", title: `4. Lüsqtoff NV10L-8, el más económico con trípode` },
+      { type: "product-card", productMlaId: "MLA68265665", label: "El más económico con trípode", labelColor: "amber", ranking: 4, description: "El más barato de los dos que incluyen trípode (el otro es el Isard, mucho más caro). Trípode y soporte magnético incluidos, pero con el menor alcance: 10 m." },
+      { type: "p", content: `A {{precio:MLA68265665}}, es la opción con trípode incluido más accesible de esta guía (el Hamilton HNL50 cuesta menos en términos absolutos, pero no incluye trípode). Incluye trípode y soporte magnético, con precisión declarada de 0,8 mm (la más fina en el papel de las cuatro). Con {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas, el límite real es el alcance: apenas 10 metros, contra 30 a 40 m del resto.` },
       { type: "pull-quote", content: `"Recomendable. No es excelente, pero cumple su función. Viene con su trípode y con una escuadra magnética. Consume bastante batería, pero fuera de eso es recomendable."`, attribution: `Comprador del Lüsqtoff NV10L-8, calificación 4/5` },
 
       { type: "h2", title: `Cuál nivel láser elegir según tu caso`, id: "cual-elegir" },
@@ -35856,11 +36838,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**No sabés cuál elegir, querés la compra segura:** el [Hardest FSL30-16](https://meli.la/2ZeCA7M) ({{precio:MLAU3510722457}}). 2° más vendido, 360° con 16 líneas y control remoto.`,
         `**Preferís la tienda con más historial:** el [Hamilton HNL50 de Dakota](https://meli.la/1uTpqXF) ({{precio:MLA24741822}}). Protección IP54, aunque no incluye trípode.`,
         `**Necesitás alcance largo o el kit más completo:** el [Isard de 16 líneas](https://meli.la/1J5yvq6) ({{precio:MLA66559596}}). 40 m, trípode, batería y maletín incluidos.`,
-        `**Querés gastar lo mínimo, para interiores y trabajos chicos:** el [Lüsqtoff NV10L-8](https://meli.la/1sz2Scv) ({{precio:MLA68265665}}). Trípode incluido, pero solo 10 m de alcance.`,
+        `**Querés trípode incluido sin gastar de más, para interiores y trabajos chicos:** el [Lüsqtoff NV10L-8](https://meli.la/1sz2Scv) ({{precio:MLA68265665}}). El más barato de los dos que lo incluyen, aunque con solo 10 m de alcance.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **Hardest FSL30-16** a {{precio:MLAU3510722457}} es la compra más segura: 2° más vendido de la categoría, con 360°, 16 líneas y control remoto, aunque sin trípode incluido. Si preferís la tienda con más historial de ventas, el **Hamilton HNL50 de Dakota** suma protección IP54, con la salvedad de que tampoco incluye trípode. Si necesitás alcance largo o preferís el kit más completo en la caja, el **Isard** justifica el salto de precio con sus 40 metros. Y si el presupuesto manda y vas a usarlo en interiores, el **Lüsqtoff NV10L-8** cumple, con la salvedad de su alcance corto.` },
+      { type: "verdict", content: `Para la mayoría, el **Hardest FSL30-16** a {{precio:MLAU3510722457}} es la compra más segura: 2° más vendido de la categoría, con 360°, 16 líneas y control remoto, aunque sin trípode incluido. Si preferís la tienda con más historial de ventas, el **Hamilton HNL50 de Dakota** suma protección IP54, con la salvedad de que tampoco incluye trípode. Si necesitás alcance largo o preferís el kit más completo en la caja, el **Isard** justifica el salto de precio con sus 40 metros. Y si querés trípode incluido sin gastar de más, y vas a usarlo en interiores, el **Lüsqtoff NV10L-8** cumple, con la salvedad de su alcance corto.` },
     ],
     faq: [
       { question: `¿Cuál es el mejor nivel láser en Argentina?`, answer: `El 2° más vendido de la categoría es el [Hardest FSL30-16](https://meli.la/2ZeCA7M) ({{precio:MLAU3510722457}}), con 360° y 16 líneas. Si preferís la tienda con más historial, el [Hamilton HNL50 de Dakota](https://meli.la/1uTpqXF); si necesitás más alcance, el [Isard de 16 líneas](https://meli.la/1J5yvq6) con 40 m.` },
@@ -35868,7 +36850,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Qué alcance necesito?`, answer: `Para interiores y trabajos chicos (colgar un cuadro, nivelar un mueble), 10 metros como el [Lüsqtoff](https://meli.la/1sz2Scv) alcanza de sobra. Para obra o ambientes grandes, conviene priorizar modelos de 30 a 40 metros como el Hardest, el Hamilton HNL50 o el Isard.` },
       { question: `¿El más vendido es siempre el de más reseñas?`, answer: `No necesariamente, son métricas distintas: el ranking de ventas de MercadoLibre mide velocidad de ventas reciente, mientras que el total de reseñas se acumula con el tiempo. En esta comparativa puntual, el Hardest lidera las dos cosas: es 2° en Niveles Láser y tiene la base de reseñas más grande.` },
       { question: `¿Cuál conviene para 360°?`, answer: `El [Hardest FSL30-16](https://meli.la/2ZeCA7M) declara cobertura 360° explícita con 16 líneas. El Isard también proyecta 16 líneas, aunque su ficha no declara 360° de forma tan explícita.` },
-      { question: `¿Cuál es el nivel láser más económico con buen respaldo?`, answer: `El [Lüsqtoff NV10L-8](https://meli.la/1sz2Scv) ({{precio:MLA68265665}}), con {{reviews:MLA68265665}} calificaciones reales. Incluye trípode, aunque su alcance de 10 m es el más corto de la comparativa.` },
+      { question: `¿Cuál nivel láser incluye trípode al menor precio?`, answer: `El [Lüsqtoff NV10L-8](https://meli.la/1sz2Scv) ({{precio:MLA68265665}}), con {{reviews:MLA68265665}} calificaciones reales. Es el más barato de los dos que incluyen trípode (el otro es el Isard, mucho más caro), aunque su alcance de 10 m es el más corto de la comparativa.` },
     ],
     internalLinks: [
       { label: "Amoladora angular: cuál comprar", href: "/guias/hogar-jardin/amoladora" },
@@ -35877,6 +36859,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más herramientas para tu casa",
   },
+
+  // Guía satélite nivel-laser-precio — silo hogar-jardin
+  // Keyword validada: doble-fuente exacta (Ubersuggest 720, Keyword Planner 720).
+  // Catalogo real 4/4. Angulo: alcance maximo no sube en linea recta con el
+  // precio (30->CAE a 10 (Lusqtoff, segundo mas barato)->vuelve a 30 (Hardest)
+  // ->sube a 40 (Isard, el mas caro)).
 
   {
     slug: "taladro-percutor",
@@ -35994,6 +36982,16 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más guías nuevas del sitio",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva taladro-percutor-precio — satélite de precio del
+  // pilar taladro-percutor (silo hogar-jardin). Origen: research de
+  // a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // Demanda vía GSC propio ("taladro percutor" 49 impr, pos 23.7)
+  // tras agotarse Ubersuggest y Keyword Planner. Eje: ni la potencia
+  // ni la capacidad en hormigón escalan con el precio (el Makita,
+  // el más caro, tiene menos de las dos que el TOTAL, más barato).
+  // ─────────────────────────────────────────────────────────
   {
     slug: "soga-para-saltar",
     category: "soga-para-saltar",
@@ -38369,6 +39367,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
+  // Guía satélite compresor-de-aire-precio — silo hogar-jardin
+  // Keyword validada: doble-fuente exacta (Ubersuggest 720, Keyword Planner 720).
+  // Catalogo real 4/4. Angulo: el caudal no sube en linea recta con el
+  // precio (el Stanley, tercer precio, tiene el MAYOR caudal de los 4;
+  // el Lusqtoff, el mas caro, tiene MENOS caudal que el Stanley).
+
   {
     slug: "aspiradora-lava-tapizados",
     category: "aspiradora-lava-tapizados",
@@ -38774,9 +39779,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Los mejores purificadores de agua 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Hidrolit Senic Out Classic: el más elegido` },
-      { type: "product-card", productMlaId: "MLA1407640161", label: "El más elegido", labelColor: "green", ranking: 1, description: `El más calificado de esta comparativa: {{reviews:MLA1407640161}} opiniones, 1° en el ranking de Purificadores de Agua de MercadoLibre. Elimina arsénico, cloro (99,99%) y metales pesados.` },
-      { type: "p", content: `El Hidrolit Senic Out Classic es, por lejos, el purificador con más calificaciones de esta comparativa: {{reviews:MLA1407640161}}, y figura 1° en el ranking de Purificadores de Agua de todo MercadoLibre. A {{precio:MLA1407640161:k}}, elimina arsénico, cloro (99,99%) y metales pesados por adsorción y nanotecnología. Varios compradores que antes usaban PSA, una marca bastante más cara, dicen no notar diferencias reales.` },
-      { type: "p", content: `La contra real: filtra a 12 litros por hora, mucho más lento que el ADAWATER de esta comparativa. No es un defecto, es el trade-off esperable de una filtración más fina pensada para eliminar arsénico y metales pesados, no solo mejorar el sabor.` },
+      { type: "product-card", productMlaId: "MLA1407640161", label: "El más elegido", labelColor: "green", ranking: 1, description: `El más calificado de esta comparativa: {{reviews:MLA1407640161}} opiniones, 1° en el ranking de Purificadores de Agua de MercadoLibre. Reduce arsénico, elimina cloro (99,99%) y metales pesados.` },
+      { type: "p", content: `El Hidrolit Senic Out Classic es, por lejos, el purificador con más calificaciones de esta comparativa: {{reviews:MLA1407640161}}, y figura 1° en el ranking de Purificadores de Agua de todo MercadoLibre. A {{precio:MLA1407640161:k}}, reduce arsénico y elimina cloro (99,99%) y metales pesados por adsorción y nanotecnología. Varios compradores que antes usaban PSA, una marca bastante más cara, dicen no notar diferencias reales.` },
+      { type: "p", content: `La contra real: filtra a 12 litros por hora, muy por debajo de los 120 litros por hora del Dvigi de esta comparativa, aunque los dos declaran reducir arsénico. Según su propia ficha técnica, es una filtración lenta y precisa, pensada para consumo diario, no para llenar ollas rápido.` },
       { type: "pull-quote", content: `"Antes tenía PSA. No noto diferencias, sinceramente."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h3", title: `2. ADAWATER: el más barato` },
@@ -38785,7 +39790,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo honesto: es un filtro de una sola etapa que solo reduce cloro, olores, sabor y sedimentos, sin declarar eliminar arsénico ni metales pesados como el resto de la comparativa. Su ficha técnica tampoco declara una marca reconocible (figura como "Sobremesada" en MercadoLibre). Para mejorar el sabor del agua de red gastando lo mínimo, cumple.` },
 
       { type: "h3", title: `3. Dvigi AS Plus: el portátil` },
-      { type: "product-card", productMlaId: "MLA23755517", label: "El portátil", labelColor: "amber", ranking: 3, description: `El único de esta comparativa que es portátil (1,5 kg). Filtra en 4 etapas, declara eliminar metales pesados, arsénico, cloro, plomo, cobre y aluminio. {{rating:MLA23755517}} estrellas en {{reviews:MLA23755517}} calificaciones.` },
+      { type: "product-card", productMlaId: "MLA23755517", label: "El portátil", labelColor: "amber", ranking: 3, description: `El único de esta comparativa que es portátil (1,5 kg). Filtra en 4 etapas, reduce arsénico y declara eliminar metales pesados, cloro, plomo, cobre y aluminio. {{rating:MLA23755517}} estrellas en {{reviews:MLA23755517}} calificaciones.` },
       { type: "p", content: `El Dvigi AS Plus es el único purificador portátil de esta comparativa (1,5 kg), pensado para moverlo entre la mesada y otro punto de uso. Filtra en 4 etapas por carbón activado impregnado en plata, a {{precio:MLA23755517:k}}. Lo más interesante no es un dato de la ficha técnica: dos reseñas reales de compradores midieron la calidad del agua con análisis de laboratorio antes y después, confirmando reducciones reales de arsénico (de 0,24 a 0,010 mg/l) y cloro (de 1,62 a menos de 0,1).` },
       { type: "p", content: `No es ni el más barato ni el más elegido: ocupa la posición intermedia en precio y volumen de opiniones. Su caudal (2 litros por minuto) también es un término medio entre el ADAWATER y el Hidrolit de esta comparativa.` },
       { type: "pull-quote", content: `"Antes de comprar el purificador hice análisis de laboratorio del agua de red y dio 0,24 mg/l de arsénico. Después hice un nuevo análisis con el agua del purificador y el resultado fue de 0,010 mg/l."`, attribution: `Opinión verificada en MercadoLibre` },
@@ -38796,10 +39801,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real: con apenas {{reviews:MLA918619202}} calificaciones, es el que menos respaldo de compradores tiene de las cuatro opciones, y no trae el badge "MÁS VENDIDO" que sí tienen las otras tres. Una reseña real también señala que la lámpara UV queda encendida todo el tiempo, no solo cuando se consume agua.` },
 
       { type: "h2", title: `Tabla comparativa: por sustancias eliminadas, etapas y precio`, id: "tabla-comparativa" },
-      { type: "table", headers: [`Modelo`, `Precio`, `Etapas`, `Elimina`, `Caudal`, `Ideal para`], rows: [
-        [`[Hidrolit Senic Out Classic](https://meli.la/2p5ekRM)`, `{{precio:MLA1407640161}}`, `1`, `Arsénico, cloro (99,99%), metales pesados`, `12 l/h`, `El más elegido`],
+      { type: "table", headers: [`Modelo`, `Precio`, `Etapas`, `Elimina / reduce`, `Caudal`, `Ideal para`], rows: [
+        [`[Hidrolit Senic Out Classic](https://meli.la/2p5ekRM)`, `{{precio:MLA1407640161}}`, `1`, `Cloro (99,99%) y metales pesados; reduce arsénico`, `12 l/h`, `El más elegido`],
         [`[ADAWATER](https://meli.la/1r43g1G)`, `{{precio:MLAU2874341428}}`, `1`, `Cloro, olores, sabor, sedimentos`, `5 l/min`, `Gastar lo mínimo`],
-        [`[Dvigi AS Plus](https://meli.la/2jJzKMA)`, `{{precio:MLA23755517}}`, `4`, `Metales pesados, arsénico, cloro, plomo, cobre, aluminio`, `2 l/min`, `Portátil, con reseñas de laboratorio`],
+        [`[Dvigi AS Plus](https://meli.la/2jJzKMA)`, `{{precio:MLA23755517}}`, `4`, `Metales pesados, cloro, plomo, cobre, aluminio; reduce arsénico`, `2 l/min`, `Portátil, con reseñas de laboratorio`],
         [`[Aqua Home Ósmosis Inversa](https://meli.la/2nRku94)`, `{{precio:MLA918619202}}`, `7`, `Lista extensa + microorganismos (UV)`, `8 l/h`, `Purificación más completa`],
       ] },
 
@@ -38824,7 +39829,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     faq: [
       { question: `¿Cuál es el mejor purificador de agua en Argentina?`, answer: `Para la mayoría, el [Hidrolit Senic Out Classic](https://meli.la/2p5ekRM): el más elegido de esta comparativa, con {{reviews:MLA1407640161}} calificaciones y 1° en el ranking de Purificadores de Agua de MercadoLibre. Si priorizás precio, el [ADAWATER](https://meli.la/1r43g1G) es el más barato; si necesitás algo portátil, el [Dvigi AS Plus](https://meli.la/2jJzKMA) es la única opción.` },
-      { question: `¿Qué purificador de agua elimina arsénico?`, answer: `De esta comparativa, el [Hidrolit Senic Out Classic](https://meli.la/2p5ekRM), el [Dvigi AS Plus](https://meli.la/2jJzKMA) y el [Aqua Home de ósmosis inversa](https://meli.la/2nRku94) lo declaran. El [ADAWATER](https://meli.la/1r43g1G), el más barato, solo reduce cloro, olores, sabor y sedimentos.` },
+      { question: `¿Qué purificador de agua reduce o elimina arsénico?`, answer: `De esta comparativa, el [Hidrolit Senic Out Classic](https://meli.la/2p5ekRM) y el [Dvigi AS Plus](https://meli.la/2jJzKMA) declaran reducirlo (según el fabricante del Dvigi, un 90% según ensayo de laboratorio), y el [Aqua Home de ósmosis inversa](https://meli.la/2nRku94) declara eliminarlo con su membrana de 7 etapas. El [ADAWATER](https://meli.la/1r43g1G), el más barato, solo reduce cloro, olores, sabor y sedimentos.` },
       { question: `¿Qué diferencia hay entre un filtro de carbón y uno de ósmosis inversa?`, answer: `El filtro de carbón (como el ADAWATER, el Hidrolit o el Dvigi de esta guía) retiene partículas y adsorbe sustancias con 1 a 4 etapas. La ósmosis inversa (el Aqua Home de esta comparativa) usa una membrana en 7 etapas que retiene una lista de contaminantes mucho más larga, incluidos microorganismos con ayuda de una lámpara UV, aunque filtra más lento y cuesta bastante más.` },
       { question: `¿Hay algún purificador portátil en esta comparativa?`, answer: `Sí, el [Dvigi AS Plus](https://meli.la/2jJzKMA) es el único de las 4 opciones pensado para moverlo entre puntos de uso, con 1,5 kg de peso.` },
       { question: `¿Vale la pena la ósmosis inversa frente a un filtro simple?`, answer: `Depende de qué necesites. Si tu agua de red ya es segura y solo buscás mejorar el sabor, un filtro de carbón como el ADAWATER o el Hidrolit de esta guía alcanza. Si necesitás eliminar la mayor cantidad posible de contaminantes, incluidos microorganismos, la ósmosis inversa del Aqua Home es más completa, a cambio de un precio varias veces mayor y menos respaldo de opiniones todavía.` },
@@ -38993,6 +39998,22 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de hogar y jardín",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía satélite maquina-de-coser-precio — silo hogar-jardin
+  // Keyword validada: "maquina de coser precio" ~1900/mes (Ubersuggest +
+  // Keyword Planner cruzados), estable todo el año. Descartadas "singer
+  // antiguas"/"maquina de coser antigua" (1300-1600/mes): intención
+  // vintage/colección, sin catálogo real detrás. Sin canibalización (gsc.py:
+  // hoy solo rankea el pilar, posición 6, 0 clicks). Mismos 9 productos
+  // reales del pilar. Ángulo: descartada la escalera pura por puntadas (los
+  // datos la contradicen: Godeco 9 puntadas cuesta casi el triple que Nictom
+  // 12 puntadas; Singer Facilita Pro, la más cara de las 9, tiene 23
+  // puntadas contra las 146 de la Lumina Luxor, que cuesta menos). El corte
+  // real y limpio es el enhebrador automático: las 5 más baratas (hasta
+  // Singer M1605c) son manuales, las 4 más caras (desde Lumina Flora Rosa)
+  // son automáticas, sin excepciones.
+  // ─────────────────────────────────────────────────────────
   // ─────────────────────────────────────────────────────────
   // Guía nueva estabilizador-de-tension — silo hogar, categoría nueva.
   // 2026-11-11. 7 productos: la Lyonn TCA 1200VA (ficha existente, con la
@@ -39312,6 +40333,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más de movilidad",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva casco-de-moto-precio — satélite de precio del pilar
+  // casco-de-moto (silo movilidad). Origen: research propio
+  // 2026-12-11. "casco de moto precio" 880/mes + "precio de cascos
+  // para moto" 1.000/mes (Keyword Planner). Eje central: la norma de
+  // seguridad declarada en la ficha no sube con el precio (solo 2 de
+  // 7 declaran norma; el más vendido de todos no declara ninguna).
+  // ─────────────────────────────────────────────────────────
   // ─────────────────────────────────────────────────────────
   // Guía nueva mesa-de-ping-pong — silo fitness (no hay silo "deportes"),
   // categoría nueva. 2026-11-11. 5 fichas nuevas importadas el mismo día
@@ -39455,6 +40485,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para moverte en casa",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva mesa-de-ping-pong-precio — satélite de precio del
+  // pilar mesa-de-ping-pong (silo fitness). Origen: research propio
+  // 2026-12-11. "mesa de ping pong precio" 720/mes. Eje central: el
+  // espesor del tablero no sube con el precio (la Sensei Mini, la MÁS
+  // CARA, tiene el tablero MÁS FINO de las cuatro). Se excluyó la
+  // Double Fish Profesional (MLAU2045380864) por falta de stock
+  // confirmada (docs/productos-sin-stock.md, corrida 2026-12-04, sin
+  // resolución posterior registrada): el satélite queda con 4
+  // productos, el mínimo viable, aclarado explícitamente en el texto.
   // ─────────────────────────────────────────────────────────
   // Guía nueva guante-de-arquero (silo fitness, igual que mesa-de-ping-pong),
   // categoría nueva. 2026-11-11. 5 fichas nuevas importadas el mismo día
@@ -40252,6 +41293,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinksTitle: "Más para tu cocina",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva cortadora-de-fiambre-precio — satélite de precio del
+  // pilar cortadora-de-fiambre (silo cocina). Origen: research propio
+  // 2026-12-11. "cortadora de fiambre precio" 880/mes. Eje central:
+  // el grosor máximo de corte no sube con el precio (las dos más
+  // caras cortan hasta 12 mm, menos que las dos más baratas, hasta
+  // 15 mm). Sin imagen hero propia verificada: se omite el campo
+  // ogImage y la sección de imagen, igual que otras guías sin foto
+  // confirmada.
+  // ─────────────────────────────────────────────────────────
   {
     slug: "mochila-maternal",
     category: "mochila-maternal",
@@ -40493,10 +41545,18 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinks: [
       { label: "Amoladora angular: cuál comprar", href: "/guias/hogar-jardin/amoladora" },
       { label: "Llave de impacto: cuál comprar", href: "/guias/hogar-jardin/llave-de-impacto" },
-      { label: "Taladro percutor: cuál comprar", href: "/guias/hogar-jardin/taladro-percutor" },
     ],
     internalLinksTitle: "Más herramientas para el taller",
   },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva amoladora-de-banco-precio — satélite de precio del
+  // pilar amoladora-de-banco (silo hogar-jardin). Origen: research
+  // de a12d0adc0d937816e, verificado independientemente 2026-12-11.
+  // Demanda vía GSC propio ("amoladora de banco" 15 impr en 3 URLs).
+  // Eje: la potencia no sube con el precio (la Shimura, la más
+  // barata, declara más W que la Logus, la Lusqtoff y la DeWalt).
+  // ─────────────────────────────────────────────────────────
   {
     slug: "cama-para-gatos",
     category: "cama-para-gatos",

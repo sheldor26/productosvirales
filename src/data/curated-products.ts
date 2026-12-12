@@ -52479,7 +52479,7 @@ No es para vos si: querés una jarra robusta que dure años sin cuidarla. En ese
     visibility: 'normal',
     pastelColor: 'var(--pastel-purple)',
     description: 'La Philips Pro Blend HR2260/90 (Serie 3000) es la licuadora de gama media potente del catálogo: 1.000 W, jarra grande de 2 litros, 5 velocidades más turbo y pulsar. 4.6 estrellas en {{reviews:MLA50527370}} calificaciones. Si querés potencia de marca para hielo y sopas sin irte a la premium, es la apuesta lógica.',
-    aiReviewSummary: 'La potencia es su carta fuerte: 1.000 W y 5 velocidades más turbo, con la jarra más grande del grupo (2 L). Las reviews la usan para sopas crema, purés, jugos y picar hielo, con buen resultado y a un precio razonable para la marca. El compromiso: la jarra es de plástico (no vidrio), así que puede tomar olor con el tiempo, algo a tener en cuenta si sos sensible al sabor.',
+    aiReviewSummary: 'La potencia es su carta fuerte: 1.000 W y 5 velocidades más turbo, con una jarra de 2 L, la de mayor capacidad entre las de plástico del grupo (la Oster Xtreme también llega a 2 L, pero es de vidrio). Las reviews la usan para sopas crema, purés, jugos y picar hielo, con buen resultado y a un precio razonable para la marca. El compromiso: la jarra es de plástico (no vidrio), así que puede tomar olor con el tiempo, algo a tener en cuenta si sos sensible al sabor.',
     seoTitle: 'Licuadora Philips HR2260/90: potencia de gama media',
     metaDescription: 'La Philips HR2260/90 Pro Blend: 1.000 W, jarra de 2 L y 5 velocidades. 4.6★ en {{reviews:MLA50527370}} opiniones. La de gama media potente del catálogo. Specs reales y contras.',
     ogTitle: 'Philips Pro Blend HR2260/90: 1.000 W de potencia sin irte a la premium',
@@ -61174,11 +61174,11 @@ Un comprador real describe el maletín como un buen punto a favor ("tiene los ci
     badge: 'bestseller',
     pastelColor: 'var(--pastel-amber)',
     visibility: 'normal',
-    description: 'Nivel láser Lüsqtoff NV10L-8, cruz verde de 10 metros, con soporte y trípode incluidos. {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas: la opción más económica de esta comparativa.',
-    seoTitle: 'Nivel láser Lüsqtoff NV10L-8: el más económico',
+    description: 'Nivel láser Lüsqtoff NV10L-8, cruz verde de 10 metros, con soporte y trípode incluidos. {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas: la opción más económica de esta comparativa entre las que incluyen trípode.',
+    seoTitle: 'Nivel láser Lüsqtoff NV10L-8: el más económico con trípode',
     metaDescription: 'Nivel láser Lüsqtoff NV10L-8, cruz verde de 10m, con trípode y soporte magnético. {{rating:MLA68265665}}★ en {{reviews:MLA68265665}} calificaciones por {{precio:MLA68265665}}.',
     pros: [
-      'La más económica de esta comparativa, por {{precio:MLA68265665}}',
+      'La más económica de esta comparativa entre las que incluyen trípode, por {{precio:MLA68265665}}',
       'Precisión declarada de 0,8 mm: la más fina en el papel de las cuatro opciones',
       'Incluye soporte magnético y trípode en la caja',
       'Vendida por una tienda oficial de ferretería con más de 100 mil ventas',
@@ -61189,10 +61189,10 @@ Un comprador real describe el maletín como un buen punto a favor ("tiene los ci
       'Consume bastante batería según una reseña real (usa 2 pilas AAA)',
       'La luz es débil para exteriores o ambientes muy iluminados, según una reseña real',
     ],
-    verdict: 'Es la opción más económica de esta comparativa, por {{precio:MLA68265665}}, con trípode y soporte magnético incluidos y {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas. La contra real es el alcance: apenas 10 metros, muy por debajo de las otras tres opciones (30 a 40 m), así que conviene para interiores y trabajos chicos, no para obra a distancia.',
-    articleBody: `## La opción más económica de esta comparativa
+    verdict: 'Es la opción más económica de esta comparativa entre las que incluyen trípode, por {{precio:MLA68265665}}, con trípode y soporte magnético incluidos y {{reviews:MLA68265665}} calificaciones a {{rating:MLA68265665}} estrellas. La contra real es el alcance: apenas 10 metros, muy por debajo de las otras tres opciones (30 a 40 m), así que conviene para interiores y trabajos chicos, no para obra a distancia.',
+    articleBody: `## La opción más económica con trípode incluido
 
-Por {{precio:MLA68265665}}, el Lüsqtoff NV10L-8 es el nivel láser más barato de esta comparativa, vendido por una tienda oficial de ferretería con más de 100 mil ventas. Proyecta cruz en verde, con 10 metros de alcance declarado y una precisión de 0,8 mm, la más fina en el papel de las cuatro opciones. Incluye soporte magnético y trípode en la caja.
+Por {{precio:MLA68265665}}, el Lüsqtoff NV10L-8 es el más económico de esta comparativa entre los que incluyen trípode, vendido por una tienda oficial de ferretería con más de 100 mil ventas. Proyecta cruz en verde, con 10 metros de alcance declarado y una precisión de 0,8 mm, la más fina en el papel de las cuatro opciones. Incluye soporte magnético y trípode en la caja.
 
 ## El límite real: el alcance
 
@@ -61213,7 +61213,7 @@ El alcance es la principal diferencia frente al resto de la comparativa: 10 metr
       { rating: 4, country: 'Argentina', text: 'Cumple su función. Pero muy débil la luz. Para interiores poco iluminados va bien.', useful: 4 },
     ],
     faq: [
-      { question: '¿Cuál es el nivel láser más barato de esta comparativa?', answer: 'El Lüsqtoff NV10L-8, por {{precio:MLA68265665}}.' },
+      { question: '¿Cuál es el nivel láser más económico con trípode incluido?', answer: 'El Lüsqtoff NV10L-8, por {{precio:MLA68265665}}: más barato que el Isard, el otro que incluye trípode. El Hamilton HNL50 de Dakota cuesta todavía menos, pero no trae trípode.' },
       { question: '¿Alcanza para trabajos de obra?', answer: 'Para interiores y trabajos chicos sí, pero su alcance de 10 metros queda muy por debajo del resto de esta comparativa (30 a 40 m). Para obra o ambientes grandes conviene el Hardest, la Dakota o el Isard.' },
       { question: '¿Trae trípode incluido?', answer: 'Sí, incluye trípode y soporte magnético en la caja.' },
       { question: '¿Cuánto dura la batería?', answer: 'Usa 2 pilas AAA (no incluidas) y, según una reseña real, consume bastante batería con el uso.' },
@@ -64264,7 +64264,7 @@ Comprálo si querés la garantía oficial de compatibilidad con tu celular (Andr
     specs: [
       { label: "Conexión", value: "Bluetooth, dongle 2,4 GHz o cable (tri-modo), polling rate 1000 Hz" },
       { label: "Compatibilidad oficial", value: "Switch, Android, iOS, PC y Steam (fabricante)" },
-      { label: "Sticks y gatillos", value: "Hall Effect, sensor de movimiento de 6 ejes (giroscopio)" },
+      { label: "Sticks y gatillos", value: "Sticks Mag-Res TMR, gatillos Hall Effect, sensor de movimiento de 6 ejes (giroscopio)" },
       { label: "Batería", value: "860 mAh; ~10 h según GameSir (citado por prensa especializada)" },
       { label: "Versión Bundle", value: "Suma base de carga; el soporte de celular NO está incluido, se compra aparte" },
     ],
@@ -64272,13 +64272,13 @@ Comprálo si querés la garantía oficial de compatibilidad con tu celular (Andr
     priceUpdated: "2026-12-10",
     priceLastChecked: "2026-12-10",
     priceStatus: "fresh",
-    description: "El joystick más premium de esta guía: sticks Hall Effect, giroscopio de 6 ejes y compatibilidad oficial con Android e iOS. La versión \"Bundle\" suma la base de carga, pero ojo: el soporte de celular sigue sin estar incluido, se compra aparte.",
+    description: "El joystick más premium de esta guía: sticks Mag-Res TMR, gatillos Hall Effect, giroscopio de 6 ejes y compatibilidad oficial con Android e iOS. La versión \"Bundle\" suma la base de carga, pero ojo: el soporte de celular sigue sin estar incluido, se compra aparte.",
     seoTitle: "GameSir Cyclone2: el joystick premium para celular",
     metaDescription: "GameSir Cyclone2 Bundle a $126.951: Hall Effect, giroscopio, Android e iOS confirmados. La base de carga viene incluida, el soporte de celular no.",
-    verdict: "Sirve si querés lo más premium de esta guía: sticks Hall Effect, giroscopio y compatibilidad oficial multiplataforma, y no te importa pagar bastante más que el resto. No sirve si esperás que el \"Bundle\" incluya el soporte de celular (no lo trae, solo agrega la base de carga) o si el presupuesto es una limitación: el Nova 2 Lite de esta misma marca cubre la compatibilidad celular a menos de la mitad de precio.",
+    verdict: "Sirve si querés lo más premium de esta guía: sticks Mag-Res TMR, gatillos Hall Effect, giroscopio y compatibilidad oficial multiplataforma, y no te importa pagar bastante más que el resto. No sirve si esperás que el \"Bundle\" incluya el soporte de celular (no lo trae, solo agrega la base de carga) o si el presupuesto es una limitación: el Nova 2 Lite de esta misma marca cubre la compatibilidad celular a menos de la mitad de precio.",
     pros: [
       "Compatibilidad oficial confirmada por GameSir con Android e iOS, además de Nintendo Switch, PC y Steam",
-      "Sticks y gatillos Hall Effect, sin drift, más sensor de movimiento de 6 ejes (giroscopio), poco común en esta categoría",
+      "Sticks Mag-Res TMR y gatillos Hall Effect, sin drift, más sensor de movimiento de 6 ejes (giroscopio), poco común en esta categoría",
       "Tri-modo de conexión (Bluetooth, dongle 2,4 GHz, cable) con polling rate de 1000 Hz confirmado",
       "4.9 estrellas, la calificación más alta de esta guía junto al Nova 2 Lite",
       "La versión \"Bundle\" suma una base de carga incluida, confirmado por el fabricante",
@@ -64291,11 +64291,11 @@ Comprálo si querés la garantía oficial de compatibilidad con tu celular (Andr
     ],
     articleBody: `## Qué es y para quién
 
-El Cyclone2 es el gamepad más avanzado de GameSir de esta guía, con sticks Hall Effect y sensor de movimiento de 6 ejes. La versión "Bundle" que se vende en esta publicación suma una base de carga al pack estándar. Apunta a quien quiere lo más premium posible y no le importa pagar la diferencia.
+El Cyclone2 es el gamepad más avanzado de GameSir de esta guía, con sticks Mag-Res TMR, gatillos Hall Effect y sensor de movimiento de 6 ejes. La versión "Bundle" que se vende en esta publicación suma una base de carga al pack estándar. Apunta a quien quiere lo más premium posible y no le importa pagar la diferencia.
 
 ## Lo bueno
 
-Como el Nova 2 Lite, GameSir confirma oficialmente compatibilidad con "Switch, Android, iOS, PC y Steam". Suma sticks y gatillos Hall Effect (sin drift) más un sensor de movimiento de 6 ejes (giroscopio), una función que ni el Nova 2 Lite ni el resto de esta guía tienen. El tri-modo de conexión (Bluetooth, dongle 2,4 GHz o cable) con polling rate de 1000 Hz está confirmado por el fabricante. La versión "Bundle" de esta publicación suma una base de carga al pack, confirmado en la comparativa oficial de GameSir entre versiones.
+Como el Nova 2 Lite, GameSir confirma oficialmente compatibilidad con "Switch, Android, iOS, PC y Steam". Suma sticks Mag-Res TMR y gatillos Hall Effect (sin drift) más un sensor de movimiento de 6 ejes (giroscopio), una función que ni el Nova 2 Lite ni el resto de esta guía tienen. El tri-modo de conexión (Bluetooth, dongle 2,4 GHz o cable) con polling rate de 1000 Hz está confirmado por el fabricante. La versión "Bundle" de esta publicación suma una base de carga al pack, confirmado en la comparativa oficial de GameSir entre versiones.
 
 ## La contra real
 
@@ -64307,7 +64307,7 @@ Frente al Nova 2 Lite de la misma marca, cuesta más del doble para sumar girosc
 
 ## Para quién sí y para quién no
 
-Comprálo si querés lo más avanzado técnicamente de esta guía (Hall Effect, giroscopio) y el presupuesto no es un problema. No lo compres si buscás ahorrar: el Nova 2 Lite tiene la misma compatibilidad oficial con celular a bastante menos precio, y en ninguno de los dos casos el soporte de celular viene incluido.`,
+Comprálo si querés lo más avanzado técnicamente de esta guía (sticks TMR, gatillos Hall Effect, giroscopio) y el presupuesto no es un problema. No lo compres si buscás ahorrar: el Nova 2 Lite tiene la misma compatibilidad oficial con celular a bastante menos precio, y en ninguno de los dos casos el soporte de celular viene incluido.`,
     faq: [
       { question: "¿El GameSir Cyclone2 funciona con celular?", answer: "Sí, GameSir lo confirma oficialmente para Android e iOS, además de Nintendo Switch, PC y Steam." },
       { question: "¿La versión \"Bundle\" incluye el soporte para el celular?", answer: "No. A pesar del nombre, el Bundle suma una base de carga al pack estándar, no un clip de celular. El soporte para sostener el teléfono se compra aparte, igual que con el resto de los GameSir de esta guía." },
@@ -70848,9 +70848,9 @@ Es para vos si: querés una pava con infusor de verdad (para té, mate o hasta c
       { label: "Certificación", value: "LENOR" },
       { label: "Dimensiones", value: "41 cm de ancho x 64,5 cm de alto, diámetro 41 cm" },
       { label: "Peso", value: "16,9 kg" },
-      { label: "Garantía de fábrica", value: "2 años" },
+      { label: "Garantía de fábrica", value: "2 años según la publicación de MercadoLibre (el manual oficial del fabricante indica 3 años: 12 meses en componentes eléctricos, 36 meses en el resto)" },
     ],
-    relatedProducts: ["MLA19904759", "MLA45424072", "MLA15733526"],
+    relatedProducts: ["MLA19904759", "MLA45424072", "MLA15733526", "MLA37855300", "MLA15585574"],
     priceUpdated: "2026-12-10",
     priceLastChecked: "2026-12-10",
     priceStatus: "fresh",
@@ -70876,7 +70876,7 @@ Es para vos si: querés una pava con infusor de verdad (para té, mate o hasta c
     ],
     articleBody: `## Qué es y para quién
 
-El Señorial Zafiro TESZP-65 es el termotanque eléctrico más vendido de Argentina en MercadoLibre, con una diferencia grande sobre el resto: 4.7 estrellas en {{reviews:MLA15585571}} calificaciones, casi el triple que cualquier otro modelo de esta guía. A pesar del "65" en el nombre, la capacidad real es de 50 litros (el número del modelo responde a la línea, no a los litros). Es la opción típica de quien reemplaza un calefón a gas por uno eléctrico y quiere el modelo con más respaldo de compradores reales, priorizando precio por sobre extras.
+El Señorial Zafiro TESZP-65 es, entre los termotanques eléctricos que comparamos en este sitio, el que más calificaciones reúne, con una diferencia grande sobre el resto: 4.7 estrellas en {{reviews:MLA15585571}} calificaciones, muy por encima de cualquier otro modelo de esta guía. A pesar del "65" en el nombre, la capacidad real es de 50 litros (el número del modelo responde a la línea, no a los litros). Es la opción típica de quien reemplaza un calefón a gas por uno eléctrico y quiere el modelo con más respaldo de compradores reales, priorizando precio por sobre extras.
 
 ## Lo bueno
 
@@ -70888,7 +70888,7 @@ La ficha técnica de MercadoLibre confirma dos ausencias que la publicación no 
 
 ## Cómo se compara con los otros de esta guía
 
-Frente al Sherman TEPC085ESHK2 (85 litros), el Señorial es más chico, más barato y sin aislamiento ni anticorrosivo, pero tiene muchísimas más calificaciones reales (3.106 contra 514). Frente al Exahome de 40 litros, el Exahome sí trae aislamiento y protección anticorrosiva a un precio menor, pero para una capacidad más chica (ideal para una sola persona). Frente al Rheem AEE TEP085RH, la diferencia es de gama completa: el Rheem tiene la mejor eficiencia energética (A) y doble aislación, pero cuesta casi el doble. El Señorial gana en una sola cosa, y no es menor: es, por lejos, el más comprado y calificado de la categoría en Argentina.
+Frente al Sherman TEPC085ESHK2 (85 litros), el Señorial es más chico, más barato y sin aislamiento ni anticorrosivo, pero tiene muchísimas más calificaciones reales (3.106 contra 514). Frente al Exahome de 40 litros, el Exahome sí trae aislamiento y protección anticorrosiva a un precio menor, pero para una capacidad más chica (ideal para una sola persona). Frente al Rheem AEE TEP085RH, la diferencia es de gama completa: el Rheem tiene la mejor eficiencia energética (A) y doble aislación, pero cuesta casi el doble. El Señorial gana en una sola cosa, y no es menor: es, por lejos, el de más calificaciones de esta comparativa.
 
 ## Para quién sí y para quién no
 
@@ -70916,7 +70916,7 @@ Comprá el Señorial Zafiro si tu prioridad es el precio y querés el modelo que
       },
       {
         question: "¿Por qué tiene tantas más calificaciones que los otros termotanques?",
-        answer: "Con {{reviews:MLA15585571}} calificaciones es, por lejos, el más vendido de la categoría en Argentina. Suele ser la opción de entrada que recomiendan gasistas y plomeros para reemplazar un calefón a gas, lo que explica el volumen de ventas.",
+        answer: "Con {{reviews:MLA15585571}} calificaciones es, por lejos, el que más acumula de los termotanques eléctricos que comparamos en este sitio. No hay un dato público que confirme el motivo exacto, pero refleja volumen de ventas en el tiempo, no que sea el modelo técnicamente más completo de la línea.",
       },
       {
         question: "¿Necesito registrar el producto para la garantía?",
@@ -71239,6 +71239,192 @@ Comprá el Rheem si el consumo eléctrico a largo plazo te importa más que el d
       {
         question: "¿Trae protección anticorrosiva?",
         answer: "Sí, la ficha técnica lo confirma, igual que el Sherman y el Exahome de esta guía. El único de los cuatro sin protección anticorrosiva es el Señorial Zafiro.",
+      },
+    ],
+  },
+
+  // ─── Señorial Zafiro 40L y 95L — sourcing manual en ML (dic 2026) para silo termotanque-senorial-electrico (STAGED) ───
+  {
+    id: "MLA37855300",
+    title: "Termotanque Señorial TESZ-40 Eléctrico 30 Litros",
+    canonicalName: "Termotanque Eléctrico Señorial Zafiro 30L",
+    price: 336968,
+    originalPrice: 421211,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_848581-MLA99386186790_112025-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_848581-MLA99386186790_112025-F.webp",
+    ],
+    category: "Climatización",
+    categorySlug: "climatizacion",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA37855300",
+    affiliateUrl: "https://meli.la/1gpaYSt",
+    condition: "new",
+    freeShipping: true,
+    rating: 4.6,
+    reviewCount: 2696,
+    pastelColor: "var(--pastel-green)",
+    visibility: "normal",
+    specs: [
+      { label: "Marca", value: "Señorial" },
+      { label: "Línea", value: "Zafiro" },
+      { label: "Modelo", value: "TESZ-40" },
+      { label: "Capacidad", value: "30 litros (el modelo se llama \"40\" por la línea, no por la capacidad)" },
+      { label: "Potencia", value: "1.5 kW" },
+      { label: "Conexión de agua", value: "Superior" },
+      { label: "Tipo de montaje", value: "Para apoyar o colgar" },
+      { label: "Aislamiento térmico", value: "Sí" },
+      { label: "Protección anticorrosiva", value: "Sí" },
+      { label: "Eficiencia energética (Argentina)", value: "E" },
+      { label: "Válvula de seguridad", value: "Sí" },
+      { label: "Válvula de desagüe", value: "Sí" },
+      { label: "Dimensiones", value: "42 cm de alto, diámetro 41 cm" },
+      { label: "Peso", value: "12,8 kg" },
+      { label: "Garantía de fábrica", value: "2 años según la publicación de MercadoLibre (el manual oficial del fabricante indica 3 años: 12 meses en componentes eléctricos, 36 meses en el resto)" },
+    ],
+    relatedProducts: ["MLA15585571", "MLA15585574", "MLA19904759"],
+    priceUpdated: "2026-12-09",
+    priceLastChecked: "2026-12-09",
+    priceStatus: "fresh",
+    description: "Termotanque eléctrico Señorial Zafiro TESZ-40: 30 litros reales (el \"40\" del nombre es la línea, no la capacidad), el más chico de los que relevamos de la línea Zafiro, con aislamiento térmico y protección anticorrosiva incluidos (a diferencia del Zafiro de 50L). {{rating:MLA37855300}}⭐ en {{reviews:MLA37855300}} calificaciones, vendido por la misma tienda oficial que el resto de la línea.",
+    seoTitle: "Señorial Zafiro 30L real: el más chico que relevamos, ¿rinde?",
+    metaDescription: "Termotanque Señorial Zafiro TESZ-40, 30L reales, aislamiento y anticorrosivo incluidos. {{rating:MLA37855300}}⭐ en {{reviews:MLA37855300}} calificaciones.",
+    verdict: "Sirve para un departamento de uno o dos ambientes, o para una sola persona que no necesita varias duchas seguidas: es el más chico de los tres litrajes Zafiro que relevamos en este sitio (30 litros reales, pese a llamarse \"40\"), pero a diferencia del Zafiro de 50L sí trae aislamiento térmico y protección anticorrosiva. No es para vos si tu casa usa agua caliente en varios puntos a la vez: para eso conviene subir de litraje dentro de la misma línea.",
+    pros: [
+      "Trae aislamiento térmico y protección anticorrosiva, algo que el Zafiro de 50L de esta misma marca no incluye",
+      "El más liviano de los tres que relevamos (12,8 kg), fácil de colgar en espacios chicos",
+      "Admite instalación colgada o apoyada en el mismo equipo",
+      "Vendido por la misma tienda oficial (Ecomodico) que el resto de la línea, con +10 mil ventas",
+      "{{rating:MLA37855300}} estrellas en {{reviews:MLA37855300}} calificaciones",
+    ],
+    cons: [
+      "30 litros reales es poco si en tu casa se bañan dos personas seguidas o hay más de un punto de consumo",
+      "El nombre comercial dice \"40\" pero la capacidad real, según la ficha oficial del fabricante, es 30 litros: hay que leer la ficha técnica, no solo el nombre",
+      "Eficiencia energética E, la más baja de los tres litrajes junto con el de 50L",
+      "No trae termostato digital: el control de temperatura es el estándar de la línea",
+    ],
+    articleBody: `## Qué es y para quién
+
+El Señorial Zafiro TESZ-40 es el extremo chico de la línea Zafiro, pensado para un departamento de uno o dos ambientes o para una persona que vive sola. Según la ficha técnica oficial de Señorial, su capacidad real es de 30 litros (el "40" del nombre corresponde a la línea comercial, no a los litros, el mismo caso ya conocido del TESZ-65). Con {{rating:MLA37855300}} estrellas en {{reviews:MLA37855300}} calificaciones, lo vende la misma tienda oficial (Ecomodico) que el resto de la línea Señorial, con más de 10 mil unidades vendidas.
+
+## Lo bueno
+
+A diferencia del Zafiro de 50 litros de esta misma marca, el TESZ-40 sí trae aislamiento térmico y protección anticorrosiva, según su ficha técnica. Es el más liviano de los tres que relevamos (12,8 kg) y admite colgarlo o apoyarlo.
+
+## La contra real
+
+Su eficiencia energética es E, la más baja de los tres litrajes junto con el de 50 litros (el de 80 litros tiene D o C, según la fuente). Y 30 litros reales queda corto si en tu casa hay más de una persona bañándose seguido: para eso, dentro de la misma línea Zafiro conviene subir a 50 o 80 litros reales. Ojo con el nombre: "40" es la línea, no la capacidad.
+
+## Para quién sí y para quién no
+
+Comprá el Señorial Zafiro TESZ-40 si vivís en un departamento chico o solo y priorizás el espacio y el peso liviano. No es para vos si tu casa necesita agua caliente en varios puntos a la vez: ahí conviene el Zafiro TESZP-95 (80 litros reales), pensado para ese uso.`,
+    faq: [
+      {
+        question: "¿El Señorial Zafiro TESZ-40 tiene 40 litros?",
+        answer: "No. Según la ficha técnica oficial de Señorial, su capacidad real es de 30 litros: el \"40\" del nombre corresponde a la línea comercial, no a la capacidad.",
+      },
+      {
+        question: "¿El Señorial Zafiro TESZ-40 trae aislamiento térmico?",
+        answer: "Sí, a diferencia del Zafiro de 50 litros de la misma marca, que no lo incluye según su ficha técnica.",
+      },
+      {
+        question: "¿Para cuántas personas alcanza?",
+        answer: "Para una persona o un departamento de uno o dos ambientes. Si en tu casa se bañan dos personas seguidas o hay más de un punto de consumo de agua caliente, conviene un litraje mayor dentro de la misma línea Zafiro.",
+      },
+      {
+        question: "¿Se puede colgar?",
+        answer: "Sí, admite instalación colgada o apoyada en el mismo equipo, igual que el resto de la línea Zafiro.",
+      },
+    ],
+  },
+  {
+    id: "MLA15585574",
+    title: "Termotanque Eléctrico Señorial Zafiro TESZP-95 80L Blanco",
+    canonicalName: "Termotanque Eléctrico Señorial Zafiro 80L",
+    price: 378091,
+    originalPrice: 505659,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_893995-MLA121897103207_112026-F.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_893995-MLA121897103207_112026-F.webp",
+    ],
+    category: "Climatización",
+    categorySlug: "climatizacion",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA15585574",
+    affiliateUrl: "https://meli.la/2Pepzpz",
+    condition: "new",
+    freeShipping: true,
+    rating: 4.7,
+    reviewCount: 2848,
+    pastelColor: "var(--pastel-green)",
+    visibility: "normal",
+    specs: [
+      { label: "Marca", value: "Señorial" },
+      { label: "Línea", value: "Zafiro" },
+      { label: "Modelo", value: "TESZP-95" },
+      { label: "Capacidad", value: "80 litros (el modelo se llama \"95\" por la línea, no por la capacidad)" },
+      { label: "Potencia", value: "1.5 kW (220V)" },
+      { label: "Conexión de agua", value: "Superior" },
+      { label: "Tipo de montaje", value: "Para apoyar o colgar" },
+      { label: "Aislamiento térmico", value: "No" },
+      { label: "Protección anticorrosiva", value: "Sí" },
+      { label: "Eficiencia energética (Argentina)", value: "C (la ficha técnica oficial del fabricante declara D para este modelo)" },
+      { label: "Válvula de seguridad", value: "Sí" },
+      { label: "Válvula de desagüe", value: "Sí" },
+      { label: "Recuperación eléctrica", value: "30 litros por hora" },
+      { label: "Dimensiones", value: "93,5 cm de alto, diámetro 41 cm" },
+      { label: "Peso", value: "22 kg" },
+      { label: "Garantía de fábrica", value: "2 años según la publicación de MercadoLibre (el manual oficial del fabricante indica 3 años: 12 meses en componentes eléctricos, 36 meses en el resto)" },
+    ],
+    relatedProducts: ["MLA15585571", "MLA37855300", "MLA15733526"],
+    priceUpdated: "2026-12-09",
+    priceLastChecked: "2026-12-09",
+    priceStatus: "fresh",
+    description: "Termotanque eléctrico Señorial Zafiro TESZP-95: 80 litros reales (el \"95\" del nombre es la línea, no la capacidad), el más grande de la línea Zafiro, con protección anticorrosiva (sin aislamiento térmico). {{rating:MLA15585574}}⭐ en {{reviews:MLA15585574}} calificaciones, pensado para varios puntos de consumo de agua caliente a la vez.",
+    seoTitle: "Señorial Zafiro 80L real: el más grande de la línea",
+    metaDescription: "Termotanque Señorial Zafiro TESZP-95, 80L reales, con protección anticorrosiva. {{rating:MLA15585574}}⭐ en {{reviews:MLA15585574}} calificaciones.",
+    verdict: "Sirve para una casa que suele usar varios puntos de agua caliente a la vez (dos baños, cocina y baño juntos): es el litraje real más grande de la línea Zafiro (80 litros, pese a llamarse \"95\"), con protección anticorrosiva incluida. No trae aislamiento térmico (a diferencia del Zafiro de 30 litros de la misma línea), y no es para vos si vivís en un departamento chico: por su capacidad y peso (22 kg) pide más espacio que el resto de la línea.",
+    pros: [
+      "El litraje real más grande de la línea Zafiro: 80 litros para varios puntos de consumo a la vez",
+      "Trae protección anticorrosiva de fábrica",
+      "Admite instalación colgada o apoyada, con válvula de seguridad y de desagüe",
+      "Vendido por la misma tienda oficial (Ecomodico) que el resto de la línea, con +10 mil ventas",
+      "{{rating:MLA15585574}} estrellas en {{reviews:MLA15585574}} calificaciones, empatando con el Zafiro de 50L en la mejor puntuación de la línea",
+    ],
+    cons: [
+      "El nombre comercial dice \"95\" pero la capacidad real, según la ficha oficial del fabricante, es 80 litros",
+      "No trae aislamiento térmico, a diferencia del Zafiro TESZ-40 (30 litros) de la misma línea",
+      "Por su peso (22 kg), si se instala colgado conviene reforzar bien el anclaje",
+      "Recupera 30 litros por hora: compensa con el tanque grande, no con velocidad de recuperación",
+      "Pide más espacio de instalación que los Zafiro TESZ-40 o TESZ-65",
+    ],
+    articleBody: `## Qué es y para quién
+
+El Señorial Zafiro TESZP-95 es el litraje más grande de la línea Zafiro. Según la ficha técnica oficial de Señorial, su capacidad real es de 80 litros (el "95" del nombre corresponde a la línea comercial, no a los litros, el mismo caso ya conocido del TESZ-65), pensados para una casa que necesita agua caliente en más de un punto a la vez, por ejemplo dos baños o un baño y la cocina. Con {{rating:MLA15585574}} estrellas en {{reviews:MLA15585574}} calificaciones, empata con el Zafiro de 50L en la mejor puntuación de los Señorial comparados en este sitio, y lo vende la misma tienda oficial (Ecomodico) que el resto de la línea.
+
+## Lo bueno
+
+Trae protección anticorrosiva según su ficha técnica, algo que el Zafiro de 50L de la misma marca no incluye (a diferencia del Zafiro TESZ-40, este modelo no declara aislamiento térmico). Admite instalarse colgado o apoyado, con válvula de seguridad y de desagüe. Por su capacidad, es la opción de la línea con más reserva de agua caliente para varios consumos a la vez.
+
+## La contra real
+
+No trae aislamiento térmico, pese a ser el litraje más grande de la línea: solo el Zafiro TESZ-40 (30 litros) lo incluye. Recupera 30 litros por hora: en un tanque grande ese número importa menos porque hay más reserva, pero si vaciás el tanque entero vas a tardar más en recuperarlo. Por su peso (22 kg), si se instala colgado conviene reforzar bien el anclaje, y pide más espacio de instalación que los otros dos litrajes. Su ficha declara eficiencia C, aunque la ficha técnica oficial del fabricante da D para este modelo. Ojo con el nombre: "95" es la línea, no la capacidad real (80 litros).
+
+## Para quién sí y para quién no
+
+Comprá el Señorial Zafiro TESZP-95 si tu casa necesita bancar varios puntos de agua caliente a la vez y tenés el espacio para instalarlo. No es para vos si vivís en un departamento chico: para eso, el Zafiro TESZ-40 (30 litros reales) de esta misma línea es la opción.`,
+    faq: [
+      {
+        question: "¿El Señorial Zafiro TESZP-95 tiene 95 litros?",
+        answer: "No. Según la ficha técnica oficial de Señorial, su capacidad real es de 80 litros: el \"95\" del nombre corresponde a la línea comercial, no a la capacidad.",
+      },
+      {
+        question: "¿El Señorial Zafiro TESZP-95 se puede colgar?",
+        answer: "Sí, admite instalación colgada o apoyada, igual que el resto de la línea. Por su peso (22 kg), conviene reforzar bien el anclaje si se instala colgado.",
+      },
+      {
+        question: "¿Trae aislamiento térmico y anticorrosivo?",
+        answer: "Trae protección anticorrosiva, pero no aislamiento térmico: según su ficha técnica, es el único de los tres litrajes de la línea Zafiro que combina litraje grande con protección anticorrosiva sin aislamiento. Solo el Zafiro TESZ-40 (30 litros) trae las dos cosas.",
       },
     ],
   },
@@ -78160,7 +78346,7 @@ Comprá el i-tob si buscás el kit completo más económico de esta guía y no t
       "La sirena interior tiene 5 niveles de volumen y duración configurable (1 segundo a 15 minutos), con volumen independiente para armado/desarmado y para cuando se dispara la alarma",
     ],
     cons: [
-      "El failover a 4G no es automático si se corta el WiFi, según 2 reseñas reales independientes: \"estoy teniendo problemas cuando me quedo sin internet, no se conecta automáticamente a la red de celular\"",
+      "El failover a 4G no es automático si se corta el WiFi, según una reseña real (otra reseña todavía no probó ese escenario): \"estoy teniendo problemas cuando me quedo sin internet, no se conecta automáticamente a la red de celular\"",
       "La opción más cara de esta guía",
       "Menor volumen de reseñas locales ({{reviews:MLA43987591}}) que el PST G30 ({{reviews:MLA28261746}}) o el i-tob ({{reviews:MLA58030955}}) de esta guía",
       "Instalación reportada como más difícil por al menos una reseña real",
@@ -78187,7 +78373,7 @@ Comprá el Hikvision AXHome si priorizás el respaldo de una marca global y plan
     faq: [
       {
         question: "¿El chip 4G funciona automáticamente si se corta el WiFi?",
-        answer: "No, según 2 reseñas reales independientes. Conviene configurar y probar ese paso manualmente apenas instalada, no asumir que es automático.",
+        answer: "No, según una reseña real (otra reseña todavía no probó ese escenario). Conviene configurar y probar ese paso manualmente apenas instalada, no asumir que es automático.",
       },
       {
         question: "¿Por qué es más cara que las otras de esta guía?",
@@ -83930,15 +84116,15 @@ Comprala si querés un rating alto respaldado por miles de reseñas reales, y no
     priceLastChecked: "2026-12-10",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-11-10",
-    description: "SLP 5 Pro: cuadro de acero con cambio trasero Shimano Tourney TZ31, marca reconocida en componentes. {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas, precio intermedio entre la Alpina y la SLP 10 (versión aluminio de la misma línea).",
+    description: "SLP 5 Pro: cuadro de acero con cambio trasero Shimano Tourney TZ31, marca reconocida en componentes. {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas; el precio entre esta versión y la SLP 10 (aluminio) se mueve, conviene revisarlo antes de comprar.",
     seoTitle: "SLP 5 Pro: bicicleta rodado 29 con cambio trasero Shimano",
     metaDescription: "SLP 5 Pro rodado 29: cuadro de acero, cambio trasero Shimano Tourney TZ31, {{rating:MLA63460526}} estrellas en {{reviews:MLA63460526}} calificaciones. Specs y precio real verificados.",
-    verdict: "La SLP 5 Pro es la opción de esta comparativa con el cambio trasero de marca más reconocida (Shimano Tourney TZ31), en un cuadro de acero a precio intermedio. Es 3 kg más pesada que su hermana de aluminio (SLP 10 Pro), así que si el peso te importa y podés pagar la diferencia, esa es la alternativa lógica dentro de la misma marca.",
+    verdict: "La SLP 5 Pro es la opción de esta comparativa con el cambio trasero de marca más reconocida (Shimano Tourney TZ31), en un cuadro de acero. Es 3 kg más pesada que su hermana de aluminio (SLP 10 Pro); el precio entre las dos no sigue una regla fija, así que la decisión pasa por el material que prefieras, no por cuánto ahorrás.",
     pros: [
       "{{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas, buena base de reseñas",
       "Cambio trasero Shimano Tourney TZ31, marca reconocida mundialmente en componentes de bici",
       "Freno a disco mecánico en ambas ruedas",
-      "Precio intermedio entre la Alpina (más barata) y la SLP 10 (aluminio, más cara)",
+      "Mismo cambio trasero que la SLP 10 (aluminio), si preferís cuadro de acero",
     ],
     cons: [
       "Cuadro de acero: 3 kg más pesada que la SLP 10 Pro (aluminio) de la misma marca y línea de componentes",
@@ -83951,7 +84137,7 @@ La SLP 5 Pro es una mountain bike rodado 29 de cuadro de acero, 21 velocidades y
 
 ## Lo bueno
 
-El cambio trasero Shimano Tourney TZ31 es un componente de marca reconocida mundialmente, algo que no todas las bicicletas de esta franja de precio ofrecen (la Alpina usa Trioblade, marca genérica). Tiene {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas, y su precio queda en un punto intermedio dentro de esta comparativa.
+El cambio trasero Shimano Tourney TZ31 es un componente de marca reconocida mundialmente, algo que no todas las bicicletas de esta franja de precio ofrecen (la Alpina usa Trioblade, marca genérica). Tiene {{reviews:MLA63460526}} calificaciones con {{rating:MLA63460526}} estrellas.
 
 ## La contra real
 
@@ -83959,7 +84145,7 @@ El cambio delantero es SLP 3x7, la marca propia del fabricante, no Shimano: solo
 
 ## Para quién sí y para quién no
 
-Comprala si querés un cambio trasero de marca reconocida sin pagar el extra del cuadro de aluminio. Si el peso te importa más que el precio, la SLP 10 Pro (mismo cambio trasero, cuadro de aluminio, 16 kg) es la alternativa directa dentro de la misma marca.`,
+Comprala si preferís el cuadro de acero (más resistente a golpes, como material) con el mismo cambio trasero de marca reconocida. Si el peso te importa más que el material, la SLP 10 Pro (mismo cambio trasero, cuadro de aluminio, 16 kg) es la alternativa directa dentro de la misma marca.`,
     faq: [
       { question: "¿La SLP 5 Pro tiene cambio Shimano?", answer: "El cambio trasero es Shimano Tourney TZ31, según la ficha técnica. El delantero es SLP 3x7, marca propia del fabricante." },
       { question: "¿Cuánto pesa la SLP 5 Pro?", answer: "19 kg según la ficha técnica, 3 kg más que la SLP 10 Pro (versión aluminio de la misma línea)." },
@@ -84012,7 +84198,7 @@ Comprala si querés un cambio trasero de marca reconocida sin pagar el extra del
     description: "SLP 10 Pro: empata con la Fire Bird como la más liviana de esta comparativa (16 kg), pero es la única con cuadro de aluminio (más resistente a la corrosión que el acero). Mismo cambio trasero Shimano Tourney TZ31 que la SLP 5 Pro, en un cuadro más liviano.",
     seoTitle: "SLP 10 Pro: la bicicleta rodado 29 más liviana de aluminio",
     metaDescription: "SLP 10 Pro rodado 29: cuadro de aluminio, 16 kg, cambio trasero Shimano Tourney TZ31. {{rating:MLA62903959}} estrellas en {{reviews:MLA62903959}} calificaciones. Precio real y contras honestas.",
-    verdict: "La SLP 10 Pro empata con la Fire Bird como la más liviana de esta comparativa (16 kg), pero es la única de cuadro de aluminio, y comparte el cambio trasero Shimano Tourney TZ31 con su hermana de acero. Es la más cara de las 6, y varias reseñas reales avisan que conviene revisar los pedales y la regulación de cambios apenas llega. Si el peso del cuadro es tu prioridad y podés pagar el extra, es la elegida.",
+    verdict: "La SLP 10 Pro empata con la Fire Bird como la más liviana de esta comparativa (16 kg), pero es la única de cuadro de aluminio, y comparte el cambio trasero Shimano Tourney TZ31 con su hermana de acero. El precio entre las dos SLP no sigue una regla fija (conviene revisarlo antes de comprar), y varias reseñas reales avisan que conviene revisar los pedales y la regulación de cambios apenas llega. Si el peso del cuadro es tu prioridad, es la elegida.",
     pros: [
       "Empata con la Fire Bird como la más liviana de esta comparativa (16 kg), pero es la única de cuadro de aluminio",
       "{{reviews:MLA62903959}} calificaciones con {{rating:MLA62903959}} estrellas",
@@ -84020,7 +84206,7 @@ Comprala si querés un cambio trasero de marca reconocida sin pagar el extra del
       "Reseñas reales confirman uso de hasta 120 km semanales sin problemas mayores",
     ],
     cons: [
-      "Es la más cara de esta comparativa (alrededor de {{precio:MLA62903959:k}})",
+      "Alrededor de {{precio:MLA62903959:k}}; el precio entre esta versión y la SLP 5 Pro (acero) se mueve, conviene revisarlo antes de comprar",
       "Reseñas reportan que los pedales de plástico de fábrica son de baja duración y conviene cambiarlos pronto",
       "Varios compradores mencionan que los cambios llegan mal regulados de fábrica y hay que ajustarlos antes de rodar largo",
       "Al menos una reseña indica que la pata de apoyo (caballete) es corta",
@@ -84035,15 +84221,15 @@ Con 16 kg empata con la Fire Bird como la más liviana de esta comparativa, pero
 
 ## La contra real
 
-Es la más cara de esta comparativa. Varias reseñas reales avisan de dos cosas para revisar apenas llega: los pedales de plástico de fábrica son de baja duración ("no te van a durar ni un mes", según una reseña) y conviene cambiarlos pronto, y los cambios suelen llegar mal regulados, por lo que hay que ajustarlos (o llevarla a un service) antes de salir a rodar largo. Un comprador también señaló que la pata de apoyo es corta.
+El precio entre esta versión y la SLP 5 Pro (acero) no sigue una regla fija y conviene revisarlo antes de comprar. Varias reseñas reales avisan de dos cosas para revisar apenas llega: los pedales de plástico de fábrica son de baja duración ("no te van a durar ni un mes", según una reseña) y conviene cambiarlos pronto, y los cambios suelen llegar mal regulados, por lo que hay que ajustarlos (o llevarla a un service) antes de salir a rodar largo. Un comprador también señaló que la pata de apoyo es corta.
 
 ## Para quién sí y para quién no
 
-Comprala si el peso del cuadro es tu prioridad, querés aluminio en vez de acero, y estás dispuesto a revisar pedales y regulación de cambios apenas la recibís (o llevarla a un mecánico para el ajuste inicial). Si preferís no lidiar con eso y el peso no te preocupa tanto, la SLP 5 Pro (mismo cambio trasero, 3 kg más, más barata) es la alternativa directa.`,
+Comprala si el peso del cuadro es tu prioridad, querés aluminio en vez de acero, y estás dispuesto a revisar pedales y regulación de cambios apenas la recibís (o llevarla a un mecánico para el ajuste inicial). Si preferís no lidiar con eso y el peso no te preocupa tanto, la SLP 5 Pro (mismo cambio trasero, 3 kg más, cuadro de acero) es la alternativa directa.`,
     faq: [
       { question: "¿Cuánto pesa la SLP 10 Pro?", answer: "16 kg según la ficha técnica. Empata con la Fire Bird como la más liviana de esta comparativa de 6 bicicletas rodado 29, pero es la única con cuadro de aluminio." },
       { question: "¿Hay que ajustar algo al recibirla?", answer: "Varias reseñas reales recomiendan revisar la regulación de los cambios apenas llega, y cambiar los pedales de plástico de fábrica que reportan poca durabilidad." },
-      { question: "¿Qué diferencia tiene con la SLP 5 Pro?", answer: "La SLP 10 Pro tiene cuadro de aluminio (16 kg) y la SLP 5 Pro tiene cuadro de acero (19 kg, más pesada pero más barata). Ambas comparten el mismo cambio trasero Shimano Tourney TZ31." },
+      { question: "¿Qué diferencia tiene con la SLP 5 Pro?", answer: "La SLP 10 Pro tiene cuadro de aluminio (16 kg) y la SLP 5 Pro tiene cuadro de acero (19 kg, más pesada). Ambas comparten el mismo cambio trasero Shimano Tourney TZ31; el precio entre las dos se mueve y conviene revisarlo antes de comprar." },
       { question: "¿Desde qué edad se puede usar?", answer: "La ficha técnica recomienda una edad mínima de 10 años." },
     ],
   },
@@ -84410,10 +84596,10 @@ Hoy no lo recomendamos como compra activa por los motivos de arriba. Si buscás 
     description: "Xiaomi 6 Lite: la marca global de electrónica de consumo más reconocible de esta comparativa, con doble suspensión y freno tambor + E-ABS. {{rating:MLA68036626}} estrellas en {{reviews:MLA68036626}} calificaciones.",
     seoTitle: "Xiaomi 6 Lite: monopatín eléctrico de marca internacional",
     metaDescription: "Xiaomi Electric Scooter 6 Lite: 500W, doble suspensión, {{rating:MLA68036626}} estrellas. Precio real, specs verificadas y contras honestas antes de comprar.",
-    verdict: "El Xiaomi 6 Lite es la marca global de electrónica de consumo más reconocible de esta comparativa, con doble suspensión y freno tambor + E-ABS. Tiene el mejor rating junto con la Logus ({{rating:MLA68036626}} estrellas) y {{reviews:MLA68036626}} calificaciones de respaldo. Buena opción si el nombre de marca y la terminación te importan.",
+    verdict: "El Xiaomi 6 Lite es la marca global de electrónica de consumo más reconocible de esta comparativa, con doble suspensión y freno tambor + E-ABS. Tiene uno de los ratings más altos de esta comparativa, empatado con la Logus ({{rating:MLA68036626}} estrellas), aunque el Daihatsu tiene el rating más alto de los cuatro. Buena opción si el nombre de marca y la terminación te importan.",
     pros: [
       "La marca global de electrónica de consumo más reconocible de esta comparativa (Xiaomi)",
-      "Empata como el mejor rating de esta comparativa: {{rating:MLA68036626}} estrellas",
+      "Uno de los ratings más altos de esta comparativa, empatado con la Logus: {{rating:MLA68036626}} estrellas",
       "Doble suspensión, algo que ninguna otra de esta comparativa tiene",
       "Freno tambor + E-ABS en las dos ruedas",
     ],
@@ -84427,7 +84613,7 @@ El Xiaomi 6 Lite es un scooter eléctrico plegable de 500 W con doble suspensió
 
 ## Lo bueno
 
-Empata como el mejor rating de esta comparativa ({{rating:MLA68036626}} estrellas) y es la única con doble suspensión, algo que se nota en calles en mal estado. Reseñas reales describen un uso diario para ir al trabajo, con comandos simples y buena tecnología.
+Tiene uno de los ratings más altos de esta comparativa, empatado con la Logus ({{rating:MLA68036626}} estrellas), y es la única con doble suspensión, algo que se nota en calles en mal estado. Reseñas reales describen un uso diario para ir al trabajo, con comandos simples y buena tecnología.
 
 ## La contra real
 
@@ -84559,12 +84745,12 @@ Comprala si priorizás la mayor autonomía y soporte de peso declarados, y no te
     priceLastChecked: "2026-12-10",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-11-02",
-    description: "Logus L7: empata como el mejor rating de esta comparativa ({{rating:MLA35313780}} estrellas) con la segunda base de reseñas más grande ({{reviews:MLA35313780}}). Batería extraíble y bluetooth, pero la autonomía declarada más baja de la comparativa (12 km).",
+    description: "Logus L7: uno de los ratings más altos de esta comparativa, empatado con la Xiaomi ({{rating:MLA35313780}} estrellas), con la segunda base de reseñas más grande ({{reviews:MLA35313780}}). Batería extraíble y bluetooth, pero la autonomía declarada más baja de la comparativa (12 km).",
     seoTitle: "Logus L7: monopatín eléctrico con batería extraíble",
     metaDescription: "Logus L7: 350W, batería extraíble, bluetooth. {{rating:MLA35313780}} estrellas en {{reviews:MLA35313780}} calificaciones. Precio real, specs verificadas y contras honestas.",
-    verdict: "El Logus L7 empata como el mejor rating de esta comparativa ({{rating:MLA35313780}} estrellas) con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones). Tiene batería extraíble y bluetooth, pero declara la autonomía más baja de la comparativa (12 km) y reseñas reales confirman que la duración de batería es su punto débil.",
+    verdict: "El Logus L7 tiene uno de los ratings más altos de esta comparativa, empatado con la Xiaomi ({{rating:MLA35313780}} estrellas), con la segunda base de reseñas más grande ({{reviews:MLA35313780}} calificaciones). Tiene batería extraíble y bluetooth, pero declara la autonomía más baja de la comparativa (12 km) y reseñas reales confirman que la duración de batería es su punto débil.",
     pros: [
-      "Empata como el mejor rating de esta comparativa: {{rating:MLA35313780}} estrellas",
+      "Uno de los ratings más altos de esta comparativa, empatado con la Xiaomi: {{rating:MLA35313780}} estrellas",
       "Segunda base de reseñas más grande: {{reviews:MLA35313780}} calificaciones",
       "Batería extraíble, útil para cargarla sin mover todo el monopatín",
       "Bluetooth y freno a disco",
@@ -84579,7 +84765,7 @@ El Logus L7 es un monopatín eléctrico plegable de 350 W con batería extraíbl
 
 ## Lo bueno
 
-Empata como el mejor rating de esta comparativa ({{rating:MLA35313780}} estrellas) con la segunda base de reseñas más grande, {{reviews:MLA35313780}} calificaciones. La batería extraíble es un plus real: se puede cargar aparte sin mover todo el monopatín. Reseñas reales lo describen con buena relación precio-calidad y práctico para guardar.
+Tiene uno de los ratings más altos de esta comparativa, empatado con la Xiaomi ({{rating:MLA35313780}} estrellas), con la segunda base de reseñas más grande, {{reviews:MLA35313780}} calificaciones. La batería extraíble es un plus real: se puede cargar aparte sin mover todo el monopatín. Reseñas reales lo describen con buena relación precio-calidad y práctico para guardar.
 
 ## La contra real
 
@@ -84645,7 +84831,7 @@ Comprala si valorás el respaldo de reseñas, el rating alto y la batería extra
     ],
     cons: [
       "La ficha técnica lo declara para 8-13 años (edad mínima 8 años): no es una opción pensada para adultos, aunque aparece en la misma categoría general de MercadoLibre",
-      "Menor potencia (320 W) y menor autonomía (15 km) que las opciones para adultos de esta comparativa",
+      "Pese a no ser menos potente ni tener menos autonomía que todas las opciones para adultos de esta comparativa (320 W y 15 km), la edad declarada en su propia ficha (8-13 años) es lo que lo descarta para un adulto",
       "Batería más chica (24V) que las demás",
     ],
     articleBody: `## Qué es y para quién
@@ -84658,7 +84844,7 @@ Para lo que es (un monopatín pensado para chicos), cumple: es liviano (11,5 kg)
 
 ## La contra real (y la más importante de esta ficha)
 
-No es un monopatín eléctrico "chico" o "de entrada" para adultos: la ficha técnica lo declara explícitamente para 8-13 años. Si estás buscando tu primer monopatín eléctrico como adulto y ves este producto en la misma búsqueda que los demás, es fácil confundirlo. Tiene menos potencia (320 W) y menos autonomía (15 km) que cualquiera de las opciones para adultos de esta comparativa.
+No es un monopatín eléctrico "chico" o "de entrada" para adultos: la ficha técnica lo declara explícitamente para 8-13 años. Si estás buscando tu primer monopatín eléctrico como adulto y ves este producto en la misma búsqueda que los demás, es fácil confundirlo. No es una cuestión de potencia (320 W) o autonomía (15 km): esos números están en el mismo rango que alguna de las opciones para adultos de esta comparativa. Es la edad declarada en su ficha la que lo descarta para un adulto, no las especificaciones técnicas.
 
 ## Para quién sí y para quién no
 
@@ -84666,7 +84852,7 @@ Comprala si estás buscando un monopatín eléctrico para un chico de 8 a 13 añ
     faq: [
       { question: "¿El Black Power R32 M es para adultos o para chicos?", answer: "Según su propia ficha técnica, es para chicos: edad mínima recomendada 8 años, edad recomendada 8-13 años. No está pensado para uso adulto, aunque aparece listado en la misma categoría general de MercadoLibre que las opciones para adultos." },
       { question: "¿Por qué está en esta comparativa si es para chicos?", answer: "Porque aparece en los resultados de búsqueda de \"monopatín eléctrico\" junto con las opciones para adultos, y queríamos avisarte antes de que lo confundas con una opción de entrada para vos." },
-      { question: "¿Cuánta autonomía tiene?", answer: "15 km según la ficha técnica, menos que cualquiera de las opciones para adultos de esta comparativa." },
+      { question: "¿Cuánta autonomía tiene?", answer: "15 km según la ficha técnica, un número similar al de alguna de las opciones para adultos de esta comparativa. No es la autonomía lo que lo descarta para un adulto, sino la edad declarada en su propia ficha (8-13 años)." },
     ],
   },
   {
@@ -88626,6 +88812,7 @@ Es para vos si buscás la opción con más historial de uso real y preferís un 
     rating: 4.6,
     reviewCount: 569,
     soldQuantity: 500,
+    visibility: "deprioritized",
     pastelColor: "var(--pastel-slate)",
     specs: [
       { label: "Marca", value: "Santech" },
@@ -88639,11 +88826,11 @@ Es para vos si buscás la opción con más historial de uso real y preferís un 
       { label: "Con ruedas", value: "Sí" },
     ],
     relatedProducts: ["MLAU3394839069", "MLA34015297", "MLA47004067"],
-    priceUpdated: "2026-11-10", priceLastChecked: "2026-11-10", priceStatus: "fresh", reviewsSampledAt: "2026-11-10",
-    description: "Set mopa centrífuga Santech con ruedas, mango largo, 2 mopas de repuesto. Vendida por la Tienda oficial de Santech. La más económica entre las mopas con balde de esta comparativa. {{reviews:MLA72094597}} opiniones a {{rating:MLA72094597}} estrellas.",
+    priceUpdated: "2026-11-10", priceLastChecked: "2026-12-09", priceStatus: "out_of_stock", reviewsSampledAt: "2026-11-10",
+    description: "Set mopa centrífuga Santech con ruedas, mango largo, 2 mopas de repuesto. Vendida por la Tienda oficial de Santech. Cuando tenía stock era la más económica entre las mopas con balde de esta comparativa. Momentáneamente sin stock (verificado en vivo el 2026-12-09). {{reviews:MLA72094597}} opiniones a {{rating:MLA72094597}} estrellas.",
     seoTitle: "Santech: la mopa centrífuga más económica, con ruedas",
     metaDescription: "Set mopa centrífuga Santech, con ruedas: la más económica entre las mopas con balde de esta comparativa. {{reviews:MLA72094597}} opiniones a {{rating:MLA72094597}} estrellas.",
-    verdict: "Es la más económica entre las mopas con balde de esta comparativa (la ST Smart Tech, sin balde, cuesta un poco menos), a {{precio:MLA72094597}}, con ruedas en el balde para trasladarlo sin levantarlo (igual que el Hogar Actual). Reseñas reales destacan el mango más largo que el de otras mopas que probaron antes, y que las mopas de repuesto se pueden lavar en lavarropas. La contra real: su base de opiniones ({{reviews:MLA72094597}}) es más chica que la del Hogar Actual o el Shopping Digital, y el mango no es regulable en altura.",
+    verdict: "Verificado en vivo el 2026-12-09: esta ficha está momentáneamente sin stock en MercadoLibre (figura \"no disponible, elegí otra variante\"). Cuando tenía stock era la más económica entre las mopas con balde de esta comparativa (la ST Smart Tech, sin balde, cuesta un poco menos), a {{precio:MLA72094597}}, con ruedas en el balde para trasladarlo sin levantarlo (igual que el Hogar Actual). Reseñas reales destacan el mango más largo que el de otras mopas que probaron antes, y que las mopas de repuesto se pueden lavar en lavarropas. La contra real: su base de opiniones ({{reviews:MLA72094597}}) es más chica que la del Hogar Actual o el Shopping Digital, y el mango no es regulable en altura.",
     pros: [
       "La más económica entre las mopas con balde de esta comparativa, a {{precio:MLA72094597}}",
       "Vendida por la Tienda oficial de Santech",
@@ -88679,7 +88866,7 @@ Frente al [Hogar Actual](/producto/combo-hogar-actual-balde-mopa-centrifugo-mas-
 
 Es para vos si priorizás el precio más bajo entre las de balde y valorás poder trasladarlo con ruedas. No es la mejor opción si buscás el mayor respaldo de opiniones reales, ahí el Hogar Actual o el Shopping Digital rinden mejor.`,
     faq: [
-      { question: "¿Es la mopa más barata de esta comparativa?", answer: `No la más barata de las 4 (la ST Smart Tech, sin balde, cuesta un poco menos), pero sí la más económica entre las tres mopas con balde de esta guía.` },
+      { question: "¿Es la mopa más barata de esta comparativa?", answer: `Momentáneamente está sin stock en MercadoLibre (verificado en vivo el 2026-12-09). Cuando tenía stock no era la más barata de las 4 (la ST Smart Tech, sin balde, cuesta un poco menos), pero sí la más económica entre las tres mopas con balde de esta guía.` },
       { question: "¿Tiene ruedas?", answer: "Sí, el balde trae ruedas propias para trasladarlo sin levantarlo." },
       { question: "¿El mango es regulable?", answer: "No en altura, según su ficha técnica, aunque varias reseñas destacan que ya viene más largo que el de otras mopas." },
       { question: "¿Las mopas de repuesto se pueden lavar?", answer: "Sí, según una reseña real se pueden lavar en lavarropas y quedan como nuevas." },
@@ -89999,7 +90186,7 @@ La única con portaplancha de esta comparativa y la que más alto se regula, per
     description: "Mueble organizador Mosconi con tabla de planchar plegable integrada, 2 puertas y ruedas. Es la única de esta comparativa en formato mueble, con espacio de guardado: {{reviews:MLAU154571276}} opiniones a {{rating:MLAU154571276}} estrellas.",
     seoTitle: "Mosconi: el único mueble con tabla de planchar incorporada",
     metaDescription: "Mueble organizador Mosconi con tabla de planchar plegable, 2 puertas y ruedas. {{reviews:MLAU154571276}} opiniones a {{rating:MLAU154571276}} estrellas.",
-    verdict: "Es la única de esta comparativa en formato mueble, no solo tabla: un carrito con ruedas, 2 puertas de guardado y una superficie de planchado plegable arriba, a {{precio:MLAU154571276}}, la más cara de las 4. {{reviews:MLAU154571276}} calificaciones reales a {{rating:MLAU154571276}} estrellas. La contra real, que una reseña real confirma: requiere armado (un par de horas según esa reseña) y las manijas pueden llegar de un tamaño distinto al de los orificios.",
+    verdict: "Es la única de esta comparativa en formato mueble, no solo tabla: un carrito con ruedas, 2 puertas de guardado y una superficie de planchado plegable arriba, a {{precio:MLAU154571276}}. {{reviews:MLAU154571276}} calificaciones reales a {{rating:MLAU154571276}} estrellas. La contra real, que una reseña real confirma: requiere armado (un par de horas según esa reseña) y las manijas pueden llegar de un tamaño distinto al de los orificios.",
     pros: [
       "La única de esta comparativa en formato mueble: suma guardado (2 puertas) a la tabla de planchar",
       "Con ruedas, se traslada sin levantarla",
@@ -90009,14 +90196,14 @@ La única con portaplancha de esta comparativa y la que más alto se regula, per
     cons: [
       "Requiere armado: según una reseña real, lleva un par de horas",
       "Una reseña real reportó que las manijas llegaron de un tamaño distinto al de los orificios",
-      "Es la más cara de esta comparativa",
+      "Es el segundo más caro de esta comparativa, bastante por encima de las tablas simples",
     ],
     customerReviews: [
       { rating: 5, country: "Argentina", date: "hace 1 año", useful: 1, text: "Cómo todo mueble para armar lleva un par de horas, un consejo: atornillar primero los dos tornillos a la tabla y luego anclar al mueble. Las manijas vinieron de otro tamaño a los orificios." },
     ],
     articleBody: `## Qué es el mueble Mosconi
 
-No es solo una tabla: es un carrito organizador con ruedas, 2 puertas de guardado abajo y una superficie de planchado plegable arriba. Mide 88 cm de largo x 36 cm de ancho, de melamina blanca. Cuesta {{precio:MLAU154571276}}, la más cara de esta comparativa, con {{reviews:MLAU154571276}} calificaciones a {{rating:MLAU154571276}} estrellas.
+No es solo una tabla: es un carrito organizador con ruedas, 2 puertas de guardado abajo y una superficie de planchado plegable arriba. Mide 88 cm de largo x 36 cm de ancho, de melamina blanca. Cuesta {{precio:MLAU154571276}}, con {{reviews:MLAU154571276}} calificaciones a {{rating:MLAU154571276}} estrellas.
 
 ## Para qué sirve el espacio de guardado
 
@@ -90028,7 +90215,7 @@ Requiere ensamblado. Según una reseña real, "lleva un par de horas", con un co
 
 ## El veredicto
 
-El único formato mueble de esta comparativa, con guardado real además de la tabla de planchar. La contra real es el armado (un par de horas) y el precio, el más alto de las 4.`,
+El único formato mueble de esta comparativa, con guardado real además de la tabla de planchar. La contra real es el armado (un par de horas) y el precio: es el segundo más caro de las 4, bastante por encima de las tablas simples como la Peel para mesa y la Kevin Premium (solo la Peel Aluminizada XL cuesta un poco más).`,
     faq: [
       { question: "¿Es solo una tabla de planchar?", answer: "No, es un mueble organizador con 2 puertas de guardado abajo y ruedas, además de la superficie de planchado plegable arriba." },
       { question: "¿Cuánto tarda el armado?", answer: "Según una reseña real, un par de horas. El mismo comprador recomienda atornillar primero los tornillos a la tabla y después anclar al mueble." },
@@ -94299,7 +94486,7 @@ Mide 45,5 x 45,5 x 85 cm y pesa 23 kg. Con esa altura entra abajo de una mesada 
     description: "El freezer vertical más reseñado de la comparativa, con {{reviews:MLA20038035}} opiniones, y el más liviano con 20 kg. También el que más cuesta por litro de los seis.",
     seoTitle: "Philco PHCV065B: más de 1.000 opiniones en 65 litros",
     metaDescription: "Freezer vertical Philco de 65 litros con {{reviews:MLA20038035}} opiniones y 4,7. Compradores confirman que un mes de compras entra, y avisan que el calor sale por los costados.",
-    verdict: "Es el que más respaldo tiene de los seis: {{reviews:MLA20038035}} opiniones con 4,7 de promedio, más de mil vendidos y el peso más liviano del grupo. Si comprás por evidencia, este es el que más tiene. Dos cosas que hay que decir igual: es el segundo que más cuesta por litro de toda la comparativa, $7.015 contra los $4.172 del Siam FSI-CV181 (el mejor de los seis), y su ficha declara \"No\" en control de temperatura, puertas reversibles, luz interior y congelamiento rápido. Pagás por el respaldo, no por el equipamiento.",
+    verdict: "Es el que más respaldo tiene de los seis: {{reviews:MLA20038035}} opiniones con 4,7 de promedio, más de mil vendidos y el peso más liviano del grupo. Si comprás por evidencia, este es el que más tiene. Dos cosas que hay que decir igual: es el segundo que más cuesta por litro de toda la comparativa, $7.923 contra los $4.172 del Siam FSI-CV181 (el mejor de los seis), y su ficha declara \"No\" en control de temperatura, puertas reversibles, luz interior y congelamiento rápido. Pagás por el respaldo, no por el equipamiento.",
     pros: [
       "{{reviews:MLA20038035}} opiniones con 4,7 de promedio: el respaldo más grande de la comparativa",
       "20 kg, el más liviano de los seis, y una sola persona lo mueve",
@@ -94309,7 +94496,7 @@ Mide 45,5 x 45,5 x 85 cm y pesa 23 kg. Con esa altura entra abajo de una mesada 
       "Eficiencia energética A declarada",
     ],
     cons: [
-      "$7.015 por litro: el segundo peor de los seis, bastante más que el mejor del grupo",
+      "$7.923 por litro: el segundo peor de los seis, bastante más que el mejor del grupo",
       "{{preciodif:MLA20038035:MLA75635667}} más caro que el Siam de la misma capacidad, un 33%",
       "Su ficha declara \"No\" en control de temperatura, puertas reversibles, luz interior, congelamiento rápido, ruedas y tapón de drenado",
       "La ficha no publica cuántos cajones ni cuántos estantes trae",
@@ -94340,7 +94527,7 @@ Para un freezer vertical eso es determinante, porque la gente lo compra justamen
 
 ## La cuenta que conviene mirar
 
-A {{precio:MLA20038035}} por 65 litros, este equipo sale **$7.015 el litro**. Es el segundo más caro por litro de los seis: el Siam FSI-CV181 negro, el mejor de la comparativa, sale $4.172.
+A {{precio:MLA20038035}} por 65 litros, este equipo sale **$7.923 el litro**. Es el segundo más caro por litro de los seis: el Siam FSI-CV181 negro, el mejor de la comparativa, sale $4.172.
 
 Peor todavía, el Siam de esta misma guía tiene **la misma capacidad de 65 litros** y cuesta {{preciodif:MLA20038035:MLA75635667}} menos. Dicho al revés, que es como pega: **este Philco sale un 33% más caro que el Siam** por los mismos 65 litros.
 
@@ -94491,13 +94678,13 @@ Mide 144 cm de alto, el más alto de los seis, y 57 cm de ancho, el más ancho. 
     relatedProducts: ["MLA50200098", "MLA19620404", "MLA6071549", "MLA20038035"],
     priceUpdated: "2026-11-25", priceLastChecked: "2026-08-16", priceVerifiedAt: "2026-08-16",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-16",
-    description: "El freezer vertical con más capacidad de la comparativa y uno de los que menos cuesta por litro: 160 litros a $4.500. El único que declara ruedas. La contra está en el compartimento de arriba.",
+    description: "El freezer vertical con más capacidad de la comparativa y uno de los que menos cuesta por litro: 160 litros a $4.365. El único que declara ruedas. La contra está en el compartimento de arriba.",
     seoTitle: "Midea FC-MJ6WAR1: 160 litros, de los mejores por litro",
-    metaDescription: "Freezer vertical Midea de 160 litros a $4.500 el litro, de los mejores de la comparativa, con ruedas y {{reviews:MLA23435743}} opiniones. Por qué se quejan del compartimento superior.",
-    verdict: "Es el que más litros da y de los que menos cuestan por litro de los seis: $4.500, muy cerca del mejor de la comparativa. Suma las ruedas, que ningún otro declara, más puertas reversibles, y llega con {{reviews:MLA23435743}} opiniones. Es la opción por defecto si el lugar te da para 55 x 55 cm y 1,42 m de alto. La contra es concreta y sale de sus propias reseñas: el compartimento de arriba no trae estante, así que la comida se apoya sobre el fondo.",
+    metaDescription: "Freezer vertical Midea de 160 litros a $4.365 el litro, de los mejores de la comparativa, con ruedas y {{reviews:MLA23435743}} opiniones. Por qué se quejan del compartimento superior.",
+    verdict: "Es el que más litros da y de los que menos cuestan por litro de los seis: $4.365, muy cerca del mejor de la comparativa. Suma las ruedas, que ningún otro declara, más puertas reversibles, y llega con {{reviews:MLA23435743}} opiniones. Es la opción por defecto si el lugar te da para 55 x 55 cm y 1,42 m de alto. La contra es concreta y sale de sus propias reseñas: el compartimento de arriba no trae estante, así que la comida se apoya sobre el fondo.",
     pros: [
       "160 litros, la mayor capacidad de la comparativa",
-      "$4.500 por litro, de los mejores de los seis",
+      "$4.365 por litro, de los mejores de los seis",
       "El único que declara ruedas, lo que hace toda la diferencia con 42 kg encima",
       "Puertas reversibles, así que se puede adaptar al lado por el que abrís",
       "{{reviews:MLA23435743}} opiniones con 4,7 de promedio y más de mil vendidos",
@@ -94516,7 +94703,7 @@ Mide 144 cm de alto, el más alto de los seis, y 57 cm de ancho, el más ancho. 
       { rating: 4, country: "Argentina", text: "Buen producto, muy silencioso, lo tenemos en mínimo y enfría muy bien. Para una familia de tres va perfecto. Lo que no me gusta para nada es el primer y último estante, que cuentan con un sistema de apertura de la puerta que abre hacia abajo." },
       { rating: 5, country: "Argentina", text: "Súper silencioso, en medio ya congela todo. Bastante práctico para organizar." },
     ],
-    articleBody: `Ciento sesenta litros por {{precio:MLA23435743}} dan **$4.500 el litro**, de los mejores números de esta comparativa (el mejor es el Siam FSI-CV181 negro, con $4.172). Para dimensionarlo: el equipo más caro por litro de la guía sale $7.316, cerca del doble.
+    articleBody: `Ciento sesenta litros por {{precio:MLA23435743}} dan **$4.365 el litro**, de los mejores números de esta comparativa (el mejor es el Siam FSI-CV181 negro, con $4.172). Para dimensionarlo: el equipo más caro por litro de la guía sale $7.987, cerca del doble.
 
 Si el lugar te da para 55 x 55 cm de base y 1,42 m de alto, este es el punto de partida lógico.
 
@@ -94544,7 +94731,7 @@ El silencio aparece en tres de las cuatro reseñas, siempre igual: "no hace nada
 
 Un comprador lo resume por tamaño de familia: "para una familia de tres va perfecto".`,
     faq: [
-      { question: "¿Cuál es el freezer vertical con mejor relación precio capacidad?", answer: "De los seis equipos comparados, el mejor por litro es el Siam FSI-CV181 negro, con $4.172. El Midea FC-MJ6WAR1 queda segundo, muy cerca: 160 litros por {{precio:MLA23435743}} dan $4.500 el litro, con la mayor capacidad del grupo. El peor es el Vondom FR55 con $7.316, cerca del doble que el primero." },
+      { question: "¿Cuál es el freezer vertical con mejor relación precio capacidad?", answer: "De los seis equipos comparados, el mejor por litro es el Siam FSI-CV181 negro, con $4.172. El Midea FC-MJ6WAR1 queda segundo, muy cerca: 160 litros por {{precio:MLA23435743}} dan $4.365 el litro, con la mayor capacidad del grupo. El peor es el Vondom FR55 con $7.987, cerca del doble que el primero." },
       { question: "¿El Midea de 160 litros tiene ruedas?", answer: "Sí, y es el único de esta comparativa que las declara en su ficha. Con 42 kg de peso es una diferencia práctica grande, porque permite correrlo para limpiar detrás sin necesitar dos personas." },
       { question: "¿Qué problema tiene el compartimento superior del Midea?", answer: "No trae estante ni bandeja, así que los alimentos se apoyan directamente sobre el fondo del compartimento. Es la queja más repetida entre sus compradores y aparece tanto en reseñas de 4 estrellas como en una de 5 que lo menciona sin quejarse. Los cajones de abajo, en cambio, se describen como profundos." },
       { question: "¿Es ruidoso?", answer: "Al contrario: el silencio es lo que más destacan sus reseñas, y aparece en tres de las cuatro que revisamos. Varios compradores además cuentan que lo usan en posición mínima o media y congela igual." },
@@ -94595,7 +94782,7 @@ Un comprador lo resume por tamaño de familia: "para una familia de tres va perf
     description: "El único bajo mesada de la comparativa: 85,5 cm de alto para meterlo debajo de una mesada, con doble función freezer o heladera y 4 cajones. Se paga caro el litro.",
     seoTitle: "Vondom FR55: el freezer vertical bajo mesada",
     metaDescription: "Freezer Vondom FR55 de 85 litros bajo mesada, con doble función y 4 cajones. {{reviews:MLA6071549}} opiniones, 4,8 de promedio, y por qué sale caro el litro.",
-    verdict: "Es el único de la comparativa pensado para ir abajo de una mesada, con 85,5 cm de alto, y el único con doble función: lo usás como freezer o como heladera. Suma 4 cajones, 6 estantes, control de temperatura y el rango declarado de -18 °C a 0 °C. Es también el peor en precio por litro de los seis, $7.316, y sus propios compradores lo dicen: \"el precio comparado con otros es bastante más caro, pero vale la pena\". Se paga el formato, no la capacidad.",
+    verdict: "Es el único de la comparativa pensado para ir abajo de una mesada, con 85,5 cm de alto, y el único con doble función: lo usás como freezer o como heladera. Suma 4 cajones, 6 estantes, control de temperatura y el rango declarado de -18 °C a 0 °C. Es también el peor en precio por litro de los seis, $7.987, y sus propios compradores lo dicen: \"el precio comparado con otros es bastante más caro, pero vale la pena\". Se paga el formato, no la capacidad.",
     pros: [
       "El único bajo mesada de la comparativa: 85,5 cm de alto",
       "Doble función declarada: sirve como freezer o como heladera",
@@ -94605,7 +94792,7 @@ Un comprador lo resume por tamaño de familia: "para una familia de tres va perf
       "Varios compradores destacan que no hace ruido y que no se le forma hielo",
     ],
     cons: [
-      "$7.316 por litro, el peor de los seis",
+      "$7.987 por litro, el peor de los seis",
       "No es no frost, y aparece como la contra explícita en una reseña",
       "Sus propios compradores lo describen como caro comparado con otros",
       "Un comprador lo encontró más ruidoso de lo que esperaba, a contramano del resto",
@@ -94631,7 +94818,7 @@ Suma 4 cajones y 6 estantes, la mayor cantidad de estantes del grupo, más contr
 
 ## Lo que cuesta el formato
 
-A {{precio:MLA6071549}} por 85 litros, sale **$7.316 el litro**. Es el peor de la comparativa: el Siam FSI-CV181 negro, el mejor de los seis, sale $4.172.
+A {{precio:MLA6071549}} por 85 litros, sale **$7.987 el litro**. Es el peor de la comparativa: el Siam FSI-CV181 negro, el mejor de los seis, sale $4.172.
 
 Lo notable es que sus propios compradores lo dicen sin vueltas. Uno de ellos, dándole 5 estrellas: "el precio comparado con otros es bastante más caro, pero vale la pena".
 
@@ -94653,7 +94840,7 @@ Y un dato de medición que conviene no pasar por alto: con **57 cm de profundida
     faq: [
       { question: "¿Hay freezers verticales que entren abajo de la mesada?", answer: "El Vondom FR55 es el único que el fabricante publica como línea bajo mesada, con 85,5 cm de alto y 85 litros. Por altura sola, el Siam FSI-CV065B es todavía más bajo con 85 cm, aunque no se vende como empotrable. Los demás equipos grandes miden entre 1,42 y 1,44 metros. Ojo con la profundidad: 57 cm, el segundo más hondo de los seis." },
       { question: "¿El Vondom FR55 sirve como heladera?", answer: "Sí. Su ficha declara doble función y un rango de temperatura de -18 °C a 0 °C, así que puede usarse como freezer o como heladera auxiliar. Es el único de esta comparativa que declara esa posibilidad." },
-      { question: "¿Por qué el Vondom es más caro que otros con más capacidad?", answer: "Porque se paga el formato, no los litros. A $7.316 el litro es el peor de la comparativa, contra $4.172 del Siam FSI-CV181, el mejor de los seis. Uno de sus propios compradores lo dice: el precio comparado con otros es bastante más caro, pero para él vale la pena por lo que resuelve." },
+      { question: "¿Por qué el Vondom es más caro que otros con más capacidad?", answer: "Porque se paga el formato, no los litros. A $7.987 el litro es el peor de la comparativa, contra $4.172 del Siam FSI-CV181, el mejor de los seis. Uno de sus propios compradores lo dice: el precio comparado con otros es bastante más caro, pero para él vale la pena por lo que resuelve." },
       { question: "¿Se le hace hielo?", answer: "No es no frost, así que el deshielo es manual. Dicho eso, dos compradores reportan que no se les formó hielo adentro, uno después de un mes de uso. Un tercero recomienda mantener limpios los cajones y evitar que se genere hielo por fuera para que no se traben al sacarlos." },
     ],
   },
@@ -94713,7 +94900,7 @@ Y un dato de medición que conviene no pasar por alto: con **57 cm de profundida
       "El precio más alto de la comparativa: {{precio:MLA19620404}}",
       "El título dice 166 litros y la ficha técnica del mismo aviso declara 153",
       "\"Las paredes del freezer son gruesas y te roba espacio en el interior\", según un comprador",
-      "$4.778 por litro contra $4.500 del Midea, que además da más capacidad y sale un poco menos",
+      "$4.778 por litro contra $4.365 del Midea, que además da más capacidad y sale un poco menos",
       "No trae luz interior según su propia ficha",
       "Deshielo cíclico, hay que descongelarlo a mano",
       "Su ficha no declara cuántos cajones trae, solo los 5 estantes",
@@ -94738,7 +94925,7 @@ Lo interesante es que un comprador llegó a la misma conclusión sin mirar la fi
 
 Título, ficha técnica y experiencia de uso apuntan al mismo lado. No estamos deduciendo nada: los tres datos están publicados en la misma página.
 
-Para la cuenta de precio por litro usamos los 153 de la ficha, que es el dato técnico. Da $4.778 el litro, un poco peor que el Midea de 160 litros, que sale $4.500 ({{preciodif:MLA19620404:MLA23435743}} menos en el total). Si en cambio le creyéramos a los 166 del título, el cálculo daría $4.403 el litro, mejor que el Midea: es justamente la trampa de guiarse por el título en vez de la ficha.
+Para la cuenta de precio por litro usamos los 153 de la ficha, que es el dato técnico. Da $4.778 el litro, un poco peor que el Midea de 160 litros, que sale $4.365 ({{preciodif:MLA19620404:MLA23435743}} menos en el total). Si en cambio le creyéramos a los 166 del título, el cálculo daría $4.403 el litro, mejor que el Midea: es justamente la trampa de guiarse por el título en vez de la ficha.
 
 ## No confundirlo con su hermano
 
@@ -94765,7 +94952,7 @@ Hay un detalle que aparece en una reseña y que la ficha no respalda: un comprad
     faq: [
       { question: "¿Cuántos litros tiene realmente el Siam FSI-CV180B?", answer: "Su ficha técnica declara 153 litros, mientras que el título de la publicación dice 166. Son trece litros de diferencia dentro del mismo aviso. Un comprador aporta una explicación posible desde el uso: dice que las paredes del freezer son gruesas y roban espacio en el interior. Para nuestras cuentas usamos los 153 de la ficha." },
       { question: "¿Cuál es la diferencia entre el Siam FSI-CV180B y el FSI-CV181?", answer: "Son dos equipos distintos. El FSI-CV180B es blanco, declara 153 litros, mide 55 x 59 x 143 cm y tiene {{reviews:MLA19620404}} opiniones. El FSI-CV181 es negro, declara 151 litros, mide 57 x 54,5 x 144 cm, declara 6 cajones, es el mejor precio por litro de los seis y cuesta {{preciodif:MLA19620404:MLA50200098}} menos, pero tiene {{reviews:MLA50200098}} opiniones." },
-      { question: "¿Conviene el Siam FSI-CV180B o el Midea de 160 litros?", answer: "Por números, el Midea: da más litros según ficha, sale {{preciodif:MLA19620404:MLA23435743}} menos, rinde $4.500 el litro contra $4.778 y declara ruedas, que el Siam no. El Siam gana en respaldo, con {{reviews:MLA19620404}} opiniones contra {{reviews:MLA23435743}}, y es el único que publica su certificación IRAM con número." },
+      { question: "¿Conviene el Siam FSI-CV180B o el Midea de 160 litros?", answer: "Por números, el Midea: da más litros según ficha, sale {{preciodif:MLA19620404:MLA23435743}} menos, rinde $4.365 el litro contra $4.778 y declara ruedas, que el Siam no. El Siam gana en respaldo, con {{reviews:MLA19620404}} opiniones contra {{reviews:MLA23435743}}, y es el único que publica su certificación IRAM con número." },
       { question: "¿Tiene luz interior?", answer: "No. Su ficha declara \"Con luz interior: No\", y tampoco incluye cerradura con llave. Sí declara puertas reversibles, gas R600a y eficiencia energética A." },
     ],
   },
@@ -94916,7 +95103,7 @@ Con 95 cm es la más alta de la comparativa y con 51 cm de ancho es de las más 
       { label: "Tipo de encendido", value: "Manual" },
       { label: "Válvulas de seguridad", value: "Sí" },
       { label: "Medidas (alto x ancho x profundidad)", value: "85 x 49,3 x 55,6 cm" },
-      { label: "Peso", value: "25 kg, la más liviana de las cinco que declaran peso" },
+      { label: "Peso", value: "25 kg, la más liviana de las seis" },
       { label: "Material de las rejillas", value: "Hierro" },
       { label: "Luz en el horno", value: "No" },
       { label: "Envío", value: "Gratis al momento de verificar" },
@@ -97701,12 +97888,11 @@ Su ventaja real está en un dato que casi nadie mira: llega hasta 6,8 cm de altu
     relatedProducts: ["MLA40438853", "MLA45600416", "MLA15257170"],
     priceUpdated: "2026-12-04", priceLastChecked: "2026-10-12", priceVerifiedAt: "2026-10-12",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-17",
-    description: "La más barata de esta comparativa: 1.200 W, corte de 32 cm y 8 kg. Pensada para jardines chicos y medianos, con bolsa de 25 litros.",
-    seoTitle: "Gamma G4950: la más barata, 1.200 W y 8 kg",
-    metaDescription: "Cortadora de césped Gamma G4950 de 1.200 W, corte de 32 cm y 8 kg. La más barata de la comparativa. Las ruedas chicas son su punto flojo.",
-    verdict: "Es **la más barata de esta comparativa** y la que mejor resuelve el caso más común: un jardín chico o mediano, sin pasto salvaje. Con **8 kg** empata como la más liviana de las cinco que declaran peso, y eso se nota en el uso, varias reseñas hablan de lo fácil que es maniobrarla y armarla. Un comprador le da la mejor referencia posible al contar que le hace **350 m² por semana** y le deja el pasto como una alfombra. Los peros son chicos pero reales y aparecen repetidos: **las ruedas son chicas**, y a veces **tira algo de pasto por arriba antes de que entre al canasto**. Con 25 litros la bolsa es de las más chicas del grupo, así que en superficies grandes vas a parar más seguido.",
+    description: "1.200 W, corte de 32 cm y 8 kg, de las más livianas de la comparativa. Pensada para jardines chicos y medianos, con bolsa de 25 litros.",
+    seoTitle: "Gamma G4950: liviana, 1.200 W y 8 kg",
+    metaDescription: "Cortadora de césped Gamma G4950 de 1.200 W, corte de 32 cm y 8 kg, de las más livianas de la comparativa. Las ruedas chicas son su punto flojo.",
+    verdict: "Resuelve bien el caso más común: un jardín chico o mediano, sin pasto salvaje. Con **8 kg** empata como la más liviana de las cinco que declaran peso, y eso se nota en el uso, varias reseñas hablan de lo fácil que es maniobrarla y armarla. Un comprador le da la mejor referencia posible al contar que le hace **350 m² por semana** y le deja el pasto como una alfombra. Los peros son chicos pero reales y aparecen repetidos: **las ruedas son chicas**, y a veces **tira algo de pasto por arriba antes de que entre al canasto**. Con 25 litros la bolsa es de las más chicas del grupo, así que en superficies grandes vas a parar más seguido.",
     pros: [
-      "La más barata de esta comparativa",
       "8 kg, empata como la más liviana de las cinco que declaran peso",
       "Los compradores destacan lo fácil que es armarla y maniobrarla",
       "Un comprador reporta 350 m² semanales sin problemas",
@@ -97726,11 +97912,11 @@ Su ventaja real está en un dato que casi nadie mira: llega hasta 6,8 cm de altu
     ],
     articleBody: `## Qué es la Gamma G4950
 
-Es la cortadora de césped más barata de [nuestra comparativa de cortadoras de césped eléctricas en Argentina](/guias/hogar-jardin/cortadora-de-cesped). Cuesta {{precio:MLA46949841}} y tiene {{reviews:MLA46949841}} calificaciones con {{rating:MLA46949841}} estrellas en MercadoLibre Argentina.
+Es una de las cortadoras de césped más livianas de [nuestra comparativa de cortadoras de césped eléctricas en Argentina](/guias/hogar-jardin/cortadora-de-cesped). Cuesta {{precio:MLA46949841}} y tiene {{reviews:MLA46949841}} calificaciones con {{rating:MLA46949841}} estrellas en MercadoLibre Argentina.
 
-## La más barata, para el caso más común
+## Liviana, para el caso más común
 
-Es la más barata de esta comparativa y la que mejor resuelve el caso más común: un jardín chico o mediano, sin pasto salvaje. Con 8 kg empata como la más liviana de las cinco que declaran peso.
+Resuelve bien el caso más común: un jardín chico o mediano, sin pasto salvaje. Con 8 kg empata como la más liviana de las cinco que declaran peso.
 
 ## 350 m² por semana, según un comprador
 
@@ -97746,13 +97932,13 @@ Con 25 litros la bolsa es de las más chicas del grupo, así que en superficies 
 
 ## Para quién es, y para quién no
 
-Es para vos si tenés un jardín chico o mediano y buscás la opción más barata y liviana de esta comparativa. No es para vos si tu superficie es grande: con la bolsa de 25 litros vas a parar seguido, y las ruedas chicas complican terrenos irregulares.
+Es para vos si tenés un jardín chico o mediano y buscás una opción liviana de esta comparativa. No es para vos si tu superficie es grande: con la bolsa de 25 litros vas a parar seguido, y las ruedas chicas complican terrenos irregulares.
 
 ## El veredicto
 
-Es la más barata de esta comparativa y la que mejor resuelve el caso más común: un jardín chico o mediano, sin pasto salvaje. Un comprador reporta 350 m² semanales sin problemas. Los peros son chicos pero reales: las ruedas son chicas, y a veces tira algo de pasto por arriba antes de entrar al canasto.`,
+Resuelve bien el caso más común: un jardín chico o mediano, sin pasto salvaje. Un comprador reporta 350 m² semanales sin problemas. Los peros son chicos pero reales: las ruedas son chicas, y a veces tira algo de pasto por arriba antes de entrar al canasto.`,
     faq: [
-      { question: "¿Alcanza para un jardín grande?", answer: "Un comprador reporta 350 m² semanales sin problemas, pero con una bolsa de 25 litros, la más chica del grupo, vas a parar más seguido a vaciarla en superficies grandes." },
+      { question: "¿Alcanza para un jardín grande?", answer: "Un comprador reporta 350 m² semanales sin problemas, pero con una bolsa de 25 litros, la segunda más chica de esta comparativa, vas a parar más seguido a vaciarla en superficies grandes." },
       { question: "¿Es fácil de armar?", answer: "Sí, es uno de los puntos más repetidos en las reseñas: los compradores destacan lo fácil que resulta armarla y maniobrarla." },
       { question: "¿Las ruedas dan problemas?", answer: "Es la queja más repetida: las ruedas son chicas. No impide el uso, pero es la principal limitación que reportan los compradores." },
       { question: "¿Tira pasto fuera de la bolsa?", answer: "A veces, según varios compradores: el pasto sale por arriba antes de entrar al canasto, aunque el canasto en sí junta bien lo que sí ingresa." },
@@ -99459,12 +99645,12 @@ Es la más elegida de esta comparativa y al mismo tiempo la más cara: 428 litro
     relatedProducts: ["MLA58515674", "MLA54474544", "MLA36781598"],
     priceUpdated: "2026-12-10", priceLastChecked: "2026-10-12", priceVerifiedAt: "2026-10-12",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-18",
-    description: "La más barata y por lejos la más elegida de esta comparativa, con {{reviews:MLA53151118}} opiniones. Compacta, de 1,2 kW y 110 bar, con depósito de espuma y apagado automático. Su límite real es la manguera de 3 metros y que no trae ruedas.",
+    description: "Por lejos la más elegida de esta comparativa, con {{reviews:MLA53151118}} opiniones. Compacta, de 1,2 kW y 110 bar, con depósito de espuma y apagado automático. Su límite real es la manguera de 3 metros y que no trae ruedas.",
     seoTitle: "Trent HLT203: la hidrolavadora más elegida",
-    metaDescription: "Hidrolavadora Trent HLT203 de 110 bar y 1,2 kW, la más barata de nuestra comparativa y la de más opiniones. Qué resuelve y qué no.",
-    verdict: "Es **la más barata de esta comparativa** y, por muchísimo, **la más elegida**: acumula **{{reviews:MLA53151118}} opiniones** con {{rating:MLA53151118}} de nota. Ese respaldo no es un detalle, es el argumento principal: ninguna otra del grupo se le acerca. Declara **1,2 kW**, la potencia más baja de las seis, y aun así **110 bar**, que es más presión que la Pektra y que la Kärcher. La lectura honesta es que acá la potencia declarada no ordena el resultado. Lo que sí limita es el formato: **manguera de 3 metros**, la más corta de las cinco que la declaran, y **sin ruedas**, así que se mueve a upa. Una opinión aporta el dato más útil de todos: aguantó unos 25 minutos de uso continuo sin que se le calentara el motor.",
+    metaDescription: "Hidrolavadora Trent HLT203 de 110 bar y 1,2 kW, la más elegida de nuestra comparativa por lejos. Qué resuelve y qué no.",
+    verdict: "Es, por muchísimo, **la más elegida** de esta comparativa: acumula **{{reviews:MLA53151118}} opiniones** con {{rating:MLA53151118}} de nota. Ese respaldo no es un detalle, es el argumento principal: ninguna otra del grupo se le acerca. Declara **1,2 kW**, la potencia más baja de las seis, y aun así **110 bar**, que es más presión que la Pektra y que la Kärcher, aunque ya no es la más barata del grupo (ese lugar lo ocupa hoy la Pektra). La lectura honesta es que acá la potencia declarada no ordena el resultado. Lo que sí limita es el formato: **manguera de 3 metros**, la más corta de las cinco que la declaran, y **sin ruedas**, así que se mueve a upa. Una opinión aporta el dato más útil de todos: aguantó unos 25 minutos de uso continuo sin que se le calentara el motor.",
     pros: [
-      "La más barata de esta comparativa",
+      "Por muchísimo, la más elegida de esta comparativa",
       "{{reviews:MLA53151118}} opiniones, muy por encima del resto del grupo",
       "110 bar pese a declarar la potencia más baja de las seis",
       "Trae depósito de espuma y apagado automático",
@@ -99482,7 +99668,7 @@ Es la más elegida de esta comparativa y al mismo tiempo la más cara: 428 litro
     ],
     articleBody: `## Qué es la Trent HLT203
 
-Es la hidrolavadora más barata y, por muchísimo, la más elegida de [nuestra comparativa de hidrolavadoras en Argentina](/guias/hogar-jardin/hidrolavadora). Cuesta {{precio:MLA53151118}} y tiene {{reviews:MLA53151118}} calificaciones con {{rating:MLA53151118}} estrellas en MercadoLibre Argentina.
+Es, por muchísimo, la hidrolavadora más elegida de [nuestra comparativa de hidrolavadoras en Argentina](/guias/hogar-jardin/hidrolavadora). Cuesta {{precio:MLA53151118}} y tiene {{reviews:MLA53151118}} calificaciones con {{rating:MLA53151118}} estrellas en MercadoLibre Argentina.
 
 ## El respaldo no es un detalle, es el argumento principal
 
@@ -99506,9 +99692,9 @@ Es para vos si buscás la opción con más respaldo de reseñas y mejor relació
 
 ## El veredicto
 
-Es la más barata de esta comparativa y, por muchísimo, la más elegida: acumula un respaldo de reseñas que ninguna otra del grupo se le acerca. Declara 1,2 kW, la potencia más baja de las seis, y aun así 110 bar, más presión que otras dos opciones de mayor potencia. Lo que sí limita es el formato: manguera corta y sin ruedas.`,
+Es, por muchísimo, la más elegida: acumula un respaldo de reseñas que ninguna otra del grupo se le acerca. Declara 1,2 kW, la potencia más baja de las seis, y aun así 110 bar, más presión que otras dos opciones de mayor potencia. Lo que sí limita es el formato: manguera corta y sin ruedas.`,
     faq: [
-      { question: "¿Por qué es la más elegida de la comparativa?", answer: "Acumula muchísimas más opiniones que cualquier otra hidrolavadora de este grupo, y combina eso con el precio más bajo y 110 bar de presión pese a tener la menor potencia declarada." },
+      { question: "¿Por qué es la más elegida de la comparativa?", answer: "Acumula muchísimas más opiniones que cualquier otra hidrolavadora de este grupo, y combina eso con 110 bar de presión pese a tener la menor potencia declarada." },
       { question: "¿Trae ruedas?", answer: "No, es una de sus limitaciones: se mueve a upa. Si necesitás ruedas, la Trent HLT407 o la Gamma Master Wash de esta comparativa sí las traen." },
       { question: "¿Cuánto aguanta de uso continuo?", answer: "Una compradora la usó unos 25 minutos seguidos sin que se calentara el motor." },
       { question: "¿Qué tan larga es la manguera?", answer: "3 metros, la más corta de las cinco hidrolavadoras de esta comparativa que declaran ese dato." },
@@ -103970,7 +104156,7 @@ Para el auto, sillones, escaleras, rincones y limpiezas rápidas puntuales, sin 
     affiliateUrl: "https://meli.la/1kpaZS1",
     condition: "new", freeShipping: true, rating: 4.8, reviewCount: 2892,
     pastelColor: "var(--pastel-purple)",
-    priceUpdated: "2026-10-02", priceLastChecked: "2026-09-08", priceStatus: "fresh", reviewsSampledAt: "2026-09-08",
+    priceUpdated: "2026-10-02", priceLastChecked: "2026-09-08", priceStatus: "out_of_stock", visibility: "deprioritized", reviewsSampledAt: "2026-09-08",
     specs: [
       { label: "Marca", value: "Xiaomi" },
       { label: "Línea", value: "G20 Lite" },
@@ -104336,7 +104522,7 @@ Para quien busca resolver el planchado básico del día a día sin gastar de má
       { question: "¿Cuántas calificaciones tiene?", answer: "{{reviews:MLA15800669}} calificaciones a {{rating:MLA15800669}} estrellas, buen respaldo para el precio." },
       { question: "¿El cable es largo?", answer: "Sí, varias reseñas destacan que el cable es bastante más largo que el de otras planchas de esta gama, algo que facilita planchar sin cambiar de tomacorriente." },
       { question: "¿Trae garantía?", answer: "La ficha de MercadoLibre no detalla el plazo de garantía de fábrica de este modelo puntual; confirmalo en la publicación antes de comprar." },
-      { question: "¿Qué diferencia tiene con la Liliana RPV910?", answer: "La Liliana suma función vapor regulable y termostato, a un precio notablemente mayor. Si el presupuesto es lo primero y no necesitás vapor, la Philco cumple." },
+      { question: "¿Qué diferencia tiene con la Liliana RPV910?", answer: "La Liliana suma función vapor regulable, a un precio notablemente mayor (las dos declaran control de temperatura en su ficha). Si el presupuesto es lo primero y no necesitás vapor, la Philco cumple." },
     ],
   },
   {
@@ -104397,7 +104583,7 @@ Para uso doméstico habitual, con buen equilibrio entre función vapor y precio.
       { question: "¿Pierde agua esta plancha?", answer: "Una reseña real reporta que pierde un poco de agua al enfriarse. No es un defecto reportado como grave ni generalizado, pero vale la pena tenerlo en cuenta." },
       { question: "¿La perilla de temperatura es difícil de manejar?", answer: "Una reseña avisa que es sensible: con un roce mínimo se puede desregular. Conviene ajustarla con cuidado y revisarla antes de cada uso." },
       { question: "¿Cuántas calificaciones tiene?", answer: "{{reviews:MLA52936698}} calificaciones a {{rating:MLA52936698}} estrellas." },
-      { question: "¿Qué diferencia tiene con la Philco PSP1217PI?", answer: "La Liliana suma vapor regulable y termostato, a un precio notablemente mayor. La Philco es más barata pero sin función vapor." },
+      { question: "¿Qué diferencia tiene con la Philco PSP1217PI?", answer: "La Liliana suma vapor regulable, a un precio notablemente mayor (las dos declaran control de temperatura en su ficha). La Philco es más barata pero sin función vapor." },
       { question: "¿Alcanza la temperatura para telas gruesas?", answer: "Una reseña pide un poco más de temperatura máxima para su gusto, aunque la califica como buena para el precio. Para telas muy gruesas, la Philips PerfectCare de esta comparativa rinde más." },
       { question: "¿Trae garantía?", answer: "La ficha de MercadoLibre no detalla el plazo de garantía de fábrica de este modelo puntual; confirmalo en la publicación antes de comprar." },
     ],
@@ -107033,11 +107219,11 @@ Es la opción más barata de esta comparativa y una buena puerta de entrada al e
     description: "Bicicleta de spinning reforzada, 120 kg de peso soportado y volante de 6 kg, con Bluetooth. Es la mejor calificada de esta comparativa: {{reviews:MLA67137053}} opiniones con {{rating:MLA67137053}} de promedio.",
     seoTitle: "Bicicleta Fija NICTOM Bs01: reforzada hasta 120 kg",
     metaDescription: "Bicicleta fija spinning NICTOM Bs01, reforzada a 120 kg, volante de 6 kg y Bluetooth. {{reviews:MLA67137053}} opiniones y {{rating:MLA67137053}} estrellas, la mejor calificada de esta comparativa.",
-    verdict: "Es la **mejor calificada de esta comparativa**, con {{rating:MLA67137053}} sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, con volante de 6 kg (el más pesado del grupo) y Bluetooth para conectar con apps de entrenamiento. La contra real, según un comprador: el manubrio y el asiento en la posición más alta se mueven un poco, aunque bajando el manubrio un escalón queda firme.",
+    verdict: "Es la **mejor calificada de esta comparativa**, con {{rating:MLA67137053}} sobre {{reviews:MLA67137053}} opiniones. Reforzada a 120 kg, con volante de 6 kg y Bluetooth para conectar con apps de entrenamiento. La contra real, según un comprador: el manubrio y el asiento en la posición más alta se mueven un poco, aunque bajando el manubrio un escalón queda firme.",
     pros: [
       "La mejor calificada de esta comparativa: {{rating:MLA67137053}} sobre {{reviews:MLA67137053}} opiniones",
       "120 kg de peso máximo soportado, una estructura robusta para uso frecuente",
-      "Volante de inercia de 6 kg, el más pesado de esta comparativa",
+      "Volante de inercia de 6 kg",
       "Con Bluetooth para conectar apps de entrenamiento",
       "Estructura de aluminio y transmisión por correa (más silenciosa que cadena)",
     ],
@@ -107058,7 +107244,7 @@ Es una bicicleta de spinning reforzada a 120 kg, con volante de 6 kg y Bluetooth
 
 ## Volante de 6 kg y estructura de aluminio
 
-El volante de inercia de 6 kg es el más pesado de esta comparativa, lo que da un pedaleo más fluido y con más sensación de spinning real. La estructura es de aluminio, con transmisión por correa, más silenciosa y con menos mantenimiento que una de cadena.
+El volante de inercia de 6 kg da un pedaleo fluido y con sensación de spinning real. La estructura es de aluminio, con transmisión por correa, más silenciosa y con menos mantenimiento que una de cadena.
 
 ## La mejor calificada del grupo
 
@@ -107070,17 +107256,17 @@ Esta es la advertencia honesta antes de comprar. Un comprador lo cuenta con prec
 
 ## Para quién es, y para quién no
 
-Es para vos si buscás la bicicleta mejor calificada de esta comparativa y valorás el Bluetooth para conectar apps. No es para vos si necesitás el mayor peso soportado posible: la [LEVELFIT Levspi200](/producto/bicicleta-fija-spinning-levelfit-levspi200-reforzada-150-kg-volante-4-kg-mla62445462) de esta misma comparativa soporta 150 kg.
+Es para vos si buscás la bicicleta mejor calificada de esta comparativa y valorás el Bluetooth para conectar apps. No es para vos si necesitás el mayor peso soportado posible: la [Energy Fit Gym 8 Niveles](/producto/bicicleta-fija-spinning-energy-fit-300-kg-volante-12-kg-app-bluetooth-mla21651867) de esta misma comparativa soporta 300 kg.
 
 ## El veredicto
 
-Es la bicicleta mejor calificada de esta comparativa, reforzada a 120 kg y con el volante más pesado del grupo. La contra real: el manubrio y el asiento se mueven un poco en la posición más alta, aunque se resuelve bajando el manubrio un escalón.`,
+Es la bicicleta mejor calificada de esta comparativa, reforzada a 120 kg y con volante de 6 kg. La contra real: el manubrio y el asiento se mueven un poco en la posición más alta, aunque se resuelve bajando el manubrio un escalón.`,
     faq: [
       { question: "¿Por qué es la mejor calificada de la comparativa?", answer: "Tiene {{rating:MLA67137053}} de promedio sobre {{reviews:MLA67137053}} opiniones, la nota más alta entre las cuatro bicicletas de esta guía." },
       { question: "¿Cuánto peso soporta?", answer: "120 kg, un buen número para su categoría (aunque si necesitás más, la Energy Fit de esta comparativa soporta 300 kg)." },
       { question: "¿Tiene Bluetooth?", answer: "Sí, se puede conectar con apps de entrenamiento." },
       { question: "¿El manubrio se mueve?", answer: "Un comprador reporta que en la posición más alta se mueve un poco, pero se resuelve bajándolo un escalón, y aclara que el asiento apenas se mueve y no molesta." },
-      { question: "¿Qué tan pesado es el volante de inercia?", answer: "6 kg, el más pesado de esta comparativa, lo que da un pedaleo más fluido." },
+      { question: "¿Qué tan pesado es el volante de inercia?", answer: "6 kg, lo que da un pedaleo fluido." },
       { question: "¿Es ruidosa?", answer: "No se reporta ruido en las reseñas verificadas; usa transmisión por correa, que es más silenciosa que una de cadena." },
     ],
   },
@@ -114819,21 +115005,23 @@ Comprálo si tu agua de red puede tener arsénico o metales pesados (común en v
     pastelColor: "var(--pastel-amber)",
     seoTitle: "Dvigi AS Plus: el portátil, probado en laboratorio",
     metaDescription: "Dvigi AS Plus a {{precio:MLA23755517}}: el único purificador portátil de la comparativa. Compradores verificaron en laboratorio la reducción real de arsénico y cloro.",
-    description: "Purificador de agua Dvigi AS Plus: el único portátil de esta comparativa, elimina metales pesados, arsénico, cloro, plomo, cobre y aluminio en 4 etapas.",
+    description: "Purificador de agua Dvigi AS Plus: el único portátil de esta comparativa, reduce arsénico y elimina metales pesados, cloro, plomo, cobre y aluminio en 4 etapas.",
     specs: [
       { label: "Marca", value: "Dvigi" },
       { label: "Línea / Modelo", value: "AS Plus (AQUASP0136)" },
       { label: "Color", value: "Blanco/Gris" },
       { label: "Material", value: "Plástico" },
       { label: "Sustancias eliminadas", value: "Metales pesados, arsénico, cloro, plomo, cobre, aluminio" },
-      { label: "Método de filtración", value: "Carbón activado granular impregnado en plata" },
+      { label: "Método de filtración", value: "Carbón activado granular + malla filtrante + GEH (hidróxido de hierro granulado)" },
       { label: "Cantidad de etapas", value: "4" },
       { label: "Caudal máximo de agua", value: "2 l/min" },
-      { label: "Vida útil del filtro", value: "1 año" },
+      { label: "Vida útil del filtro", value: "22.000 litros o 12 meses, lo que ocurra primero" },
       { label: "Con grifo", value: "Sí" },
       { label: "Es portátil", value: "Sí, la única de esta comparativa" },
       { label: "Dimensiones (ancho x altura)", value: "16,5 x 32 cm" },
       { label: "Peso", value: "1,5 kg" },
+      { label: "Garantía", value: "2 años de fábrica" },
+      { label: "Registro ANMAT", value: "RNE 020035271 / RNPUD 0250005" },
       { label: "Ranking en MercadoLibre", value: "5° en el ranking de Purificadores de Agua (badge propio de la plataforma)" },
     ],
     relatedProducts: ["MLAU2874341428", "MLA1407640161", "MLA918619202"],
@@ -114842,10 +115030,10 @@ Comprálo si tu agua de red puede tener arsénico o metales pesados (común en v
       { rating: 5, date: "2025-09", country: "Argentina", text: "Realicé medición de cloro libre al agua directo de red: 1,62 (una bestialidad), y luego del filtrado, menor a 0,1, por lo cual está demás decir que el equipo funciona muy bien. La calidad del agua luego del filtrado es muy buena, supera a cualquier agua de mesa embotellada. Es una inversión necesaria para la salud.", useful: 157 },
     ],
     reviewsSampledAt: "2026-10-25",
-    verdict: "El Dvigi AS Plus es el único purificador portátil de esta comparativa: 1,5 kg, pensado para moverlo entre la mesada y otro punto de uso. Filtra en 4 etapas por carbón activado granular impregnado en plata, declarando eliminar metales pesados, arsénico, cloro, plomo, cobre y aluminio, a {{precio:MLA23755517}}. Lo que más pesa a su favor no es un dato de la ficha técnica: son dos reseñas reales de compradores que reportan haber medido el agua con análisis de laboratorio antes y después, con reducciones de arsénico (de 0,24 a 0,010 mg/l) y cloro (de 1,62 a menos de 0,1). Es la opción del medio de esta comparativa: ni la más barata ni la más elegida, pero con el respaldo más concreto de esta guía.",
+    verdict: "El Dvigi AS Plus es el único purificador portátil de esta comparativa: 1,5 kg, pensado para moverlo entre la mesada y otro punto de uso. Filtra en 4 etapas con un cartucho de carbón activado granular, malla filtrante y GEH (hidróxido de hierro granulado), declarando eliminar metales pesados, arsénico, cloro, plomo, cobre y aluminio, a {{precio:MLA23755517}}. Lo que más pesa a su favor no es un dato de la ficha técnica: son dos reseñas reales de compradores que reportan haber medido el agua con análisis de laboratorio antes y después, con reducciones de arsénico (de 0,24 a 0,010 mg/l) y cloro (de 1,62 a menos de 0,1). Es la opción del medio de esta comparativa: ni la más barata ni la más elegida, pero con el respaldo más concreto de esta guía.",
     pros: [
       "El único purificador portátil de esta comparativa (1,5 kg)",
-      "4 etapas de filtrado por carbón activado impregnado en plata, declara eliminar 6 sustancias específicas",
+      "4 etapas de filtrado con cartucho de carbón activado, malla filtrante y GEH, declara eliminar 6 sustancias específicas",
       "Dos reseñas reales de compradores que reportan análisis de laboratorio antes/después, con reducción de arsénico y cloro",
       "{{reviews:MLA23755517}} calificaciones con {{rating:MLA23755517}} estrellas de promedio",
     ],
@@ -114856,7 +115044,7 @@ Comprálo si tu agua de red puede tener arsénico o metales pesados (común en v
     ],
     articleBody: `## Qué es y para quién
 
-El Dvigi AS Plus es un purificador de agua sobre mesada de 4 etapas, con filtración por carbón activado granular impregnado en plata. Declara eliminar metales pesados, arsénico, cloro, plomo, cobre y aluminio. Es el único purificador portátil de esta comparativa de 4 opciones.
+El Dvigi AS Plus es un purificador de agua sobre mesada de 4 etapas, con un cartucho que combina carbón activado granular, malla filtrante y GEH (hidróxido de hierro granulado, según la ficha oficial del fabricante). Declara eliminar metales pesados, arsénico, cloro, plomo, cobre y aluminio. Es el único purificador portátil de esta comparativa de 4 opciones.
 
 ## Lo bueno: evidencia real, no solo la ficha técnica
 

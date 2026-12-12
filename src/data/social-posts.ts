@@ -7560,6 +7560,226 @@ export const socialPosts: SocialPost[] = [
     postedAt: "2026-11-20T10:25:39-03:00",
   },
   {
+    title: "Monitor Gamer Samsung Odyssey CRG5 24\" curvo 144 Hz",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_648738-MLA99593277644_122025-O.webp",
+    affiliateUrl: "https://meli.la/1ZbhP3Z",
+    newPrice: "370929",
+    oldPrice: "431963",
+    offPct: "14",
+    postedAt: "2026-11-20T10:55:31-03:00",
+  },
+  {
+    title: "Mouse Logitech PRO X Superlight 2 inalámbrico blanco",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_742556-MLA99590549150_122025-O.webp",
+    affiliateUrl: "https://meli.la/2jtrWKh",
+    newPrice: "249999",
+    oldPrice: "249999",
+    offPct: "0",
+    postedAt: "2026-11-20T11:25:30-03:00",
+  },
+  {
+    title: "Smart TV Noblex 50\" 4K Google TV",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_863179-MLA110194542346_052026-O.webp",
+    affiliateUrl: "https://meli.la/2GTtgFh",
+    newPrice: "643499",
+    oldPrice: "766583",
+    offPct: "16",
+    postedAt: "2026-11-20T11:55:26-03:00",
+  },
+  {
+    title: "Samsung Galaxy Buds3 Pro",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_652688-MLA96099645533_102025-O.webp",
+    affiliateUrl: "https://meli.la/1yLBjSp",
+    newPrice: "346299",
+    oldPrice: "346299",
+    offPct: "0",
+    postedAt: "2026-11-20T12:27:59-03:00",
+  },
+  {
+    title: "Aspiradora robot Roborock Q7 L5 con trapeador",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_791889-MLA99507901502_112025-O.webp",
+    affiliateUrl: "https://meli.la/2mDT6ky",
+    newPrice: "672516",
+    oldPrice: "672516",
+    offPct: "0",
+    postedAt: "2026-11-20T17:24:47-03:00",
+  },
+  {
+    title: "Control DualSense Edge PS5 blanco",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_915932-MLA99925683685_112025-O.webp",
+    affiliateUrl: "https://meli.la/14QRUZN",
+    newPrice: "449999",
+    oldPrice: "449999",
+    offPct: "0",
+    postedAt: "2026-11-20T17:50:25-03:00",
+  },
+  {
+    title: "Monitor Gamer Gigabyte GS34WQCA 34\" curvo WQHD 120 Hz",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_625589-MLA93278737843_092025-O.webp",
+    affiliateUrl: "https://meli.la/24Q1XcV",
+    newPrice: "761449",
+    oldPrice: "761449",
+    offPct: "0",
+    postedAt: "2026-11-20T18:20:42-03:00",
+  },
+  {
+    title: "Teclado Gamer Razer Huntsman Mini 60% RGB inglés US",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_647438-MLA99503310144_112025-O.webp",
+    affiliateUrl: "https://meli.la/2fRESbA",
+    newPrice: "210599",
+    oldPrice: "259999",
+    offPct: "19",
+    postedAt: "2026-11-20T18:50:33-03:00",
+  },
+  {
+    title: "Colchón y Sommier Simmons Hotel Bilt Queen 200x160",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_823447-MLA96137100121_102025-O.webp",
+    affiliateUrl: "https://meli.la/1jX77Q3",
+    newPrice: "906292",
+    oldPrice: "906292",
+    offPct: "0",
+    postedAt: "2026-11-21T16:40:31-03:00",
+  },
+  {
+    title: "Smart TV Samsung 55\" QLED 4K con Tizen (Q6F)",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_840312-MLA108249322714_032026-O.webp",
+    affiliateUrl: "https://meli.la/2GdMxYx",
+    newPrice: "900499",
+    oldPrice: "900499",
+    offPct: "0",
+    postedAt: "2026-11-21T17:06:59-03:00",
+  },
+  {
+    title: "Smart TV Samsung 55\" QLED 4K con Tizen (Q6F)",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_840312-MLA108249322714_032026-F.webp",
+    affiliateUrl: "https://meli.la/2GdMxYx",
+    newPrice: "899999",
+    oldPrice: "899999",
+    offPct: "0",
+    postedAt: "2026-12-01T10:33:00-03:00",
+  },
+  {
+    title: "Colchón y Sommier Simmons Hotel Bilt Queen 200x160",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_823447-MLA96137100121_102025-F.webp",
+    affiliateUrl: "https://meli.la/1jX77Q3",
+    newPrice: "835339",
+    oldPrice: "835339",
+    offPct: "0",
+    postedAt: "2026-12-01T10:33:00-03:00",
+  },
+  {
+    title: "Samsung Galaxy S26 FE 256 GB",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_672530-MLA117486618951_092026-F.webp",
+    affiliateUrl: "https://meli.la/2YU2PPW",
+    newPrice: "1599999",
+    oldPrice: "1599999",
+    offPct: "0",
+    postedAt: "2026-12-01T10:33:00-03:00",
+  },
+  {
+    title: "Cinta caminadora Enerfit T2000A",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_983497-MLA111514968464_062026-F.webp",
+    affiliateUrl: "https://meli.la/1fJhE1T",
+    newPrice: "389999",
+    oldPrice: "389999",
+    offPct: "0",
+    postedAt: "2026-12-01T11:01:00-03:00",
+  },
+  {
+    title: "Monitor Noblex 27\" Full HD 100 Hz NXSM2700",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_728527-MLA99914838207_112025-F.webp",
+    affiliateUrl: "https://meli.la/1Rc4gT2",
+    newPrice: "329419",
+    oldPrice: "329419",
+    offPct: "0",
+    postedAt: "2026-12-01T11:01:00-03:00",
+  },
+  {
+    title: "Parlante JBL Charge 5",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_886635-MLA100077802831_122025-F.webp",
+    affiliateUrl: "https://meli.la/2wzqeGq",
+    newPrice: "343169",
+    oldPrice: "343169",
+    offPct: "0",
+    postedAt: "2026-12-01T11:01:00-03:00",
+  },
+  {
+    title: "Smart TV Samsung 55\" QLED 4K con Tizen (Q6F)",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_840312-MLA108249322714_032026-F.webp",
+    affiliateUrl: "https://meli.la/2GdMxYx",
+    newPrice: "899999",
+    oldPrice: "899999",
+    offPct: "0",
+    postedAt: "2026-12-02T09:57:00-03:00",
+  },
+  {
+    title: "Caminadora Walking Pad G-Fitness 1 HP",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_662396-MLA110340638128_052026-F.webp",
+    affiliateUrl: "https://meli.la/1fSJLy8",
+    newPrice: "359998",
+    oldPrice: "359998",
+    offPct: "0",
+    postedAt: "2026-12-02T09:57:00-03:00",
+  },
+  {
+    title: "Auriculares Sennheiser HD 280 Pro",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_725683-MLA99456727358_112025-F.webp",
+    affiliateUrl: "https://meli.la/2wcZ8Ya",
+    newPrice: "286229",
+    oldPrice: "286229",
+    offPct: "0",
+    postedAt: "2026-12-02T09:57:00-03:00",
+  },
+  {
+    title: "Monitor Gamer LG UltraGear 24\" 180 Hz Full HD",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_721575-MLA99938046415_112025-F.webp",
+    affiliateUrl: "https://meli.la/1kdUXCc",
+    newPrice: "217499",
+    oldPrice: "217499",
+    offPct: "0",
+    postedAt: "2026-12-02T10:25:00-03:00",
+  },
+  {
+    title: "Monitor Gamer Samsung 27\" IPS 100 Hz LS27D300GALX",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_685774-MLA99523893106_122025-F.webp",
+    affiliateUrl: "https://meli.la/2AZ85ZP",
+    newPrice: "208070",
+    oldPrice: "208070",
+    offPct: "0",
+    postedAt: "2026-12-02T10:25:00-03:00",
+  },
+  {
+    title: "Teclado Gamer Razer Huntsman Mini 60% Purple ingles",
+    imageUrl:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_913054-MLA99590084480_122025-F.webp",
+    affiliateUrl: "https://meli.la/2EqdLku",
+    newPrice: "155720",
+    oldPrice: "155720",
+    offPct: "0",
+    postedAt: "2026-12-02T10:25:00-03:00",
+  },
+  {
     title: "Notebook HP OmniBook 3 AI 14 táctil Core 5 8GB 512GB SSD",
     imageUrl:
       "https://http2.mlstatic.com/D_NQ_NP_2X_861372-MLA120193627567_102026-F.webp",
