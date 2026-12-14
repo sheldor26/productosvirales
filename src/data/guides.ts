@@ -3021,17 +3021,17 @@ export const guides: Guide[] = [
     ogDescription: `Sin instalación fija, con ruedas y frío/calor en un solo equipo. Philco, BGH, Sansei, RCA y Surrey comparados por frigorías, ruido y precio real de MercadoLibre.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_688759-MLA108598549291_032026-O.webp`,
     h1: `Aire acondicionado portátil: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `El mejor aire acondicionado portátil para la mayoría es un frío/calor de unas 3.000 frigorías: sirve todo el año y no necesita instalación fija. Con ese criterio, el más elegido en Argentina es el **Philco PHP35HC7API** (alrededor de {{precio:MLA45423359:k}}): frío/calor, 3.010 frigorías y más de 1.200 opiniones, el más vendido del país. Si priorizás service oficial y garantía, el BGH BP35WCEW; para gastar lo menos posible, el Sansei SAP26HC9AN; y para manejarlo por app, el Surrey Smart Wi-Fi.`,
+    directAnswer: `El mejor aire acondicionado portátil para la mayoría es un frío/calor de unas 3.000 frigorías: sirve todo el año y no necesita instalación fija. Con ese criterio, el más elegido en Argentina es el **Philco PHP35HC7API** (alrededor de {{precio:MLA45423359:k}}): frío/calor, 3.010 frigorías y más de 1.600 opiniones, el más vendido del país. Si priorizás service oficial y garantía, el BGH BP35WCEW; si tu ambiente es chico, el Sansei SAP26HC9AN; y si el precio es lo que más pesa, el Surrey Smart Wi-Fi, que además suma control por app.`,
     publishedDate: "2026-07-12",
-    updatedDate: "2026-07-06",
+    updatedDate: "2026-12-14",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `Un aire acondicionado portátil enfría o calienta sin instalación fija: lo movés con ruedas y sacás una manguera por la ventana. Te mostramos cuál conviene según tu ambiente, comparando los más vendidos de Argentina (Philco, BGH, Sansei, RCA, Surrey) por frigorías, ruido y precio real de MercadoLibre.`,
     quickPicks: [
-      { productMlaId: "MLA45423359", label: "El más vendido", labelColor: "green", tagline: "Philco PHP35HC7API: frío/calor, 3.010 frigorías, más de 1.200 opiniones" },
+      { productMlaId: "MLA45423359", label: "El más vendido", labelColor: "green", tagline: "Philco PHP35HC7API: frío/calor, 3.010 frigorías, más de 1.600 opiniones" },
       { productMlaId: "MLA61656125", label: "Marca con garantía", labelColor: "blue", tagline: "BGH BP35WCEW: frío/calor, service oficial y garantía en el país" },
-      { productMlaId: "MLA61382173", label: "El más económico", labelColor: "amber", tagline: "Sansei SAP26HC9AN: el precio más bajo de esta comparativa" },
-      { productMlaId: "MLA54689994", label: "El inteligente", labelColor: "purple", tagline: "Surrey Smart Wi-Fi: el único con control por app de esta comparativa" },
+      { productMlaId: "MLA61382173", label: "Para ambientes chicos", labelColor: "amber", tagline: "Sansei SAP26HC9AN: la menor capacidad de esta comparativa (2.279 fg)" },
+      { productMlaId: "MLA54689994", label: "El más económico", labelColor: "purple", tagline: "Surrey Smart Wi-Fi: hoy el precio más bajo, y el único con control por app" },
     ],
     intro: [
       `Un aire acondicionado portátil resuelve el calor (y en los frío/calor, también el frío del invierno) sin la obra de un split: es un equipo con ruedas que enfriás o calentás sacando una manguera de evacuación por una ventana. La primera decisión es cuántas **frigorías** necesitás según tu ambiente; la segunda, si querés **frío/calor** o solo frío, y si te interesa el control por **Wi-Fi**.`,
@@ -3049,8 +3049,8 @@ export const guides: Guide[] = [
       { type: "h2", title: `Los mejores aires acondicionados portátiles 2026`, id: "ranking" },
 
       { type: "h3", title: `1. Philco PHP35HC7API — el más vendido` },
-      { type: "product-card", productMlaId: "MLA45423359", label: "El más vendido", labelColor: "green", ranking: 1, description: `Frío/calor, 3.010 frigorías, con temporizador y filtro lavable. 4.7 estrellas en más de 1.200 calificaciones: el más elegido de esta comparativa.` },
-      { type: "p", content: `Si querés la opción más probada, es esta. El Philco PHP35HC7API es **frío/calor** con 3.010 frigorías, panel electrónico con pantalla digital, temporizador y filtro lavable, a alrededor de $630.000. Con más de 1.200 opiniones, es por lejos el que más respaldo de ventas tiene de esta comparativa.` },
+      { type: "product-card", productMlaId: "MLA45423359", label: "El más vendido", labelColor: "green", ranking: 1, description: `Frío/calor, 3.010 frigorías, con temporizador y filtro lavable. 4.7 estrellas en más de 1.600 calificaciones: el más elegido de esta comparativa.` },
+      { type: "p", content: `Si querés la opción más probada, es esta. El Philco PHP35HC7API es **frío/calor** con 3.010 frigorías, panel electrónico con pantalla digital, temporizador y filtro lavable, a alrededor de {{precio:MLA45423359:k}}. Con más de 1.600 opiniones, es por lejos el que más respaldo de ventas tiene de esta comparativa.` },
       { type: "p", content: `Lo honesto: el kit para fijarlo a la ventana no siempre queda del todo estable, según varias reseñas, y en instalaciones eléctricas viejas puede hacer falta reforzar el cableado (un comprador lo compara con instalar un split). Por precio y ventas, sigue siendo el punto de partida lógico.` },
       { type: "pull-quote", content: `"Es excelente! hace poco ruido, casi no molesta. Yo lo uso en calefacción y deshumidificador. Anda super bien. Muy recomendable."`, attribution: `Opinión verificada en MercadoLibre` },
 
@@ -3059,9 +3059,9 @@ export const guides: Guide[] = [
       { type: "p", content: `Si preferís una marca con garantía y service reconocido en Argentina, el BGH BP35WCEW es la opción. Es **frío/calor**, de instalación simple según las reseñas, y tiene el **rating más alto** de esta guía (4.8), a alrededor de $760.000. Un comprador reporta que enfrió un cuarto de 6x3,5 metros en media hora.` },
       { type: "p", content: `Contra honesta: como todo portátil, hace ruido, y varias reseñas coinciden en que el frío rinde bien para una habitación, no para un ambiente grande. La base de opiniones (137) es más chica que la del Philco, aunque sólida.` },
 
-      { type: "h3", title: `3. Sansei SAP26HC9AN — el más económico` },
-      { type: "product-card", productMlaId: "MLA61382173", label: "El más económico", labelColor: "amber", ranking: 3, description: `El precio más bajo de esta comparativa, frío/calor con 2.279 frigorías. 4.6 estrellas en más de 790 calificaciones.` },
-      { type: "p", content: `Si tu prioridad es el precio, el Sansei SAP26HC9AN es el más barato de esta guía por bastante margen, frío/calor con 2.279 frigorías, alrededor de {{precio:MLA61382173:k}}. Un punto a favor que confirma la ficha oficial del importador (Newsan): no requiere drenaje manual, se autoevapora, así que no tenés que estar vaciando un tanque de agua cada tanto. Enfría bien la zona frente a la salida de aire y tiene más de 790 opiniones de respaldo.` },
+      { type: "h3", title: `3. Sansei SAP26HC9AN — para ambientes chicos` },
+      { type: "product-card", productMlaId: "MLA61382173", label: "Para ambientes chicos", labelColor: "amber", ranking: 3, description: `La menor capacidad de esta comparativa (2.279 frigorías), frío/calor. 4.7 estrellas en más de 1.160 calificaciones.` },
+      { type: "p", content: `Si tu ambiente es chico, el Sansei SAP26HC9AN rinde bien: frío/calor con 2.279 frigorías (la menor capacidad de esta comparativa), alrededor de {{precio:MLA61382173:k}}. Un punto a favor que confirma la ficha oficial del importador (Newsan): no requiere drenaje manual, se autoevapora, así que no tenés que estar vaciando un tanque de agua cada tanto. Enfría bien la zona frente a la salida de aire y tiene más de 1.160 opiniones de respaldo.` },
       { type: "p", content: `Lo honesto: es de los más ruidosos de esta comparativa (una reseña lo compara con "un jumbo jet aterrizando"), la ficha declara 65 dB, y una reseña detallada marca que la función swing de las rejillas no siempre se abre sola pese a tenerla. Si el ruido no te importa demasiado y buscás el precio más bajo, cumple.` },
 
       { type: "h3", title: `4. RCA AAPR12XP — con deshumidificación` },
@@ -3076,11 +3076,11 @@ export const guides: Guide[] = [
 
       { type: "h2", title: `Tabla comparativa: por frigorías, extras y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Wi-Fi`, `Ideal para`], rows: [
-        [`[Sansei SAP26HC9AN](https://meli.la/2cghgHg)`, `{{precio:MLA61382173}}`, `Frío/Calor, 2.279 fg`, `No`, `El más económico`],
+        [`[Sansei SAP26HC9AN](https://meli.la/2cghgHg)`, `{{precio:MLA61382173}}`, `Frío/Calor, 2.279 fg`, `No`, `Para ambientes chicos`],
         [`[Philco PHP35HC7API](https://meli.la/1M4kNgw)`, `{{precio:MLA45423359}}`, `Frío/Calor, 3.010 fg`, `No`, `El más vendido y probado`],
         [`[BGH BP35WCEW](https://meli.la/1qEuMix)`, `{{precio:MLA61656125}}`, `Frío/Calor`, `No`, `Marca con garantía en el país`],
         [`[RCA AAPR12XP](https://meli.la/1GTgrki)`, `{{precio:MLA15183460}}`, `Frío/Calor, 3.010 fg`, `No`, `Con deshumidificación y ventilación`],
-        [`[Surrey Smart](https://meli.la/2uLXmbD)`, `{{precio:MLA54689994}}`, `Frío/Calor, 3.010 kcal/h`, `Sí`, `Control por app`],
+        [`[Surrey Smart](https://meli.la/2uLXmbD)`, `{{precio:MLA54689994}}`, `Frío/Calor, 3.010 kcal/h`, `Sí`, `El más económico + control por app`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu aire acondicionado portátil`, id: "como-elegir" },
@@ -3093,18 +3093,18 @@ export const guides: Guide[] = [
 
       { type: "h2", title: `Cuánto cuesta un aire acondicionado portátil en Argentina [julio 2026]`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA61382173:k}}:** el [Sansei SAP26HC9AN](https://meli.la/2cghgHg), el más económico (aunque ruidoso).`,
+        `**Alrededor de {{precio:MLA61382173:k}}:** el [Sansei SAP26HC9AN](https://meli.la/2cghgHg), la menor capacidad, ideal para ambientes chicos (aunque ruidoso).`,
         `**Alrededor de {{precio:MLA45423359:k}}:** el [Philco PHP35HC7API](https://meli.la/1M4kNgw), el más vendido y con más respaldo de opiniones.`,
         `**Alrededor de {{precio:MLA61656125:k}}:** el [BGH BP35WCEW](https://meli.la/1qEuMix), con garantía y service oficial en el país.`,
         `**Alrededor de {{precio:MLA15183460:k}}:** el [RCA AAPR12XP](https://meli.la/1GTgrki), con deshumidificación y ventilación aparte.`,
-        `**Alrededor de {{precio:MLA54689994:k}}:** el [Surrey Smart](https://meli.la/2uLXmbD), el más caro por sumar Wi-Fi y control por app.`,
+        `**Alrededor de {{precio:MLA54689994:k}}:** el [Surrey Smart](https://meli.la/2uLXmbD), hoy el más económico de esta comparativa, y el único con Wi-Fi y control por app.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál aire acondicionado portátil comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **Philco PHP35HC7API**: frío/calor, 3.010 frigorías y el más probado del mercado, con más de 1.200 opiniones. Si preferís una **marca con garantía** reconocida en el país, el **BGH BP35WCEW**. Si el **precio** es lo que más pesa, el **Sansei SAP26HC9AN**, aunque es de los más ruidosos. Si querés **deshumidificación y ventilación** extra, el **RCA AAPR12XP**. Y si te importa el **control por Wi-Fi**, el **Surrey Smart**. El error a evitar: comprar un portátil de pocas frigorías para un ambiente grande, o esperar que sea silencioso: ninguno lo es.` },
+      { type: "verdict", content: `Para la mayoría, el **Philco PHP35HC7API**: frío/calor, 3.010 frigorías y el más probado del mercado, con más de 1.600 opiniones. Si preferís una **marca con garantía** reconocida en el país, el **BGH BP35WCEW**. Si el **precio** es lo que más pesa, el **Surrey Smart**, que además suma Wi-Fi. Si tu **ambiente es chico**, el **Sansei SAP26HC9AN**, aunque es de los más ruidosos. Y si querés **deshumidificación y ventilación** extra, el **RCA AAPR12XP**. El error a evitar: comprar un portátil de pocas frigorías para un ambiente grande, o esperar que sea silencioso: ninguno lo es.` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor aire acondicionado portátil en Argentina?`, answer: `El más recomendable para la mayoría es un portátil frío/calor de unas 3.000 frigorías. Por ventas y opiniones, ese lugar lo ocupa el [Philco PHP35HC7API](https://meli.la/1M4kNgw): frío/calor, 3.010 frigorías y el más probado, con más de 1.200 calificaciones. Si preferís una marca con garantía en el país, el [BGH BP35WCEW](https://meli.la/1qEuMix); si el precio es tu prioridad, el [Sansei SAP26HC9AN](https://meli.la/2cghgHg).` },
+      { question: `¿Cuál es el mejor aire acondicionado portátil en Argentina?`, answer: `El más recomendable para la mayoría es un portátil frío/calor de unas 3.000 frigorías. Por ventas y opiniones, ese lugar lo ocupa el [Philco PHP35HC7API](https://meli.la/1M4kNgw): frío/calor, 3.010 frigorías y el más probado, con más de 1.600 calificaciones. Si preferís una marca con garantía en el país, el [BGH BP35WCEW](https://meli.la/1qEuMix); si el precio es tu prioridad, el [Surrey Smart](https://meli.la/2uLXmbD), que además suma Wi-Fi.` },
       { question: `¿Cuántas frigorías necesito para mi ambiente?`, answer: `Una regla práctica: calculá unas 100 frigorías por metro cuadrado. Los modelos de esta guía van de 2.279 a 3.010 frigorías, buenos para una habitación o un living chico a mediano. Para un ambiente grande, un solo portátil suele quedar corto.` },
       { question: `¿Un aire acondicionado portátil hace mucho ruido?`, answer: `Sí, todos hacen ruido: llevan el compresor adentro del mismo mueble, a diferencia de un split que lo tiene afuera. El nivel varía bastante entre modelos: el Sansei de esta guía es de los más ruidosos (65 dB declarados), mientras que otros tienen quejas menores.` },
       { question: `¿Necesita instalación fija como un split?`, answer: `No, es su ventaja principal: se mueve con ruedas y solo necesita sacar una manguera de evacuación por una ventana con el kit que incluye. No hace falta perforar paredes ni instalar una unidad externa.` },
@@ -3394,9 +3394,10 @@ export const guides: Guide[] = [
       { type: "h2", title: `Fija o motorizada: la primera decisión`, id: "fija-o-motorizada" },
       { type: "p", content: `Una cámara fija (tipo "bala") apunta a un solo ángulo: la entrada, el frente de la casa, la cochera. Cuesta menos y alcanza si sabés exactamente qué querés vigilar. Una motorizada (domo con PTZ, pan-tilt-zoom) gira desde la app y cubre un área mucho más amplia con un solo equipo; las mejores hacen seguimiento automático de personas.` },
       { type: "list", items: [
-        `Un ángulo fijo y bien definido (puerta, frente): alcanza una bala fija como la Gadnic SX37 de esta guía.`,
-        `Un patio, jardín o área amplia: conviene una motorizada como la Ezviz C8c o la Gadnic DM200W-Pro.`,
-        `Cubrir dos ángulos con un solo equipo: existe la opción de doble lente (ver la Geotek de la guía general).`,
+        `**La más económica:** la Gadnic SX37, bala fija, es la de menor precio de esta guía y la de más historial.`,
+        `**Fija de buena nitidez para un ángulo puntual** (puerta, frente): alcanza una bala fija como la Gadnic SX37.`,
+        `**Giratoria, para un patio, jardín o área amplia:** conviene una motorizada como la Ezviz C8c o la Gadnic DM200W-Pro. Para cubrir dos ángulos con un solo equipo existe además la opción de doble lente (ver la Geotek de la [guía general de cámaras](/guias/seguridad/camara-de-seguridad)).`,
+        `**Con batería y panel solar:** hoy no tenemos ninguna en este ranking (las tres cámaras de esta guía van enchufadas). Si necesitás una sin corriente cerca, por ahora no es el enfoque de esta comparativa.`,
       ]},
 
       { type: "h2", title: `Las mejores cámaras de seguridad exterior 2026`, id: "ranking" },
@@ -3450,6 +3451,7 @@ export const guides: Guide[] = [
       { question: `¿Conviene una cámara fija o motorizada para exterior?`, answer: `Una fija (bala) alcanza si sabés exactamente qué ángulo querés vigilar y cuesta menos. Una motorizada (domo) gira desde la app y cubre un área más amplia con un solo equipo, a mayor precio.` },
       { question: `¿Las cámaras de exterior necesitan buen Wi-Fi?`, answer: `Sí, como toda cámara Wi-Fi. La Gadnic SX37 y la Ezviz C8c de esta guía admiten también conexión por cable de red (RJ45), una alternativa real si el Wi-Fi donde se instala es débil; la Gadnic DM200W-Pro, según su ficha, depende solo del Wi-Fi.` },
       { question: `¿Vienen con memoria para grabar?`, answer: `No, ninguna de las tres. Sin una micro-SD comprada aparte, la cámara muestra en vivo pero no graba.` },
+      { question: `¿Necesitan enchufe cerca o andan a batería?`, answer: `Las tres cámaras de esta guía van enchufadas: necesitás un toma corriente cerca de donde las instalás. Ninguna trae batería ni panel solar. Si el punto donde querés instalar no tiene corriente cerca, es algo a resolver antes de comprar (alargue exterior o, si hace falta, buscar un modelo con batería, que no es el enfoque de este ranking).` },
       { question: `¿Vale la pena una cámara con pocas calificaciones pero mejores specs?`, answer: `Depende de cuánto priorices el historial. La Gadnic DM200W-Pro tiene la mejor resolución de esta guía (3MP) pero apenas 11 calificaciones; la SX37 y la C8c tienen mucho más recorrido de compradores reales.` },
     ],
     internalLinks: [
@@ -10444,6 +10446,10 @@ export const guides: Guide[] = [
         answer: `La mejor freidora de aire en Argentina hoy es la Atma FR248ABP de 8 litros, por su relación precio/capacidad y garantía local; la Peabody PE-AFD650N de 6.5L es la otra opción top para la mayoría de los hogares. Si el presupuesto no es una limitante, la Philips HD9270 o la Ninja Crispi dan mejores resultados de cocción.`,
       },
       {
+        question: `¿Cuál es la mejor freidora de aire?`,
+        answer: `Depende del tamaño del hogar y de cuánto cocinás, pero para la mayoría de 2 a 4 personas conviene una de 6 a 8 litros con control táctil y buen soporte técnico. En Argentina, la Atma FR248ABP de 8 litros es la que mejor balancea capacidad, precio y service hoy; si cocinás todos los días y priorizás cocción pareja, la Philips HD9270 rinde más pero cuesta más.`,
+      },
+      {
         question: `¿Vale la pena pagar más por Philips o Ninja?`,
         answer: `Si cocinás todos los días y querés resultados más parejos y consistentes, sí. La diferencia de calidad de cocción frente a marcas nacionales es real. Si cocinás dos o tres veces por semana y la freidora es para papas y nuggets, una Atma o Peabody alcanza.`,
       },
@@ -15183,6 +15189,7 @@ export const guides: Guide[] = [
     ogDescription:
       "Hawas Ice, Asad Intense, Khamrah Qahwa, Yara Candy. El ranking honesto basado en cantidad real de reseñas de compradores argentinos: no es opinión nuestra, son datos.",
     h1: "Los 10 perfumes árabes más vendidos en Argentina (2026)",
+    directAnswer: `El perfume árabe más vendido en Argentina es el **Rasasi Hawas Ice** (alrededor de {{precio:MLA29780185:k}}), con más de 9.100 reseñas verificadas en MercadoLibre, el de mayor volumen de compra real de todo el catálogo. Entre hombres, el más elegido es el **Lattafa Asad Intense**; en unisex, el **Khamrah Qahwa**; y para mujer, el **Yara Candy**.`,
     publishedDate: "2026-06-07",
     updatedDate: "2026-07-03",
     hasDisclosure: true,

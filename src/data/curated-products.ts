@@ -48701,8 +48701,7 @@ Ficha creada para la futura guía \`depiladora-laser\`. No está referenciada to
     id: "MLA45423359",
     title: "Aire Acondicionado PHP35HC7API Philco Portátil Frío/calor 3010 Frigorías Color Blanco",
     canonicalName: "Aire Acondicionado Portátil Philco PHP35HC7API",
-    price: 848550,
-    originalPrice: 720299,
+    price: 1080000,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_688759-MLA108598549291_032026-O.webp",
     images: [
@@ -48715,7 +48714,7 @@ Ficha creada para la futura guía \`depiladora-laser\`. No está referenciada to
     condition: "new",
     freeShipping: true,
     rating: 4.7,
-    reviewCount: 1232,
+    reviewCount: 1660,
     ratingBreakdown: { five: "81.75%", four: "13.18%", three: "2.89%", two: "0.64%", one: "1.53%" },
     pastelColor: "var(--pastel-verde)",
     visibility: "normal",
@@ -48736,16 +48735,16 @@ Ficha creada para la futura guía \`depiladora-laser\`. No está referenciada to
       { label: "Voltaje", value: "220V" },
     ],
     relatedProducts: ["MLA61656125", "MLA54689994"],
-    priceUpdated: "2026-07-17",
-    priceLastChecked: "2026-07-17",
-    priceStatus: "out_of_stock",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
+    priceStatus: "fresh",
     reviewsSampledAt: "2026-07-05",
-    description: "Aire acondicionado portátil Philco PHP35HC7API: 3.010 frigorías, frío/calor, con temporizador y filtro lavable. El más vendido y con más opiniones de esta comparativa (más de 1.200). Contra honesta: el sistema para fijarlo a la ventana no queda del todo firme según varios compradores.",
+    description: "Aire acondicionado portátil Philco PHP35HC7API: 3.010 frigorías, frío/calor, con temporizador y filtro lavable. El más vendido y con más opiniones de esta comparativa (más de 1.600). Contra honesta: el sistema para fijarlo a la ventana no queda del todo firme según varios compradores.",
     seoTitle: "Aire Acondicionado Philco PHP35HC7API: ¿vale la pena?",
     metaDescription: "Aire acondicionado portátil Philco PHP35HC7API: 3.010 frigorías, frío/calor, filtro lavable. Precio real, pros, contras y para quién conviene.",
     verdict: "El Philco PHP35HC7API sirve si querés un portátil frío/calor confiable, con el respaldo de ser el más vendido y valorado de esta comparativa, para un ambiente de tamaño medio. No sirve si tenés una instalación eléctrica vieja sin cables gruesos (varias reseñas piden reforzarla) o si buscás Wi-Fi: no lo tiene.",
     pros: [
-      "El más vendido y con más opiniones de esta comparativa (más de 1.200 calificaciones, 4.7 de promedio)",
+      "El más vendido y con más opiniones de esta comparativa (más de 1.600 calificaciones, 4.7 de promedio)",
       "Frío y calor en un solo equipo, con 3.010 frigorías",
       "Filtro lavable y función sueño para uso nocturno",
       "Panel electrónico con pantalla digital y temporizador",
@@ -48759,7 +48758,7 @@ Ficha creada para la futura guía \`depiladora-laser\`. No está referenciada to
     ],
     articleBody: `## Qué es y para quién
 
-El Philco PHP35HC7API es un aire acondicionado portátil frío/calor de 3.010 frigorías: un equipo con ruedas que enfría o calienta un ambiente sin instalación fija, solo con una manguera que sale por una ventana. Es el más vendido y mejor valorado de esta comparativa, con más de 1.200 calificaciones.
+El Philco PHP35HC7API es un aire acondicionado portátil frío/calor de 3.010 frigorías: un equipo con ruedas que enfría o calienta un ambiente sin instalación fija, solo con una manguera que sale por una ventana. Es el más vendido y mejor valorado de esta comparativa, con más de 1.600 calificaciones.
 
 ## Lo bueno
 
@@ -48784,7 +48783,7 @@ Comprá el Philco PHP35HC7API si querés un portátil frío/calor confiable para
     id: "MLA61656125",
     title: "Aire Acondicionado Bgh Bp35wcew Portátil Frío/calor",
     canonicalName: "Aire Acondicionado Portátil BGH BP35WCEW",
-    price: 759999,
+    price: 782899,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_940182-MLA99498239310_112025-O.webp",
     images: [
@@ -48797,7 +48796,7 @@ Comprá el Philco PHP35HC7API si querés un portátil frío/calor confiable para
     condition: "new",
     freeShipping: true,
     rating: 4.8,
-    reviewCount: 139,
+    reviewCount: 136,
     ratingBreakdown: { five: "83.21%", four: "12.41%", three: "2.19%", two: "1.46%", one: "0.73%" },
     pastelColor: "var(--pastel-azul)",
     visibility: "normal",
@@ -48812,11 +48811,11 @@ Comprá el Philco PHP35HC7API si querés un portátil frío/calor confiable para
       { label: "Garantía", value: "Oficial BGH en el país" },
     ],
     relatedProducts: ["MLA45423359", "MLA54689994"],
-    priceUpdated: "2026-07-15",
-    priceLastChecked: "2026-07-17",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-07-05",
-    description: "Aire acondicionado portátil BGH BP35WCEW: frío/calor, marca con garantía y service en el país. 4.8 de rating en 137 calificaciones. Contra honesta: como todo portátil, es ruidoso y el frío no alcanza para ambientes grandes.",
+    description: "Aire acondicionado portátil BGH BP35WCEW: frío/calor, marca con garantía y service en el país. 4.8 de rating en 136 calificaciones. Contra honesta: como todo portátil, es ruidoso y el frío no alcanza para ambientes grandes.",
     seoTitle: "Aire Acondicionado BGH BP35WCEW: opinión honesta",
     metaDescription: "Aire acondicionado portátil BGH BP35WCEW frío/calor: marca con garantía en el país. Precio real, pros, contras y para quién conviene.",
     verdict: "El BGH BP35WCEW sirve si preferís una marca con garantía y service reconocido en el país, para climatizar una habitación de tamaño chico a mediano. No sirve si necesitás enfriar un ambiente grande: varias reseñas coinciden en que el frío alcanza bien para un cuarto, no para un living amplio.",
@@ -48830,7 +48829,7 @@ Comprá el Philco PHP35HC7API si querés un portátil frío/calor confiable para
     cons: [
       "Es ruidoso, como la mayoría de los portátiles de este tipo (varias reseñas lo marcan)",
       "El frío no alcanza para espacios grandes, solo para una habitación",
-      "Base de opiniones más chica (137) que el Philco de esta guía",
+      "Base de opiniones más chica (136) que el Philco de esta guía",
       "Ficha sin frigorías publicadas: guiate por la potencia (3.500 W) y las reseñas de uso real",
     ],
     articleBody: `## Qué es y para quién
@@ -48859,7 +48858,7 @@ Comprá el BGH BP35WCEW si valorás la garantía y el service de una marca recon
     id: "MLA54689994",
     title: "Aire Acondicionado Portátil Smart Wi-Fi Surrey Frío Calor 3010 kcal/h",
     canonicalName: "Aire Acondicionado Portátil Smart Surrey Wi-Fi",
-    price: 746999,
+    price: 709999,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_982437-MLA99572210036_122025-O.webp",
     images: [
@@ -48871,8 +48870,8 @@ Comprá el BGH BP35WCEW si valorás la garantía y el service de una marca recon
     affiliateUrl: "https://meli.la/2uLXmbD",
     condition: "new",
     freeShipping: true,
-    rating: 4.5,
-    reviewCount: 53,
+    rating: 4.6,
+    reviewCount: 105,
     ratingBreakdown: { five: "75.51%", four: "16.33%", three: "2.04%", two: "0%", one: "6.12%" },
     pastelColor: "var(--pastel-violeta)",
     visibility: "normal",
@@ -48888,24 +48887,24 @@ Comprá el BGH BP35WCEW si valorás la garantía y el service de una marca recon
       { label: "Dimensiones", value: "41 x 30 x 69,5 cm (ancho x prof. x alto)" },
     ],
     relatedProducts: ["MLA45423359", "MLA61656125"],
-    priceUpdated: "2026-07-17",
-    priceLastChecked: "2026-07-17",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-07-05",
-    description: "Aire acondicionado portátil Surrey Smart Wi-Fi: frío/calor 3.010 kcal/h con control por app. El único con Wi-Fi de esta comparativa. Contra honesta: la base de opiniones todavía es chica (49) y el kit de ventana es, según una reseña, incómodo de instalar.",
+    description: "Aire acondicionado portátil Surrey Smart Wi-Fi: frío/calor 3.010 kcal/h con control por app, y hoy el más económico de esta comparativa. El único con Wi-Fi. Contra honesta: la base de opiniones sigue siendo más chica que la de Philco o Sansei, y el kit de ventana es, según una reseña, incómodo de instalar.",
     seoTitle: "Aire Acondicionado Surrey Smart Wi-Fi: ¿vale la pena?",
-    metaDescription: "Aire acondicionado portátil Surrey Smart Wi-Fi: frío/calor con control por app. Precio real, pros, contras y para quién conviene.",
-    verdict: "El Surrey Smart Wi-Fi sirve si querés controlar el equipo por app (prenderlo antes de llegar a casa, programarlo) y no te importa que sea una marca con menos historial de opiniones. No sirve si preferís la mayor base de reseñas posible antes de comprar: tiene bastantes menos calificaciones que el Philco o el BGH de esta guía.",
+    metaDescription: "Aire acondicionado portátil Surrey Smart Wi-Fi: frío/calor con control por app, el más económico. Precio real, pros, contras y para quién conviene.",
+    verdict: "El Surrey Smart Wi-Fi sirve si buscás el precio más bajo de esta comparativa y de paso querés controlar el equipo por app. No sirve si preferís la mayor base de reseñas posible antes de comprar: tiene menos calificaciones que el Philco o el Sansei de esta guía.",
     pros: [
-      "El único con Wi-Fi y control por app de esta comparativa",
+      "Hoy el más económico de esta comparativa",
+      "El único con Wi-Fi y control por app",
       "Frío/calor con buena potencia (3,5 kW en ambos modos)",
       "Práctico y fácil de mover, según las reseñas (útil todo el año, frío en verano y calor en invierno)",
       "Control remoto físico incluido además del control por app",
     ],
     cons: [
-      "Base de opiniones bastante más chica (49) que el Philco o el BGH de esta guía",
+      "Base de opiniones más chica (105) que el Philco o el Sansei de esta guía",
       "El kit de instalación en la ventana resulta incómodo según una reseña ('un garrón la parte del tubo')",
-      "Es más caro que las otras dos opciones de esta guía",
       "Al ser una marca con menos historial en el sitio, conviene confirmar el service disponible antes de comprar",
     ],
     articleBody: `## Qué es y para quién
@@ -48914,20 +48913,20 @@ El Surrey Smart Wi-Fi es un aire acondicionado portátil frío/calor con una dif
 
 ## Lo bueno
 
-Las reseñas lo describen como práctico y fácil de mover, y destacan que sirve todo el año: frío en verano, calor en invierno, en un galpón o en una habitación. La potencia (3,5 kW en frío y en calor) es de las más altas de esta comparativa. El Wi-Fi con control por app es el diferencial real frente al Philco y al BGH, que no lo tienen.
+Las reseñas lo describen como práctico y fácil de mover, y destacan que sirve todo el año: frío en verano, calor en invierno, en un galpón o en una habitación. La potencia (3,5 kW en frío y en calor) es de las más altas de esta comparativa. El Wi-Fi con control por app es el diferencial real frente al Philco y al BGH, que no lo tienen, y hoy además es el precio más bajo de los cinco.
 
 ## La contra real
 
-Es un producto más nuevo en el catálogo, con una base de opiniones bastante más chica (49) que el Philco (más de 1.200) o el BGH (137): el respaldo de ventas todavía se está construyendo. Una reseña detallada marca que el kit para instalar el tubo en la ventana es "un garrón", así que la instalación puede requerir más paciencia que en otros modelos. También es el más caro de los tres.
+Tiene una base de opiniones más chica (105) que el Philco (más de 1.600) o el Sansei (más de 1.160): el respaldo de ventas todavía es menor. Una reseña detallada marca que el kit para instalar el tubo en la ventana es "un garrón", así que la instalación puede requerir más paciencia que en otros modelos.
 
 ## Para quién sí y para quién no
 
-Comprá el Surrey Smart Wi-Fi si el control por app te resulta un plus real (programar horarios, prenderlo a distancia) y no te molesta que tenga menos historial de opiniones que las otras dos marcas. No lo compres si preferís ir a lo más probado: para eso, el Philco PHP35HC7API de esta guía tiene muchas más calificaciones acumuladas.`,
+Comprá el Surrey Smart Wi-Fi si buscás el precio más bajo de esta comparativa y de paso querés el control por app (programar horarios, prenderlo a distancia). No lo compres si preferís ir a lo más probado: para eso, el Philco PHP35HC7API de esta guía tiene muchas más calificaciones acumuladas.`,
     faq: [
       { question: "¿Cómo funciona el control por Wi-Fi del Surrey Smart?", answer: "Se maneja desde una app en el celular, además del control remoto físico que incluye. Podés prenderlo o programarlo a distancia, algo que el Philco y el BGH de esta guía no ofrecen." },
       { question: "¿Es difícil de instalar?", answer: "La instalación general es como la de cualquier portátil (manguera por la ventana), pero una reseña puntual marca que el kit de fijación en la ventana resulta incómodo de ajustar." },
       { question: "¿Sirve para calefaccionar en invierno?", answer: "Sí, es frío/calor con 3,5 kW de potencia de calefacción, y las reseñas confirman que lo usan todo el año." },
-      { question: "¿Por qué tiene menos calificaciones que otras marcas?", answer: "Es un producto más nuevo en el catálogo dentro de esta categoría, así que su base de opiniones (49) todavía es chica comparada con marcas más establecidas como Philco o BGH. Eso no significa que sea peor, pero conviene saberlo antes de comprar." },
+      { question: "¿Por qué tiene menos calificaciones que otras marcas?", answer: "Es un producto con menos rotación en el catálogo que Philco o Sansei, así que su base de opiniones (105) todavía es más chica comparada con marcas más establecidas. Eso no significa que sea peor, y de hecho hoy es la opción más económica de la comparativa." },
     ],
   },
 
@@ -49635,8 +49634,7 @@ Estuche físico coleccionable con la portada oficial, un código para canjear la
     id: "MLA61382173",
     title: "Aire Acondicionado Portátil Sansei Frío/calor 2650w / 2279fg con Compresor",
     canonicalName: "Aire Acondicionado Portátil Sansei SAP26HC9AN",
-    price: 553999,
-    originalPrice: 762299,
+    price: 800000,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_637931-MLA96419959584_102025-O.webp",
     category: "Climatización",
@@ -49645,8 +49643,8 @@ Estuche físico coleccionable con la portada oficial, un código para canjear la
     affiliateUrl: "https://meli.la/2cghgHg",
     condition: "new",
     freeShipping: true,
-    rating: 4.6,
-    reviewCount: 798,
+    rating: 4.7,
+    reviewCount: 1162,
     ratingBreakdown: { five: "77.4%", four: "14.52%", three: "4.92%", two: "1.14%", one: "2.02%" },
     pastelColor: "var(--pastel-blue)",
     visibility: "normal",
@@ -49664,18 +49662,18 @@ Estuche físico coleccionable con la portada oficial, un código para canjear la
       { label: "Dimensiones", value: "36,9 x 35,8 x 71,3 cm" },
     ],
     relatedProducts: ["MLA45423359", "MLA61656125"],
-    priceUpdated: "2026-07-15",
-    priceLastChecked: "2026-07-17",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-07-06",
-    description: "Aire acondicionado portátil Sansei SAP26HC9AN: el más económico de esta comparativa, frío/calor con 2.279 frigorías. Contra honesta: es de los más ruidosos según las reseñas (65 dB declarados en ficha), y la función swing de las rejillas no siempre funciona sola.",
-    seoTitle: "Aire Acondicionado Sansei: el más barato, ¿rinde?",
-    metaDescription: "Aire acondicionado portátil Sansei SAP26HC9AN: el más económico, frío/calor. Precio real, pros, contras y para quién conviene.",
-    verdict: "El Sansei SAP26HC9AN sirve si tu prioridad es el precio más bajo de esta comparativa, para un ambiente chico a mediano. No sirve si el ruido es un problema para vos: varias reseñas lo describen como notablemente ruidoso, incluso en la velocidad mínima.",
+    description: "Aire acondicionado portátil Sansei SAP26HC9AN: la menor capacidad de esta comparativa (2.279 frigorías), ideal para un ambiente chico. Contra honesta: es de los más ruidosos según las reseñas (65 dB declarados en ficha), y la función swing de las rejillas no siempre funciona sola.",
+    seoTitle: "Aire Acondicionado Sansei SAP26HC9AN: opinión honesta",
+    metaDescription: "Aire acondicionado portátil Sansei SAP26HC9AN, para ambientes chicos: frío/calor. Precio real, pros, contras y para quién conviene.",
+    verdict: "El Sansei SAP26HC9AN sirve si tu ambiente es chico y no te importa el ruido: es la menor capacidad de esta comparativa (2.279 frigorías). No sirve si el ruido es un problema para vos: varias reseñas lo describen como notablemente ruidoso, incluso en la velocidad mínima.",
     pros: [
-      "El más económico de esta comparativa por bastante margen",
+      "Rinde bien en ambientes chicos, con 2.279 frigorías",
       "Enfría bien la zona frente a la salida de aire, según las reseñas",
-      "Frío/calor con más de 790 calificaciones de respaldo",
+      "Frío/calor con más de 1.160 calificaciones de respaldo",
       "Fácil de instalar, con control remoto incluido",
     ],
     cons: [
@@ -49686,11 +49684,11 @@ Estuche físico coleccionable con la portada oficial, un código para canjear la
     ],
     articleBody: `## Qué es y para quién
 
-El Sansei SAP26HC9AN es el aire acondicionado portátil más económico de esta comparativa: frío/calor con 2.279 frigorías, pensado para quien prioriza el precio sobre el resto de las prestaciones.
+El Sansei SAP26HC9AN es el aire acondicionado portátil de menor capacidad de esta comparativa: frío/calor con 2.279 frigorías, pensado para un ambiente chico.
 
 ## Lo bueno
 
-Por lejos, es la opción más barata de esta guía. Las reseñas confirman que enfría bien la zona directamente frente a la salida de aire, y viene con control remoto y panel digital con temporizador. Con más de 790 calificaciones, tiene un respaldo sólido pese a ser el más económico.
+Las reseñas confirman que enfría bien la zona directamente frente a la salida de aire, y viene con control remoto y panel digital con temporizador. Con más de 1.160 calificaciones, tiene un respaldo sólido.
 
 ## La contra real
 
@@ -49698,10 +49696,10 @@ El punto más repetido en las reseñas es el ruido: un comprador lo describe sin
 
 ## Para quién sí y para quién no
 
-Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usarlo en un ambiente chico, cerca de donde te sentás. No lo compres si el ruido te va a molestar (para dormir, por ejemplo) o si necesitás climatizar un ambiente grande: para eso, el Philco o el RCA de esta guía rinden mejor.`,
+Comprá el Sansei SAP26HC9AN si vas a usarlo en un ambiente chico, cerca de donde te sentás. No lo compres si el ruido te va a molestar (para dormir, por ejemplo) o si necesitás climatizar un ambiente grande: para eso, el Philco o el RCA de esta guía rinden mejor.`,
     faq: [
       { question: "¿El Sansei SAP26HC9AN es ruidoso?", answer: "Sí, es de los más ruidosos de esta comparativa según las reseñas, con 65 dB declarados en la ficha técnica. Si el ruido te preocupa, considerá otra opción de esta guía." },
-      { question: "¿Por qué es tan barato?", answer: "Tiene menos frigorías (2.279) que otros modelos de esta guía y no suma extras como Wi-Fi, lo que explica el precio más bajo." },
+      { question: "¿Para qué tamaño de ambiente conviene?", answer: "Tiene menos frigorías (2.279) que otros modelos de esta guía, así que rinde mejor en un ambiente chico, justo frente a la salida de aire." },
       { question: "¿La función swing funciona automáticamente?", answer: "Según una reseña detallada, no siempre: el botón se ilumina pero las rejillas no siempre se abren solas, hay que abrirlas manualmente. El manual indica que debería ser automático." },
       { question: "¿Para qué tamaño de ambiente rinde?", answer: "Rinde bien en la zona directamente frente a la salida de aire, en un espacio chico. Para ambientes de varios metros cuadrados, le cuesta más y conviene un modelo con más frigorías." },
     ],
@@ -49710,7 +49708,7 @@ Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usar
     id: "MLA15183460",
     title: "Aire acondicionado RCA portátil frío/calor 3200 frigorías blanco AAPR12XP",
     canonicalName: "Aire Acondicionado Portátil RCA AAPR12XP",
-    price: 871220,
+    price: 1159000,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_661243-MLA99944866105_112025-O.webp",
     images: [
@@ -49723,7 +49721,7 @@ Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usar
     condition: "new",
     freeShipping: true,
     rating: 4.5,
-    reviewCount: 45,
+    reviewCount: 46,
     ratingBreakdown: { five: "68.89%", four: "20%", three: "6.67%", two: "0%", one: "4.44%" },
     pastelColor: "var(--pastel-violeta)",
     visibility: "normal",
@@ -49741,14 +49739,14 @@ Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usar
       { label: "Panel de control", value: "Electrónico, con pantalla digital" },
     ],
     relatedProducts: ["MLA45423359", "MLA61382173"],
-    priceUpdated: "2026-07-06",
-    priceLastChecked: "2026-07-17",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-07-06",
-    description: "Aire acondicionado portátil RCA AAPR12XP: frío/calor con función deshumidificación y ventilación además de climatizar. Una reseña detallada da la regla práctica de 100 frigorías por m² para calcular qué necesitás. Contra honesta: todavía con pocas calificaciones (45).",
+    description: "Aire acondicionado portátil RCA AAPR12XP: frío/calor con función deshumidificación y ventilación además de climatizar. Una reseña detallada da la regla práctica de 100 frigorías por m² para calcular qué necesitás. Contra honesta: todavía con pocas calificaciones (46).",
     seoTitle: "Aire Acondicionado RCA AAPR12XP: opinión honesta",
     metaDescription: "Aire acondicionado portátil RCA AAPR12XP: frío/calor, deshumidificación y ventilación. Precio real, pros, contras y para quién conviene.",
-    verdict: "El RCA AAPR12XP sirve si además de frío/calor querés funciones de deshumidificación y ventilación en el mismo equipo, con una potencia sólida (3,5 kW). No sirve si preferís ir a lo más probado: todavía tiene pocas calificaciones (45) frente al Philco de esta guía.",
+    verdict: "El RCA AAPR12XP sirve si además de frío/calor querés funciones de deshumidificación y ventilación en el mismo equipo, con una potencia sólida (3,5 kW). No sirve si preferís ir a lo más probado: todavía tiene pocas calificaciones (46) frente al Philco de esta guía.",
     pros: [
       "Suma funciones de deshumidificación y ventilación, además de frío y calor",
       "Una reseña detallada explica el ciclo del compresor (5 min comprimiendo, 10 min solo ventilador silencioso) y da una regla práctica: 100 frigorías por m² de ambiente",
@@ -49756,7 +49754,7 @@ Comprá el Sansei SAP26HC9AN si tu prioridad es el precio más bajo y vas a usar
       "Fácil de instalar, según las reseñas",
     ],
     cons: [
-      "Base de opiniones chica (45 calificaciones) frente al Philco de esta guía (más de 1.200)",
+      "Base de opiniones chica (46 calificaciones) frente al Philco de esta guía (más de 1.600)",
       "Necesita la ventana a no más de 1 metro de distancia para enganchar la manguera",
       "Para ambientes más grandes que lo recomendado, una reseña avisa que puede quedar corto",
       "El título del vendedor dice 3.200 frigorías, pero la ficha técnica declara 3.010",
@@ -49771,7 +49769,7 @@ Una reseña muy detallada explica el funcionamiento real: el compresor trabaja u
 
 ## La contra real
 
-Es un producto con menos historial en esta categoría: solo 45 calificaciones, bastante menos que el Philco de esta guía. La instalación necesita que la ventana esté a un metro o menos de distancia para enganchar la manguera. Y hay una pequeña inconsistencia entre el título de venta (3.200 frigorías) y la ficha técnica (3.010 fg), así que guiate por el dato de la ficha.
+Es un producto con menos historial en esta categoría: solo 46 calificaciones, bastante menos que el Philco de esta guía. La instalación necesita que la ventana esté a un metro o menos de distancia para enganchar la manguera. Y hay una pequeña inconsistencia entre el título de venta (3.200 frigorías) y la ficha técnica (3.010 fg), así que guiate por el dato de la ficha.
 
 ## Para quién sí y para quién no
 
