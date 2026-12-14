@@ -2,6 +2,7 @@ import "server-only"; // candado: falla el build si un componente cliente import
 import type { CardProduct, Product } from "./types";
 import { curatedProducts } from "@/data/curated-products";
 import { normalizeSearch } from "./utils";
+import { analyzePriceHistory } from "./price-history";
 
 /**
  * Visibility helpers for product filtering across feeds, grids and related blocks.
@@ -31,6 +32,7 @@ export function getVisibleProducts(): Product[] {
  * en páginas server antes de pasar productos a ProductGrid: evita serializar
  * articleBody/faq/reviews de cada producto en el payload RSC del HTML. */
 export function toCardProduct(p: Product): CardProduct {
+  const priceHistory = analyzePriceHistory(p.id, p.price);
   return {
     id: p.id,
     title: p.title,
@@ -44,6 +46,13 @@ export function toCardProduct(p: Product): CardProduct {
     badge: p.badge,
     pastelColor: p.pastelColor,
     priceStatus: p.priceStatus,
+    rating: p.rating,
+    reviewCount: p.reviewCount,
+    soldQuantity: p.soldQuantity,
+    freeShipping: p.freeShipping,
+    brand: p.brand,
+    bestPrice: priceHistory?.verdict.tone === "good",
+    isExactMin: !!priceHistory && priceHistory.current <= priceHistory.min,
   };
 }
 
@@ -65,8 +74,10 @@ export function toFeedCard(p: Product): FeedCard {
  * Deterministic Fisher-Yates shuffle driven by a numeric seed.
  * Same seed → same order, so server render and client hydration agree
  * (no hydration mismatch) while still varying across page loads.
+ * Exportada para reusar la misma rotación determinística con otras listas
+ * (ej. guías destacadas de la home), no solo productos.
  */
-function seededShuffle<T>(input: T[], seed: number): T[] {
+export function seededShuffle<T>(input: T[], seed: number): T[] {
   const arr = [...input];
   let s = (seed >>> 0) || 1;
   const next = () => {
@@ -91,12 +102,15 @@ export function getRotatedVisibleProducts(seed: number): Product[] {
 }
 
 /**
- * A fresh rotation seed for the homepage. Impurity (randomness) is kept inside
- * this helper so server components that call it stay "pure" in render.
- * Generate it once per request on the server and pass it down as a prop.
+ * Rotation seed for the homepage, bucketed by a 15-minute time window instead
+ * of Math.random(). This keeps the seed (and therefore the render output)
+ * stable within an ISR revalidation window, so the homepage can be cached at
+ * the edge and still rotate products over time, instead of forcing a fresh
+ * dynamic render on every single request.
  */
 export function makeRotationSeed(): number {
-  return Math.floor(Math.random() * 0xffffffff);
+  const BUCKET_MS = 15 * 60 * 1000;
+  return Math.floor(Date.now() / BUCKET_MS);
 }
 
 /** Lookup a product by its MLA/MLAU id. Returns undefined if not found. */

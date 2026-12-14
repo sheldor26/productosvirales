@@ -3,13 +3,24 @@ import type { Metadata } from "next";
 import { HeroBanner } from "@/components/feed/HeroBanner";
 import { TrendingBar } from "@/components/feed/TrendingBar";
 import { HomeFeed } from "@/components/feed/HomeFeed";
+import { FeaturedGuides } from "@/components/feed/FeaturedGuides";
 import { ProductGrid } from "@/components/products/ProductGrid";
+import { RecentlyViewed } from "@/components/products/RecentlyViewed";
 import { PriceAlert } from "@/components/widgets/PriceAlert";
 import { HomeFAQ } from "@/components/feed/HomeFAQ";
-import { getRotatedVisibleProducts, makeRotationSeed, toFeedCard, toCardProduct } from "@/lib/products";
+import { SwitchBlock } from "@/components/feed/SwitchBlock";
+import { getRotatedVisibleProducts, makeRotationSeed, seededShuffle, toFeedCard, toCardProduct } from "@/lib/products";
+import { getPublishedGuides } from "@/data/guides";
 
-const baseMetadata: Metadata = {
-  title: "Productos Virales de MercadoLibre Argentina — Lo más trending",
+// Metadata estática (sin depender de `searchParams`): así la home entera
+// puede cachearse/prerenderizarse (ISR) en vez de renderizarse de cero en
+// cada visita. Las URLs de búsqueda (?q=...) usan la misma metadata; como el
+// canonical siempre apunta a la home sin query, Google no las trata como
+// contenido nuevo a indexar.
+export const metadata: Metadata = {
+  // `absolute`: con el sufijo del layout raíz este título llegaba a 79
+  // caracteres y la SERP lo cortaba a la mitad de la frase.
+  title: { absolute: "Productos Virales de MercadoLibre Argentina" },
   description:
     "Descubrí los productos más virales y trending de MercadoLibre Argentina. Ofertas, tendencias TikTok y lo que todos están comprando hoy.",
   alternates: {
@@ -28,46 +39,31 @@ const baseMetadata: Metadata = {
   },
 };
 
-export async function generateMetadata({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string }>;
-}): Promise<Metadata> {
-  const { q } = await searchParams;
-  const trimmed = q?.trim();
+// ISR: la home se regenera cada 10 minutos en vez de en cada visita, y se
+// sirve cacheada desde el edge de Vercel entre medio (ver makeRotationSeed).
+export const revalidate = 600;
 
-  if (trimmed) {
-    return {
-      title: `Resultados para "${trimmed}" | ProductosVirales`,
-      robots: { index: false, follow: true },
-      alternates: { canonical: "https://productosvirales.com.ar" },
-    };
-  }
-
-  return baseMetadata;
-}
-
-export default async function Home({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string }>;
-}) {
-  // Leemos la query en el servidor y se la pasamos a HomeFeed como prop.
-  // Esto mantiene la página dinámica y, sobre todo, permite que el feed se
-  // renderice completo en el SSR (antes quedaba vacío hasta hidratar, lo que
-  // causaba un salto de layout grande en mobile / CLS alto).
-  const { q } = await searchParams;
-  const initialQuery = q?.trim() || "";
-
-  // Semilla generada en el servidor en cada request. Rota qué productos se
-  // muestran (y en qué orden) para que la home no enseñe siempre los mismos.
-  // Se pasa a HomeFeed como prop para que SSR e hidratación usen el mismo orden.
+export default function Home() {
+  // Semilla por bucket de tiempo (no Math.random): mismo valor durante toda
+  // la ventana de revalidación, para que la página sea cacheable.
   const rotationSeed = makeRotationSeed();
   const rotated = getRotatedVisibleProducts(rotationSeed);
   // DTOs chicos: el catálogo se resuelve acá (server) y baja como prop, así
   // HomeFeed (client) no importa `curated-products` ni serializa productos enteros.
   const feedCards = rotated.map(toFeedCard);
-  const weeklyPopular = rotated.slice(0, 8).map(toCardProduct);
+  // Saltea los primeros 12 (la primera página del feed de arriba): antes esta
+  // sección repetía exactamente los mismos 8 productos que ya se veían al
+  // entrar, desperdiciando una segunda oportunidad de descubrimiento.
+  const weeklyPopular = rotated.slice(12, 20).map(toCardProduct);
+  // Guías destacadas: antes la home no tenía un solo link en el cuerpo hacia
+  // ninguna de las 284 guías (todo el link juice interno se iba al feed de
+  // productos). Rotamos entre las guías pilar con la misma semilla que el
+  // feed, así no hace falta curar una lista fija a mano ni tocar esto cada
+  // vez que se publica una guía nueva.
+  const featuredGuides = seededShuffle(
+    getPublishedGuides().filter((g) => g.pillar),
+    rotationSeed
+  ).slice(0, 6);
 
   return (
     <div className="max-w-[1200px] mx-auto px-4 md:px-6 py-5 md:py-8">
@@ -80,7 +76,7 @@ export default async function Home({
             "@type": "Organization",
             name: "ProductosVirales",
             url: "https://productosvirales.com.ar",
-            logo: "https://productosvirales.com.ar/opengraph-image.png",
+            logo: "https://productosvirales.com.ar/icon.png",
             description: "Curador de productos virales y trending de MercadoLibre Argentina",
             sameAs: [],
           }),
@@ -98,7 +94,9 @@ export default async function Home({
               "@type": "SearchAction",
               target: {
                 "@type": "EntryPoint",
-                urlTemplate: "https://productosvirales.com.ar/?q={search_term_string}",
+                // La home no lee searchParams (es estática); la búsqueda real
+                // vive en /buscar (hallazgo trio-auditor, 2026-11-07).
+                urlTemplate: "https://productosvirales.com.ar/buscar?q={search_term_string}",
               },
               "query-input": "required name=search_term_string",
             },
@@ -109,8 +107,24 @@ export default async function Home({
       <HeroBanner />
 
       <div className="mt-6 md:mt-8">
-        <Suspense>
-          <HomeFeed products={feedCards} initialQuery={initialQuery} />
+        <SwitchBlock variant="home" />
+      </div>
+
+      <div className="mt-6 md:mt-8">
+        {/* Se esconde sola en la primera visita (sin historial todavía) — no
+            hay salto de layout que evitar, a diferencia del feed de abajo. */}
+        <RecentlyViewed
+          title="Volviste — esto viste en este navegador"
+          subtitle="No en otros dispositivos ni cuentas: es solo lo que abriste acá."
+        />
+      </div>
+
+      <div className="mt-6 md:mt-8">
+        {/* Fallback con la misma forma que el feed real (grilla de skeletons,
+            no un contenedor vacío): evita el salto de layout mientras
+            HomeFeed (que lee useSearchParams) hidrata en el cliente. */}
+        <Suspense fallback={<ProductGrid products={[]} loading title="Todos los productos" />}>
+          <HomeFeed products={feedCards} />
         </Suspense>
       </div>
 
@@ -123,7 +137,12 @@ export default async function Home({
           products={weeklyPopular}
           title="Lo más buscado esta semana"
           subtitle="Ofertas que no podés dejar pasar"
+          priority={false}
         />
+      </div>
+
+      <div className="mt-10 md:mt-12">
+        <FeaturedGuides guides={featuredGuides} />
       </div>
 
       <div className="mt-12 md:mt-16">

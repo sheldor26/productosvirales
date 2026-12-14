@@ -4,19 +4,15 @@ import { getRelatedGuides } from "@/data/guides";
 import { guideHref } from "@/lib/guide-url";
 import { calcReadingTime } from "@/lib/reading-time";
 import { NewsletterForm } from "./NewsletterForm";
+import { getCategoryName } from "@/lib/category-labels";
 
 interface ArticleFooterProps {
   guide: Guide;
 }
 
-function formatCategory(slug: string): string {
-  return slug
-    .split("-")
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
-}
-
 function formatDate(iso: string): string {
+  // Las fechas del contenido son "YYYY-MM-DD" sin hora: new Date() las lee como
+  // medianoche UTC y, renderizadas en horario argentino (UTC-3), caian un dia antes.
   return new Date(iso).toLocaleDateString("es-AR", {
     day: "numeric",
     month: "long",
@@ -27,7 +23,7 @@ function formatDate(iso: string): string {
 
 export function ArticleFooter({ guide }: ArticleFooterProps) {
   const related = getRelatedGuides(guide, 4);
-  const categoryLabel = formatCategory(guide.category);
+  const categoryLabel = getCategoryName(guide.category);
   const hasUpdate = guide.updatedDate && guide.updatedDate !== guide.publishedDate;
 
   return (
@@ -57,9 +53,9 @@ export function ArticleFooter({ guide }: ArticleFooterProps) {
               Escrito por el Equipo de Productos Virales
             </p>
             <p className="mt-1 text-[14px] leading-relaxed text-[var(--text-secondary)]">
-              Analizamos el mercado argentino de {categoryLabel.toLowerCase()} desde 2024.
-              Probamos cada producto antes de recomendarlo y actualizamos precios y
-              disponibilidad semanalmente.
+              Curamos el mercado argentino de {categoryLabel.toLowerCase()} a partir de
+              reseñas reales de compradores y fichas técnicas del fabricante, y
+              verificamos precios y disponibilidad de forma constante.
             </p>
             <p className="mt-3 text-xs text-[var(--text-muted)]">
               Publicado: {formatDate(guide.publishedDate)}
@@ -134,6 +130,7 @@ export function ArticleFooter({ guide }: ArticleFooterProps) {
               <Link
                 key={g.slug}
                 href={guideHref(g)}
+                prefetch={false}
                 className="group block rounded-[6px] border p-3 md:p-4 transition-colors hover:bg-[var(--bg-secondary)]"
                 style={{ borderColor: "var(--border)" }}
               >

@@ -2,17 +2,20 @@
 
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
-import { useRouter } from "next/navigation";
-import { Menu, X, Sun, Moon, Search, ChevronDown } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Menu, Sun, Moon, Search, ChevronDown, Heart } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
 import { SearchInput } from "@/components/ui/SearchInput";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import { CATEGORY_NAV } from "@/data/category-nav";
+import { useSavedProducts } from "@/lib/use-saved-products";
+import { useHeaderHidden } from "@/lib/use-header-hidden";
 import { MobileNav } from "./MobileNav";
 
 const NAV_LINK_CLS =
   "px-3 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors rounded-lg hover:bg-[var(--bg-secondary)]";
+const NAV_LINK_ACTIVE_CLS = "text-[var(--text-primary)] bg-[var(--bg-secondary)]";
 
 const WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029Vb8OJXB6mYPIHG0M4a1t";
 
@@ -25,18 +28,34 @@ export function Header() {
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   const router = useRouter();
+  const pathname = usePathname();
+  const isCategoriaActive = pathname.startsWith("/categoria/");
+  const { ids: savedIds } = useSavedProducts();
 
   const handleSearch = (query: string) => {
     setSearchOpen(false);
-    router.push(`/?q=${encodeURIComponent(query)}`);
+    router.push(`/buscar?q=${encodeURIComponent(query)}`);
   };
 
   useEffect(() => {
     setMounted(true);
+  }, []);
+
+  useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // Header sticky fijo nunca le devuelve esos ~60px al contenido — en una
+  // guía larga (el formato estándar del sitio) compite todo el scroll con
+  // la barra de direcciones del navegador y con los CTAs fijos de abajo.
+  // Mismo patrón que MUI/Material ("Hide App Bar"): se esconde al bajar,
+  // reaparece al subir (useHeaderHidden, compartido con SiloNav.tsx en
+  // /guias para que se muevan juntos). No se esconde con el dropdown de
+  // categorías o el buscador abiertos (se vería cortado a mitad de
+  // interacción).
+  const hidden = useHeaderHidden(catOpen || searchOpen);
 
   // Cerrar el dropdown de categorías con Escape.
   useEffect(() => {
@@ -48,27 +67,49 @@ export function Header() {
     return () => window.removeEventListener("keydown", onKey);
   }, [catOpen]);
 
+  // Atajo global Cmd/Ctrl+K: abre el buscador desde cualquier parte del
+  // sitio sin tocar el mouse. Patrón estándar (GitHub, Linear, Vercel);
+  // ninguno de los dos navegadores mayoritarios tiene ese combo reservado
+  // para algo del browser mismo, así que preventDefault no rompe nada.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
     <>
       <header
         className={cn(
-          "sticky top-0 z-50 transition-all duration-200 border-b",
+          "sticky top-0 z-50 transition-all duration-200 border-b print:hidden",
+          hidden && "-translate-y-full",
           scrolled
-            ? "bg-[var(--bg-primary)]/80 backdrop-blur-xl border-[var(--border)]"
+            ? "header-scroll-blur bg-[var(--bg-primary)]/80 backdrop-blur-xl border-[var(--border)]"
             : "bg-[var(--bg-primary)] border-transparent"
         )}
       >
         <div className="max-w-[1200px] mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-14 md:h-16">
             {/* Mobile: hamburger */}
+            {/* El icono solo tiene tasa de descubrimiento mucho menor que
+                icono + etiqueta, y en mobile TODA la navegacion del sitio vive
+                detras de este boton. */}
             <button
-              className="md:hidden p-2 -ml-2 text-[var(--text-primary)] cursor-pointer"
+              className="md:hidden flex items-center gap-1 p-2 -ml-2 text-[var(--text-primary)] cursor-pointer"
               onClick={() => setMobileNavOpen(true)}
               aria-label="Menú"
               aria-expanded={mobileNavOpen}
               aria-haspopup="dialog"
             >
-              <Menu size={22} />
+              <Menu size={22} aria-hidden="true" />
+              {/* Abajo de 360px (telefonos viejos) vuelve a ser solo icono para
+                  no apretar el logo. El aria-label del boton cubre ese caso. */}
+              <span className="max-[359px]:hidden text-[13px] font-semibold">Menú</span>
             </button>
 
             {/* Logo */}
@@ -121,10 +162,18 @@ export function Header() {
 
             {/* Desktop nav */}
             <nav className="hidden md:flex items-center gap-1">
-              <Link href="/" className={NAV_LINK_CLS}>
+              <Link
+                href="/"
+                aria-current={pathname === "/" ? "page" : undefined}
+                className={cn(NAV_LINK_CLS, pathname === "/" && NAV_LINK_ACTIVE_CLS)}
+              >
                 Inicio
               </Link>
-              <Link href="/trending" className={NAV_LINK_CLS}>
+              <Link
+                href="/trending"
+                aria-current={pathname === "/trending" ? "page" : undefined}
+                className={cn(NAV_LINK_CLS, pathname === "/trending" && NAV_LINK_ACTIVE_CLS)}
+              >
                 Trending
               </Link>
 
@@ -151,7 +200,11 @@ export function Header() {
                   aria-haspopup="true"
                   aria-expanded={catOpen}
                   onClick={() => setCatOpen((v) => !v)}
-                  className={cn(NAV_LINK_CLS, "inline-flex items-center gap-1 cursor-pointer")}
+                  className={cn(
+                    NAV_LINK_CLS,
+                    "inline-flex items-center gap-1 cursor-pointer",
+                    isCategoriaActive && NAV_LINK_ACTIVE_CLS
+                  )}
                 >
                   Categorías
                   <ChevronDown
@@ -175,6 +228,7 @@ export function Header() {
                         <Link
                           key={c.slug}
                           href={`/categoria/${c.slug}`}
+                          prefetch={false}
                           onClick={() => setCatOpen(false)}
                           className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[var(--text-secondary)] hover:bg-[var(--bg-secondary)] hover:text-[var(--text-primary)] transition-colors"
                         >
@@ -187,7 +241,11 @@ export function Header() {
                 </div>
               </div>
 
-              <Link href="/guias" className={NAV_LINK_CLS}>
+              <Link
+                href="/guias"
+                aria-current={pathname.startsWith("/guias") ? "page" : undefined}
+                className={cn(NAV_LINK_CLS, pathname.startsWith("/guias") && NAV_LINK_ACTIVE_CLS)}
+              >
                 Guías
               </Link>
             </nav>
@@ -207,6 +265,20 @@ export function Header() {
                 Sumate a WhatsApp
               </a>
 
+              {/* Guardados: localStorage del visitante, sin cuentas */}
+              <Link
+                href="/guardados"
+                className="relative p-2 rounded-full hover:bg-[var(--bg-secondary)] transition-colors text-[var(--text-secondary)] cursor-pointer"
+                aria-label={`Tus guardados${savedIds.length > 0 ? ` (${savedIds.length})` : ""}`}
+              >
+                <Heart size={18} />
+                {savedIds.length > 0 && (
+                  <span className="absolute -top-0.5 -right-0.5 flex items-center justify-center min-w-[16px] h-4 px-1 rounded-full bg-[var(--color-discount)] text-white text-[9px] font-bold leading-none">
+                    {savedIds.length}
+                  </span>
+                )}
+              </Link>
+
               {/* Desktop search */}
               <div className="hidden md:block">
                 {searchOpen ? (
@@ -220,6 +292,7 @@ export function Header() {
                     onClick={() => setSearchOpen(true)}
                     className="p-2 rounded-full hover:bg-[var(--bg-secondary)] transition-colors text-[var(--text-secondary)] cursor-pointer"
                     aria-label="Buscar"
+                    title="Buscar (Ctrl/Cmd+K)"
                   >
                     <Search size={18} />
                   </button>

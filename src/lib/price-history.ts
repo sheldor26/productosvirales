@@ -25,11 +25,16 @@ export interface PriceChartData {
   current: number;
   /** Cuánto está el precio actual por encima del mínimo histórico, en %. */
   pctFromMin: number;
+  /** Promedio simple de los precios registrados (incluye el de hoy). */
+  avg: number;
+  /** Días reales entre el primer y el último punto — para no inventar un
+   * período fijo ("90 días") cuando el historial real todavía es más corto. */
+  rangeDays: number;
   verdict: { tone: PriceVerdictTone; text: string };
 }
 
-function shortDate(iso: string): string {
-  // "2026-06-06" -> "6 jun". Parseamos a mano para evitar corrimientos de zona horaria.
+/** "2026-06-06" -> "6 jun". Parseamos a mano para evitar corrimientos de zona horaria. */
+export function shortDate(iso: string): string {
   const [, m, d] = iso.split("-").map(Number);
   const meses = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   return `${d} ${meses[(m ?? 1) - 1]}`;
@@ -69,8 +74,23 @@ export function analyzePriceHistory(
   const current = points[points.length - 1].p;
   const pctFromMin = min > 0 ? Math.round(((current - min) / min) * 100) : 0;
 
+  // Chequeos REALES (sin contar el punto sintético de "hoy" que se agrega
+  // arriba). Con 1 solo, "hoy está en su mínimo histórico" es técnicamente
+  // cierto pero vacío de contenido: no hay nada para comparar. Esto es
+  // distinto de `rangeDays` (días transcurridos) — un producto con un único
+  // chequeo de hace 150 días tiene `rangeDays` grande pero sigue teniendo UN
+  // solo dato real; gatear solo por días no alcanzaba (caso real encontrado:
+  // MLA2631146943, 1 chequeo de hace ~5 meses, mismo precio hoy, mostraba el
+  // badge "mínimo histórico" igual).
+  const realCheckCount = raw.length;
+
   let verdict: PriceChartData["verdict"];
-  if (current <= min) {
+  if (realCheckCount < 2) {
+    verdict = {
+      tone: "neutral",
+      text: "Todavía no tenemos suficiente historial de precio de este producto para saber si hoy es un buen momento para comprar.",
+    };
+  } else if (current <= min) {
     verdict = {
       tone: "good",
       text: "Hoy está en su precio más bajo registrado. Buen momento para comprar.",
@@ -92,5 +112,14 @@ export function analyzePriceHistory(
     };
   }
 
-  return { points, min, max, minDate: minPoint.d, current, pctFromMin, verdict };
+  const avg = Math.round(prices.reduce((sum, p) => sum + p, 0) / prices.length);
+  const rangeDays = Math.max(
+    1,
+    Math.round(
+      (new Date(points[points.length - 1].d).getTime() - new Date(points[0].d).getTime()) /
+        (1000 * 60 * 60 * 24)
+    )
+  );
+
+  return { points, min, max, minDate: minPoint.d, current, pctFromMin, avg, rangeDays, verdict };
 }

@@ -32,6 +32,16 @@
 }
 
 :root {
+  /* Sin esto, Chrome/WebView Android con dark mode de sistema activo asume
+     que el sitio "no sabe" de temas y le aplica su propio algoritmo de
+     inversión de colores (Auto Dark Theme) sobre el tema claro renderizado
+     —fotos de producto y logos invertidos sin criterio—, justo en el link
+     que abren Threads/WhatsApp/Instagram en su navegador interno. Declarar
+     el esquema real por tema (ver [data-theme="dark"] abajo) le avisa al
+     navegador que el sitio ya maneja su propio claro/oscuro y desactiva esa
+     corrección forzada. */
+  color-scheme: light;
+
   --bg-primary: #ffffff;
   --bg-secondary: #f8f8f6;
   --text-primary: #111111;
@@ -48,11 +58,13 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
+
   --bg-primary: #0c0c18;
   --bg-secondary: #16162a;
   --text-primary: #e8e8ec;
   --text-secondary: #999999;
-  --text-muted: #555555;
+  --text-muted: #7a7a7a;
   --border: rgba(255, 255, 255, 0.09);
 
   --cta-bg: #ffffff;
@@ -68,6 +80,18 @@ body {
   color: var(--text-primary);
   font-family: var(--font-body), sans-serif;
   transition: background-color 0.2s, color 0.2s;
+}
+
+/* Los links de ancla del índice de guías (TableOfContents.tsx) y de las
+   secciones (#id en HeadingAnchorButton.tsx) saltaban de golpe al destino.
+   `prefers-reduced-motion` NO desactiva esto solo en todos los navegadores
+   (es la razón por la que cada animación de este archivo trae su propio
+   @media de reduce acá abajo, no algo que el browser resuelva solo). */
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -169,7 +193,7 @@ h1, h2, h3, h4, h5, h6 {
   content: "";
   position: absolute;
   top: 0;
-  left: -150%;
+  left: -30%;
   width: 60%;
   height: 100%;
   background: linear-gradient(
@@ -178,14 +202,19 @@ h1, h2, h3, h4, h5, h6 {
     rgba(255, 255, 255, 0.35) 50%,
     transparent 80%
   );
-  transform: skewX(-20deg);
+  /* transform en vez de animar `left`: composita por GPU en vez de forzar
+     layout en cada frame (Lighthouse: "animación no compuesta"). */
+  transform: skewX(-20deg) translateX(-100%);
   animation: cta-shimmer 3.2s ease-in-out infinite;
   pointer-events: none;
 }
 @keyframes cta-shimmer {
-  0% { left: -150%; }
-  60% { left: 150%; }
-  100% { left: 150%; }
+  0% { transform: skewX(-20deg) translateX(-100%); }
+  60% { transform: skewX(-20deg) translateX(300%); }
+  100% { transform: skewX(-20deg) translateX(300%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cta-shimmer::before { animation: none; }
 }
 
 /* Pulse para badge hot-deal */
@@ -195,6 +224,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 .pulse-badge {
   animation: pulse-badge 1.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse-badge { animation: none; }
 }
 
 /* Marquee infinito para trending pills */
@@ -211,6 +243,16 @@ h1, h2, h3, h4, h5, h6 {
 .marquee-wrapper:hover .marquee-track {
   animation-play-state: paused;
 }
+@media (prefers-reduced-motion: reduce) {
+  /* Sin loop automático, el track queda estático en translateX(0): la mitad
+     duplicada (ver TrendingPills.tsx) quedaría oculta e inalcanzable por
+     overflow-hidden. Se vuelve scroll horizontal manual en su lugar. */
+  .marquee-track { animation: none; }
+  .marquee-wrapper {
+    overflow-x: auto;
+    mask-image: none !important;
+  }
+}
 
 /* Ring animation para Bell de PriceAlert */
 @keyframes bell-ring {
@@ -223,6 +265,9 @@ h1, h2, h3, h4, h5, h6 {
 .bell-ring {
   transform-origin: 50% 15%;
   animation: bell-ring 1.2s ease-in-out 0.4s 2;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bell-ring { animation: none; }
 }
 
 /* ─── Reveal on scroll (replaces GSAP) ──────────────────────────────── */
@@ -256,6 +301,18 @@ h1, h2, h3, h4, h5, h6 {
   .hero-rise { animation: none; opacity: 1; transform: none; }
 }
 
+/* ─── Ficha de producto: reveal escalonado (replaces GSAP timeline) ──── */
+@keyframes detail-reveal {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.detail-reveal {
+  animation: detail-reveal 400ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-reveal { animation: none; opacity: 1; transform: none; }
+}
+
 /* ─── Newsletter popup (modal centrado) ─────────────────────────────── */
 @keyframes overlay-fade {
   from { opacity: 0; }
@@ -282,6 +339,24 @@ h1, h2, h3, h4, h5, h6 {
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
   }
+  /* Mismo patrón para el resto de los `backdrop-blur-*` del sitio que
+     blurean algo con transparencia real detrás (no todos: la mayoría de las
+     variantes de Badge.tsx usan color sólido, ahí backdrop-blur ya es
+     inofensivo porque no hay nada que blurear). */
+  .header-scroll-blur {
+    background: var(--bg-primary) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .card-save-btn-blur {
+    background: var(--bg-primary) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .viral-badge-blur {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
 }
 
 /* Bounce sutil para el icono TrendingUp */
@@ -291,4 +366,98 @@ h1, h2, h3, h4, h5, h6 {
 }
 .trend-bounce {
   animation: trend-bounce 2.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .trend-bounce { animation: none; }
+}
+
+/* Foco de teclado visible en todo el sitio (a11y). :focus-visible solo se
+   activa con navegación por teclado, no con click de mouse, así que no
+   agrega ruido visual a nadie que use el sitio normal. Nota: en elementos
+   muy cerca del borde de una tarjeta con overflow-hidden (ej. el corner de
+   una imagen), el anillo puede quedar parcialmente recortado por el
+   contenedor padre — no cubierto en esta pasada, es un caso puntual, no el
+   patrón general de navegación. */
+:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Impresión/guardar como PDF: texto negro sobre blanco (ahorra tinta y
+   garantiza contraste sin importar el tema claro/oscuro activo). Los
+   elementos fixed/sticky (header, CTAs flotantes, banner de newsletter) se
+   ocultan con print:hidden en cada componente en vez de acá. */
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+}
+
+/* Alto contraste (Windows "Temas de contraste" / Firefox HCM): forced-colors
+   fuerza box-shadow a `none` y colapsa bordes/fondos a la paleta del sistema,
+   así que los inputs que hoy marcan el foco solo con focus:ring (box-shadow)
+   o un cambio de color de borde (buscador, newsletter, alerta de precio)
+   quedan sin ningún indicador visible — falla WCAG 2.4.7 para ese segmento.
+   El !important es necesario porque esos mismos inputs usan focus:outline-none
+   de Tailwind, con más especificidad que el :focus-visible global de arriba. */
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid ButtonText !important;
+    outline-offset: 2px !important;
+  }
+}
+
+/* "Aumentar contraste" de macOS/iOS/Firefox/Chrome (prefers-contrast: more,
+   MDN: Baseline desde mayo 2022) — distinto de forced-colors (ronda 70, que
+   reemplaza TODA la paleta por colores del sistema en Windows): acá el
+   usuario sigue viendo la paleta del sitio, solo pide reforzarla. Los dos
+   tokens deliberadamente sutiles por estética (--text-muted, --border)
+   quedan débiles para ese caso — se refuerzan en los 4 scopes de tema que
+   ya existen arriba (claro, oscuro, editorial claro, editorial oscuro),
+   sin tocar ningún componente. */
+@media (prefers-contrast: more) {
+  :root {
+    --text-muted: #595959;
+    --border: #cccccc;
+  }
+  [data-theme="dark"] {
+    --text-muted: #a8a8a8;
+    --border: rgba(255, 255, 255, 0.3);
+  }
+  .editorial-article {
+    --text-muted: #3d3d3d;
+    --border: #b0b0a8;
+  }
+  [data-theme="dark"] .editorial-article {
+    --text-muted: #c9c0b2;
+    --border: #6b5d4f;
+  }
+}
+
+/* Entrada del toast de "guardado" (SavedToast.tsx) */
+@keyframes saved-toast-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.saved-toast-in {
+  animation: saved-toast-in 0.2s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .saved-toast-in { animation: none; }
+}
+
+/* Barra de progreso del aviso "seguinos en ML" (SeguirMlBanner.tsx): se
+   achica de izquierda a derecha durante los 6s que el aviso queda abierto,
+   mismo tiempo que su auto-hide en JS. */
+@keyframes seguir-ml-countdown {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+.seguir-ml-countdown {
+  animation: seguir-ml-countdown 6s linear forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .seguir-ml-countdown { animation: none; transform: scaleX(0); }
 }

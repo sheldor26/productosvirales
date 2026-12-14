@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { CATEGORY_NAV } from "@/data/category-nav";
 
 export function Footer() {
   return (
-    <footer className="border-t border-[var(--border)] bg-[var(--bg-primary)]">
+    <footer className="border-t border-[var(--border)] bg-[var(--bg-primary)] print:hidden">
       <div className="max-w-[1200px] mx-auto px-4 md:px-6 py-10 md:py-14">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {/* Brand */}
@@ -46,18 +47,17 @@ export function Footer() {
               Categorías
             </h4>
             <ul className="space-y-2">
-              {["Belleza", "Tech", "Hogar", "Gaming", "Audio", "Cocina"].map(
-                (cat) => (
-                  <li key={cat}>
-                    <Link
-                      href={`/categoria/${cat.toLowerCase()}`}
-                      className="text-sm text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
-                    >
-                      {cat}
-                    </Link>
-                  </li>
-                )
-              )}
+              {CATEGORY_NAV.map((cat) => (
+                <li key={cat.slug}>
+                  <Link
+                    href={`/categoria/${cat.slug}`}
+                    prefetch={false}
+                    className="text-sm text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
+                  >
+                    {cat.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -104,6 +104,14 @@ export function Footer() {
                   className="text-sm text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
                 >
                   Sobre nosotros
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/metodologia"
+                  className="text-sm text-[var(--text-muted)] hover:text-[var(--text-primary)] transition-colors"
+                >
+                  Metodología
                 </Link>
               </li>
               <li>

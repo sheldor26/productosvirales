@@ -74,7 +74,9 @@ jobs:
           node -e "
           const fs = require('fs');
           const src = fs.readFileSync('src/data/curated-products.ts', 'utf8');
-          const blocks = src.split(/\n  \{\n/).slice(1);
+          // Separa tambien las fichas 'const nombre: Product = {...}' extraidas
+          // antes del array (fix TS2590), si no quedan afuera de la lista de URLs.
+          const blocks = src.split(/\n(?:  \{|const \w+: Product = \{)\n/).slice(1);
           function get(block, prop) {
             const m = block.match(new RegExp('(?:^|\\\\n)\\\\s*' + prop + ':\\\\s*[\\'\"\`]([^\\'\"\`]*)[\\'\"\`]'));
             return m ? m[1] : '';
@@ -140,8 +142,23 @@ jobs:
         run: |
           node -e "
           const fs = require('fs');
+          // Bright Data devuelve el dataset como array JSON o como NDJSON (un
+          // objeto por linea), y cambia sin avisar: el 2026-08-07 paso de array
+          // a NDJSON y rompio este workflow en silencio durante 3 dias. Este
+          // parser acepta los dos formatos.
+          const leerDataset = (p) => {
+            const txt = fs.readFileSync(p, 'utf8').trim();
+            if (!txt) return [];
+            try {
+              const j = JSON.parse(txt);
+              return Array.isArray(j) ? j : [j];
+            } catch (e) {
+              return txt.split('\n').filter(Boolean).map((l) => JSON.parse(l));
+            }
+          };
           const all = JSON.parse(fs.readFileSync('/tmp/trigger-body.json', 'utf8')).map((x) => x.url);
-          const got = JSON.parse(fs.readFileSync('/tmp/dataset.json', 'utf8'));
+          const got = leerDataset('/tmp/dataset.json');
+          fs.writeFileSync('/tmp/dataset.json', JSON.stringify(got));
           const ok = new Set(got.filter((r) => !r.error && r.current_price?.value).map((r) => r.input?.url));
           const missing = all.filter((u) => !ok.has(u));
           fs.writeFileSync('/tmp/missing.json', JSON.stringify(missing));
@@ -185,8 +202,18 @@ jobs:
               echo "Reintento listo despues de $((i * 15))s aprox."
               node -e "
               const fs = require('fs');
-              const main = JSON.parse(fs.readFileSync('/tmp/dataset.json', 'utf8'));
-              const retry = JSON.parse(fs.readFileSync('/tmp/retry-dataset.json', 'utf8'));
+              const leerDataset = (p) => {
+                const txt = fs.readFileSync(p, 'utf8').trim();
+                if (!txt) return [];
+                try {
+                  const j = JSON.parse(txt);
+                  return Array.isArray(j) ? j : [j];
+                } catch (e) {
+                  return txt.split('\n').filter(Boolean).map((l) => JSON.parse(l));
+                }
+              };
+              const main = leerDataset('/tmp/dataset.json');
+              const retry = leerDataset('/tmp/retry-dataset.json');
               fs.writeFileSync('/tmp/dataset.json', JSON.stringify(main.concat(retry)));
               console.log('Combinados: ' + main.length + ' + ' + retry.length + ' = ' + (main.length + retry.length));
               "
@@ -200,32 +227,19 @@ jobs:
         if: steps.gate.outputs.skip != 'true'
         run: node scripts/apply-brightdata-prices.cjs /tmp/dataset.json --apply
 
-      # Solo al chat PRIVADO de Juan, nunca al canal publico (eso sigue
-      # siendo siempre a mano, ver scripts/telegram-price-drop.cjs). Si
-      # faltan los secrets todavia, cada notificacion individual falla
-      # pero el paso no rompe el job (ver notify-price-drops-telegram.cjs).
+      # Desactivado a pedido de Juan el 2026-09-18 (dejó de querer los avisos
+      # de bajas de precio por Telegram al chat privado). El script
+      # notify-price-drops-telegram.cjs queda intacto por si se reactiva:
+      # solo hay que sacar el "if: false" de abajo.
       - name: Avisar bajas de precio por Telegram (chat privado)
-        if: steps.gate.outputs.skip != 'true'
+        if: false
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/notify-price-drops-telegram.cjs
 
-      # Manda las bajas por EMAIL a los suscriptores con source='price-alert'.
-      # Si faltan los secrets (RESEND_API_KEY / DATABASE_URL / UNSUBSCRIBE_SECRET),
-      # el script no-opea sin romper (ver notify-price-drops-email.cjs).
-      - name: Avisar bajas de precio por email (suscriptores)
-        if: steps.gate.outputs.skip != 'true'
-        continue-on-error: true
-        env:
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
-          UNSUBSCRIBE_SECRET: ${{ secrets.UNSUBSCRIBE_SECRET }}
-          SITE_URL: https://productosvirales.com.ar
-        run: node scripts/notify-price-drops-email.cjs --send
-
       - name: Abrir Pull Request si hubo cambios
+        id: pr
         if: steps.gate.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -233,6 +247,7 @@ jobs:
           set -e
           if [ -z "$(git status --porcelain -- src/data/curated-products.ts docs/precios-sospechosos.md docs/cambios-de-stock.md src/data/price-history.json)" ]; then
             echo "Sin cambios de precio, casos sospechosos ni cambios de stock nuevos. No se abre PR."
+            echo "merged=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -267,5 +282,27 @@ jobs:
           Generado por el workflow .github/workflows/update-prices-brightdata.yml"
 
           echo "Auto-mergeando el PR..."
-          gh pr merge "$BRANCH" --merge --delete-branch || \
+          if gh pr merge "$BRANCH" --merge --delete-branch; then
+            echo "merged=true" >> "$GITHUB_OUTPUT"
+          else
             echo "No se pudo auto-mergear (revisar permisos/protecciones de rama); el PR queda abierto para mergear a mano."
+            echo "merged=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Manda las bajas por EMAIL a los suscriptores con source='price-alert'.
+      # SIEMPRE después de confirmar que el merge salió bien — antes este paso
+      # corría antes de abrir el PR, así que si el merge fallaba el email ya
+      # había salido avisando un precio que el sitio todavía no mostraba
+      # (hallazgo trio-auditor, 2026-11-07). Si faltan los secrets
+      # (RESEND_API_KEY / DATABASE_URL / UNSUBSCRIBE_SECRET), el script
+      # no-opea sin romper (ver notify-price-drops-email.cjs).
+      - name: Avisar bajas de precio por email (suscriptores)
+        if: steps.gate.outputs.skip != 'true' && steps.pr.outputs.merged == 'true'
+        continue-on-error: true
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          UNSUBSCRIBE_SECRET: ${{ secrets.UNSUBSCRIBE_SECRET }}
+          SITE_URL: https://productosvirales.com.ar
+        run: node scripts/notify-price-drops-email.cjs --send

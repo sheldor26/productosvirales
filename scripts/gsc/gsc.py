@@ -3,7 +3,7 @@
 
 Subcomandos:
     setup-check          Verifica el JSON, conecta y lista tus propiedades.
-    fetch                Baja queries, paginas y fechas de GOOGLE y guarda un snapshot.
+    fetch                Baja queries, paginas y fechas de GOOGLE y guarda un snapshot. --type web|image|video|news.
     fetch-bing           Baja queries, paginas y fechas de BING y guarda un snapshot.
     audit                Reporte de oportunidades a nivel PAGINA (cerca del top, CTR flojo, canibalizacion). Solo Google.
     oportunidades        Queries en distancia de gol (pos 5-15) + la pagina que las sirve. --match freidora para filtrar.
@@ -14,6 +14,8 @@ Subcomandos:
 Uso tipico:
     python scripts/gsc/gsc.py setup-check
     python scripts/gsc/gsc.py fetch                # corre esto seguido (ej. semanal)
+    python scripts/gsc/gsc.py fetch --type image    # Google Imagenes, inventario aparte
+    python scripts/gsc/gsc.py report --source google-image
     python scripts/gsc/gsc.py fetch-bing            # idem, para Bing Webmaster Tools
     python scripts/gsc/gsc.py audit
     python scripts/gsc/gsc.py report
@@ -160,8 +162,14 @@ def db() -> sqlite3.Connection:
 # ---------------------------------------------------------------------------
 # Descarga
 # ---------------------------------------------------------------------------
-def query_all(service, dimensions, start, end):
-    """Pagina la API hasta traer todas las filas para esas dimensiones."""
+def query_all(service, dimensions, start, end, search_type="web"):
+    """Pagina la API hasta traer todas las filas para esas dimensiones.
+
+    `search_type` es el bucket de busqueda: web, image, video o news. Son
+    inventarios SEPARADOS, no se suman ni se pisan. Durante mucho tiempo esta
+    funcion no mandaba el parametro y la API devuelve `web` por defecto, asi
+    que todos los snapshots viejos son solo web: Imagenes nunca se midio.
+    """
     rows = []
     start_row = 0
     while True:
@@ -172,6 +180,7 @@ def query_all(service, dimensions, start, end):
             "rowLimit": ROW_LIMIT,
             "startRow": start_row,
             "dataState": "all",
+            "type": search_type,
         }
         resp = (
             service.searchanalytics()
@@ -188,10 +197,14 @@ def query_all(service, dimensions, start, end):
 
 def cmd_fetch(args):
     service = get_service()
+    search_type = getattr(args, "type", "web")
+    # web sigue guardandose como 'google' para no romper los snapshots viejos
+    # ni los comandos que filtran por esa fuente (audit, alerts, oportunidades).
+    source = "google" if search_type == "web" else f"google-{search_type}"
     end = dt.date.today() - dt.timedelta(days=args.lag)
     start = end - dt.timedelta(days=args.days - 1)
     s, e = start.isoformat(), end.isoformat()
-    print(f"Bajando GSC de {s} a {e} ({args.days} dias)...")
+    print(f"Bajando GSC [{search_type}] de {s} a {e} ({args.days} dias)...")
 
     plans = {
         "query": ["query"],
@@ -204,14 +217,14 @@ def cmd_fetch(args):
     conn = db()
     cur = conn.cursor()
     cur.execute(
-        "INSERT INTO snapshots (fetched_at, range_start, range_end) VALUES (?,?,?)",
-        (dt.datetime.now().isoformat(timespec="seconds"), s, e),
+        "INSERT INTO snapshots (fetched_at, range_start, range_end, source) VALUES (?,?,?,?)",
+        (dt.datetime.now().isoformat(timespec="seconds"), s, e, source),
     )
     snap_id = cur.lastrowid
 
     totals = {}
     for dim_type, dims in plans.items():
-        rows = query_all(service, dims, s, e)
+        rows = query_all(service, dims, s, e, search_type)
         totals[dim_type] = len(rows)
         for r in rows:
             keys = r.get("keys", [])
@@ -232,14 +245,18 @@ def cmd_fetch(args):
         print(f"  {dim_type:12} {len(rows):>6} filas")
     conn.commit()
 
-    # CSV crudos por si queres abrirlos en Excel/Sheets
-    out_dir = config.EXPORTS_DIR / e
+    # CSV crudos por si queres abrirlos en Excel/Sheets. Cada bucket va a su
+    # propia carpeta para que un fetch de imagenes no pise los CSV de web.
+    out_dir = config.EXPORTS_DIR / (e if search_type == "web" else f"{e}-{search_type}")
     out_dir.mkdir(parents=True, exist_ok=True)
     for dim_type in plans:
         _export_csv(conn, snap_id, dim_type, out_dir / f"{dim_type}.csv")
     conn.close()
-    print(f"\nGuardado snapshot #{snap_id}. CSVs en {out_dir}")
-    print("Proximo paso:  python scripts/gsc/gsc.py audit")
+    print(f"\nGuardado snapshot #{snap_id} (fuente {source}). CSVs en {out_dir}")
+    if search_type == "web":
+        print("Proximo paso:  python scripts/gsc/gsc.py audit")
+    else:
+        print(f"Proximo paso:  python scripts/gsc/gsc.py report --source {source}")
 
 
 def _export_csv(conn, snap_id, dim_type, path):
@@ -677,6 +694,134 @@ def cmd_alerts(args):
 
 
 # ---------------------------------------------------------------------------
+# Query -> paginas: pivot inverso al de "report"/"audit".
+# ---------------------------------------------------------------------------
+def cmd_query_pages(args):
+    """Para una o mas queries exactas, que URLs base reciben impresiones.
+
+    Es el pivot inverso al de "report"/"audit" (que van pagina -> query):
+    sirve para revisar a mano una query puntual, incluso con pocas
+    impresiones (donde `audit` nunca la va a mostrar por no llegar a
+    MIN_IMPRESSIONS), o para chequear una lista de variantes de una sola
+    vez. `audit` seccion [3] ya hace este mismo pivot mirando TODO el sitio,
+    pero solo arriba de ese piso: esto es la version dirigida, sin piso,
+    para cuando ya tenes las queries que te interesan.
+
+    LIMITE DURO, no cosmetico: la API de GSC no reporta cada query
+    individual que recibio una pagina. Google aplica un umbral de privacidad
+    y omite las queries mas raras o identificables (ver la documentacion
+    oficial de Search Console sobre "queries filtradas por privacidad").
+    Consecuencia medida en este proyecto (snapshot #30, 27/6-24/7 2026):
+    una pagina con 3.111 impresiones reales (dimension "page") solo mostro
+    732 en la dimension "page_query" -> 24% de cobertura. No es un caso
+    raro: las 4 URLs del cluster de perfumes arabes midieron entre 24% y
+    50% de cobertura ese mismo dia.
+
+    Por eso cada fila de este reporte imprime su % de cobertura, y por eso
+    "no aparece ninguna otra URL compitiendo" se imprime como NO VERIFICABLE
+    (no como negativo/REFUTADA) cuando la cobertura es baja: la ausencia de
+    una URL competidora en el 24% de los datos que Google te deja ver no es
+    evidencia de que no exista en el 76% que no te muestra. El unico chequeo
+    que cierra el diagnostico con cobertura baja es manual: buscar la query
+    en incognito, sin sesion, y ver que URL muestra Google.
+
+    Quien lea "ninguna otra URL compite" en un output de este comando dentro
+    de 6 meses y no se acuerde de este limite, va a leerlo como un negativo
+    limpio. No lo es. Este docstring existe para que esa lectura no pase.
+    """
+    conn = db()
+    snap_id, s, e = latest_snapshot(conn)  # solo Google: Bing no tiene dim 'page_query'
+    print(f"=== QUERY -> PAGINAS (snapshot #{snap_id}, {s} a {e}) ===\n")
+    if args.breakdown:
+        print("(--breakdown: fragments # SIN colapsar a su URL base)\n")
+
+    # Total de impresiones por URL base (dim 'page') para el chequeo de cobertura.
+    page_totals = {}
+    for key1, impr in conn.execute(
+        "SELECT key1, impressions FROM metrics WHERE snapshot_id=? AND dim_type='page'",
+        (snap_id,),
+    ).fetchall():
+        base = canonical_gsc_url(key1)
+        page_totals[base] = page_totals.get(base, 0) + impr
+
+    # Suma de impresiones visibles por query, por URL base, para la misma
+    # cuenta de cobertura (cuanto de esa URL SI aparece en dim 'page_query').
+    pq_totals = {}
+    for key1, impr in conn.execute(
+        "SELECT key1, impressions FROM metrics WHERE snapshot_id=? AND dim_type='page_query'",
+        (snap_id,),
+    ).fetchall():
+        base = canonical_gsc_url(key1)
+        pq_totals[base] = pq_totals.get(base, 0) + impr
+
+    multi_url_queries = []  # para el resumen final si vinieron 2+ queries
+
+    for query in args.query:
+        rows = conn.execute(
+            "SELECT key1, clicks, impressions, position FROM metrics"
+            " WHERE snapshot_id=? AND dim_type='page_query' AND lower(key2)=lower(?)",
+            (snap_id, query),
+        ).fetchall()
+        print(f'"{query}"')
+        if not rows:
+            print("  Sin datos: 0 impresiones, o Google no reporta esta query individualmente"
+                  " (umbral de privacidad). No es lo mismo que 'nadie rankea para esto'.\n")
+            continue
+
+        if args.breakdown:
+            grouped = {}
+            for url, clicks, impr, pos in rows:
+                d = grouped.setdefault(url, {"clicks": 0.0, "impr": 0.0, "pos": pos})
+                d["clicks"] += clicks
+                d["impr"] += impr
+        else:
+            grouped = {}
+            for url, clicks, impr, pos in rows:
+                base = canonical_gsc_url(url)
+                d = grouped.setdefault(base, {"clicks": 0.0, "impr": 0.0, "pos_w": 0.0})
+                d["clicks"] += clicks
+                d["impr"] += impr
+                d["pos_w"] += pos * impr
+
+        table = []
+        for url, d in grouped.items():
+            pos = d["pos"] if args.breakdown else (d["pos_w"] / d["impr"] if d["impr"] else 0)
+            short = url.replace("https://productosvirales.com.ar", "")
+            base = url if args.breakdown else canonical_gsc_url(url)
+            covered = pq_totals.get(canonical_gsc_url(base), 0)
+            total = page_totals.get(canonical_gsc_url(base), 0)
+            coverage = f"{100*covered/total:.0f}%" if total else "?"
+            table.append((short, round(d["clicks"]), round(d["impr"]), round(pos, 1), coverage))
+        table.sort(key=lambda r: -r[2])
+        _fmt(table, ["url", "clicks", "impr", "pos", "cobertura_url"])
+
+        n_urls = len({canonical_gsc_url(u) for u, *_ in rows})
+        if n_urls >= 2:
+            print(f"  -> {n_urls} URLs base compiten por esta query.")
+            multi_url_queries.append((query, n_urls))
+        else:
+            min_cov = min(
+                (100 * pq_totals.get(canonical_gsc_url(u), 0) / page_totals.get(canonical_gsc_url(u), 1))
+                for u, *_ in rows
+            )
+            if min_cov < 50:
+                print(f"  -> 1 sola URL visible, pero cobertura de datos baja (~{min_cov:.0f}%)."
+                      " NO VERIFICABLE con esto solo: confirma a mano en incognito.")
+            else:
+                print("  -> 1 sola URL visible, con cobertura de datos razonable.")
+        print()
+
+    if len(args.query) > 1:
+        print("=== RESUMEN: queries con 2+ URLs base compitiendo ===")
+        if multi_url_queries:
+            _fmt(multi_url_queries, ["query", "n_urls"])
+        else:
+            print("  Ninguna de las queries pasadas tiene mas de una URL base compitiendo"
+                  " (sujeto a la cobertura de datos de cada una, ver arriba).")
+    conn.close()
+
+
+# ---------------------------------------------------------------------------
 # Utilidades
 # ---------------------------------------------------------------------------
 def cmd_setup_check(args):
@@ -729,6 +874,87 @@ def cmd_history(args):
 # ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Apariencia en busqueda (rich results)
+# ---------------------------------------------------------------------------
+def cmd_rich_results(args):
+    """Que rich results esta sirviendo Google, y en que URLs.
+
+    GOTCHA de la API: `searchAppearance` NO se puede combinar con otras
+    dimensiones en la misma consulta. Google obliga a un flujo de dos pasos:
+      1. pedir solo ["searchAppearance"] para saber que tipos existen
+      2. volver a pedir ["page"] filtrando por un tipo concreto
+    Por eso este comando hace dos llamadas y no una sola con dos dimensiones.
+
+    Para que sirve: confirma con DATO si el marcado Product/Offer/AggregateRating
+    de las guias esta siendo aceptado por Google o descartado en silencio. Si un
+    tipo no aparece en el paso 1, Google no lo esta sirviendo, y no tiene sentido
+    portar ese template a mas guias.
+    """
+    service = get_service()
+    end = dt.date.today() - dt.timedelta(days=args.lag)
+    start = end - dt.timedelta(days=args.days - 1)
+    s, e = start.isoformat(), end.isoformat()
+    print(f"Apariencia en busqueda de {s} a {e} ({args.days} dias)\n")
+
+    rows = query_all(service, ["searchAppearance"], s, e)
+    if not rows:
+        print("  (Google no reporta ningun tipo de apariencia en esta ventana)")
+        print("  Eso significa que NO esta sirviendo rich results para el sitio.")
+        return
+
+    tabla = []
+    for r in rows:
+        clicks = r.get("clicks", 0)
+        impr = r.get("impressions", 0)
+        ctr = (clicks / impr * 100) if impr else 0.0
+        tabla.append((r["keys"][0], clicks, impr, ctr, r.get("position", 0.0)))
+    tabla.sort(key=lambda x: -x[2])
+    print("[1] Tipos de apariencia que Google SI esta sirviendo")
+    _fmt(tabla, ["APARIENCIA", "CLICKS", "IMPR", "CTR%", "POS"])
+
+    if not args.tipo:
+        print("\n  Para ver que URLs traen un tipo:")
+        print(f"    gsc.py rich-results --tipo {tabla[0][0]}")
+        return
+
+    print(f"\n[2] URLs con apariencia {args.tipo}")
+    body_rows = []
+    start_row = 0
+    while True:
+        body = {
+            "startDate": s, "endDate": e,
+            "dimensions": ["page"],
+            "rowLimit": ROW_LIMIT, "startRow": start_row,
+            "dataState": "all", "type": "web",
+            "dimensionFilterGroups": [{
+                "filters": [{
+                    "dimension": "searchAppearance",
+                    "operator": "equals",
+                    "expression": args.tipo,
+                }]
+            }],
+        }
+        resp = service.searchanalytics().query(siteUrl=config.SITE_URL, body=body).execute()
+        batch = resp.get("rows", [])
+        body_rows.extend(batch)
+        if len(batch) < ROW_LIMIT:
+            break
+        start_row += ROW_LIMIT
+
+    if not body_rows:
+        print(f"  (ninguna URL con apariencia {args.tipo})")
+        return
+    det = []
+    for r in body_rows:
+        clicks = r.get("clicks", 0)
+        impr = r.get("impressions", 0)
+        ctr = (clicks / impr * 100) if impr else 0.0
+        det.append((canonical_gsc_url(r["keys"][0]), clicks, impr, ctr, r.get("position", 0.0)))
+    det.sort(key=lambda x: -x[2])
+    _fmt(det, ["URL", "CLICKS", "IMPR", "CTR%", "POS"], limit=args.top)
+
+
 def main():
     p = argparse.ArgumentParser(description="Lector y auditor de Google Search Console.")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -738,6 +964,9 @@ def main():
     f = sub.add_parser("fetch", help="baja y guarda un snapshot de Google")
     f.add_argument("--days", type=int, default=28, help="ventana de dias (default 28)")
     f.add_argument("--lag", type=int, default=2, help="dias de retraso de GSC (default 2)")
+    f.add_argument("--type", choices=["web", "image", "video", "news"], default="web",
+                   help="bucket de busqueda (default web). image son las fotos de las "
+                        "guias/fichas en Google Imagenes: inventario aparte, no se suma a web")
 
     sub.add_parser("fetch-bing", help="baja y guarda un snapshot de Bing Webmaster Tools")
 
@@ -755,11 +984,24 @@ def main():
 
     r = sub.add_parser("report", help="rinde por seccion / URL")
     r.add_argument("--section", help="filtrar: producto / guias / categoria / trending")
-    r.add_argument("--source", choices=["google", "bing"], default="google", help="fuente (default google)")
+    r.add_argument("--source", choices=["google", "google-image", "google-video", "google-news", "bing"],
+                   default="google", help="fuente (default google)")
     r.add_argument("--top", type=int, default=20)
 
     al = sub.add_parser("alerts", help="cambios fuertes vs snapshot anterior")
     al.add_argument("--top", type=int, default=25)
+
+    qp = sub.add_parser("query-pages", help="query -> que URLs aparecen (pivot inverso, para chequeo dirigido)")
+    qp.add_argument("query", nargs="+", help="una o mas queries exactas (comparacion sin importar mayusculas)")
+    qp.add_argument("--breakdown", action="store_true",
+                     help="mostrar fragments # sin colapsar a su URL base (default: colapsados)")
+
+    rr = sub.add_parser("rich-results",
+                        help="que rich results sirve Google (confirma si el schema Product/Offer se acepta)")
+    rr.add_argument("--days", type=int, default=28, help="ventana de dias (default 28)")
+    rr.add_argument("--lag", type=int, default=2, help="dias de retraso de GSC (default 2)")
+    rr.add_argument("--tipo", help="detallar URLs de un tipo (ej: PRODUCT_SNIPPETS)")
+    rr.add_argument("--top", type=int, default=25, help="cuantas URLs mostrar")
 
     sub.add_parser("history", help="lista los snapshots guardados")
 
@@ -772,6 +1014,8 @@ def main():
         "oportunidades": cmd_oportunidades,
         "report": cmd_report,
         "alerts": cmd_alerts,
+        "query-pages": cmd_query_pages,
+        "rich-results": cmd_rich_results,
         "history": cmd_history,
     }[args.cmd](args)
 

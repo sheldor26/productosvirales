@@ -18,7 +18,7 @@ export const categories: Category[] = [
     pastel: "var(--color-pastel-amber)",
     mlCategoryId: "MLA1574",
     h1: "Productos para el Hogar Virales",
-    description: "Organización, decoración, limpieza y electrodomésticos que todos quieren",
+    description: "Organización, decoración, limpieza y electrodomésticos que todos quieren: lo que rompe en MercadoLibre Argentina, comparado por precio y reseñas reales.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>En productos virales de hogar mostramos lo que está rompiendo en MercadoLibre Argentina: organizadores que te ordenan la cocina o el placard, accesorios de limpieza inteligente, electrodomésticos compactos para espacios chicos y decoración que aparece todo el tiempo en TikTok. La mayoría resuelve un problema cotidiano concreto (el cajón que explota, el baño sin espacio, el polvo imposible) de una forma que se ve simple una vez que la descubrís.</p>
@@ -42,7 +42,7 @@ export const categories: Category[] = [
     pastel: "var(--color-pastel-coral)",
     mlCategoryId: "MLA1144",
     h1: "Productos de Cocina Virales",
-    description: "Utensilios, pavas, sartenes y electrodomésticos que son furor",
+    description: "Utensilios, pavas, sartenes y electrodomésticos que son furor: freidoras de aire, licuadoras portátiles y más, comparados por precio real de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Pavas eléctricas con control de temperatura, sartenes antiadherentes de cerámica o acero, freidoras de aire, licuadoras portátiles USB, gadgets para picar, pelar y cortar en segundos. TikTok convirtió la cocina en un laboratorio de gadgets: recetas virales que necesitan herramientas específicas (batidores de matcha, moldes para huevo, accesorios para pasta) llegan a MercadoLibre Argentina en pocas semanas.</p>
@@ -60,13 +60,28 @@ export const categories: Category[] = [
     `,
   },
   {
+    slug: "musica",
+    name: "Música",
+    icon: "Music",
+    pastel: "var(--color-pastel-purple)",
+    mlCategoryId: "MLA1182",
+    h1: "Instrumentos Musicales",
+    description: "Guitarras, teclados y equipos para el que empieza a tocar: desde marcas genéricas de entrada hasta Fender, Gibson y Yamaha, comparados por precio real.",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Instrumentos de entrada para el que arranca: guitarras criollas, electroacústicas y eléctricas, controladores de DJ y los accesorios que hacen falta para poder tocar de verdad. La mayoría de lo que se vende son marcas genéricas de entrada, más baratas y con la góndola más completa. Pero las marcas internacionales sí están: Fender, Gibson, Gretsch y Yamaha se consiguen, solo que salen bastante más y no son las que más se venden. Acá comparamos las dos cosas: lo genérico y lo de marca.</p>
+      <h2>Lo que casi nadie te aclara</h2>
+      <p>Ningún instrumento de entrada viene completo. Una guitarra criolla necesita púas, funda y afinador; una eléctrica trae un amplificador que suele ser de juguete; un controlador de DJ no trae parlantes ni auriculares, y con celular necesita una fuente aparte. El precio de la publicación casi nunca es el precio de empezar a tocar.</p>
+    `,
+  },
+  {
     slug: "tech",
     name: "Tech",
     icon: "Smartphone",
     pastel: "var(--color-pastel-blue)",
     mlCategoryId: "MLA1051",
     h1: "Tecnología Viral",
-    description: "Proyectores, gadgets y tecnología que son tendencia",
+    description: "Proyectores, gadgets y tecnología que son tendencia: auriculares JBL y Xiaomi, cargadores magnéticos y accesorios, comparados por precio de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Proyectores portátiles tipo "astronauta" que son furor en habitaciones gamer, auriculares inalámbricos de marcas conocidas y alternativas económicas, cargadores magnéticos, hubs USB, lámparas LED con efectos, accesorios para celular y tablet. El mundo tech viral mezcla productos de marca (con garantía oficial en Argentina) y genéricos importados de calidad variable.</p>
@@ -89,7 +104,7 @@ export const categories: Category[] = [
     icon: "Gamepad2",
     pastel: "var(--color-pastel-blue)",
     h1: "Setup Gamer: lo mejor en MercadoLibre Argentina",
-    description: "Mouse, teclados, sillas, monitores y auriculares para armar tu setup",
+    description: "Mouse, teclados, sillas, monitores y auriculares para armar tu setup: Logitech, Razer y Redragon comparados por precio real de MercadoLibre Argentina.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Mouse y teclados gamer de Logitech, Redragon y Razer, monitores curvos de alta tasa de refresco (Samsung Odyssey, Xiaomi, Gigabyte), sillas ergonómicas (Alpina, Cougar, Corsair) y auriculares con sonido envolvente para competitivo. Es la categoría con más variedad de precio del sitio: desde un mouse de $26.000 hasta un monitor curvo de casi $1.000.000.</p>
@@ -112,7 +127,7 @@ export const categories: Category[] = [
     icon: "Headphones",
     pastel: "var(--color-pastel-blue)",
     h1: "Parlantes y Auriculares Virales",
-    description: "Parlantes portátiles JBL, auriculares Sony, Xiaomi y de estudio Audio-Technica",
+    description: "Parlantes portátiles JBL, auriculares Sony, Xiaomi y de estudio Audio-Technica, comparados por autonomía real, resistencia al agua y precio real.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Parlantes portátiles JBL (Go, Flip, Charge, Boombox) y alternativas como Stromberg y Xiaomi, auriculares inalámbricos deportivos y de uso diario (Sony, Xiaomi Redmi Buds, Samsung Galaxy Buds), y auriculares de estudio para monitoreo (Audio-Technica ATH-M series, Sennheiser HD 280 Pro). Cubre desde el parlante de mesa de luz hasta el auricular cerrado que usa un editor de audio.</p>
@@ -136,7 +151,7 @@ export const categories: Category[] = [
     pastel: "var(--color-pastel-pink)",
     mlCategoryId: "MLA1246",
     h1: "Productos de Belleza Virales",
-    description: "Skincare, masajeadores y cuidado personal que arrasan en redes",
+    description: "Skincare, masajeadores y cuidado personal que arrasan en redes: gua sha, LED masks y depiladoras IPL, comparados por precio real de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Masajeadores faciales (gua sha, rodillos de jade, lifting devices), herramientas de skincare (limpiadores ultrasónicos, LED masks), planchitas y secadores inteligentes, depiladoras IPL de hogar, accesorios para maquillaje. TikTok Argentina impulsa tendencias de K-beauty, rutinas minimalistas y devices que prometen resultados de consultorio en casa. Algunos funcionan, otros son puro marketing.</p>
@@ -159,7 +174,7 @@ export const categories: Category[] = [
     icon: "Thermometer",
     pastel: "var(--color-pastel-green)",
     h1: "Climatización Viral",
-    description: "Aires acondicionados, ventiladores de techo, estufas y termotanques",
+    description: "Aires acondicionados, ventiladores de techo, estufas eléctricas y a leña, y termotanques, comparados por frigorías, potencia real y precio de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Aires acondicionados portátiles para cuartos sin salida de aire fijo, ventiladores de techo de 3 y 4 palas, estufas eléctricas de bajo consumo, caloventores y termotanques eléctricos. Productos de temporada: la demanda de aires se dispara en verano y la de estufas y termotanques en invierno, así que los precios se mueven bastante según la época.</p>
@@ -182,7 +197,7 @@ export const categories: Category[] = [
     icon: "HeartPulse",
     pastel: "var(--color-pastel-purple)",
     h1: "Salud y Bienestar Viral",
-    description: "Balanzas digitales, masajeadores y productos para cuidar tu salud en casa",
+    description: "Balanzas digitales, masajeadores y productos para cuidar tu salud en casa, comparados por capacidad, intensidad ajustable y precio real de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Balanzas digitales de baño (simples y con análisis de composición corporal por Bluetooth), masajeadores cervicales, de pies y de cuerpo completo. Son productos que se compran una vez y se usan durante años, así que vale la pena elegir bien desde el principio.</p>
@@ -205,7 +220,7 @@ export const categories: Category[] = [
     icon: "Shield",
     pastel: "var(--color-pastel-blue)",
     h1: "Seguridad para el Hogar Viral",
-    description: "Cámaras de seguridad WiFi, interior y exterior, con y sin mensualidad",
+    description: "Cámaras de seguridad WiFi, interior y exterior, con y sin mensualidad, comparadas por almacenamiento, detección de movimiento y precio de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Cámaras de seguridad WiFi para interior y exterior, motorizadas (con seguimiento de movimiento) y fijas, individuales o en kits de varias unidades para cubrir toda la casa. La ventaja de esta generación es que graban en la nube o en microSD sin depender de una alarma con abono mensual.</p>
@@ -223,12 +238,35 @@ export const categories: Category[] = [
     `,
   },
   {
+    slug: "juguetes",
+    name: "Juguetes",
+    icon: "ToyBrick",
+    pastel: "var(--color-pastel-pink)",
+    h1: "Juguetes Virales para Regalar",
+    description: "Los juguetes que están pegando fuerte en Argentina, por edad: bebés, niños, niñas y adolescentes, comparados por seguridad y precio real de MercadoLibre.",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Juguetes que hoy están vendiendo fuerte en MercadoLibre Argentina y aparecen seguido en redes: alfombras y gimnasios sensoriales para bebés, bloques magnéticos y cocinas de juguete para los más chicos, sets de construcción y autos a control remoto para la primaria, y coleccionables tipo blind-box, drones chicos y gadgets antiestrés para preadolescentes. Organizado por franja de edad, no por marca, porque es lo que más define si un juguete conviene o no.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Edad mínima recomendada:</strong> la ficha técnica de MercadoLibre suele declarar una edad mínima real, distinta a veces de lo que dice el título del vendedor. Priorizá siempre el dato de la ficha técnica.</li>
+        <li><strong>Certificado de seguridad del juguete:</strong> en Argentina los juguetes deben tener un número de certificado de seguridad (Resolución de Seguridad de Producto). Está declarado en la ficha técnica de la mayoría de las publicaciones serias.</li>
+        <li><strong>Piezas chicas:</strong> para menores de 3 años, evitá cualquier juguete con piezas desmontables chicas (riesgo de asfixia), aunque el vendedor no lo aclare.</li>
+        <li><strong>Licencia oficial vs genérico:</strong> en coleccionables tipo blind-box, muchas publicaciones no confirman ser mercadería oficialmente licenciada. Revisá el campo "Marca" de la ficha técnica, no solo el título.</li>
+      </ul>
+
+      <h2>Rangos de precios típicos</h2>
+      <p>Juguetes sensoriales para bebés: <strong>$6.000 a $25.000</strong>. Bloques de construcción y cocinas de juguete: <strong>$25.000 a $35.000</strong>. Sets LEGO con licencia: <strong>$60.000 a $150.000</strong> según la línea. Autos a control remoto: <strong>$25.000 a $45.000</strong>. Coleccionables blind-box: <strong>$6.000 a $10.000</strong> la unidad. Drones chicos con cámara: <strong>$40.000 a $60.000</strong>.</p>
+    `,
+  },
+  {
     slug: "coleccionables",
     name: "Coleccionables",
     icon: "Trophy",
     pastel: "var(--color-pastel-purple)",
     h1: "Coleccionables Virales",
-    description: "Figuritas, álbumes y objetos de colección que son furor en Argentina",
+    description: "Figuritas, álbumes y objetos de colección que son furor en Argentina, como los sobres oficiales del Mundial, comparados por precio real de MercadoLibre.",
     buyersGuide: `
       <h2>Qué vas a encontrar en esta categoría</h2>
       <p>Sobres y packs de figuritas oficiales (como los del álbum del Mundial), álbumes y accesorios para completarlos. Son productos de temporada: la demanda se dispara con cada evento grande y baja el resto del año.</p>
@@ -239,6 +277,146 @@ export const categories: Category[] = [
         <li><strong>Stock del vendedor:</strong> estos productos se agotan rápido en temporada alta; revisá que la publicación tenga stock real antes de pagar.</li>
         <li><strong>Precio por sobre:</strong> comparalo contra comprar sobres sueltos — los packs grandes no siempre salen más baratos.</li>
         <li><strong>Al azar:</strong> las figuritas vienen aleatorias, ningún pack garantiza cuáles te van a tocar.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "movilidad",
+    name: "Movilidad",
+    icon: "Bike",
+    pastel: "var(--color-pastel-blue)",
+    h1: "Movilidad Personal: Bicicletas, Monopatines y Scooters",
+    description: "Bicicletas, monopatines eléctricos y scooters para moverte por la ciudad, comparados con precio real de MercadoLibre",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Bicicletas rodado 29 tipo mountain bike y monopatines/scooters eléctricos, las dos categorías de movilidad personal con más demanda en MercadoLibre Argentina. Comparamos modelos reales por precio, respaldo de reseñas y componentes (frenos, cambios, cuadro), no por lo que dice el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Material del cuadro (bicicletas):</strong> acero es más pesado pero más barato; aluminio pesa menos pero cuesta más. La ficha técnica de MercadoLibre lo declara, no siempre coincide con lo que sugiere el título.</li>
+        <li><strong>Marca real del cambio de velocidades:</strong> varios títulos mencionan "Shimano" cuando solo una de las dos piezas (delantera o trasera) es de esa marca. Revisá siempre la ficha técnica completa.</li>
+        <li><strong>Peso máximo soportado:</strong> varía bastante entre modelos (115 a 125 kg en bicicletas). Confirmalo antes de comprar si estás cerca del límite.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por miles de compradores reales.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "hogar-jardin",
+    name: "Hogar y Jardín",
+    icon: "TreePine",
+    pastel: "var(--color-pastel-green)",
+    h1: "Hogar y Jardín: Organización, Exterior y Herramientas",
+    description: "Muebles de organización, artículos de pileta/verano, herramientas de jardín y eléctricas, comparados con precio real de MercadoLibre",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Muebles chicos de organización (zapateros, estanterías), artículos de pileta y verano, herramientas de jardín y herramientas eléctricas — todo lo que hace falta para equipar y mantener la casa y el patio. Comparamos productos reales de MercadoLibre Argentina por precio, respaldo de reseñas y specs verificadas, no por lo que promete el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Medidas reales:</strong> en muebles chicos y organizadores las fotos engañan con la escala. Leé siempre las dimensiones en la descripción antes de comprar.</li>
+        <li><strong>Material:</strong> para organizadores y muebles, fijate que sea metal/acero si va a cargar peso, o plástico ABS/PP si es liviano — evitar PVC barato que se rompe rápido.</li>
+        <li><strong>Potencia y batería (herramientas eléctricas):</strong> comparar Watts o Voltios reales de la ficha técnica, no solo el nombre del producto.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por cientos o miles de compradores reales.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "fitness",
+    name: "Fitness",
+    icon: "Dumbbell",
+    pastel: "var(--color-pastel-green)",
+    h1: "Fitness: Equipamiento para Entrenar en Casa",
+    description: "Mancuernas, bicicletas fijas y accesorios de entrenamiento, comparados con precio real de MercadoLibre",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Equipamiento para entrenar en casa sin depender del gimnasio: mancuernas fijas y ajustables, bicicletas fijas y accesorios de cardio. Comparamos productos reales de MercadoLibre Argentina por precio, respaldo de reseñas y specs verificadas, no por lo que promete el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Peso real declarado:</strong> en mancuernas rellenas de cemento, varios compradores reportan que el peso final no coincide exacto con lo anunciado. Es normal un margen chico, pero conviene saberlo antes.</li>
+        <li><strong>Ajustable vs fija:</strong> un kit ajustable ahorra espacio y sirve para progresar de a poco; una mancuerna fija rinde mejor en ejercicios intensos pero necesitás varios pares para cubrir todo el rango de peso.</li>
+        <li><strong>Peso máximo soportado (bicicletas fijas):</strong> varía bastante entre modelos. Confirmalo antes de comprar si estás cerca del límite declarado.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por cientos o miles de compradores reales.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "mascotas",
+    name: "Mascotas",
+    icon: "PawPrint",
+    pastel: "var(--color-pastel-amber)",
+    h1: "Mascotas: Productos para Perros y Gatos",
+    description: "Rascadores, accesorios y equipamiento para mascotas, comparados por material, estabilidad de la base y precio real de MercadoLibre Argentina.",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Productos pensados para perros y gatos: rascadores, torres y accesorios de estética e higiene. Comparamos publicaciones reales de MercadoLibre Argentina por precio, respaldo de reseñas y materiales declarados, no por lo que promete el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Material del rascador:</strong> sisal (cuerda trenzada) dura más que cartón corrugado, pero cuesta más. El cartón se gasta rápido con un gato adulto que rasca fuerte.</li>
+        <li><strong>Estabilidad y peso de la base:</strong> los rascadores livianos se corren o se caen con gatos grandes. Revisá el peso declarado en la ficha, no solo el diseño.</li>
+        <li><strong>Tamaño real:</strong> las fotos engañan con la escala. Leé siempre las medidas en la descripción antes de comprar.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por cientos o miles de compradores reales.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "bebes",
+    name: "Bebés",
+    icon: "Baby",
+    pastel: "var(--color-pastel-pink)",
+    h1: "Bebés: Cochecitos, Corralitos y Paseo",
+    description: "Cochecitos, corralitos y artículos de paseo para bebés, comparados por peso máximo, certificación de seguridad y precio real de MercadoLibre Argentina.",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Cochecitos de paseo y corralitos, los dos artículos de mayor ticket en la etapa de bebé. Comparamos publicaciones reales de MercadoLibre Argentina por precio, respaldo de reseñas y specs de seguridad declaradas, no por lo que promete el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Peso máximo y edad recomendada:</strong> la ficha técnica de MercadoLibre suele declarar el dato real; confirmalo siempre ahí, no solo en el título.</li>
+        <li><strong>Sistema de plegado (cochecitos):</strong> un plegado de una sola mano importa mucho en el uso diario. Varios compradores lo mencionan en las reseñas cuando falla.</li>
+        <li><strong>Certificación de seguridad:</strong> revisá que la ficha declare normas de seguridad para el producto, sobre todo en corralitos con red o barrotes.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por cientos o miles de compradores reales, más relevante todavía en productos de seguridad de un bebé.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "equipaje-de-viaje",
+    name: "Viaje",
+    icon: "Luggage",
+    pastel: "var(--color-pastel-blue)",
+    h1: "Equipaje de Viaje: Artículo Personal y Carry On",
+    description: "Mochilas y valijas comparadas contra las medidas reales de Aerolíneas Argentinas, con precio real de MercadoLibre",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Mochilas y valijas pensadas para entrar como equipaje de mano, comparadas contra las dos medidas oficiales de Aerolíneas Argentinas: el "artículo personal" (40x30x15cm, gratis en toda tarifa) y el "carry on" (55x35x25cm, con cargo según tarifa desde mayo de 2026). Cruzamos la ficha técnica real de cada publicación contra esos límites, no el título de marketing del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>La profundidad, no solo el alto y el ancho:</strong> la mayoría de los productos "artículo personal" de MercadoLibre están pensados para el estándar europeo (Ryanair, 40x30x20cm), 5cm más profundos que lo que pide Aerolíneas Argentinas.</li>
+        <li><strong>Ficha técnica vs descripción del vendedor:</strong> en más de un producto, las medidas declaradas en la ficha técnica estructurada no coinciden con las de la descripción libre. Cuando difieren, usamos la ficha técnica como dato principal.</li>
+        <li><strong>Fuelles y expansiones:</strong> varias valijas y mochilas tienen un fuelle que suma volumen — y también centímetros que pueden sacarlas del límite permitido.</li>
+        <li><strong>Reseñas reales de viajes:</strong> buscá reseñas que mencionen específicamente el uso en avión, no solo la calidad general del producto.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: "oficina",
+    name: "Oficina",
+    icon: "Briefcase",
+    pastel: "var(--color-pastel-slate)",
+    h1: "Oficina: Sillas Ergonómicas y Mobiliario",
+    description: "Mobiliario de oficina y home office comparado por lo que importa: peso máximo soportado, ergonomía y respaldo de opiniones, con precio real de MercadoLibre.",
+    buyersGuide: `
+      <h2>Qué vas a encontrar en esta categoría</h2>
+      <p>Sillas ergonómicas de Circle Line, Alpina, Cougar y Dyvan para quien trabaja muchas horas sentado. Comparamos publicaciones reales de MercadoLibre Argentina por precio, peso máximo soportado y respaldo de reseñas, no por lo que promete el título del vendedor.</p>
+
+      <h2>Qué mirar antes de comprar</h2>
+      <ul>
+        <li><strong>Peso máximo soportado:</strong> la ficha técnica lo declara, pero conviene cruzarlo contra las reseñas reales cuando hay dudas; no siempre coincide con lo que dice el resumen de opiniones de la propia publicación.</li>
+        <li><strong>Altura máxima de la silla:</strong> un dato que casi nunca se destaca en la ficha técnica, pero que las reseñas de compradores altos sí confirman o desmienten.</li>
+        <li><strong>Apoyacabezas y apoyapiés:</strong> no todas las sillas los traen; si pasás muchas horas sentado, marcan la diferencia real en sesiones largas.</li>
+        <li><strong>Respaldo de reseñas:</strong> un rating alto con pocas opiniones no es lo mismo que un rating sostenido por cientos o miles de compradores reales.</li>
       </ul>
     `,
   },

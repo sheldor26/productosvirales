@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 
 interface NewsletterFormProps {
   // Ruta de origen (ej. la guía donde está el form), para guardar de dónde
@@ -9,6 +9,7 @@ interface NewsletterFormProps {
 }
 
 export function NewsletterForm({ source }: NewsletterFormProps = {}) {
+  const messageId = useId();
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "ok" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -29,13 +30,21 @@ export function NewsletterForm({ source }: NewsletterFormProps = {}) {
         setStatus("ok");
         setMessage("Listo. Te vamos a avisar cuando publiquemos algo nuevo.");
         setEmail("");
+        window.gtag?.("event", "newsletter_subscribe_success", {
+          page_path: window.location.pathname,
+        });
       } else {
         setStatus("error");
-        setMessage(data.error || "Hubo un error. Probá de nuevo.");
+        setMessage(
+          data.error ||
+            "No salió. Probá de nuevo en un rato; si sigue fallando, escribime a hola@productosvirales.com.ar."
+        );
       }
     } catch {
       setStatus("error");
-      setMessage("Hubo un error. Probá de nuevo.");
+      setMessage(
+        "No salió. Probá de nuevo en un rato; si sigue fallando, escribime a hola@productosvirales.com.ar."
+      );
     }
   }
 
@@ -44,12 +53,17 @@ export function NewsletterForm({ source }: NewsletterFormProps = {}) {
       <input
         type="email"
         required
+        autoComplete="email"
         aria-label="Email"
+        aria-describedby={message ? messageId : undefined}
+        aria-invalid={status === "error" ? true : undefined}
         placeholder="tu@email.com"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         disabled={status === "submitting"}
-        className="flex-1 px-4 py-2.5 text-sm rounded-[6px] border bg-[var(--bg-primary)] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:ring-2"
+        // text-base (16px) en mobile: iOS Safari hace zoom-in automático
+        // con font-size < 16px y no vuelve a alejar al cerrar el teclado.
+        className="flex-1 px-4 py-2.5 text-base md:text-sm rounded-[6px] border bg-[var(--bg-primary)] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none focus:ring-2"
         style={{ borderColor: "var(--border)" }}
       />
       <button
@@ -62,9 +76,10 @@ export function NewsletterForm({ source }: NewsletterFormProps = {}) {
       </button>
       {message && (
         <p
+          id={messageId}
+          role={status === "error" ? "alert" : "status"}
           className="sm:w-full text-xs mt-1"
           style={{ color: status === "ok" ? "var(--editorial-accent)" : "var(--text-muted)" }}
-          aria-live="polite"
         >
           {message}
         </p>

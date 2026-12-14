@@ -4,7 +4,7 @@ import { baseOpenGraph } from "@/lib/site-og";
 export const metadata: Metadata = {
   title: "Sobre nosotros",
   description:
-    "Somos ProductosVirales: un curador independiente de productos virales y trending de MercadoLibre Argentina. Conocé nuestra metodología, cómo ganamos dinero y por qué podés confiar en nuestras recomendaciones.",
+    "Curador independiente de productos virales de MercadoLibre Argentina: cómo ganamos dinero y por qué podés confiar en nuestras recomendaciones.",
   alternates: {
     canonical: "https://productosvirales.com.ar/sobre-nosotros",
   },
@@ -57,8 +57,10 @@ export default function SobreNosotrosPage() {
         Revisamos cientos de productos en MercadoLibre Argentina cada semana.
         Priorizamos los que cumplen tres criterios: (1) alta rotación de ventas
         en el marketplace, (2) buena calidad-precio comparada con alternativas,
-        y (3) vendedores con reputación sólida. Probamos muchos nosotros
-        mismos y escribimos sobre lo que funciona.
+        y (3) vendedores con reputación sólida. Cruzamos la ficha técnica
+        contra la web del fabricante, seguimos la evolución del precio y
+        leemos las reseñas reales de otros compradores antes de recomendar
+        algo.
       </p>
 
       <h2 className="text-xl font-bold text-[var(--text-primary)] mt-6">
@@ -102,7 +104,7 @@ export default function SobreNosotrosPage() {
         producto? Escribinos a{" "}
         <a
           href="mailto:hola@productosvirales.com.ar"
-          className="underline text-[var(--color-primary)]"
+          className="underline text-[var(--text-primary)]"
         >
           hola@productosvirales.com.ar
         </a>

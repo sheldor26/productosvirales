@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { X, Flame } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import { CATEGORY_NAV } from "@/data/category-nav";
+import { useScrollLock } from "@/lib/use-scroll-lock";
 
 const WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029Vb8OJXB6mYPIHG0M4a1t";
 
@@ -27,18 +29,41 @@ interface MobileNavProps {
   onClose: () => void;
 }
 
+const FOCUSABLE_SELECTOR =
+  'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
 export function MobileNav({ open, onClose }: MobileNavProps) {
+  const panelRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
+  const pathname = usePathname();
+  useScrollLock(open);
 
-  // Al abrir: recordar quién abrió y mover el foco al botón cerrar; Escape cierra.
+  // Al abrir: recordar quién abrió y mover el foco al botón cerrar; Escape cierra;
+  // Tab/Shift+Tab quedan atrapados dentro del panel (si no, tabular de más saca
+  // el foco al header de atrás, que sigue en el árbol aunque esté tapado).
   // Al cerrar: devolver el foco al elemento que lo abrió (el hamburguesa).
   useEffect(() => {
     if (open) {
       openerRef.current = document.activeElement as HTMLElement;
       closeRef.current?.focus();
       const onKey = (e: KeyboardEvent) => {
-        if (e.key === "Escape") onClose();
+        if (e.key === "Escape") {
+          onClose();
+          return;
+        }
+        if (e.key !== "Tab" || !panelRef.current) return;
+        const focusable = panelRef.current.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR);
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
       };
       window.addEventListener("keydown", onKey);
       return () => window.removeEventListener("keydown", onKey);
@@ -59,6 +84,7 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
 
       {/* Panel */}
       <div
+        ref={panelRef}
         role="dialog"
         aria-modal="true"
         aria-label="Menú de navegación"
@@ -98,14 +124,22 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
           <Link
             href="/"
             onClick={onClose}
-            className="block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]"
+            aria-current={pathname === "/" ? "page" : undefined}
+            className={cn(
+              "block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]",
+              pathname === "/" && "bg-[var(--bg-secondary)]"
+            )}
           >
             Inicio
           </Link>
           <Link
             href="/trending"
             onClick={onClose}
-            className="block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]"
+            aria-current={pathname === "/trending" ? "page" : undefined}
+            className={cn(
+              "block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]",
+              pathname === "/trending" && "bg-[var(--bg-secondary)]"
+            )}
           >
             Trending
           </Link>
@@ -118,12 +152,17 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
 
           {navCategories.map((cat) => {
             const Icon = cat.icon;
+            const active = pathname === cat.href;
             return (
               <Link
                 key={cat.slug}
                 href={cat.href}
                 onClick={onClose}
-                className="flex items-center gap-3 px-3 py-2.5 text-sm rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "flex items-center gap-3 px-3 py-2.5 text-sm rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]",
+                  active && "bg-[var(--bg-secondary)] text-[var(--text-primary)]"
+                )}
               >
                 <Icon size={16} style={cat.color ? { color: cat.color } : undefined} />
                 {cat.label}
@@ -135,7 +174,11 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
             <Link
               href="/guias"
               onClick={onClose}
-              className="block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]"
+              aria-current={pathname.startsWith("/guias") ? "page" : undefined}
+              className={cn(
+                "block px-3 py-2.5 text-sm font-medium rounded-lg hover:bg-[var(--bg-secondary)] text-[var(--text-primary)]",
+                pathname.startsWith("/guias") && "bg-[var(--bg-secondary)]"
+              )}
             >
               Guías
             </Link>

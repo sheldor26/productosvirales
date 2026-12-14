@@ -33,7 +33,7 @@ export function GuidePageView({ guide }: { guide: Guide }) {
     articleSection: guide.category,
     inLanguage: "es-AR",
     author: {
-      "@type": "Person",
+      "@type": "Organization",
       name: "Equipo ProductosVirales",
       url: "https://productosvirales.com.ar/sobre-nosotros",
     },
@@ -59,7 +59,7 @@ export function GuidePageView({ guide }: { guide: Guide }) {
           "@type": "FAQPage",
           mainEntity: guide.faq.map((item) => ({
             "@type": "Question",
-            name: item.question,
+            name: toPlainText(item.question),
             acceptedAnswer: {
               "@type": "Answer",
               text: toPlainText(item.answer),

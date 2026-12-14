@@ -1,22 +1,17 @@
 import Link from "next/link";
-import Image from "next/image";
-import type { Guide, GuideSection } from "@/lib/types";
+import type { Guide } from "@/lib/types";
 import { calcReadingTime } from "@/lib/reading-time";
 import { parseInlineLinks } from "@/lib/parse-inline-links";
 import { ShareButtons } from "@/components/widgets/ShareButtons";
+import { getCategoryName } from "@/lib/category-labels";
 
 interface ArticleHeaderProps {
   guide: Guide;
 }
 
-function formatCategory(slug: string): string {
-  return slug
-    .split("-")
-    .map((w) => w.toUpperCase())
-    .join(" ");
-}
-
 function formatDate(iso: string): string {
+  // Las fechas del contenido son "YYYY-MM-DD" sin hora: new Date() las lee como
+  // medianoche UTC y, renderizadas en horario argentino (UTC-3), caian un dia antes.
   return new Date(iso).toLocaleDateString("es-AR", {
     day: "numeric",
     month: "long",
@@ -25,49 +20,47 @@ function formatDate(iso: string): string {
   });
 }
 
-function extractHero(guide: Guide): GuideSection | null {
-  const first = guide.sections[0];
-  if (first && first.type === "image" && first.imageSize === "hero") return first;
-  return null;
-}
-
 export function ArticleHeader({ guide }: ArticleHeaderProps) {
-  const hero = extractHero(guide);
   const readingTime = calcReadingTime(guide);
   const standfirst = guide.standfirst || guide.intro[0];
-  const categoryLabel = formatCategory(guide.category);
+  const categoryLabel = getCategoryName(guide.category).toUpperCase();
   const hasUpdate = guide.updatedDate && guide.updatedDate !== guide.publishedDate;
 
   return (
     <header className="mb-8 md:mb-10">
-      {/* Breadcrumb */}
+      {/* Breadcrumb. En mobile es, junto al eyebrow, el único texto navegable
+          arriba del fold. Estaba en --text-muted (#999), que sobre blanco da
+          2,85:1 de contraste: por debajo del mínimo accesible. Subrayado
+          punteado para que se lea como link sin depender del hover, que en
+          celular no existe. */}
       <nav
         aria-label="Breadcrumb"
-        className="flex items-center gap-1.5 text-xs text-[var(--text-muted)] mb-5"
+        className="flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] mb-5"
       >
-        <Link href="/" className="hover:text-[var(--text-secondary)] transition-colors">
+        <Link href="/" className="hover:text-[var(--text-primary)] underline underline-offset-2 decoration-dotted decoration-[var(--text-muted)] transition-colors">
           Inicio
         </Link>
-        <span aria-hidden="true">→</span>
-        <Link
-          href="/guias"
-          className="hover:text-[var(--text-secondary)] transition-colors"
-        >
+        <span aria-hidden="true" className="text-[var(--text-muted)]">→</span>
+        <Link href="/guias" className="hover:text-[var(--text-primary)] underline underline-offset-2 decoration-dotted decoration-[var(--text-muted)] transition-colors">
           Guías
         </Link>
       </nav>
 
-      {/* Eyebrow */}
-      <p
-        className="text-[11px] md:text-xs font-semibold tracking-[0.14em] mb-4"
-        style={{ color: "var(--editorial-accent)" }}
-      >
-        GUÍAS · {categoryLabel}
+      {/* Eyebrow. Es el único enlace interno arriba del fold además del
+          breadcrumb: manda al hub de guías, anclado en esta categoría. */}
+      <p className="text-[11px] md:text-xs font-semibold tracking-[0.14em] mb-4">
+        <Link
+          href={`/guias#cat-${guide.category}`}
+          className="hover:underline underline-offset-2"
+          style={{ color: "var(--editorial-accent)" }}
+        >
+          GUÍAS · {categoryLabel}
+        </Link>
       </p>
 
       {/* H1 */}
       <h1
-        className="text-3xl md:text-5xl font-bold text-[var(--text-primary)] leading-[1.08] tracking-tight mb-5"
+        className="text-3xl md:text-5xl font-bold text-[var(--text-primary)] leading-[1.08] tracking-tight mb-5 text-balance"
         style={{ fontFamily: "var(--font-serif)" }}
       >
         {guide.h1}
@@ -75,7 +68,7 @@ export function ArticleHeader({ guide }: ArticleHeaderProps) {
 
       {/* Standfirst */}
       {standfirst && (
-        <p className="text-lg md:text-xl leading-[1.55] text-[var(--text-secondary)] mb-6 max-w-[640px]">
+        <p className="text-lg md:text-xl leading-[1.55] text-[var(--text-secondary)] mb-6 max-w-[640px] text-pretty">
           {parseInlineLinks(standfirst)}
         </p>
       )}
@@ -91,13 +84,16 @@ export function ArticleHeader({ guide }: ArticleHeaderProps) {
           PV
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[var(--text-muted)]">
-          <span className="text-[var(--text-secondary)] font-medium">
+          <Link
+            href="/sobre-nosotros"
+            className="text-[var(--text-secondary)] font-medium hover:underline underline-offset-2"
+          >
             Por Equipo productosvirales
-          </span>
+          </Link>
           <span aria-hidden="true" className="text-[var(--text-muted)]">
             ·
           </span>
-          <time dateTime={guide.publishedDate}>
+          <time dateTime={hasUpdate ? guide.updatedDate : guide.publishedDate}>
             {hasUpdate ? "Actualizado " : "Publicado "}
             {formatDate(hasUpdate ? guide.updatedDate : guide.publishedDate)}
           </time>
@@ -111,25 +107,18 @@ export function ArticleHeader({ guide }: ArticleHeaderProps) {
         </div>
       </div>
 
-      {/* Hero image (breakout) */}
-      {hero && hero.src && (
-        <figure className="editorial-hero-wrap mt-6 md:mt-8">
-          <div className="relative aspect-[1200/630] w-full overflow-hidden bg-[var(--bg-secondary)]">
-            <Image
-              src={hero.src}
-              alt={hero.alt || guide.h1}
-              fill
-              sizes="(max-width: 768px) 100vw, 1200px"
-              priority
-              className="object-contain"
-            />
-          </div>
-          {hero.alt && (
-            <figcaption className="px-4 md:px-6 mt-2 text-xs text-[var(--text-muted)] italic max-w-[640px]">
-              {hero.alt}
-            </figcaption>
-          )}
-        </figure>
+      {/* Disclosure de afiliados: antes era una caja con borde propia, una más
+          de 4-5 cajas apiladas antes del primer párrafo de contenido real
+          (hallazgo de la ronda de mejoras de UX). Una línea discreta acá,
+          justo debajo del byline, sigue siendo clara y visible arriba del
+          fold sin sumar otra caja. */}
+      {guide.hasDisclosure && (
+        <p className="pt-3 text-xs text-[var(--text-muted)] leading-relaxed">
+          Contiene enlaces de afiliado a MercadoLibre: si comprás a través de ellos, recibimos una comisión chica sin costo extra para vos.{" "}
+          <Link href="/metodologia" className="underline underline-offset-2 hover:text-[var(--text-secondary)]">
+            Cómo funciona
+          </Link>
+        </p>
       )}
     </header>
   );

@@ -18,7 +18,7 @@ export function PriceAlert({
   title = "Alertas de precio",
   subtitle = "Te avisamos de las bajas de precio más fuertes de la tienda. Las alertas por producto puntual, en camino.",
   ctaLabel = "Activar alerta",
-  doneLabel = "¡Alerta activada! Atentos a tu mail — te chiflamos las mejores bajas primero.",
+  doneLabel = "Listo. Te aviso por mail si aparece una baja de precio real.",
 }: PriceAlertProps = {}) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
@@ -54,6 +54,10 @@ export function PriceAlert({
         return;
       }
       setStatus("done");
+      window.gtag?.("event", "price_alert_success", {
+        page_path: window.location.pathname,
+        has_product: Boolean(productId),
+      });
     } catch {
       setErrorMsg("No pudimos guardar tu email. Probá de nuevo en un rato.");
       setStatus("error");
@@ -102,13 +106,17 @@ export function PriceAlert({
             <form onSubmit={handleSubmit} className="flex gap-2">
               <input
                 type="email"
+                autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="tu@email.com"
                 aria-label="Tu email"
                 required
                 disabled={status === "loading"}
-                className="flex-1 px-4 py-2.5 text-sm bg-[var(--bg-primary)] text-[var(--text-primary)] rounded-[var(--radius-pill)] border border-[var(--border)] outline-none focus:border-[var(--text-muted)] transition-colors placeholder:text-[var(--text-muted)] disabled:opacity-60"
+                // text-base (16px) en mobile: iOS Safari hace zoom-in
+                // automático con font-size < 16px y no vuelve a alejar al
+                // cerrar el teclado.
+                className="flex-1 px-4 py-2.5 text-base md:text-sm bg-[var(--bg-primary)] text-[var(--text-primary)] rounded-[var(--radius-pill)] border border-[var(--border)] outline-none focus:border-[var(--text-muted)] transition-colors placeholder:text-[var(--text-muted)] disabled:opacity-60"
               />
               <button
                 type="submit"

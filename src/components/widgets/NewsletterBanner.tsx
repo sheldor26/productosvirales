@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 
 // Captación de emails. Banner NO bloqueante abajo a la derecha (mobile: barra
 // abajo, por encima de la sticky de compra). NO tapa el contenido ni los botones
@@ -16,27 +16,59 @@ const STORAGE_KEY = "pv_newsletter_banner"; // valor: "dismissed" | "subscribed"
 const TRIGGER_SCROLL_RATIO = 0.6;
 
 export function NewsletterBanner() {
+  const messageId = useId();
   const [show, setShow] = useState(false);
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "ok" | "error">("idle");
   const [message, setMessage] = useState("");
 
   useEffect(() => {
-    // Si ya lo descartó o ya se suscribió, ni enganchamos el scroll.
-    if (localStorage.getItem(STORAGE_KEY)) return;
+    // Si ya lo descartó o ya se suscribió, ni enganchamos el scroll. En
+    // modo privado (Safari viejo) hasta acceder a `localStorage` puede
+    // tirar una excepción — si pasa, seguimos de largo: peor caso, se
+    // vuelve a mostrar el banner, no se rompe el resto del efecto.
+    let dismissedOrSubscribed = false;
+    try {
+      dismissedOrSubscribed = !!localStorage.getItem(STORAGE_KEY);
+    } catch {
+      // noop: tratamos el fallo de lectura como "no descartado todavía".
+    }
+    if (dismissedOrSubscribed) return;
 
-    const onScroll = () => {
+    // Las lecturas de geometría (scrollHeight, getBoundingClientRect) de más
+    // abajo fuerzan un recálculo de layout si corren sin atar a un frame —
+    // con rAF, como máximo se leen una vez por frame en vez de una vez por
+    // cada evento nativo de scroll (medido como "forced reflow" en Lighthouse).
+    let raf = 0;
+    const check = () => {
+      raf = 0;
       const scrolled = window.scrollY + window.innerHeight;
       const full = document.documentElement.scrollHeight;
       // Necesita recorrido real (guías largas) Y haber pasado el umbral de ratio.
       if (window.scrollY > 600 && full > 0 && scrolled / full >= TRIGGER_SCROLL_RATIO) {
+        // Las tarjetas "Seguinos en MercadoLibre" (SeguirMlCard.tsx) pueden
+        // vivir en varios puntos de una guía o ficha — si CUALQUIERA está en
+        // pantalla justo cuando se cumple este umbral, el newsletter la
+        // taparía. No nos perdemos el disparo: seguimos escuchando y se
+        // muestra apenas esa franja salga de la vista.
+        const seguirMlCards = document.querySelectorAll(".seguir-ml-card");
+        for (const card of seguirMlCards) {
+          const r = card.getBoundingClientRect();
+          if (r.top < window.innerHeight && r.bottom > 0) return;
+        }
         setShow(true);
         window.removeEventListener("scroll", onScroll);
       }
     };
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(check);
+    };
     window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll(); // por si carga ya scrolleado
-    return () => window.removeEventListener("scroll", onScroll);
+    check(); // por si carga ya scrolleado
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (raf) window.cancelAnimationFrame(raf);
+    };
   }, []);
 
   function dismiss() {
@@ -74,17 +106,25 @@ export function NewsletterBanner() {
         setStatus("ok");
         setMessage("Listo. Te escribo cuando tenga algo que valga la pena.");
         setEmail("");
+        window.gtag?.("event", "newsletter_subscribe_success", {
+          page_path: window.location.pathname,
+        });
         try {
           localStorage.setItem(STORAGE_KEY, "subscribed");
         } catch {}
         window.setTimeout(() => setShow(false), 3500);
       } else {
         setStatus("error");
-        setMessage(data.error || "Hubo un error. Probá de nuevo.");
+        setMessage(
+          data.error ||
+            "No salió. Probá de nuevo en un rato; si sigue fallando, escribime a hola@productosvirales.com.ar."
+        );
       }
     } catch {
       setStatus("error");
-      setMessage("Hubo un error. Probá de nuevo.");
+      setMessage(
+        "No salió. Probá de nuevo en un rato; si sigue fallando, escribime a hola@productosvirales.com.ar."
+      );
     }
   }
 
@@ -92,7 +132,7 @@ export function NewsletterBanner() {
 
   return (
     <div
-      className="newsletter-banner fixed z-40 left-3 right-3 bottom-[84px] sm:left-auto sm:right-5 sm:bottom-5 sm:w-[380px]"
+      className="newsletter-banner fixed z-40 left-3 right-3 bottom-[84px] sm:left-auto sm:right-5 sm:bottom-5 sm:w-[380px] print:hidden"
     >
       <div
         role="dialog"
@@ -108,7 +148,7 @@ export function NewsletterBanner() {
           type="button"
           onClick={dismiss}
           aria-label="Cerrar"
-          className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full text-xl leading-none opacity-60 transition-opacity hover:opacity-100"
+          className="absolute right-2 top-2 flex h-10 w-10 items-center justify-center rounded-full text-xl leading-none opacity-60 transition-opacity hover:opacity-100"
           style={{ color: "var(--text-muted)" }}
         >
           ×
@@ -129,12 +169,18 @@ export function NewsletterBanner() {
             <input
               type="email"
               required
+              autoComplete="email"
               aria-label="Email"
+              aria-describedby={message ? messageId : undefined}
+              aria-invalid={status === "error" ? true : undefined}
               placeholder="tu@email.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               disabled={status === "submitting" || status === "ok"}
-              className="w-full rounded-[12px] border px-4 py-3 text-sm focus:outline-none focus:ring-2"
+              // text-base (16px) en mobile: iOS Safari hace zoom-in
+              // automático con font-size < 16px y no vuelve a alejar al
+              // cerrar el teclado.
+              className="w-full rounded-[12px] border px-4 py-3 text-base md:text-sm focus:outline-none focus:ring-2"
               style={{
                 background: "var(--bg-primary)",
                 borderColor: "var(--border)",
@@ -153,9 +199,10 @@ export function NewsletterBanner() {
 
           {message && (
             <p
+              id={messageId}
+              role={status === "error" ? "alert" : "status"}
               className="mt-3 text-xs"
               style={{ color: status === "error" ? "var(--text-secondary)" : "var(--text-primary)" }}
-              aria-live="polite"
             >
               {message}
             </p>

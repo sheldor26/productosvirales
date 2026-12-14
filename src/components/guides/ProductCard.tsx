@@ -1,11 +1,17 @@
 import Link from "next/link";
-import { Package } from "lucide-react";
+import Image from "next/image";
+import { Package, TrendingDown } from "lucide-react";
 import type { GuideSection, LabelColor } from "@/lib/types";
 import { getProductById } from "@/lib/products";
-import { formatPrice } from "@/lib/utils";
-import { CouponBadge } from "@/components/products/CouponBadge";
+import { formatPrice, shouldShowSoldQuantity } from "@/lib/utils";
 import { injectLivePrices } from "@/lib/price-token";
-import { getPriceValidUntil, productHref } from "@/lib/product-url";
+import { AffiliateLink } from "@/components/affiliate/AffiliateLink";
+import { CouponBadge } from "@/components/products/CouponBadge";
+import { Badge } from "@/components/ui/Badge";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
+import { toPlainText } from "@/lib/parse-inline-links";
+import { getPriceValidUntil, productHref, productUrl } from "@/lib/product-url";
+import { analyzePriceHistory, shortDate } from "@/lib/price-history";
 import { Stars } from "./Stars";
 
 interface ProductCardProps {
@@ -42,7 +48,9 @@ function SchemaLd({ product }: { product: ReturnType<typeof getProductById> }) {
           "@type": "Product",
           name: product.canonicalName || product.title,
           image: product.image,
-          ...(product.description ? { description: product.description } : {}),
+          ...(product.description
+            ? { description: injectLivePrices(product.description) }
+            : {}),
           ...(product.brand
             ? { brand: { "@type": "Brand", name: product.brand } }
             : {}),
@@ -75,44 +83,11 @@ function SchemaLd({ product }: { product: ReturnType<typeof getProductById> }) {
               "@type": "Organization",
               name: "MercadoLibre Argentina",
             },
-            shippingDetails: {
-              "@type": "OfferShippingDetails",
-              shippingDestination: {
-                "@type": "DefinedRegion",
-                addressCountry: "AR",
-              },
-              deliveryTime: {
-                "@type": "ShippingDeliveryTime",
-                handlingTime: {
-                  "@type": "QuantitativeValue",
-                  minValue: 0,
-                  maxValue: 1,
-                  unitCode: "DAY",
-                },
-                transitTime: {
-                  "@type": "QuantitativeValue",
-                  minValue: 1,
-                  maxValue: 5,
-                  unitCode: "DAY",
-                },
-              },
-              ...(product.freeShipping && {
-                shippingRate: {
-                  "@type": "MonetaryAmount",
-                  value: "0",
-                  currency: "ARS",
-                },
-              }),
-            },
-            hasMerchantReturnPolicy: {
-              "@type": "MerchantReturnPolicy",
-              applicableCountry: "AR",
-              returnPolicyCategory:
-                "https://schema.org/MerchantReturnFiniteReturnWindow",
-              merchantReturnDays: 30,
-              returnMethod: "https://schema.org/ReturnByMail",
-              returnFees: "https://schema.org/FreeReturn",
-            },
+            // Sin `deliveryTime`/`hasMerchantReturnPolicy` fijo: el sitio es
+            // afiliado, no vendedor — no controla el plazo de entrega ni la
+            // devolución reales de cada publicación de ML (varían por
+            // vendedor), y ninguno de los dos se muestra en la tarjeta. Dato
+            // inventado, mismo fix que page.tsx de /producto/[slug].
           },
         }),
       }}
@@ -129,12 +104,27 @@ export function ProductCard({ section }: ProductCardProps) {
   const palette = LABEL_STYLES[color];
   const labelText = section.label || (section.ranking ? `#${section.ranking}` : null);
   const variant = section.variant || "default";
+  // La tarjeta N.º 1 del ranking se destaca con un borde de color propio;
+  // el resto queda en el borde neutro de siempre.
+  const isWinner = section.ranking === 1;
+
+  // Mínimo histórico: mismo cálculo que la tarjeta de grilla (src/lib/products.ts toCardProduct),
+  // pero acá no pasamos por ese DTO porque necesitamos articleBody/faq del Product completo.
+  const priceHistory = analyzePriceHistory(product.id, product.price);
+  const bestPrice = priceHistory?.verdict.tone === "good";
+  const isExactMin = !!priceHistory && priceHistory.current <= priceHistory.min;
+  // priceLastChecked (automático) o priceVerifiedAt (a mano) — el que haya, no inventamos fecha.
+  const verifiedDate = product.priceLastChecked || product.priceVerifiedAt;
+
+  const shareHref = `https://wa.me/?text=${encodeURIComponent(
+    `Mirá esto: ${product.title}${product.price ? ` (${formatPrice(product.price, product.currency)})` : ""} — ${productUrl(product)}`
+  )}`;
 
   if (variant === "compact") {
     return (
       <aside
-        className="not-prose my-4 overflow-hidden rounded-[6px] border bg-[var(--bg-primary)]"
-        style={{ borderColor: "var(--border)" }}
+        className="not-prose max-w-[720px] my-4 overflow-hidden rounded-[6px] border bg-[var(--bg-primary)] transition-all duration-200 hover:shadow-lg hover:scale-[1.02]"
+        style={{ borderColor: isWinner ? palette.fg : "var(--border)", borderWidth: isWinner ? "2px" : "1px" }}
         aria-label={product.title}
       >
         <div className="flex items-stretch">
@@ -142,15 +132,23 @@ export function ProductCard({ section }: ProductCardProps) {
               El botón amarillo sigue siendo el único CTA de afiliado. */}
           <Link
             href={productHref(product)}
+            prefetch={false}
             aria-label={`Ver ficha de ${product.title}`}
-            className="shrink-0 w-[100px] sm:w-[120px] flex items-center justify-center p-2"
+            className="relative shrink-0 w-[100px] sm:w-[120px] flex items-center justify-center"
             style={{ backgroundColor: "var(--bg-secondary)" }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            {/* El padding va EN la Image, no en el Link: un elemento `fill`
+                (position:absolute; inset:0) se posiciona contra el padding
+                edge del ancestro posicionado, es decir que CUBRE el padding
+                del Link en vez de respetarlo como aire. Mismo motivo por el
+                que products/ProductCard.tsx y ProductGallery.tsx ya ponen el
+                padding en el propio <Image> (box-sizing: border-box). */}
+            <Image
               src={product.image}
               alt={product.title}
-              className="w-full h-full object-contain"
+              fill
+              sizes="120px"
+              className="object-contain p-2"
               loading="lazy"
             />
           </Link>
@@ -171,15 +169,16 @@ export function ProductCard({ section }: ProductCardProps) {
             >
               <Link
                 href={productHref(product)}
+                prefetch={false}
                 className="hover:underline underline-offset-2"
               >
                 {product.title}
               </Link>
             </h4>
             {section.description && (
-              <Link href={productHref(product)} className="block">
+              <Link href={productHref(product)} prefetch={false} className="block">
                 <p className="text-[13px] sm:text-sm text-[var(--text-secondary)] leading-snug line-clamp-2">
-                  {injectLivePrices(section.description)}
+                  {toPlainText(injectLivePrices(section.description))}
                 </p>
               </Link>
             )}
@@ -189,23 +188,63 @@ export function ProductCard({ section }: ProductCardProps) {
                 <span>Incluye estuche</span>
               </p>
             )}
-            <CouponBadge price={product.price} className="self-start" />
-            <a
-              href={product.affiliateUrl}
-              target="_blank"
-              rel="sponsored nofollow noopener"
-              data-cta-location="card"
-              className="self-start inline-flex items-center gap-1 mt-1 px-3 py-1.5 text-xs font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
-              style={{
-                backgroundColor: "var(--cta-action)",
-                color: "var(--cta-action-text)",
-                border: "1px solid rgba(0,0,0,.18)",
-                boxShadow: "0 3px 10px rgba(180,150,0,.30)",
-              }}
-            >
-              Comprar en MercadoLibre
-              <span aria-hidden="true" className="font-extrabold">→</span>
-            </a>
+            {bestPrice && (
+              <div className="flex flex-wrap items-center gap-1.5 self-start">
+                <Badge
+                  variant="price-low"
+                  title={
+                    isExactMin
+                      ? "El precio de hoy es el más bajo que le registramos a este producto."
+                      : "El precio de hoy está a 5% o menos de su mínimo registrado."
+                  }
+                >
+                  <TrendingDown size={10} />
+                  {isExactMin ? "Mínimo histórico" : "Cerca de su mínimo"}
+                </Badge>
+              </div>
+            )}
+            {/* Línea propia, separada del badge de arriba: si comparten fila,
+                el placeholder invisible de CouponBadge (reserva alto para evitar
+                CLS cuando el cupón aparece recién tras montar) empuja el badge
+                de "mínimo histórico" hacia la derecha dejando un hueco a la
+                izquierda. Mismo patrón ya usado en products/ProductCard.tsx y
+                ProductDetail.tsx (su propia línea vertical). */}
+            <CouponBadge price={product.price} categorySlug={product.categorySlug} className="self-start" />
+            {product.priceStatus === "out_of_stock" ? (
+              <Link
+                href={productHref(product)}
+                prefetch={false}
+                data-cta-location="card"
+                className="self-start inline-flex items-center gap-1 mt-1 px-3 py-1.5 text-xs font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
+                style={{
+                  minHeight: 44,
+                  backgroundColor: "var(--cta-action)",
+                  color: "var(--cta-action-text)",
+                  border: "1px solid rgba(0,0,0,.18)",
+                  boxShadow: "0 3px 10px rgba(180,150,0,.30)",
+                }}
+              >
+                Ver alternativas disponibles
+                <span aria-hidden="true" className="font-extrabold">→</span>
+              </Link>
+            ) : (
+              <AffiliateLink
+                href={product.affiliateUrl}
+                ctaLocation="card"
+                ariaLabel={`Comprar ${product.title} en MercadoLibre (se abre en una pestaña nueva)`}
+                className="self-start inline-flex items-center gap-1 mt-1 px-3 py-1.5 text-xs font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
+                style={{
+                  minHeight: 44,
+                  backgroundColor: "var(--cta-action)",
+                  color: "var(--cta-action-text)",
+                  border: "1px solid rgba(0,0,0,.18)",
+                  boxShadow: "0 3px 10px rgba(180,150,0,.30)",
+                }}
+              >
+                Comprar en MercadoLibre
+                <span aria-hidden="true" className="font-extrabold">→</span>
+              </AffiliateLink>
+            )}
           </div>
         </div>
         <SchemaLd product={product} />
@@ -219,8 +258,8 @@ export function ProductCard({ section }: ProductCardProps) {
 
   return (
     <aside
-      className="not-prose my-8 overflow-hidden rounded-[6px] border bg-[var(--bg-primary)]"
-      style={{ borderColor: "var(--border)" }}
+      className="not-prose max-w-[720px] my-8 overflow-hidden rounded-[6px] border bg-[var(--bg-primary)] transition-all duration-200 hover:shadow-lg hover:scale-[1.02]"
+      style={{ borderColor: isWinner ? palette.fg : "var(--border)", borderWidth: isWinner ? "2px" : "1px" }}
       aria-label={product.title}
     >
       {/* Cinta de premio (award ribbon) — full width, color por labelColor */}
@@ -240,15 +279,19 @@ export function ProductCard({ section }: ProductCardProps) {
             El botón amarillo sigue siendo el único CTA de afiliado. */}
         <Link
           href={productHref(product)}
+          prefetch={false}
           aria-label={`Ver ficha de ${product.title}`}
-          className="shrink-0 md:w-[200px] aspect-square md:aspect-auto md:h-auto flex items-center justify-center p-3 md:p-5"
+          className="relative shrink-0 md:w-[300px] aspect-square md:aspect-auto md:h-auto md:max-h-[270px] flex items-center justify-center"
           style={{ backgroundColor: "var(--bg-secondary)" }}
         >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          {/* Padding en la Image, no en el Link: ver comentario equivalente
+              más arriba en la variante "compact" de este mismo componente. */}
+          <Image
             src={product.image}
             alt={product.title}
-            className="w-full h-full object-contain md:max-h-[180px]"
+            fill
+            sizes="(min-width: 768px) 300px, 100vw"
+            className="object-contain p-3 md:p-6"
             loading="lazy"
           />
         </Link>
@@ -260,6 +303,7 @@ export function ProductCard({ section }: ProductCardProps) {
           >
             <Link
               href={productHref(product)}
+              prefetch={false}
               className="hover:underline underline-offset-2"
             >
               {product.title}
@@ -269,20 +313,26 @@ export function ProductCard({ section }: ProductCardProps) {
           {rating && (
             <Link
               href={productHref(product)}
-              className="flex w-fit flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[var(--text-muted)]"
+              prefetch={false}
+              className="flex w-fit flex-col gap-1 text-sm text-[var(--text-muted)]"
             >
-              <Stars rating={rating} />
-              <span className="font-medium text-[var(--text-secondary)]">{rating.toFixed(1)}</span>
-              {product.reviewCount ? (
-                <span>· {product.reviewCount.toLocaleString("es-AR")} calificaciones</span>
+              <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <Stars rating={rating} />
+                <span className="font-medium text-[var(--text-secondary)]">{rating.toFixed(1)}</span>
+                {product.reviewCount ? (
+                  <span>· {product.reviewCount.toLocaleString("es-AR")} calificaciones</span>
+                ) : null}
+              </span>
+              {shouldShowSoldQuantity(product.soldQuantity, product.reviewCount) ? (
+                <span>+{product.soldQuantity.toLocaleString("es-AR")} vendidos</span>
               ) : null}
             </Link>
           )}
 
           {section.description && (
-            <Link href={productHref(product)} className="block">
+            <Link href={productHref(product)} prefetch={false} className="block">
               <p className="text-[15px] md:text-base leading-[1.65] text-[var(--text-secondary)]">
-                {injectLivePrices(section.description)}
+                {toPlainText(injectLivePrices(section.description))}
               </p>
             </Link>
           )}
@@ -318,13 +368,27 @@ export function ProductCard({ section }: ProductCardProps) {
             </p>
           )}
 
+          {/* CouponBadge en su propia línea, fuera de la caja gris de abajo:
+              su placeholder invisible (reserva alto para evitar CLS cuando el
+              cupón aparece recién tras montar) comparte fila con el precio Y
+              el botón de compra ahí adentro — si cambiara de ancho ahí, podría
+              correr el CTA. Mismo patrón ya usado en products/ProductCard.tsx
+              y ProductDetail.tsx (su propia línea vertical). */}
+          <CouponBadge price={product.price} categorySlug={product.categorySlug} className="self-start" />
           {/* Unidad precio → botón aislada: solo precio + botón, con aire. */}
           <div
             className="mt-2 flex flex-wrap items-center gap-4 rounded-[12px] p-3 md:p-3.5"
             style={{ backgroundColor: "var(--bg-secondary)" }}
           >
             {price && (
-              <div className="leading-tight">
+              // La caja gris se lee como UN control: precio grande a la izquierda,
+              // boton amarillo a la derecha. El precio era texto muerto.
+              <Link
+                href={productHref(product)}
+                prefetch={false}
+                data-cta-location="card-price"
+                className="leading-tight hover:opacity-80 transition-opacity"
+              >
                 <span
                   className="block text-[22px] font-extrabold text-[var(--text-primary)]"
                   style={{ fontFamily: "var(--font-display)" }}
@@ -332,36 +396,79 @@ export function ProductCard({ section }: ProductCardProps) {
                   {price}
                 </span>
                 <span className="text-[10.5px] text-[var(--text-muted)]">
-                  Precio verificado contra MercadoLibre
+                  {verifiedDate
+                    ? `Precio verificado el ${shortDate(verifiedDate)}`
+                    : "Precio verificado contra MercadoLibre"}
                 </span>
-              </div>
+              </Link>
             )}
-            <CouponBadge price={product.price} />
-            <a
-              href={product.affiliateUrl}
-              target="_blank"
-              rel="sponsored nofollow noopener"
-              data-cta-location="card"
-              className="inline-flex items-center gap-1.5 px-5 py-3 text-sm font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
-              style={{
-                backgroundColor: "var(--cta-action)",
-                color: "var(--cta-action-text)",
-                border: "1px solid rgba(0,0,0,.18)",
-                boxShadow: "0 3px 10px rgba(180,150,0,.30)",
-              }}
-            >
-              Comprar en MercadoLibre
-              <span aria-hidden="true" className="font-extrabold">→</span>
-            </a>
+            {bestPrice && (
+              <Badge
+                variant="price-low"
+                title={
+                  isExactMin
+                    ? "El precio de hoy es el más bajo que le registramos a este producto."
+                    : "El precio de hoy está a 5% o menos de su mínimo registrado."
+                }
+              >
+                <TrendingDown size={10} />
+                {isExactMin ? "Mínimo histórico" : "Cerca de su mínimo"}
+              </Badge>
+            )}
+            {product.priceStatus === "out_of_stock" ? (
+              <Link
+                href={productHref(product)}
+                prefetch={false}
+                data-cta-location="card"
+                className="inline-flex items-center gap-1.5 px-5 py-3 text-sm font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
+                style={{
+                  backgroundColor: "var(--cta-action)",
+                  color: "var(--cta-action-text)",
+                  border: "1px solid rgba(0,0,0,.18)",
+                  boxShadow: "0 3px 10px rgba(180,150,0,.30)",
+                }}
+              >
+                Ver alternativas disponibles
+                <span aria-hidden="true" className="font-extrabold">→</span>
+              </Link>
+            ) : (
+              <AffiliateLink
+                href={product.affiliateUrl}
+                ctaLocation="card"
+                ariaLabel={`Comprar ${product.title} en MercadoLibre (se abre en una pestaña nueva)`}
+                className="inline-flex items-center gap-1.5 px-5 py-3 text-sm font-extrabold rounded-[var(--radius-button)] transition-transform hover:-translate-y-px"
+                style={{
+                  backgroundColor: "var(--cta-action)",
+                  color: "var(--cta-action-text)",
+                  border: "1px solid rgba(0,0,0,.18)",
+                  boxShadow: "0 3px 10px rgba(180,150,0,.30)",
+                }}
+              >
+                Comprar en MercadoLibre
+                <span aria-hidden="true" className="font-extrabold">→</span>
+              </AffiliateLink>
+            )}
           </div>
-          {/* "Ver ficha" degradado a link gris debajo (no compite con el CTA). */}
-          <p className="mt-2 text-[13px]">
+          {/* "Ver ficha" y "Compartir" degradados a links grises debajo (no compiten con el CTA). */}
+          <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px]">
             <Link
               href={productHref(product)}
+              prefetch={false}
               className="text-[var(--text-muted)] underline underline-offset-2 hover:text-[var(--text-secondary)] transition-colors"
             >
               Ver ficha y opiniones
             </Link>
+            <a
+              href={shareHref}
+              target="_blank"
+              rel="noopener"
+              data-cta-location="card-share"
+              aria-label={`Compartir ${product.title} por WhatsApp`}
+              className="inline-flex items-center gap-1 text-[var(--text-muted)] underline underline-offset-2 hover:text-[var(--text-secondary)] transition-colors"
+            >
+              <WhatsAppIcon size={12} />
+              Compartir
+            </a>
           </p>
         </div>
       </div>

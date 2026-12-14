@@ -1,6 +1,19 @@
-"use client";
+import type { ReactNode } from "react";
 
-import { useRef, type ReactNode } from "react";
+/** Estrellas + puntaje + conteo. Si la ficha tiene reseñas curadas, todo eso
+ * lleva a la sección de opiniones: es el gesto por defecto en cualquier ficha
+ * de producto y acá no hacía nada. Sin reseñas curadas queda como estaba. */
+function RatingLink({ enlazar, children }: { enlazar: boolean; children: ReactNode }) {
+  if (!enlazar) return <>{children}</>;
+  return (
+    <a
+      href="#ficha-opiniones"
+      className="inline-flex flex-wrap items-center gap-2 hover:underline underline-offset-2"
+    >
+      {children}
+    </a>
+  );
+}
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -12,25 +25,96 @@ import {
   Check,
   X,
   Star,
+  AlertTriangle,
+  TrendingDown,
 } from "lucide-react";
-import { gsap, useGSAP } from "@/lib/gsap-config";
 import { Badge } from "@/components/ui/Badge";
 import { ProductGallery } from "./ProductGallery";
 import { StickyMobileCta } from "./StickyMobileCta";
-import { formatPrice, formatDiscount } from "@/lib/utils";
+import { RecentlyViewed } from "./RecentlyViewed";
+import { RecentlyViewedRecorder } from "./RecentlyViewedRecorder";
+import { SaveHeartButton } from "./SaveHeartButton";
+import { formatPrice, formatDiscount, shouldShowSoldQuantity } from "@/lib/utils";
+import { mostRecentPriceCheck } from "@/lib/price-freshness";
 import { renderInlineMarkdown } from "@/lib/inline-markdown";
 import { productHref } from "@/lib/product-url";
 import { AffiliateLink } from "@/components/affiliate/AffiliateLink";
 import { PriceHistoryChart } from "./PriceHistoryChart";
 import { CouponBadge } from "./CouponBadge";
 import { ShareButtons } from "@/components/widgets/ShareButtons";
+import { SeguirMlCard } from "@/components/widgets/SeguirMlCard";
 import type { Product } from "@/lib/types";
+
+const BADGE_LABELS: Record<NonNullable<Product["badge"]>, string> = {
+  viral: "VIRAL",
+  trending: "TRENDING",
+  "hot-deal": "HOT DEAL",
+  bestseller: "BESTSELLER",
+  "summer-pick": "PARA VERANO",
+  "tiktok-viral": "VIRAL EN TIKTOK",
+  collector: "EDICIÓN ESPECIAL",
+};
 import type { PriceChartData } from "@/lib/price-history";
 
 interface ProductDetailProps {
   product: Product;
   relatedProducts?: Product[];
   priceHistory?: PriceChartData | null;
+  /** Si hay 2+ alternativas disponibles promovidas más abajo en la página
+   * (ver page.tsx). Decide a dónde apunta el CTA interno cuando no hay
+   * stock: a las alternativas si existen, si no directo al "avisame". */
+  hasAlternatives?: boolean;
+}
+
+/** "79.59%" → 79.59, "70%+" → 70, "~15%" → 15. Ante cualquier formato raro,
+ * 0 en vez de romper el render — la barra simplemente no se ve, no rompe. */
+function parseRatingPercent(value: string): number {
+  const n = parseFloat(value.replace(/[^0-9.]/g, ""));
+  return Number.isFinite(n) ? Math.min(100, Math.max(0, n)) : 0;
+}
+
+const RATING_BREAKDOWN_ROWS = [
+  { key: "five", stars: 5 },
+  { key: "four", stars: 4 },
+  { key: "three", stars: 3 },
+  { key: "two", stars: 2 },
+  { key: "one", stars: 1 },
+] as const;
+
+/** Distribución real de estrellas (% por MercadoLibre), a escala absoluta
+ * 0-100 — nunca normalizada al valor más alto, que distorsiona la lectura
+ * de las demás barras (evidencia citada: Mousavi et al., Journal of
+ * Consumer Research). Colapsada por default (<details>): la evidencia dice
+ * que sumar señales de confianza nuevas arriba de las 5 que ya existen
+ * (rating, reviews, ventas, mínimo histórico, descuento) puede EMPEORAR la
+ * conversión por saturación — así que esto se integra al bloque de rating
+ * existente en vez de agregar una sección nueva siempre visible. */
+function RatingBreakdown({ breakdown }: { breakdown: NonNullable<Product["ratingBreakdown"]> }) {
+  const rows = RATING_BREAKDOWN_ROWS.map((r) => ({ ...r, value: breakdown[r.key] })).filter(
+    (r) => r.value
+  );
+  if (rows.length === 0) return null;
+  return (
+    <details className="mt-1.5">
+      <summary className="cursor-pointer text-xs text-[var(--text-secondary)] underline decoration-[var(--border)] underline-offset-2 w-fit">
+        Ver distribución de calificaciones
+      </summary>
+      <div className="mt-2 space-y-1 max-w-[240px]">
+        {rows.map((r) => (
+          <div key={r.key} className="flex items-center gap-2 text-[11px]">
+            <span className="w-5 text-[var(--text-muted)]">{r.stars}★</span>
+            <div className="flex-1 h-1.5 rounded-full bg-[var(--bg-secondary)] overflow-hidden">
+              <div
+                className="h-full rounded-full bg-[#f59e0b]"
+                style={{ width: `${parseRatingPercent(r.value!)}%` }}
+              />
+            </div>
+            <span className="w-12 text-right text-[var(--text-muted)]">{r.value}</span>
+          </div>
+        ))}
+      </div>
+    </details>
+  );
 }
 
 /** Estrellas de calificación (ámbar). Rellenas según round(rating). */
@@ -51,22 +135,64 @@ function RatingStars({ rating, size = 15 }: { rating: number; size?: number }) {
   );
 }
 
-/** Tarjeta de sección con etiqueta (kicker) y título, estilo embudo. */
+/** Atajos a la evidencia que ya está más abajo en la ficha (pros/contras,
+ * comparativa, opiniones, specs, FAQ), debajo del CTA — nunca arriba/al
+ * lado, para no competir con la acción principal (mitigación de riesgo,
+ * ronda 42). Cada link solo aparece si esa sección realmente existe para
+ * este producto, mismo criterio que ya usa cada SectionCard para
+ * mostrarse u ocultarse. */
+function DecisionNav({ product, hasRelated }: { product: Product; hasRelated: boolean }) {
+  const items = [
+    (product.pros || product.cons) && { href: "#ficha-pros-contras", label: "A favor y en contra" },
+    hasRelated && { href: "#ficha-comparar", label: "Comparar" },
+    product.customerReviews && product.customerReviews.length > 0 && {
+      href: "#ficha-opiniones",
+      label: "Opiniones",
+    },
+    product.specs && product.specs.length > 0 && { href: "#ficha-specs", label: "Ficha técnica" },
+    product.faq && product.faq.length > 0 && { href: "#ficha-faq", label: "Preguntas frecuentes" },
+  ].filter((x): x is { href: string; label: string } => !!x);
+
+  if (items.length === 0) return null;
+
+  return (
+    <nav aria-label="Ir directo a" className="mt-3 flex flex-wrap justify-center gap-1.5">
+      {items.map((item) => (
+        <a
+          key={item.href}
+          href={item.href}
+          className="px-2.5 py-1 text-[11px] font-medium rounded-[var(--radius-pill)] border border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-secondary)] transition-colors"
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+/** Tarjeta de sección con etiqueta (kicker) y título, estilo embudo. El
+ * fade-up escalonado al cargar es CSS puro (.detail-reveal + animationDelay,
+ * ver globals.css) — reemplaza la timeline GSAP que corría acá antes. */
 function SectionCard({
   kicker,
   title,
   className = "",
+  id,
+  delayMs,
   children,
 }: {
   kicker?: string;
   title?: string;
   className?: string;
+  id?: string;
+  delayMs?: number;
   children: ReactNode;
 }) {
   return (
     <section
-      className={`mt-8 max-w-3xl mx-auto rounded-[var(--radius-card)] border border-[var(--border)] bg-[var(--bg-primary)] p-5 md:p-6 ${className}`}
-      style={{ opacity: 0 }}
+      id={id}
+      className={`detail-reveal mt-8 max-w-3xl mx-auto rounded-[var(--radius-card)] border border-[var(--border)] bg-[var(--bg-primary)] p-5 md:p-6 scroll-mt-20 ${className}`}
+      style={delayMs ? { animationDelay: `${delayMs}ms` } : undefined}
     >
       {kicker && (
         <p className="text-[11px] font-bold uppercase tracking-wider text-[#3483fa] mb-1">
@@ -87,11 +213,13 @@ function SectionCard({
 }
 
 function updatedLabel(product: Product): string | null {
-  const raw =
-    product.priceUpdated || product.priceLastChecked || product.reviewsSampledAt;
-  if (!raw) return null;
-  const d = new Date(raw);
-  if (Number.isNaN(d.getTime())) return null;
+  // Antes era el primer campo presente por prioridad fija (priceUpdated),
+  // que marca cuándo CAMBIÓ el precio — pero priceLastChecked/priceVerifiedAt
+  // pueden ser más recientes aunque el valor haya seguido igual, y mostrar
+  // la fecha vieja hacía parecer desactualizada una ficha recién
+  // re-confirmada. Solo se cae a reviewsSampledAt si ninguna de precio existe.
+  const d = mostRecentPriceCheck(product) ?? (product.reviewsSampledAt ? new Date(product.reviewsSampledAt) : null);
+  if (!d || Number.isNaN(d.getTime())) return null;
   return new Intl.DateTimeFormat("es-AR", {
     month: "long",
     year: "numeric",
@@ -153,8 +281,12 @@ function parseArticle(articleBody?: string): {
       }
       const segText = seg.join(" ");
       if (/no es para (vos|ti)/i.test(segText)) {
-        const parts = segText.split(/no es para (?:vos|ti) si:?/i);
-        const yesPart = parts[0].replace(/.*es para (?:vos|ti) si:?/i, "").trim();
+        // El label puede venir envuelto en markdown bold ("**No es para vos
+        // si:**") o sin él — el split tiene que comerse los `**` de los dos
+        // lados, si no queda un asterisco suelto sin pareja que renderInlineMarkdown
+        // no puede interpretar como negrita y lo muestra literal.
+        const parts = segText.split(/\*{0,2}\s*no es para (?:vos|ti) si:?\s*\*{0,2}/i);
+        const yesPart = parts[0].replace(/.*\*{0,2}\s*es para (?:vos|ti) si:?\s*\*{0,2}/i, "").trim();
         paraYes = yesPart || undefined;
         paraNo = parts[1] ? parts[1].trim() : undefined;
         i = j - 1;
@@ -166,9 +298,12 @@ function parseArticle(articleBody?: string): {
   return { blocks, paraYes, paraNo };
 }
 
-export function ProductDetail({ product, relatedProducts = [], priceHistory }: ProductDetailProps) {
-  const containerRef = useRef<HTMLDivElement>(null);
-
+export function ProductDetail({
+  product,
+  relatedProducts = [],
+  priceHistory,
+  hasAlternatives = false,
+}: ProductDetailProps) {
   const discount = product.originalPrice
     ? formatDiscount(product.originalPrice, product.price)
     : null;
@@ -179,63 +314,36 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
   const tileSpecs = pickTileSpecs(product);
   const { blocks: articleBlocks, paraYes, paraNo } = parseArticle(product.articleBody);
 
-  useGSAP(() => {
-    const selector =
-      ".detail-image, .detail-info, .detail-proscons, .detail-pricehistory, .detail-related, .detail-parawhom, .detail-article, .detail-reviews, .detail-specs, .detail-faq, .detail-cta-band";
-
-    const mm = gsap.matchMedia();
-
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      // El SSR pinta estos bloques con opacity:0 (espacio reservado, sin CLS).
-      gsap.set(selector, { opacity: 1 });
-      const tl = gsap.timeline({ defaults: { opacity: 0, y: 20, duration: 0.4, ease: "power2.out" } });
-      tl.from(".detail-image", { x: -20, y: 0 })
-        .from(".detail-info", { x: 20, y: 0 }, "<0.1")
-        .from(".detail-pricehistory", {}, 0.3)
-        .from(".detail-proscons", {}, "-=0.05")
-        .from(".detail-related", {}, "-=0.05")
-        .from(".detail-parawhom", {}, "-=0.05")
-        .from(".detail-article", {}, "-=0.05")
-        .from(".detail-reviews", {}, "-=0.05")
-        .from(".detail-specs", {}, "-=0.05")
-        .from(".detail-faq", {}, "-=0.05")
-        .from(".detail-cta-band", {}, "-=0.05");
-      tl.set(selector, { clearProps: "opacity,transform" });
-    });
-
-    mm.add("(prefers-reduced-motion: reduce)", () => {
-      gsap.set(selector, { opacity: 1, y: 0, x: 0 });
-    });
-  }, { scope: containerRef });
-
   return (
-    <div ref={containerRef}>
+    <div>
+      <RecentlyViewedRecorder productId={product.id} />
+
       {/* Breadcrumb */}
-      <nav className="flex items-center gap-1.5 text-xs text-[var(--text-muted)] mb-6">
-        <Link href="/" className="hover:text-[var(--text-secondary)] transition-colors">
+      <nav className="flex items-center gap-1.5 text-[13px] text-[var(--text-secondary)] mb-6">
+        <Link href="/" className="hover:text-[var(--text-primary)] underline underline-offset-2 decoration-dotted decoration-[var(--text-muted)] transition-colors">
           Inicio
         </Link>
-        <ChevronRight size={12} />
+        <ChevronRight size={13} className="text-[var(--text-muted)] shrink-0" />
         <Link
           href={`/categoria/${product.categorySlug}`}
-          className="hover:text-[var(--text-secondary)] transition-colors"
+          className="hover:text-[var(--text-primary)] underline underline-offset-2 decoration-dotted decoration-[var(--text-muted)] transition-colors"
         >
           {product.category}
         </Link>
-        <ChevronRight size={12} />
-        <span className="text-[var(--text-secondary)] truncate max-w-[200px]">
+        <ChevronRight size={13} className="text-[var(--text-muted)] shrink-0" />
+        <span className="text-[var(--text-muted)] truncate max-w-[200px]">
           {product.title}
         </span>
       </nav>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10">
         {/* Left: Image gallery */}
-        <div className="detail-image" style={{ opacity: 0 }}>
+        <div>
           <ProductGallery product={product} />
         </div>
 
         {/* Right: Buy box */}
-        <div className="detail-info flex flex-col" style={{ opacity: 0 }}>
+        <div className="flex flex-col">
           <Link
             href={`/categoria/${product.categorySlug}`}
             className="text-xs text-[var(--text-muted)] hover:text-[var(--text-secondary)] transition-colors mb-2"
@@ -253,16 +361,22 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
           {/* Byline / E-E-A-T */}
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
             <p className="text-xs text-[var(--text-muted)]">
-              Por <span className="font-semibold text-[var(--text-secondary)]">ProductosVirales</span>
+              Por{" "}
+              <Link href="/sobre-nosotros" className="font-semibold text-[var(--text-secondary)] hover:underline underline-offset-2">
+                ProductosVirales
+              </Link>
               {updated && <> · Actualizado {updated}</>}
             </p>
-            <ShareButtons title={product.title} />
+            <div className="flex items-center gap-2">
+              <SaveHeartButton productId={product.id} productTitle={product.title} />
+              <ShareButtons title={product.title} />
+            </div>
           </div>
 
           {product.badge && (
             <div className="mt-3">
               <Badge variant={product.badge}>
-                {product.badge === "viral" ? "VIRAL" : product.badge === "trending" ? "TRENDING" : "HOT DEAL"}
+                {BADGE_LABELS[product.badge] ?? "HOT DEAL"}
               </Badge>
             </div>
           )}
@@ -270,21 +384,23 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
           {/* Rating */}
           {product.rating && (
             <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
-              <span
-                role="img"
-                aria-label={`${product.rating} de 5 estrellas${product.reviewCount ? `, ${product.reviewCount} opiniones` : ""}`}
-                className="inline-flex items-center gap-1.5"
-              >
-                <RatingStars rating={product.rating} />
-                <span className="font-bold text-[var(--text-primary)]">
-                  {product.rating.toFixed(1)}
+              <RatingLink enlazar={!!product.customerReviews?.length}>
+                <span
+                  role="img"
+                  aria-label={`${product.rating} de 5 estrellas${product.reviewCount ? `, ${product.reviewCount} opiniones` : ""}`}
+                  className="inline-flex items-center gap-1.5"
+                >
+                  <RatingStars rating={product.rating} />
+                  <span className="font-bold text-[var(--text-primary)]">
+                    {product.rating.toFixed(1)}
+                  </span>
                 </span>
-              </span>
-              {product.reviewCount && (
-                <span className="text-[var(--text-muted)]">
-                  · {product.reviewCount.toLocaleString("es-AR")} opiniones
-                </span>
-              )}
+                {product.reviewCount ? (
+                  <span className="text-[var(--text-muted)]">
+                    · {product.reviewCount.toLocaleString("es-AR")} opiniones
+                  </span>
+                ) : null}
+              </RatingLink>
               {fewReviews && (
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-[var(--radius-pill)] text-[#d97706] bg-[rgba(245,158,11,0.12)]">
                   Pocas opiniones — lo decimos de frente
@@ -292,25 +408,48 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
               )}
             </div>
           )}
+          {product.ratingBreakdown && <RatingBreakdown breakdown={product.ratingBreakdown} />}
 
           {/* Price */}
-          <div className="mt-4 flex items-baseline gap-2">
+          <div id="product-price" className="mt-4 flex items-baseline gap-2">
             <span className="text-3xl font-bold text-[var(--text-primary)]">
               {formatPrice(product.price)}
             </span>
-            {product.originalPrice && (
+            {discount && product.originalPrice && (
               <>
                 <span className="text-base text-[var(--text-muted)] line-through">
                   {formatPrice(product.originalPrice)}
                 </span>
                 <span className="text-sm font-semibold text-[var(--color-discount)]">
-                  -{discount}%
+                  <span className="sr-only">{discount}% de descuento</span>
+                  <span aria-hidden="true">-{discount}%</span>
                 </span>
               </>
             )}
           </div>
 
-          <CouponBadge price={product.price} className="self-start mt-2" />
+          {priceHistory?.verdict.tone === "good" && (
+            <Badge
+              variant="price-low"
+              className="self-start mt-2"
+              title={
+                priceHistory.current <= priceHistory.min
+                  ? "El precio de hoy es el más bajo que le registramos a este producto."
+                  : "El precio de hoy está a 5% o menos de su mínimo registrado."
+              }
+            >
+              <TrendingDown size={10} />
+              {priceHistory.current <= priceHistory.min ? "Mínimo histórico" : "Cerca de su mínimo"}
+            </Badge>
+          )}
+
+          {priceHistory && priceHistory.rangeDays >= 7 && (
+            <p className="mt-1.5 text-[12.5px] text-[var(--text-secondary)]">
+              Promedio de los últimos {priceHistory.rangeDays} días: {formatPrice(priceHistory.avg)}
+            </p>
+          )}
+
+          <CouponBadge price={product.price} categorySlug={product.categorySlug} className="self-start mt-2" />
 
           {/* Cuotas / price honesty */}
           <p className="mt-1 text-[13px] text-[var(--text-secondary)]">
@@ -332,7 +471,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
               <Shield size={14} />
               {product.condition === "new" ? "Nuevo" : "Usado"}
             </div>
-            {product.soldQuantity && (
+            {shouldShowSoldQuantity(product.soldQuantity, product.reviewCount) && (
               <div className="text-xs text-[var(--text-muted)]">
                 +{product.soldQuantity.toLocaleString("es-AR")} vendidos
               </div>
@@ -342,7 +481,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
           {/* Description */}
           {product.description && (
             <p className="mt-5 text-sm text-[var(--text-secondary)] leading-relaxed">
-              {product.description}
+              {renderInlineMarkdown(product.description)}
             </p>
           )}
 
@@ -350,27 +489,64 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
           {product.verdict && (
             <div className="mt-5 p-4 rounded-[var(--radius-badge)] bg-[rgba(245,158,11,0.10)] border border-[rgba(245,158,11,0.3)]">
               <p className="text-sm font-medium text-[var(--text-primary)] leading-relaxed">
-                💬 {product.verdict}
+                💬 {renderInlineMarkdown(product.verdict)}
               </p>
             </div>
           )}
 
           {/* CTA principal (único, dominante) */}
           <div id="product-main-cta" className="mt-6">
-            <AffiliateLink
-              href={product.affiliateUrl}
-              ctaLocation="ficha-top"
-              ariaLabel="Ir a MercadoLibre (se abre en una pestaña nueva)"
-              className="flex items-center justify-center gap-2 w-full px-6 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[#3483fa] text-white hover:bg-[#2968c8] transition-colors"
-            >
-              Ir a MercadoLibre
-              <ExternalLink size={16} />
-            </AffiliateLink>
+            {product.priceStatus === "out_of_stock" && (
+              <div className="mb-3 flex items-start gap-2 rounded-[var(--radius-card)] bg-[rgba(245,158,11,0.10)] border border-[rgba(245,158,11,0.35)] px-3.5 py-2.5 text-xs text-[var(--text-primary)]">
+                <AlertTriangle size={15} className="shrink-0 mt-0.5 text-[#d97706]" />
+                <span>
+                  Al último chequeo esta publicación figuraba pausada o sin stock. Puede
+                  haberse repuesto desde entonces — confirmalo en MercadoLibre antes de dar
+                  el click.
+                </span>
+              </div>
+            )}
+            {product.priceStatus === "out_of_stock" ? (
+              <>
+                {/* Sin stock: la acción principal pasa a ser interna (alternativas
+                    disponibles o avisame), no empujar el click afiliado a una
+                    publicación que sabemos pausada. El link a MercadoLibre queda
+                    igual, solo que como acción secundaria — nunca se saca del
+                    todo, por si repuso stock desde el último chequeo. */}
+                <Link
+                  href={hasAlternatives ? "#alternativas-disponibles" : "#avisame-stock"}
+                  className="flex items-center justify-center gap-2 w-full px-6 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[var(--cta-bg)] text-[var(--cta-text)] hover:bg-[var(--cta-hover)] motion-safe:active:scale-[0.98] transition-[background-color,transform]"
+                >
+                  {hasAlternatives ? "Ver alternativas disponibles" : "Avisame cuando vuelva"}
+                  <ArrowRight size={16} />
+                </Link>
+                <AffiliateLink
+                  href={product.affiliateUrl}
+                  ctaLocation="ficha-top"
+                  ariaLabel="Confirmar en MercadoLibre Argentina (se abre en una pestaña nueva)"
+                  className="mt-2.5 flex items-center justify-center gap-2 w-full px-6 py-3 text-sm font-semibold rounded-[var(--radius-pill)] border border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-secondary)] transition-colors"
+                >
+                  Confirmar en MercadoLibre
+                  <ExternalLink size={14} />
+                </AffiliateLink>
+              </>
+            ) : (
+              <AffiliateLink
+                href={product.affiliateUrl}
+                ctaLocation="ficha-top"
+                ariaLabel="Ir a MercadoLibre Argentina (se abre en una pestaña nueva)"
+                className="flex items-center justify-center gap-2 w-full px-6 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[var(--cta-bg)] text-[var(--cta-text)] hover:bg-[var(--cta-hover)] motion-safe:active:scale-[0.98] transition-[background-color,transform]"
+              >
+                Ir a MercadoLibre Argentina
+                <ExternalLink size={16} />
+              </AffiliateLink>
+            )}
             <p className="mt-2.5 text-xs text-[var(--text-muted)] text-center leading-relaxed">
               Compra protegida en MercadoLibre · el precio puede cambiar, confirmalo allí.
               <br />
               Ganamos una comisión si comprás por el link — no te cambia el precio.
             </p>
+            <DecisionNav product={product} hasRelated={relatedProducts.length > 0} />
           </div>
         </div>
       </div>
@@ -379,6 +555,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
       {priceHistory && (
         <SectionCard
           className="detail-pricehistory"
+          delayMs={0}
           kicker="Seguimiento de precio"
           title="¿Cómo viene el precio?"
         >
@@ -392,7 +569,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── Pros / Cons + mosaicos de specs ─── */}
       {(product.pros || product.cons) && (
-        <SectionCard className="detail-proscons" kicker="El resumen honesto" title="A favor y en contra">
+        <SectionCard id="ficha-pros-contras" className="detail-proscons" delayMs={60} kicker="El resumen honesto" title="A favor y en contra">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {product.pros && (
               <div className="rounded-[var(--radius-badge)] p-4 bg-[rgba(22,163,74,0.08)] border border-[rgba(22,163,74,0.22)]">
@@ -403,7 +580,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
                   {product.pros.map((pro) => (
                     <li key={pro} className="flex items-start gap-2 text-[13px] text-[var(--text-secondary)] leading-snug">
                       <Check size={13} className="text-[#16a34a] shrink-0 mt-0.5" />
-                      {pro}
+                      {renderInlineMarkdown(pro)}
                     </li>
                   ))}
                 </ul>
@@ -418,7 +595,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
                   {product.cons.map((con) => (
                     <li key={con} className="flex items-start gap-2 text-[13px] text-[var(--text-secondary)] leading-snug">
                       <X size={13} className="text-[#ef4444] shrink-0 mt-0.5" />
-                      {con}
+                      {renderInlineMarkdown(con)}
                     </li>
                   ))}
                 </ul>
@@ -445,7 +622,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── Comparar con otros modelos (tabla con estrellas + botón) ─── */}
       {relatedProducts.length > 0 && (
-        <SectionCard className="detail-related" kicker="Compará" title="Comparar con otros modelos">
+        <SectionCard id="ficha-comparar" className="detail-related" delayMs={120} kicker="Compará" title="Comparar con otros modelos">
           <div className="-mx-1 overflow-x-auto">
             <table className="w-full text-sm min-w-[480px]">
               <thead>
@@ -460,10 +637,10 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
                 {relatedProducts.map((related) => (
                   <tr key={related.id} className="border-b border-[var(--border)] last:border-0">
                     <td className="px-2 py-3">
-                      <Link href={productHref(related)} className="flex items-center gap-2.5 group">
+                      <Link href={productHref(related)} prefetch={false} className="flex items-center gap-2.5 group">
                         <span
                           className="relative w-10 h-10 shrink-0 rounded-[var(--radius-badge)] overflow-hidden"
-                          style={{ backgroundColor: related.pastelColor || "#f8f8f6" }}
+                          style={{ backgroundColor: related.pastelColor || "var(--bg-secondary)" }}
                         >
                           {related.image && (
                             <Image
@@ -496,13 +673,25 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
                       )}
                     </td>
                     <td className="px-2 py-3 text-right">
-                      <Link
-                        href={productHref(related)}
-                        aria-label={`Ver ${related.title}`}
-                        className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold rounded-[var(--radius-pill)] bg-[#3483fa] text-white hover:bg-[#2968c8] transition-colors whitespace-nowrap"
-                      >
-                        Ver <ArrowRight size={13} />
-                      </Link>
+                      {related.priceStatus === "out_of_stock" ? (
+                        <Link
+                          href={productHref(related)}
+                          prefetch={false}
+                          aria-label={`Ver ${related.title} (sin stock en esta publicación)`}
+                          className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold rounded-[var(--radius-pill)] bg-[#3483fa] text-white hover:bg-[#2968c8] transition-colors whitespace-nowrap"
+                        >
+                          Ver <ArrowRight size={13} />
+                        </Link>
+                      ) : (
+                        <AffiliateLink
+                          href={related.affiliateUrl}
+                          ctaLocation="ficha-comparar"
+                          ariaLabel={`Ver ${related.title} en MercadoLibre Argentina (se abre en una pestaña nueva)`}
+                          className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold rounded-[var(--radius-pill)] bg-[#3483fa] text-white hover:bg-[#2968c8] transition-colors whitespace-nowrap"
+                        >
+                          Ver <ArrowRight size={13} />
+                        </AffiliateLink>
+                      )}
                     </td>
                   </tr>
                 ))}
@@ -514,14 +703,14 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── ¿Para quién es? (extraído del artículo) ─── */}
       {(paraYes || paraNo) && (
-        <SectionCard className="detail-parawhom" kicker="¿Es para vos?" title="Para quién sí y para quién no">
+        <SectionCard className="detail-parawhom" delayMs={180} kicker="¿Es para vos?" title="Para quién sí y para quién no">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {paraYes && (
               <div className="rounded-[var(--radius-badge)] p-4 bg-[rgba(22,163,74,0.08)] border border-[rgba(22,163,74,0.22)]">
                 <h3 className="flex items-center gap-1.5 text-sm font-bold text-[#16a34a] mb-2">
                   <Check size={15} /> Comprala si…
                 </h3>
-                <p className="text-[13px] text-[var(--text-secondary)] leading-relaxed">{paraYes}</p>
+                <p className="text-[13px] text-[var(--text-secondary)] leading-relaxed">{renderInlineMarkdown(paraYes)}</p>
               </div>
             )}
             {paraNo && (
@@ -529,7 +718,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
                 <h3 className="flex items-center gap-1.5 text-sm font-bold text-[var(--text-secondary)] mb-2">
                   <X size={15} /> Mejor otra si…
                 </h3>
-                <p className="text-[13px] text-[var(--text-secondary)] leading-relaxed">{paraNo}</p>
+                <p className="text-[13px] text-[var(--text-secondary)] leading-relaxed">{renderInlineMarkdown(paraNo)}</p>
               </div>
             )}
           </div>
@@ -538,7 +727,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── Article body ─── */}
       {articleBlocks.length > 0 && (
-        <SectionCard className="detail-article" kicker="El análisis">
+        <SectionCard className="detail-article" delayMs={240} kicker="El análisis">
           <div className="prose prose-sm max-w-none text-[var(--text-secondary)]">
             {articleBlocks.map((block, i) => {
               if (block.startsWith("## ")) {
@@ -574,7 +763,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── Customer reviews ─── */}
       {product.customerReviews && product.customerReviews.length > 0 && (
-        <SectionCard className="detail-reviews" kicker="Voz del comprador" title="Lo que dicen los compradores">
+        <SectionCard id="ficha-opiniones" className="detail-reviews" delayMs={300} kicker="Voz del comprador" title="Lo que dicen los compradores">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {product.customerReviews.map((review, i) => (
               <figure
@@ -603,7 +792,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── Specs table ─── */}
       {product.specs && product.specs.length > 0 && (
-        <SectionCard className="detail-specs" kicker="Ficha técnica" title="Especificaciones">
+        <SectionCard id="ficha-specs" className="detail-specs" delayMs={360} kicker="Ficha técnica" title="Especificaciones">
           <div className="rounded-[var(--radius-badge)] border border-[var(--border)] overflow-hidden">
             <table className="w-full text-sm">
               <tbody>
@@ -628,7 +817,7 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
 
       {/* ─── FAQ ─── */}
       {product.faq && product.faq.length > 0 && (
-        <SectionCard className="detail-faq" kicker="Antes de comprar" title="Preguntas frecuentes">
+        <SectionCard id="ficha-faq" className="detail-faq" delayMs={420} kicker="Antes de comprar" title="Preguntas frecuentes">
           <div className="space-y-3">
             {product.faq.map((item) => (
               <details
@@ -655,31 +844,52 @@ export function ProductDetail({ product, relatedProducts = [], priceHistory }: P
       {(product.articleBody || product.faq) && (
         <div
           id="product-bottom-cta"
-          className="detail-cta-band mt-10 max-w-3xl mx-auto rounded-[var(--radius-card)] p-7 md:p-8 text-center bg-[var(--text-primary)]"
-          style={{ opacity: 0 }}
+          className="detail-reveal detail-cta-band mt-10 max-w-3xl mx-auto rounded-[var(--radius-card)] p-7 md:p-8 text-center bg-[#111111]"
+          style={{ animationDelay: "480ms" }}
         >
-          <p className="text-lg font-bold text-[var(--bg-primary)]" style={{ fontFamily: "var(--font-display)" }}>
-            ¿Te convenció?
+          <p className="text-lg font-bold text-white" style={{ fontFamily: "var(--font-display)" }}>
+            {product.priceStatus === "out_of_stock" ? "¿Sin stock justo ahora?" : "¿Te convenció?"}
           </p>
-          <p className="mt-1 text-sm text-[var(--bg-primary)] opacity-70">
-            Confirmá precio y stock en MercadoLibre.
+          <p className="mt-1 text-sm text-white opacity-70">
+            {product.priceStatus === "out_of_stock"
+              ? "Esta publicación figuraba pausada al último chequeo."
+              : "Confirmá precio y stock en MercadoLibre Argentina."}
           </p>
-          <div className="mt-3 text-2xl font-bold text-[#ffe600]">
+          {/* Blanco, no amarillo: el amarillo es exclusivo del boton (regla de
+              oro CRO del sitio). En amarillo, este precio leia como la mitad de
+              arriba del CTA y recibia toques que no hacian nada. */}
+          <div className="mt-3 text-2xl font-bold text-white">
             {formatPrice(product.price)}
           </div>
-          <AffiliateLink
-            href={product.affiliateUrl}
-            ctaLocation="ficha-bottom"
-            ariaLabel="Comprar en MercadoLibre (se abre en una pestaña nueva)"
-            className="mt-4 inline-flex items-center justify-center gap-2 px-8 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[#ffe600] text-[#111111] hover:brightness-95 transition"
-          >
-            Comprar en MercadoLibre
-            <ExternalLink size={16} />
-          </AffiliateLink>
+          {product.priceStatus === "out_of_stock" ? (
+            <Link
+              href={hasAlternatives ? "#alternativas-disponibles" : "#avisame-stock"}
+              className="mt-4 inline-flex items-center justify-center gap-2 px-8 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[#ffe600] text-[#111111] hover:brightness-95 motion-safe:active:scale-[0.98] transition"
+            >
+              {hasAlternatives ? "Ver alternativas disponibles" : "Avisame cuando vuelva"}
+              <ArrowRight size={16} />
+            </Link>
+          ) : (
+            <AffiliateLink
+              href={product.affiliateUrl}
+              ctaLocation="ficha-bottom"
+              ariaLabel="Comprar en MercadoLibre Argentina (se abre en una pestaña nueva)"
+              className="mt-4 inline-flex items-center justify-center gap-2 px-8 py-3.5 text-base font-bold rounded-[var(--radius-pill)] bg-[#ffe600] text-[#111111] hover:brightness-95 motion-safe:active:scale-[0.98] transition"
+            >
+              Comprar en MercadoLibre Argentina
+              <ExternalLink size={16} />
+            </AffiliateLink>
+          )}
         </div>
       )}
 
-      <StickyMobileCta product={product} />
+      <div className="mt-5 max-w-3xl mx-auto">
+        <SeguirMlCard copy="verdict" />
+      </div>
+
+      <RecentlyViewed excludeId={product.id} currentCategorySlug={product.categorySlug} />
+
+      <StickyMobileCta product={product} hasAlternatives={hasAlternatives} />
     </div>
   );
 }
