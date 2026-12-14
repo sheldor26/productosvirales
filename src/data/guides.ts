@@ -1842,6 +1842,111 @@ export const guides: Guide[] = [
       { label: "Tostadora: cuál comprar en Argentina", href: "/guias/cocina/tostadora" },
       { label: "Parrilla eléctrica: cuál comprar en Argentina", href: "/guias/cocina/parrilla-electrica" },
       { label: "Cocina a gas: cuál comprar en Argentina", href: "/guias/cocina/cocina-a-gas" },
+      { label: "Microondas: precio en Argentina", href: "/guias/cocina/microondas-precio" },
+    ],
+    internalLinksTitle: "Más para la cocina",
+  },
+
+  {
+    slug: "microondas-precio",
+    category: "microondas",
+    silo: "cocina",
+    title: `Microondas: precio en Argentina [2026]`,
+    seoTitle: `Microondas: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta un microondas en Argentina: precios reales de 5 modelos, y por qué el más caro no es el de mayor capacidad.`,
+    ogTitle: `Microondas: precio en Argentina`,
+    ogDescription: `5 microondas comparados por precio real. El más caro, con grill, tiene menos litros que uno más barato que también trae grill.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_893583-MLA98164786504_112025-F.jpg`,
+    h1: `Microondas: precio en Argentina [2026]`,
+    directAnswer: `Entre los 5 microondas que comparamos en MercadoLibre Argentina, el más barato es el **[BGH Quick Chef 20L](/producto/microondas-bgh-quick-chef-20-litros-b120m20-mla18193159)** (alrededor de {{precio:MLA18193159:k}}), y el más caro es el **[Samsung 23L con grill](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383)** (alrededor de {{precio:MLA10531383:k}}). Pero la capacidad no escala con el precio: el **[BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012)** cuesta menos que el Samsung, tiene **5 litros más** (28 contra 23) y también trae grill.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Un microondas va de {{precio:MLA18193159:k}} a {{precio:MLA10531383:k}}. Te mostramos qué suma cada escalón de precio entre los 5 microondas de nuestra [guía general de microondas](/guias/cocina/microondas), y por qué el más caro no es el de mayor capacidad.`,
+    quickPicks: [
+      { productMlaId: "MLA18193159", label: "El precio más bajo", labelColor: "green", tagline: "BGH Quick Chef 20L: a perilla, el más vendido" },
+      { productMlaId: "MLA17695389", label: "El salto más grande", labelColor: "blue", tagline: "BGH Eco Digital 20L: mismos 20 litros, control digital" },
+      { productMlaId: "MLA41009857", label: "Alternativa de marca", labelColor: "slate", tagline: "Atma 20L: digital, de otra marca" },
+      { productMlaId: "MLA17484012", label: "Más litros por menos", labelColor: "purple", tagline: "BGH 28L: más capacidad y grill, pero más barato que el Samsung" },
+      { productMlaId: "MLA10531383", label: "El precio más alto", labelColor: "amber", tagline: "Samsung 23L: grill e interior cerámico, pero menos litros que el BGH 28L" },
+    ],
+    intro: [
+      `El precio de un microondas en Argentina va de {{precio:MLA18193159:k}} a {{precio:MLA10531383:k}} entre los cinco que comparamos, y la capacidad no sube en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de los microondas de nuestra [guía general](/guias/cocina/microondas), ordenados de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_893583-MLA98164786504_112025-F.jpg", alt: `Microondas BGH, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de los cinco microondas de nuestra guía general. Los ordenamos de menor a mayor precio para mostrar qué suma cada escalón: litros, potencia, control y si trae grill. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta un microondas`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Control`, `Grill`], rows: [
+        [`[BGH Quick Chef 20L](https://meli.la/27RQQKV)`, `{{precio:MLA18193159}}`, `20 L`, `Perilla`, `No`],
+        [`[BGH Eco Digital 20L](https://meli.la/2jy5EDC)`, `{{precio:MLA17695389}}`, `20 L`, `Digital`, `No`],
+        [`[Atma 20L](https://meli.la/2Gh5aGU)`, `{{precio:MLA41009857}}`, `20 L`, `Digital`, `No`],
+        [`[BGH 28L](https://meli.la/322XwMY)`, `{{precio:MLA17484012}}`, `**28 L**`, `Digital`, `Sí`],
+        [`[Samsung 23L](https://meli.la/2TU2ytf)`, `**{{precio:MLA10531383}}**`, `23 L`, `Digital`, `Sí`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "El más caro no es el de mayor capacidad", content: `El **[Samsung 23L con grill](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383)** es el más caro de esta comparativa. El **[BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012)** cuesta **{{preciodif:MLA10531383:MLA17484012}} menos**, tiene **5 litros más** (28 contra 23) y también trae grill. Si capacidad y grill son tu prioridad, el BGH 28L rinde más por menos acá; el Samsung suma interior cerámico, que el BGH no declara.` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. BGH Quick Chef 20L — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA18193159", label: "El precio más bajo", labelColor: "green", description: `20 litros, 700 W, a perilla, sin grill. {{rating:MLA18193159}} estrellas en {{reviews:MLA18193159}} calificaciones.` },
+      { type: "p", content: `El [BGH Quick Chef 20L](/producto/microondas-bgh-quick-chef-20-litros-b120m20-mla18193159) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA18193159:k}}. A perilla, sin grill, pensado para calentar y descongelar.` },
+
+      { type: "h3", title: `2. BGH Eco Digital 20L — el salto más grande` },
+      { type: "product-card", productMlaId: "MLA17695389", label: "El salto más grande", labelColor: "blue", description: `Mismos 20 litros y 700 W que el Quick Chef, pero con control digital. {{rating:MLA17695389}} estrellas en {{reviews:MLA17695389}} calificaciones, el mayor respaldo de esta comparativa.` },
+      { type: "p", content: `El [BGH Eco Digital 20L](/producto/microondas-bgh-digital-quick-chef-eco-20-litros-b120ds20-mla17695389) suma 45,2% al precio del Quick Chef ({{preciodif:MLA17695389:MLA18193159}} más, el escalón más grande de los cuatro en pesos y en porcentaje), a alrededor de {{precio:MLA17695389:k}}. Mismos litros y potencia; lo que compra es control digital con menús, nada de capacidad extra.` },
+
+      { type: "h3", title: `3. Atma 20L — alternativa de marca` },
+      { type: "product-card", productMlaId: "MLA41009857", label: "Alternativa de marca", labelColor: "slate", description: `20 litros, 700 W, digital, de otra marca. {{rating:MLA41009857}} estrellas en {{reviews:MLA41009857}} calificaciones, el respaldo más chico de esta comparativa.` },
+      { type: "p", content: `El [Atma 20L](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857) suma 24% al precio del BGH Eco ({{preciodif:MLA41009857:MLA17695389}} más), a alrededor de {{precio:MLA41009857:k}}. Mismos 20 litros y control digital que el BGH, de otra marca.` },
+
+      { type: "h3", title: `4. BGH 28L — más litros por menos` },
+      { type: "product-card", productMlaId: "MLA17484012", label: "Más litros por menos", labelColor: "purple", description: `28 litros, la mayor capacidad de esta comparativa, 900 W, digital, con grill. {{rating:MLA17484012}} estrellas en {{reviews:MLA17484012}} calificaciones.` },
+      { type: "p", content: `El [BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012) suma 9,4% al precio del Atma ({{preciodif:MLA17484012:MLA41009857}} más, el escalón más chico de los cuatro en porcentaje), a alrededor de {{precio:MLA17484012:k}}. Acá el precio sí compra más: la mayor capacidad de esta comparativa (28 litros) y grill, y sigue costando menos que el Samsung del escalón siguiente.` },
+
+      { type: "h3", title: `5. Samsung 23L — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA10531383", label: "El precio más alto", labelColor: "amber", description: `23 litros, menos que el BGH 28L que cuesta menos, grill e interior cerámico. {{rating:MLA10531383}} estrellas en {{reviews:MLA10531383}} calificaciones.` },
+      { type: "p", content: `El [Samsung 23L](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383) suma 10,3% al precio del BGH 28L ({{preciodif:MLA10531383:MLA17484012}} más), a alrededor de {{precio:MLA10531383:k}}: el más caro de esta comparativa. Tiene 5 litros menos que el BGH del escalón anterior, pero suma algo que ningún otro declara traer: **interior cerámico**, más fácil de limpiar que el esmaltado común. Ojo: pide toma de 20 amperes.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, litros, grill y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Grill`, `Rating`, `Opiniones`], rows: [
+        [`[BGH Quick Chef 20L](https://meli.la/27RQQKV)`, `{{precio:MLA18193159}}`, `20 L`, `No`, `{{rating:MLA18193159}}`, `{{reviews:MLA18193159}}`],
+        [`[BGH Eco Digital 20L](https://meli.la/2jy5EDC)`, `{{precio:MLA17695389}}`, `20 L`, `No`, `**{{rating:MLA17695389}}**`, `**{{reviews:MLA17695389}}**`],
+        [`[Atma 20L](https://meli.la/2Gh5aGU)`, `{{precio:MLA41009857}}`, `20 L`, `No`, `{{rating:MLA41009857}}`, `{{reviews:MLA41009857}}`],
+        [`[BGH 28L](https://meli.la/322XwMY)`, `{{precio:MLA17484012}}`, `**28 L**`, `Sí`, `{{rating:MLA17484012}}`, `{{reviews:MLA17484012}}`],
+        [`[Samsung 23L](https://meli.la/2TU2ytf)`, `**{{precio:MLA10531383}}**`, `23 L`, `Sí`, `{{rating:MLA10531383}}`, `{{reviews:MLA10531383}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `El [BGH Quick Chef 20L](/producto/microondas-bgh-quick-chef-20-litros-b120m20-mla18193159) es la entrada más barata, a perilla, pensado para calentar y descongelar.` },
+      { type: "h3", title: `Si priorizás capacidad y grill` },
+      { type: "p", content: `El [BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012) tiene la mayor capacidad de los cinco y grill, por menos que el Samsung.` },
+      { type: "h3", title: `Si priorizás interior fácil de limpiar` },
+      { type: "p", content: `El [Samsung 23L](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383), el tope de esta comparativa, es el único que declara interior cerámico.` },
+
+      { type: "verdict", content: `Para el menor desembolso, el **[BGH Quick Chef 20L](/producto/microondas-bgh-quick-chef-20-litros-b120m20-mla18193159)**. Si priorizás capacidad y grill, el **[BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012)**: más litros y grill por menos que el Samsung. Y si priorizás interior cerámico, el **[Samsung 23L](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383)**, el tope de esta comparativa, sabiendo que tiene menos litros que el BGH que cuesta menos.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta un microondas en Argentina?`, answer: `Entre los cinco que comparamos, va de {{precio:MLA18193159:k}} (el BGH Quick Chef 20L) a {{precio:MLA10531383:k}} (el Samsung 23L con grill). El BGH Eco, el Atma y el BGH 28L quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué el microondas más caro no es el de mayor capacidad?`, answer: `Porque el precio también paga interior cerámico y marca, no solo litros. El [BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012), con 28 litros (la mayor capacidad de esta comparativa) y grill, cuesta menos que el [Samsung](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383), que tiene 23 litros.` },
+      { question: `¿Cuál es el microondas más barato de esta comparativa?`, answer: `El [BGH Quick Chef 20L](/producto/microondas-bgh-quick-chef-20-litros-b120m20-mla18193159), a alrededor de {{precio:MLA18193159:k}}. Tiene 20 litros, 700 W y control a perilla.` },
+      { question: `¿Vale la pena pagar más por el Samsung en vez del BGH 28L?`, answer: `Solo si priorizás el interior cerámico: el [Samsung](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383) cuesta 10,3% más que el [BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012) y tiene 5 litros menos de capacidad.` },
+      { question: `¿Cuál es el microondas más caro de esta comparativa?`, answer: `El [Samsung 23L con grill](/producto/microondas-grill-samsung-de-interior-ceramico-mg23f3k3tak-23l-negro-mla10531383), a alrededor de {{precio:MLA10531383:k}}. Es el único que declara interior cerámico, aunque su capacidad (23 litros) es menor que la del BGH 28L, que cuesta menos.` },
+      { question: `¿Cuál tiene la mayor capacidad?`, answer: `El [BGH 28L](/producto/microondas-bgh-28-litros-1500w-digital-eco-b228ds20-mla17484012), con 28 litros: el más grande de los cinco, por delante incluso del más caro de esta comparativa.` },
+    ],
+    internalLinks: [
+      { label: "Microondas: cuál comprar en Argentina", href: "/guias/cocina/microondas" },
+      { label: "Horno eléctrico: cuál comprar y cuál conviene", href: "/guias/cocina/horno-electrico" },
+      { label: "Robot de cocina: cuál comprar y si vale la pena", href: "/guias/cocina/robot-de-cocina" },
+      { label: "Cocina a gas: cuál comprar en Argentina", href: "/guias/cocina/cocina-a-gas" },
     ],
     internalLinksTitle: "Más para la cocina",
   },
@@ -21919,7 +22024,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `El recorte respecto de las de arriba está en los detalles: el espumador es una lanza simple sin depósito, no acepta cápsulas y la terminación es más plástica. Para un espresso diario sin pretensiones, cumple. Para capuchinos cómodos todos los días, mejor subir un escalón.` },
 
       { type: "h3", title: `4. Liliana AC985 2 en 1 — la nacional con respaldo` },
-      { type: "product-card", productMlaId: "MLA62547964", label: "Industria con service local", labelColor: "blue", ranking: 4, description: `20 bares, digital, café molido + cápsulas Nespresso. Marca argentina con service y repuestos locales. 4.7 estrellas.` },
+      { type: "product-card", productMlaId: "MLA62547964", label: "Industria con service local", labelColor: "blue", ranking: 4, description: `20 bares, digital, café molido + cápsulas Nespresso. Marca argentina con service y repuestos locales. {{rating:MLA62547964}} estrellas.` },
       { type: "p", content: `La alternativa argentina a la Smartlife: misma idea (20 bares, molido + cápsulas tipo Nespresso, pantalla digital) con el plus del **service y los repuestos locales** de Liliana, una marca con décadas en el país. Un detalle que verificamos contra las reseñas: la versión actual ya no trae el adaptador para cápsulas Dolce Gusto que traía el modelo anterior, aunque algunas fotos viejas lo muestren. Molido y Nespresso, eso es lo que acepta.` },
 
       { type: "h3", title: `5. Peabody PE-CE5010N — mejor con molinillo integrado` },
@@ -21972,6 +22077,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Qué cafetera express compro si es mi primera vez?`, answer: `Una con bomba real y comunidad grande de usuarios: la [Smartlife SL-EC8501](https://meli.la/1QMpWAw) o, con menos presupuesto, la [Ultracomb CE-6108](https://meli.la/11sCGja) a {{precio:MLA36409137}}. Las dos tienen cientos o miles de reseñas que ya documentaron todos los errores de principiante. Evitá las "express" de menos de $100.000: casi ninguna tiene bomba de verdad.` },
     ],
     internalLinks: [
+      { label: "Cafetera express: precio en Argentina", href: "/guias/cafetera-express-precio" },
       { label: "Cuál es la mejor cafetera: express, cápsulas o filtro", href: "/guias/que-cafetera-comprar" },
       { label: "Cafetera de cápsulas: Nespresso, Dolce Gusto o multisistema", href: "/guias/cafetera-de-capsulas" },
       { label: "Cafetera automática: del grano a la taza", href: "/guias/cafetera-automatica" },
@@ -21986,16 +22092,120 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más sobre cafeteras",
   },
 
-  // ─────────────────────────────────────────────────────────
-  // Guía nueva cafetera-express-precio — satélite de precio del
-  // pilar cafetera-express (categoría cafeteras, sin silo propio,
-  // igual que el pilar). Origen: research propio 2026-12-11.
-  // "precio cafetera express" 320/mes. Eje central: los bares de
-  // presión no suben con el precio (Oster BVSTEM5501B cuesta más que
-  // la Smartlife pero tiene menos bares; la Oster Perfect Brew, la
-  // más cara, tiene los mismos 15 bares que la Ultracomb, la más
-  // barata).
-  // ─────────────────────────────────────────────────────────
+  {
+    slug: "cafetera-express-precio",
+    category: "cafeteras",
+    title: `Cafetera express: precio en Argentina [2026]`,
+    seoTitle: `Cafetera Express: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta una cafetera express en Argentina: precios reales de 6 modelos, y por qué la más cara declara los mismos bares que la más barata.`,
+    ogTitle: `Cafetera express: precio en Argentina`,
+    ogDescription: `6 cafeteras express comparadas por precio real: la más cara declara 15 bares, los mismos que la más barata de la comparativa.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_678748-MLA99465933306_112025-F.jpg`,
+    h1: `Cafetera express: precio en Argentina [2026]`,
+    directAnswer: `Entre las 6 cafeteras express que comparamos en MercadoLibre Argentina, la más barata es la **[Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137)** (alrededor de {{precio:MLA36409137:k}}), y la más cara es la **[Oster Perfect Brew EM7301](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162)** (alrededor de {{precio:MLA48828162:k}}). Pero los bares de presión no suben con el precio: la Perfect Brew declara **15 bares, los mismos que la Ultracomb**, pese a costar {{preciodif:MLA48828162:MLA36409137}} más. Y en el medio, la **[Oster BVSTEM5501B](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880)** cuesta más que la Smartlife y la Liliana, pero declara menos bares que las dos (15 contra 20).`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Una cafetera express va de {{precio:MLA36409137:k}} a {{precio:MLA48828162:k}}. Te mostramos qué suma cada escalón de precio entre las 6 cafeteras de nuestra [guía general de cafetera express](/guias/cafetera-express), y por qué los bares de presión no suben en línea recta con el precio.`,
+    quickPicks: [
+      { productMlaId: "MLA36409137", label: "El precio más bajo", labelColor: "green", tagline: "Ultracomb CE-6108: 15 bares reales, sin cápsulas" },
+      { productMlaId: "MLA62547964", label: "20 bares al precio más bajo", labelColor: "blue", tagline: "Liliana AC985: molido + cápsulas, panel digital" },
+      { productMlaId: "MLA18562154", label: "Mayor respaldo de opiniones", labelColor: "amber", tagline: "Smartlife SL-EC8501: 20 bares y {{reviews:MLA18562154}} calificaciones" },
+      { productMlaId: "MLA23909880", label: "Menos bares pese a costar más", labelColor: "slate", tagline: "Oster BVSTEM5501B: 15 bares, espumador con depósito" },
+      { productMlaId: "MLA47077888", label: "Con molinillo más barato", labelColor: "purple", tagline: "Peabody PE-CE5010N: 19 bares, muele el grano" },
+      { productMlaId: "MLA48828162", label: "El precio más alto", labelColor: "purple", tagline: "Oster Perfect Brew: molinillo y corte automático, 15 bares" },
+    ],
+    intro: [
+      `El precio de una cafetera express en Argentina va de {{precio:MLA36409137:k}} a {{precio:MLA48828162:k}} entre las seis que comparamos, y los bares de presión no suben en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las cafeteras de nuestra [guía general](/guias/cafetera-express), ordenadas de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_678748-MLA99465933306_112025-F.jpg", alt: `Cafetera express, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de las seis cafeteras express de nuestra guía general (de entrada, con molinillo y con espumador dosificador). Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: bares de presión, molinillo, tipo de espumador y respaldo de opiniones. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una cafetera express`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Presión`, `Molinillo`], rows: [
+        [`[Ultracomb CE-6108](https://meli.la/11sCGja)`, `{{precio:MLA36409137}}`, `15 bar`, `No`],
+        [`[Liliana AC985](https://meli.la/2t3mqay)`, `{{precio:MLA62547964}}`, `**20 bar**`, `No`],
+        [`[Smartlife SL-EC8501](https://meli.la/1QMpWAw)`, `{{precio:MLA18562154}}`, `**20 bar**`, `No`],
+        [`[Oster BVSTEM5501B](https://meli.la/1SZrW1t)`, `{{precio:MLA23909880}}`, `15 bar`, `No`],
+        [`[Peabody PE-CE5010N](https://meli.la/2uKu8pv)`, `{{precio:MLA47077888}}`, `19 bar`, `Sí`],
+        [`[Oster Perfect Brew](https://meli.la/2amGBqP)`, `**{{precio:MLA48828162}}**`, `15 bar`, `Sí`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La más cara declara los mismos bares que la más barata", content: `La **[Oster Perfect Brew EM7301](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162)**, la más cara de esta comparativa, declara **15 bares**: exactamente los mismos que la **[Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137)**, la más barata, pese a costar {{preciodif:MLA48828162:MLA36409137}} más. Lo que paga esa diferencia no es presión: es molinillo integrado y corte automático de dosis. Y en el medio pasa algo parecido: la **[Oster BVSTEM5501B](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880)** cuesta más que la **[Liliana](/producto/cafetera-express-liliana-ac985-digital-2-en-1-de-20-bar-mla62547964)** y la **[Smartlife](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154)**, pero declara menos bares que las dos (15 contra 20). Los bares de la bomba son un dato de marketing más que un indicador directo de la extracción real; lo que sí queda claro acá es que más bares declarados no van de la mano con precio más alto.` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Ultracomb CE-6108 — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA36409137", label: "El precio más bajo", labelColor: "green", description: `15 bares reales, vaporizador simple para espumar, sin opción de cápsulas. {{rating:MLA36409137}} estrellas en {{reviews:MLA36409137}} calificaciones.` },
+      { type: "p", content: `La [Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA36409137:k}}. Tiene bomba de 15 bares reales (su propia ficha lo aclara, aunque la publicación mencione un número mayor) y un vaporizador simple para espumar leche, sin opción de cápsulas.` },
+
+      { type: "h3", title: `2. Liliana AC985 — 20 bares al precio más bajo` },
+      { type: "product-card", productMlaId: "MLA62547964", label: "20 bares al precio más bajo", labelColor: "blue", description: `20 bares, panel digital, acepta molido y cápsulas tipo Nespresso. {{rating:MLA62547964}} estrellas en {{reviews:MLA62547964}} calificaciones, la base más chica de las que declaran 20 bar.` },
+      { type: "p", content: `La [Liliana AC985](/producto/cafetera-express-liliana-ac985-digital-2-en-1-de-20-bar-mla62547964) suma 118,5% al precio de la Ultracomb ({{preciodif:MLA62547964:MLA36409137}} más, el segundo escalón más grande de los cinco en porcentaje), a alrededor de {{precio:MLA62547964:k}}. Lo que compra: 5 bares más de presión declarada (20 contra 15), panel digital y la opción de usar cápsulas tipo Nespresso además de café molido.` },
+
+      { type: "h3", title: `3. Smartlife SL-EC8501 — mayor respaldo de opiniones` },
+      { type: "product-card", productMlaId: "MLA18562154", label: "Mayor respaldo de opiniones", labelColor: "amber", description: `20 bares, espumador a vapor, dos portafiltros (molido y cápsulas). {{rating:MLA18562154}} estrellas en {{reviews:MLA18562154}} calificaciones, por lejos la base más grande de las seis.` },
+      { type: "p", content: `La [Smartlife SL-EC8501](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154) suma apenas 4,4% al precio de la Liliana ({{preciodif:MLA18562154:MLA62547964}} más, el escalón más chico de los cinco tanto en pesos como en porcentaje), a alrededor de {{precio:MLA18562154:k}}. Mantiene los mismos 20 bares, pero suma dos portafiltros (uno para molido, otro para cápsulas) y, sobre todo, {{reviews:MLA18562154}} calificaciones: por lejos la base de opiniones más grande de esta comparativa.` },
+
+      { type: "h3", title: `4. Oster BVSTEM5501B — menos bares pese a costar más` },
+      { type: "product-card", productMlaId: "MLA23909880", label: "Menos bares pese a costar más", labelColor: "slate", description: `15 bares, espumador con depósito de leche propio de 250 mL, estructura de acero. {{rating:MLA23909880}} estrellas en {{reviews:MLA23909880}} calificaciones.` },
+      { type: "p", content: `La [Oster BVSTEM5501B](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880) suma 25,5% al precio de la Smartlife ({{preciodif:MLA23909880:MLA18562154}} más), a alrededor de {{precio:MLA23909880:k}}. Acá el precio no compra más presión: baja a 15 bares, menos que la Liliana y la Smartlife, que cuestan menos. Lo que sí suma es el espumador con depósito de leche propio de 250 mL, que dosifica la espuma solo, y la estructura de acero de la marca.` },
+
+      { type: "h3", title: `5. Peabody PE-CE5010N — con molinillo más barato` },
+      { type: "product-card", productMlaId: "MLA47077888", label: "Con molinillo más barato", labelColor: "purple", description: `19 bares, molinillo cónico integrado con 20 niveles, tolva de 200 g. {{rating:MLA47077888}} estrellas en {{reviews:MLA47077888}} calificaciones.` },
+      { type: "p", content: `La [Peabody PE-CE5010N](/producto/cafetera-express-peabody-pe-ce5010n-19-bar-con-molinillo-mla47077888) suma 13,7% al precio de la Oster ({{preciodif:MLA47077888:MLA23909880}} más), a alrededor de {{precio:MLA47077888:k}}. Pasa a otra liga: suma molinillo integrado (café recién molido) y sube a 19 bares. Trae dosis preseteada para 1 taza; para doble, sigue siendo manual.` },
+
+      { type: "h3", title: `6. Oster Perfect Brew — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA48828162", label: "El precio más alto", labelColor: "purple", description: `15 bares, molinillo integrado, corte automático de dosis. {{rating:MLA48828162}} estrellas en {{reviews:MLA48828162}} calificaciones, empata el mejor rating de las seis junto con la Liliana.` },
+      { type: "p", content: `La [Oster Perfect Brew EM7301](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162) suma 124,3% al precio de la Peabody ({{preciodif:MLA48828162:MLA47077888}} más, el escalón más grande de los cinco tanto en pesos como en porcentaje), a alrededor de {{precio:MLA48828162:k}}: la más cara de esta comparativa. Vuelve a 15 bares, los mismos que la Ultracomb, la más barata. Lo que sí suma es corte automático con un botón para simple o doble (ninguna otra de esta comparativa lo declara para las dos medidas) y empata el mejor rating de las seis, con unas cuatro veces y media las opiniones de la Liliana, la otra que llega a ese rating.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, presión, molinillo y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Presión`, `Molinillo`, `Rating`, `Opiniones`], rows: [
+        [`[Ultracomb CE-6108](https://meli.la/11sCGja)`, `{{precio:MLA36409137}}`, `15 bar`, `No`, `{{rating:MLA36409137}}`, `{{reviews:MLA36409137}}`],
+        [`[Liliana AC985](https://meli.la/2t3mqay)`, `{{precio:MLA62547964}}`, `**20 bar**`, `No`, `**{{rating:MLA62547964}}**`, `{{reviews:MLA62547964}}`],
+        [`[Smartlife SL-EC8501](https://meli.la/1QMpWAw)`, `{{precio:MLA18562154}}`, `**20 bar**`, `No`, `{{rating:MLA18562154}}`, `**{{reviews:MLA18562154}}**`],
+        [`[Oster BVSTEM5501B](https://meli.la/1SZrW1t)`, `{{precio:MLA23909880}}`, `15 bar`, `No`, `{{rating:MLA23909880}}`, `{{reviews:MLA23909880}}`],
+        [`[Peabody PE-CE5010N](https://meli.la/2uKu8pv)`, `{{precio:MLA47077888}}`, `19 bar`, `**Sí**`, `{{rating:MLA47077888}}`, `{{reviews:MLA47077888}}`],
+        [`[Oster Perfect Brew](https://meli.la/2amGBqP)`, `**{{precio:MLA48828162}}**`, `15 bar`, `**Sí**`, `**{{rating:MLA48828162}}**`, `{{reviews:MLA48828162}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137) es la entrada más barata, con 15 bares reales y sin opción de cápsulas.` },
+      { type: "h3", title: `Si querés 20 bares sin pagar de más` },
+      { type: "p", content: `La [Liliana AC985](/producto/cafetera-express-liliana-ac985-digital-2-en-1-de-20-bar-mla62547964) es la más barata de las dos que declaran 20 bares, con panel digital y opción de cápsulas.` },
+      { type: "h3", title: `Si priorizás respaldo de opiniones` },
+      { type: "p", content: `La [Smartlife SL-EC8501](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154) tiene por lejos la mayor base de opiniones de las seis, al mismo precio que la Liliana casi exacto.` },
+      { type: "h3", title: `Si querés espumador sin maniobra` },
+      { type: "p", content: `La [Oster BVSTEM5501B](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880) resigna bares de presión frente a la Liliana y la Smartlife, pero suma depósito de leche propio que dosifica la espuma solo.` },
+      { type: "h3", title: `Si necesitás molinillo y corte automático` },
+      { type: "p", content: `La [Peabody PE-CE5010N](/producto/cafetera-express-peabody-pe-ce5010n-19-bar-con-molinillo-mla47077888) suma molinillo por el precio más bajo de esta comparativa, con dosis preseteada de 1 taza; la [Oster Perfect Brew](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162), el tope, suma corte automático con un botón para simple o doble, al precio de volver a 15 bares.` },
+
+      { type: "verdict", content: `Para el menor desembolso, la **[Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137)**. Si querés 20 bares sin pagar de más, la **[Liliana AC985](/producto/cafetera-express-liliana-ac985-digital-2-en-1-de-20-bar-mla62547964)**. Si priorizás respaldo de opiniones, la **[Smartlife SL-EC8501](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154)**, casi al mismo precio. Si querés espumador sin maniobra, la **[Oster BVSTEM5501B](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880)**, sabiendo que declara menos bares que las dos anteriores. Y si necesitás molinillo integrado, la **[Peabody PE-CE5010N](/producto/cafetera-express-peabody-pe-ce5010n-19-bar-con-molinillo-mla47077888)** lo suma por menos; la **[Oster Perfect Brew](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162)**, el tope de esta comparativa, le suma corte automático con un botón para simple o doble, pero vuelve a declarar los mismos bares que la más barata.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una cafetera express en Argentina?`, answer: `Entre las seis que comparamos, va de {{precio:MLA36409137:k}} (la Ultracomb CE-6108) a {{precio:MLA48828162:k}} (la Oster Perfect Brew). La Liliana, la Smartlife, la Oster BVSTEM5501B y la Peabody quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué la cafetera más cara no tiene más bares de presión?`, answer: `Porque lo que paga el precio alto no es presión, es molinillo integrado y corte automático de dosis. La [Oster Perfect Brew](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162), la más cara de esta comparativa, declara 15 bares: exactamente los mismos que la [Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137), la más barata.` },
+      { question: `¿Cuál es la cafetera express más barata de esta comparativa?`, answer: `La [Ultracomb CE-6108](/producto/cafetera-express-ultracomb-ce-6108-15-bar-roja-mla36409137), a alrededor de {{precio:MLA36409137:k}}. Tiene bomba de 15 bares reales y vaporizador simple, sin opción de cápsulas.` },
+      { question: `¿Vale la pena pagar más por la Oster BVSTEM5501B en vez de la Smartlife?`, answer: `Solo si priorizás un espumador sin maniobra: la [Oster](/producto/cafetera-espresso-oster-bvstem5501b-negra-mla23909880) suma 25,5% al precio de la [Smartlife](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154) pero declara menos bares (15 contra 20) y tiene muchas menos opiniones. Lo que compra es el depósito de leche propio, que dosifica la espuma solo.` },
+      { question: `¿Cuál es la cafetera express más cara de esta comparativa?`, answer: `La [Oster Perfect Brew EM7301](/producto/cafetera-espresso-oster-perfect-brew-em7301-con-molinillo-mla48828162), a alrededor de {{precio:MLA48828162:k}}. Suma molinillo integrado y corte automático de dosis, aunque declara los mismos 15 bares que la más barata de esta comparativa.` },
+      { question: `¿Cuál tiene más bares de presión?`, answer: `La [Liliana AC985](/producto/cafetera-express-liliana-ac985-digital-2-en-1-de-20-bar-mla62547964) y la [Smartlife SL-EC8501](/producto/cafetera-express-smartlife-sl-ec8501-20-bares-con-espumador-mla18562154) declaran 20 bares cada una, la presión más alta de esta comparativa, y ninguna de las dos es la más cara.` },
+      { question: `¿Todas aceptan cápsulas?`, answer: `No. De las seis de esta comparativa, la Liliana y la Smartlife aceptan café molido y cápsulas tipo Nespresso. La Ultracomb, la Oster BVSTEM5501B, la Peabody y la Oster Perfect Brew son solo de café molido.` },
+    ],
+    internalLinks: [
+      { label: "Cafetera express: cuál comprar en Argentina", href: "/guias/cafetera-express" },
+      { label: "Cafetera automática: del grano a la taza", href: "/guias/cafetera-automatica" },
+      { label: "Cafetera de cápsulas: Nespresso, Dolce Gusto o multisistema", href: "/guias/cafetera-de-capsulas" },
+      { label: "Cuál es la mejor cafetera: express, cápsulas o filtro", href: "/guias/que-cafetera-comprar" },
+    ],
+    internalLinksTitle: "Más sobre cafeteras",
+  },
 
   // ─────────────────────────────────────────────────────────
   // SATÉLITES cafeteras nuevos — automática + cápsulas (jun 2026)
@@ -33214,6 +33424,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Cuánto ruido hace una bordeadora eléctrica?`, answer: `Solo tres de las seis publican el dato, así que no se puede comparar todo el grupo. Las que sí lo declaran: la Tramontina de 1.500 W dice 85 dB, y las dos Gamma dicen 96 dB. Once decibeles es una diferencia grande en la práctica, sobre todo si cortás temprano o en un barrio con vecinos cerca.` },
     ],
     internalLinks: [
+      { label: "Bordeadora eléctrica: precio en Argentina", href: "/guias/hogar-jardin/bordeadora-electrica-precio" },
       { label: "Cortadora de césped: cuál comprar", href: "/guias/hogar-jardin/cortadora-de-cesped" },
       { label: "Estantería flotante: cuál comprar", href: "/guias/hogar-jardin/estanteria-flotante" },
       { label: "Zapatero: cuál comprar en Argentina", href: "/guias/hogar-jardin/zapatero" },
@@ -33222,6 +33433,117 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más de hogar y jardín",
   },
 
+  {
+    slug: "bordeadora-electrica-precio",
+    category: "bordeadoras",
+    silo: "hogar-jardin",
+    title: `Bordeadora eléctrica: precio en Argentina [2026]`,
+    seoTitle: `Bordeadora Eléctrica: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta una bordeadora eléctrica en Argentina: precios reales de 6 modelos, y por qué la más potente no es la más cara.`,
+    ogTitle: `Bordeadora eléctrica: precio en Argentina`,
+    ogDescription: `6 bordeadoras comparadas por precio real. La más potente del grupo (1.500 W) es la segunda más barata; la más cara es de las menos potentes.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_907115-MLA100006958249_122025-O.webp`,
+    h1: `Bordeadora eléctrica: precio en Argentina [2026]`,
+    directAnswer: `Entre las 6 bordeadoras eléctricas que comparamos en MercadoLibre Argentina, la más barata es la **[Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920)** (alrededor de {{precio:MLA19812920:k}}), y la más cara es la **[Black+Decker GL1000](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017)** (alrededor de {{precio:MLA15841017:k}}). Pero la potencia no sube con el precio: la **[Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807)**, la más potente de las seis, es apenas el segundo escalón de precio. Y la Black+Decker, la más cara, entrega menos potencia que esa: 900 W.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Una bordeadora eléctrica va de {{precio:MLA19812920:k}} a {{precio:MLA15841017:k}}. Te mostramos qué suma cada escalón de precio entre las 6 bordeadoras de nuestra [guía general de bordeadora eléctrica](/guias/hogar-jardin/bordeadora-electrica), y por qué la más potente no es la más cara.`,
+    quickPicks: [
+      { productMlaId: "MLA19812920", label: "El precio más bajo", labelColor: "green", tagline: "Gamma G3079AR: 300 W, 1,2 kg, la más liviana" },
+      { productMlaId: "MLA9096807", label: "La más potente, no la más cara", labelColor: "blue", tagline: "Tramontina 1.500 W: la más potente, segundo escalón de precio" },
+      { productMlaId: "MLA53401442", label: "Sin cable", labelColor: "slate", tagline: "Daewoo 4 en 1: la única inalámbrica, con dos baterías" },
+      { productMlaId: "MLA14737979", label: "Con arnés incluido", labelColor: "purple", tagline: "Gamma G3081AR: 35 cm de corte y arnés" },
+      { productMlaId: "MLA15841017", label: "El precio más alto", labelColor: "amber", tagline: "Black+Decker GL1000: la más cara, con menos potencia que la Tramontina" },
+    ],
+    intro: [
+      `El precio de una bordeadora eléctrica en Argentina va de {{precio:MLA19812920:k}} a {{precio:MLA15841017:k}} entre las seis que comparamos, y la potencia no sube en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las bordeadoras de nuestra [guía general](/guias/hogar-jardin/bordeadora-electrica), ordenadas de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_907115-MLA100006958249_122025-O.webp", alt: `Bordeadora eléctrica, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de las seis bordeadoras eléctricas de nuestra guía general, verificadas en vivo. Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: potencia, ancho de corte, peso y si trae arnés. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una bordeadora eléctrica`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Potencia`, `Corte`, `Peso`], rows: [
+        [`[Gamma G3079AR](https://meli.la/1nqLKXA)`, `{{precio:MLA19812920}}`, `300 W`, `22 cm`, `1,2 kg`],
+        [`[Tramontina 1500 W](https://meli.la/2EeUCb3)`, `{{precio:MLA9096807}}`, `**1.500 W**`, `28 cm`, `2,62 kg`],
+        [`[Tramontina AP1000T](https://meli.la/1TFB942)`, `{{precio:MLA9075289}}`, `1.000 W`, `28 cm`, `2,7 kg`],
+        [`[Daewoo DALBC-20WH](https://meli.la/1ut5vfH)`, `{{precio:MLA53401442}}`, `450 W`, `15 cm`, `No lo publica`],
+        [`[Gamma G3081AR](https://meli.la/31uqt5H)`, `{{precio:MLA14737979}}`, `1.000 W`, `35 cm`, `4,5 kg`],
+        [`[Black+Decker GL1000](https://meli.la/1pfLFiq)`, `**{{precio:MLA15841017}}**`, `900 W`, `35 cm`, `3,1 kg`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La más potente no es la más cara", content: `La **[Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807)**, la más potente de las seis, cuesta **{{preciodif:MLA9096807:MLA19812920}} más** que la Gamma G3079AR. La **[Black+Decker GL1000](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017)**, la más cara de todas, entrega **900 W**, menos de los 1.500 W de la Tramontina que cuesta bastante menos. Si potencia es lo que buscás, mirá la ficha antes del precio.` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Gamma G3079AR — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA19812920", label: "El precio más bajo", labelColor: "green", description: `300 W, corte de 22 cm, 1,2 kg: la más liviana de las seis. {{rating:MLA19812920}} estrellas en {{reviews:MLA19812920}} calificaciones.` },
+      { type: "p", content: `La [Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA19812920:k}}. La más liviana de las seis (1,2 kg), pensada para jardín chico, con la nota más baja del grupo.` },
+
+      { type: "h3", title: `2. Tramontina 1500 W — la más potente, no la más cara` },
+      { type: "product-card", productMlaId: "MLA9096807", label: "La más potente, no la más cara", labelColor: "blue", description: `1.500 W, la mayor potencia de esta comparativa, y apenas el segundo escalón de precio. {{rating:MLA9096807}} estrellas en {{reviews:MLA9096807}} calificaciones, el mayor respaldo del grupo.` },
+      { type: "p", content: `La [Tramontina 1500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807) suma 23,7% al precio de la Gamma G3079AR ({{preciodif:MLA9096807:MLA19812920}} más), a alrededor de {{precio:MLA9096807:k}}. Lo que compra: cinco veces la potencia (1.500 W contra 300 W), 6 cm más de ancho de corte y **el mayor respaldo de reseñas de las seis**. Y sigue siendo más barata que las cuatro que le siguen.` },
+
+      { type: "h3", title: `3. Tramontina AP1000T` },
+      { type: "product-card", productMlaId: "MLA9075289", label: "Empata la nota más alta", labelColor: "blue", description: `1.000 W, mismo corte de 28 cm que su hermana mayor, con carrete incluido. {{rating:MLA9075289}} estrellas en {{reviews:MLA9075289}} calificaciones.` },
+      { type: "p", content: `La [Tramontina AP1000T](/producto/bordeadora-electrica-tramontina-ap1000t-1000-w-corte-de-28-cm-con-carrete-mla9075289) suma apenas 2,3% al precio de su hermana mayor ({{preciodif:MLA9075289:MLA9096807}} más, el escalón más chico en pesos de los cinco), a alrededor de {{precio:MLA9075289:k}}. A cambio de 500 W menos, suma carrete incluido, que la de 1.500 W no trae.` },
+
+      { type: "h3", title: `4. Daewoo DALBC-20WH — sin cable` },
+      { type: "product-card", productMlaId: "MLA53401442", label: "Sin cable", labelColor: "slate", description: `450 W, la única inalámbrica de esta comparativa: dos baterías de 21V, ruedas y cuchillas incluidas. {{rating:MLA53401442}} estrellas en {{reviews:MLA53401442}} calificaciones.` },
+      { type: "p", content: `La [Daewoo DALBC-20WH](/producto/bordeadora-inalambrica-daewoo-dalbc-20wh-4-en-1-21v-con-ruedas-y-2-baterias-mla53401442) suma 6,3% al precio de la Tramontina AP1000T ({{preciodif:MLA53401442:MLA9075289}} más), a alrededor de {{precio:MLA53401442:k}}. Es la única inalámbrica de esta comparativa: no suma potencia (450 W) ni ancho de corte (15 cm, el más angosto), pero resuelve el problema del cable.` },
+
+      { type: "h3", title: `5. Gamma G3081AR — con arnés incluido` },
+      { type: "product-card", productMlaId: "MLA14737979", label: "Con arnés incluido", labelColor: "purple", description: `1.000 W, corte de 35 cm, la única de esta comparativa que declara traer arnés. {{rating:MLA14737979}} estrellas en {{reviews:MLA14737979}} calificaciones, el respaldo más chico del grupo.` },
+      { type: "p", content: `La [Gamma G3081AR](/producto/bordeadora-electrica-gamma-g3081ar-1000-w-corte-de-35-cm-con-arnes-mla14737979) suma 48,1% al precio de la Daewoo ({{preciodif:MLA14737979:MLA53401442}} más, el segundo escalón más grande de los cinco en porcentaje), a alrededor de {{precio:MLA14737979:k}}. Lo que suma: 35 cm de corte (el más ancho junto con la Black+Decker) y **arnés incluido**, la única de las seis que lo declara. Con 1.000 W, sigue sin alcanzar los 1.500 W de la Tramontina más barata.` },
+
+      { type: "h3", title: `6. Black+Decker GL1000 — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA15841017", label: "El precio más alto", labelColor: "amber", description: `900 W, la más cara de esta comparativa, con menos potencia que la Tramontina de 1.500 W. {{rating:MLA15841017}} estrellas en {{reviews:MLA15841017}} calificaciones.` },
+      { type: "p", content: `La [Black+Decker GL1000](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017) suma 52,3% al precio de la Gamma G3081AR ({{preciodif:MLA15841017:MLA14737979}} más, el escalón más grande de los cinco en pesos), a alrededor de {{precio:MLA15841017:k}}: la más cara de esta comparativa. Con 900 W, tiene menos potencia que la Tramontina que cuesta menos de la mitad. Lo que sí suma: marca con service, cabezal ajustable (la única que lo declara) y certificado de seguridad eléctrica con organismo identificado.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, potencia, corte y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Potencia`, `Corte`, `Rating`, `Opiniones`], rows: [
+        [`[Gamma G3079AR](https://meli.la/1nqLKXA)`, `{{precio:MLA19812920}}`, `300 W`, `22 cm`, `{{rating:MLA19812920}}`, `{{reviews:MLA19812920}}`],
+        [`[Tramontina 1500 W](https://meli.la/2EeUCb3)`, `{{precio:MLA9096807}}`, `**1.500 W**`, `28 cm`, `{{rating:MLA9096807}}`, `**{{reviews:MLA9096807}}**`],
+        [`[Tramontina AP1000T](https://meli.la/1TFB942)`, `{{precio:MLA9075289}}`, `1.000 W`, `28 cm`, `**{{rating:MLA9075289}}**`, `{{reviews:MLA9075289}}`],
+        [`[Daewoo DALBC-20WH](https://meli.la/1ut5vfH)`, `{{precio:MLA53401442}}`, `450 W`, `15 cm`, `{{rating:MLA53401442}}`, `{{reviews:MLA53401442}}`],
+        [`[Gamma G3081AR](https://meli.la/31uqt5H)`, `{{precio:MLA14737979}}`, `1.000 W`, `35 cm`, `{{rating:MLA14737979}}`, `{{reviews:MLA14737979}}`],
+        [`[Black+Decker GL1000](https://meli.la/1pfLFiq)`, `**{{precio:MLA15841017}}**`, `900 W`, `35 cm`, `{{rating:MLA15841017}}`, `{{reviews:MLA15841017}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920) es la entrada más barata, pensada para un jardín chico y quien no quiere cargar peso.` },
+      { type: "h3", title: `Si priorizás potencia` },
+      { type: "p", content: `La [Tramontina 1500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807) tiene la mayor potencia de las seis por el segundo escalón de precio más bajo, sin pagar lo que pagan las dos más caras.` },
+      { type: "h3", title: `Si necesitás arnés` },
+      { type: "p", content: `La [Gamma G3081AR](/producto/bordeadora-electrica-gamma-g3081ar-1000-w-corte-de-35-cm-con-arnes-mla14737979) es la única de las seis que lo declara incluido.` },
+      { type: "h3", title: `Si no querés cable` },
+      { type: "p", content: `La [Daewoo DALBC-20WH](/producto/bordeadora-inalambrica-daewoo-dalbc-20wh-4-en-1-21v-con-ruedas-y-2-baterias-mla53401442), la única inalámbrica de esta comparativa.` },
+
+      { type: "verdict", content: `Para el menor desembolso, la **[Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920)**. Si priorizás potencia sin pagar de más, la **[Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807)**: la más potente de las seis, y apenas el segundo escalón de precio. Si necesitás arnés incluido, la **[Gamma G3081AR](/producto/bordeadora-electrica-gamma-g3081ar-1000-w-corte-de-35-cm-con-arnes-mla14737979)**. Y la **[Black+Decker GL1000](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017)**, el tope de esta comparativa, entrega menos potencia que la Tramontina que cuesta menos de la mitad: pagás marca, cabezal ajustable y certificado eléctrico, no watts.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una bordeadora eléctrica en Argentina?`, answer: `Entre las seis que comparamos, va de {{precio:MLA19812920:k}} (la Gamma G3079AR) a {{precio:MLA15841017:k}} (la Black+Decker GL1000). Las dos Tramontina, la Daewoo y la Gamma G3081AR quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué la bordeadora más cara no es la más potente?`, answer: `Porque el precio también paga arnés, marca con service y certificado eléctrico, no solo watts. La [Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807), la más potente de las seis, cuesta menos que la [Gamma G3081AR](/producto/bordeadora-electrica-gamma-g3081ar-1000-w-corte-de-35-cm-con-arnes-mla14737979) (1.000 W) y que la [Black+Decker](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017) (900 W), las dos más caras de esta comparativa.` },
+      { question: `¿Cuál es la bordeadora eléctrica más barata de esta comparativa?`, answer: `La [Gamma G3079AR](/producto/bordeadora-electrica-gamma-g3079ar-300-w-corte-de-22-cm-1-2-kg-mla19812920), a alrededor de {{precio:MLA19812920:k}}. Tiene 300 W y pesa 1,2 kg.` },
+      { question: `¿Vale la pena pagar más por la Black+Decker en vez de la Tramontina?`, answer: `Solo si priorizás marca con service, cabezal ajustable y certificado de seguridad eléctrica: la [Black+Decker](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017) cuesta bastante más que la [Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807) y entrega menos potencia: 900 W contra 1.500 W.` },
+      { question: `¿Cuál es la bordeadora eléctrica más cara de esta comparativa?`, answer: `La [Black+Decker GL1000](/producto/bordeadora-electrica-black-decker-gl1000-900-w-corte-de-35-cm-cabezal-ajustable-mla15841017), a alrededor de {{precio:MLA15841017:k}}. Es la única que declara cabezal ajustable y certificado de seguridad eléctrica, aunque su potencia (900 W) es menor que la de la Tramontina, que cuesta menos.` },
+      { question: `¿Cuál tiene más potencia?`, answer: `La [Tramontina de 1.500 W](/producto/bordeadora-electrica-tramontina-1500-w-corte-de-28-cm-eje-recto-85-db-mla9096807), con 1.500 W: la más potente de las seis, por delante incluso de las dos más caras de esta comparativa.` },
+    ],
+    internalLinks: [
+      { label: "Bordeadora eléctrica: cuál comprar en Argentina", href: "/guias/hogar-jardin/bordeadora-electrica" },
+      { label: "Cortadora de césped: cuál comprar", href: "/guias/hogar-jardin/cortadora-de-cesped" },
+      { label: "Motosierra: cuál comprar en Argentina", href: "/guias/hogar-jardin/motosierra" },
+      { label: "Zapatero: cuál comprar en Argentina", href: "/guias/hogar-jardin/zapatero" },
+    ],
+    internalLinksTitle: "Más de hogar y jardín",
+  },
 
   // SATÉLITE bordeadora-tramontina (silo hogar-jardin, pilar: bordeadora-electrica)
   // SATÉLITE bordeadora-gamma (silo hogar-jardin, pilar: bordeadora-electrica)
@@ -33766,6 +34088,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Qué altura conviene mirar antes de comprar?`, answer: `Las dos, la del hueco y la de la heladera. Entre las tres modelos de esta guía que publican altura hay 50 centímetros de diferencia, de 1,34 a 1,83 m. Y hay algo que ninguna ficha anticipa y que sale de las reseñas: una heladera baja obliga a agacharse todos los días para llegar a los estantes de abajo, algo que aparece en una opinión de la [Philco de 174](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074) y en otra de la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892).` },
     ],
     internalLinks: [
+      { label: "Heladera no frost: precio en Argentina", href: "/guias/hogar/heladera-no-frost-precio" },
       { label: "Lavarropas automático: cuál comprar", href: "/guias/hogar/lavarropas-automatico" },
       { label: "Secarropas: cuál comprar en Argentina", href: "/guias/hogar/secarropas" },
       { label: "Freezer vertical: cuál comprar", href: "/guias/cocina/freezer-vertical" },
@@ -33774,18 +34097,111 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para la casa",
   },
 
-  // ─────────────────────────────────────────────────────────
-  // Guía nueva heladera-no-frost-precio — satélite de precio del
-  // pilar heladera-no-frost (silo hogar). Origen: research de
-  // a12d0adc0d937816e, verificado independientemente 2026-12-11.
-  // Demanda confirmada vía GSC propio ("heladera no frost" 86 impr,
-  // pos 1.5 en el pilar, snapshot #89) tras agotarse Ubersuggest y
-  // Keyword Planner. Catálogo 4/6 (se excluyeron 2 por stock sin
-  // resolver, documentado en docs/productos-sin-stock.md). Eje:
-  // la capacidad no escala con el precio (Samsung paga más que la
-  // Whirlpool y tiene 87 L menos; la Gafa, la más cara, tampoco
-  // alcanza los 386 L de la Whirlpool).
-  // ─────────────────────────────────────────────────────────
+  {
+    // Catálogo 4/6: se excluyeron Whirlpool WRM40MB (MLA68575853) y
+    // Philco PHSB450 Side by Side (MLA48359050), las dos confirmadas
+    // "Este producto no está disponible. Elige otra variante." en
+    // vivo el 2026-12-14 (ver docs/productos-sin-stock.md). Las 4
+    // restantes se verificaron en vivo el mismo día: stock real y
+    // precio consistente con la ficha.
+    slug: "heladera-no-frost-precio",
+    category: "heladeras",
+    silo: "hogar",
+    title: `Heladera no frost: precio en Argentina [2026]`,
+    seoTitle: `Heladera No Frost: Precio en Argentina [2026]`,
+    metaDescription: `Cuánto cuesta una heladera no frost en Argentina: precios reales de 4 modelos, y por qué la de más litros no es la más cara.`,
+    ogTitle: `Heladera no frost: precio en Argentina`,
+    ogDescription: `4 heladeras no frost comparadas por precio real: la Samsung cuesta más que la Whirlpool de 386 litros y tiene 87 litros menos.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_711183-MLA108555507037_032026-O.webp`,
+    h1: `Heladera no frost: precio en Argentina [2026]`,
+    directAnswer: `Entre las 4 heladeras no frost que comparamos en MercadoLibre Argentina, la más barata es la **[Philco PHNT198X2](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074)** (alrededor de {{precio:MLA47665074:k}}), y la más cara es la **[Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116)** (alrededor de {{precio:MLA49755116:k}}). Pero la capacidad no escala con el precio: la **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** cuesta más que la **[Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196)** y tiene **87 litros menos** (299 contra 386). Y la Gafa, la más cara de esta comparativa, tampoco alcanza los 386 litros de la Whirlpool: se queda en 354.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Una heladera no frost va de {{precio:MLA47665074:k}} a {{precio:MLA49755116:k}}. Te mostramos qué suma cada escalón de precio entre las 4 heladeras de nuestra [guía general de heladera no frost](/guias/hogar/heladera-no-frost), y por qué la capacidad no sube en línea recta con el precio.`,
+    quickPicks: [
+      { productMlaId: "MLA47665074", label: "El precio más bajo", labelColor: "green", tagline: "Philco PHNT198X2: 174 litros, eficiencia B" },
+      { productMlaId: "MLA41683196", label: "Mayor capacidad del grupo", labelColor: "blue", tagline: "Whirlpool WRM42HB: 386 litros, eficiencia A, inverter" },
+      { productMlaId: "MLA17005892", label: "Más cara con menos litros", labelColor: "amber", tagline: "Samsung RT29K577J: 299 litros, eficiencia A+" },
+      { productMlaId: "MLA49755116", label: "El precio más alto", labelColor: "purple", tagline: "Gafa HGNW333P: 354 litros, puertas reversibles" },
+    ],
+    intro: [
+      `El precio de una heladera no frost en Argentina va de {{precio:MLA47665074:k}} a {{precio:MLA49755116:k}} entre las cuatro que comparamos, y la capacidad no sube en línea recta con el precio.`,
+      `Te mostramos los precios reales de MercadoLibre Argentina de las heladeras de nuestra [guía general](/guias/hogar/heladera-no-frost), ordenadas de menor a mayor, y qué suma (o no suma) cada escalón más allá del número de la etiqueta.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_711183-MLA108555507037_032026-O.webp", alt: `Heladera no frost, en esta comparativa de precios reales de MercadoLibre Argentina`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los precios reales de MercadoLibre Argentina de cuatro de las seis heladeras no frost de nuestra guía general; las otras dos quedaron afuera porque, al verificar en vivo, su publicación mostraba "este producto no está disponible". Las ordenamos de menor a mayor precio para mostrar qué suma cada escalón: litros, eficiencia energética, inverter y respaldo de opiniones. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
+
+      { type: "h2", title: `Cuánto cuesta una heladera no frost`, id: "precios" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Eficiencia`, `Inverter`], rows: [
+        [`[Philco PHNT198X2](https://meli.la/2R1738T)`, `{{precio:MLA47665074}}`, `174 L`, `B`, `No`],
+        [`[Whirlpool WRM42HB](https://meli.la/1NXpac9)`, `{{precio:MLA41683196}}`, `**386 L**`, `A`, `Sí`],
+        [`[Samsung RT29K577J](https://meli.la/2DYmMZj)`, `{{precio:MLA17005892}}`, `299 L`, `A+`, `Sí`],
+        [`[Gafa HGNW333P](https://meli.la/1n2BC28)`, `**{{precio:MLA49755116}}**`, `354 L`, `A`, `Sí`],
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La de más litros no es la más cara", content: `La **[Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196)**, que declara **386 litros**, la mayor capacidad de esta comparativa, es apenas el segundo escalón de precio de los cuatro. La **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** cuesta **{{preciodif:MLA17005892:MLA41683196}} más** (+10,8%) y tiene **87 litros menos** (299 contra 386). Y la **[Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116)**, la más cara de las cuatro ({{preciodif:MLA49755116:MLA47665074}} más que la Philco), tampoco alcanza los 386 litros de la Whirlpool: se queda en 354. Si el litraje es tu prioridad, la Whirlpool rinde más por menos acá.` },
+
+      { type: "h2", title: `Qué compra (o no compra) cada escalón de precio`, id: "escalones" },
+
+      { type: "h3", title: `1. Philco PHNT198X2 — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA47665074", label: "El precio más bajo", labelColor: "green", description: `174 litros, eficiencia B, sin inverter. {{rating:MLA47665074}} estrellas en {{reviews:MLA47665074}} calificaciones.` },
+      { type: "p", content: `La [Philco PHNT198X2](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074) es la entrada más barata de esta comparativa, a alrededor de {{precio:MLA47665074:k}}. La más compacta de las cuatro (174 litros), declara eficiencia B y no trae inverter.` },
+
+      { type: "h3", title: `2. Whirlpool WRM42HB — mayor capacidad del grupo` },
+      { type: "product-card", productMlaId: "MLA41683196", label: "Mayor capacidad del grupo", labelColor: "blue", description: `386 litros, la mayor capacidad de esta comparativa, eficiencia A, inverter. {{rating:MLA41683196}} estrellas en {{reviews:MLA41683196}} calificaciones.` },
+      { type: "p", content: `La [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196) suma 48,5% al precio de la Philco ({{preciodif:MLA41683196:MLA47665074}} más, el escalón más grande de los tres en porcentaje), a alrededor de {{precio:MLA41683196:k}}. Lo que compra: más del doble de litros (386 contra 174), eficiencia A e inverter. Es, de las cuatro, la de mayor capacidad.` },
+
+      { type: "h3", title: `3. Samsung RT29K577J — más cara con menos litros` },
+      { type: "product-card", productMlaId: "MLA17005892", label: "Más cara con menos litros", labelColor: "amber", description: `299 litros, eficiencia A+, inverter, pero menos capacidad que la Whirlpool que cuesta menos. {{rating:MLA17005892}} estrellas en {{reviews:MLA17005892}} calificaciones.` },
+      { type: "p", content: `La [Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) suma 10,8% al precio de la Whirlpool ({{preciodif:MLA17005892:MLA41683196}} más, el escalón más chico de los tres en porcentaje), a alrededor de {{precio:MLA17005892:k}}. Acá el precio no compra más litros: baja a 299, **87 litros menos** que la Whirlpool, que cuesta menos. Lo que sí suma es eficiencia A+, la más alta de esta comparativa.` },
+
+      { type: "h3", title: `4. Gafa HGNW333P — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA49755116", label: "El precio más alto", labelColor: "purple", description: `354 litros, eficiencia A, inverter, la única que declara traer puertas reversibles. {{rating:MLA49755116}} estrellas en {{reviews:MLA49755116}} calificaciones, la base más chica de las cuatro.` },
+      { type: "p", content: `La [Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116) suma 41,7% al precio de la Samsung ({{preciodif:MLA49755116:MLA17005892}} más, el escalón más grande de los tres en pesos), a alrededor de {{precio:MLA49755116:k}}: la más cara de esta comparativa. Sigue sin alcanzar los 386 litros de la Whirlpool (se queda en 354), pero suma algo que ninguna otra de las cuatro declara traer: **puertas reversibles**, útil si la heladera va contra una pared o mesada.` },
+
+      { type: "h2", title: `Tabla comparativa: precio, litros, eficiencia y respaldo`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Eficiencia`, `Rating`, `Opiniones`], rows: [
+        [`[Philco PHNT198X2](https://meli.la/2R1738T)`, `{{precio:MLA47665074}}`, `174 L`, `B`, `{{rating:MLA47665074}}`, `{{reviews:MLA47665074}}`],
+        [`[Whirlpool WRM42HB](https://meli.la/1NXpac9)`, `{{precio:MLA41683196}}`, `**386 L**`, `A`, `**{{rating:MLA41683196}}**`, `{{reviews:MLA41683196}}`],
+        [`[Samsung RT29K577J](https://meli.la/2DYmMZj)`, `{{precio:MLA17005892}}`, `299 L`, `**A+**`, `{{rating:MLA17005892}}`, `**{{reviews:MLA17005892}}**`],
+        [`[Gafa HGNW333P](https://meli.la/1n2BC28)`, `**{{precio:MLA49755116}}**`, `354 L`, `A`, `{{rating:MLA49755116}}`, `{{reviews:MLA49755116}}`],
+      ] },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Philco PHNT198X2](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074) es la entrada más barata, pensada para un espacio chico o una segunda heladera.` },
+      { type: "h3", title: `Si priorizás litros` },
+      { type: "p", content: `La [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196) tiene la mayor capacidad de las cuatro, en el segundo escalón de precio.` },
+      { type: "h3", title: `Si priorizás eficiencia energética` },
+      { type: "p", content: `La [Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) declara A+, la más alta de esta comparativa, a cambio de menos litros que la Whirlpool.` },
+      { type: "h3", title: `Si necesitás puertas reversibles` },
+      { type: "p", content: `La [Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116), el tope de esta comparativa, es la única que las declara traer.` },
+
+      { type: "verdict", content: `Para el menor desembolso, la **[Philco PHNT198X2](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074)**. Si priorizás litros, la **[Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196)**, con la mayor capacidad de las cuatro, en el segundo escalón de precio. Si priorizás eficiencia, la **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)**, sabiendo que tiene menos litros que la Whirlpool pese a costar más. Y si necesitás elegir hacia qué lado abre, la **[Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116)**, el tope de esta comparativa, aunque tampoco llega a los 386 litros de la Whirlpool.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
+    ],
+    faq: [
+      { question: `¿Cuánto cuesta una heladera no frost en Argentina?`, answer: `Entre las cuatro que comparamos, va de {{precio:MLA47665074:k}} (la Philco PHNT198X2) a {{precio:MLA49755116:k}} (la Gafa HGNW333P). La Whirlpool WRM42HB y la Samsung RT29K577J quedan en escalones intermedios entre esos dos extremos.` },
+      { question: `¿Por qué la heladera más cara no es la de mayor capacidad?`, answer: `Porque el precio también paga eficiencia, inverter y extras como puertas reversibles, no solo litros. La [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196), que declara 386 litros (la mayor capacidad de esta comparativa), cuesta menos que la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) (299 litros) y que la [Gafa](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116) (354 litros), las dos más caras de esta comparativa.` },
+      { question: `¿Cuál es la heladera no frost más barata de esta comparativa?`, answer: `La [Philco PHNT198X2](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074), a alrededor de {{precio:MLA47665074:k}}. Tiene 174 litros y declara eficiencia B.` },
+      { question: `¿Vale la pena pagar más por la Samsung en vez de la Whirlpool?`, answer: `Solo si priorizás eficiencia energética: la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) declara A+ contra la A de la [Whirlpool](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196), pero cuesta 10,8% más y tiene 87 litros menos de capacidad.` },
+      { question: `¿Cuál es la heladera no frost más cara de esta comparativa?`, answer: `La [Gafa HGNW333P](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116), a alrededor de {{precio:MLA49755116:k}}. Es la única de las cuatro que declara traer puertas reversibles, aunque su capacidad (354 litros) es menor que la de la Whirlpool, que cuesta menos.` },
+      { question: `¿Cuál tiene la mayor capacidad?`, answer: `La [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196), con 386 litros: la más grande de las cuatro, por delante incluso de las dos más caras de esta comparativa.` },
+    ],
+    internalLinks: [
+      { label: "Heladera no frost: cuál comprar en Argentina", href: "/guias/hogar/heladera-no-frost" },
+      { label: "Lavarropas automático: cuál comprar", href: "/guias/hogar/lavarropas-automatico" },
+      { label: "Freezer vertical: cuál comprar", href: "/guias/cocina/freezer-vertical" },
+      { label: "No frost o cíclica: cuál conviene", href: "/guias/hogar/heladera-no-frost-o-ciclica" },
+    ],
+    internalLinksTitle: "Más para la casa",
+  },
+
   {
     slug: "hidrolavadora",
     category: "hidrolavadoras",
@@ -34737,10 +35153,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   // pilar de robot-aspiradora (ver ese archivo, "No confundir con
   // la aspiradora de mano"), actualizado con link cruzado a esta.
   // 4 fichas nuevas importadas el mismo día (ver curated-products.ts).
-  // Nota de honestidad: 2 de las 4 fichas (Electrolux, Xiaomi) son
-  // publicaciones de catálogo compartido con otros países de la
-  // región — la mayoría de sus reseñas no son de Argentina. Se
-  // documentó explícitamente en ambas fichas y en la guía.
+  // Nota de honestidad: 2 de las fichas activas (Electrolux, Xiaomi
+  // G20 Lite histórica) son publicaciones de catálogo compartido con
+  // otros países de la región — la mayoría de sus reseñas no son de
+  // Argentina. Se documentó explícitamente en ambas fichas y en la
+  // guía. La Xiaomi G20 (sin "Lite", agregada el 2026-12-14) es un
+  // caso distinto: no comparte catálogo, directamente no tiene
+  // ninguna reseña en su publicación.
   // ─────────────────────────────────────────────────────────
   {
     slug: "aspiradora-de-mano",
@@ -34751,36 +35170,37 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     seoTitle: `Aspiradora de Mano: Cuál Comprar en Argentina | 2026`,
     metaDescription: `Descubrí qué aspiradora de mano comprar en Argentina: la más barata, la más elegida y la inalámbrica premium. Precios reales de MercadoLibre y contras honestas.`,
     ogTitle: `Aspiradora de mano: cuál comprar en Argentina`,
-    ogDescription: `Gadnic y Electrolux comparadas: con cable o inalámbricas, 2 en 1 o compactas. Precios reales de MercadoLibre y las contras que nadie cuenta.`,
+    ogDescription: `Gadnic, Electrolux y Xiaomi comparadas: con cable o inalámbricas, 2 en 1 o compactas. Precios reales de MercadoLibre y las contras que nadie cuenta.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_928530-MLA109897100656_042026-O.webp`,
     h1: `Aspiradora de mano: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** (alrededor de {{precio:MLA45758897:k}}): 2 en 1 vertical y de mano, 600W, filtro HEPA lavable y la base de opiniones más grande entre las de cable, todas de Argentina. Si buscás la más barata e inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís la mejor calificada (con una aclaración importante sobre sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que figuraba acá como la premium inalámbrica, dejó de estar disponible en MercadoLibre (la publicación da error 404 desde el 2026-11-15): la mencionamos más abajo como referencia, pero hoy no es una opción de compra.`,
+    directAnswer: `Para la mayoría conviene la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** (alrededor de {{precio:MLA45758897:k}}): 2 en 1 vertical y de mano, 600W, filtro HEPA lavable y la base de opiniones más grande entre las de cable, todas de Argentina. Si buscás la más barata e inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís la mejor calificada (con una aclaración importante sobre sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que figuraba acá como la premium inalámbrica, dejó de estar disponible en MercadoLibre (la publicación da error 404 desde el 2026-11-15): la mencionamos más abajo como referencia, pero hoy no es una opción de compra. En su lugar, la **[Xiaomi G20](/producto/xiaomi-aspiradora-vacuum-cleaner-g20-mlau5799421691)** (sin "Lite") ya está disponible, con mayor succión declarada por el fabricante, vendida por una Tienda oficial, pero todavía sin reseñas propias.`,
     publishedDate: "2026-09-08",
-    updatedDate: "2026-12-10",
-    sitemapLastmod: "2026-12-10",
+    updatedDate: "2026-12-14",
+    sitemapLastmod: "2026-12-14",
     hasDisclosure: true,
     readingTime: 9,
-    standfirst: `Una aspiradora de mano va de {{precio:MLA38465716:k}} (la más básica e inalámbrica) a {{precio:MLA36681158:k}} (la premium); las 2 en 1 con cable rondan los {{precio:MLA45758897:k}}. La decisión real pasa por si te alcanza con cable o necesitás inalámbrica, y cuánto depósito necesitás. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
+    standfirst: `Una aspiradora de mano va de {{precio:MLA38465716:k}} (la más básica e inalámbrica) a {{precio:MLAU5799421691:k}} (la de mayor succión declarada); las 2 en 1 con cable rondan los {{precio:MLA45758897:k}}. La decisión real pasa por si te alcanza con cable o necesitás inalámbrica, y cuánto depósito necesitás. Te mostramos cuál conviene, con precios reales de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA45758897", label: "Mejor elección general", labelColor: "green", tagline: "Gadnic JTL60Y: 2 en 1, 600W, filtro HEPA lavable" },
       { productMlaId: "MLA38465716", label: "La más barata", labelColor: "slate", tagline: "Gadnic 9000Pa: inalámbrica, compacta, para auto y hogar" },
       { productMlaId: "MLA18781059", label: "La mejor calificada", labelColor: "blue", tagline: "Electrolux STK12: 4.9 estrellas, de la Tienda oficial" },
+      { productMlaId: "MLAU5799421691", label: "Mayor succión declarada", labelColor: "purple", tagline: "Xiaomi G20: 25.000 Pa, Tienda oficial, sin reseñas todavía" },
     ],
     intro: [
       `La aspiradora de mano resuelve lo que un robot o una aspiradora de piso grande no hacen bien: sillones, autos, escaleras, rincones y limpiezas rápidas puntuales. La decisión real pasa por si te alcanza con una con cable (más barata, sin límite de batería) o necesitás una inalámbrica, y cuánto depósito y potencia necesitás según el uso.`,
-      `En esta guía comparamos las aspiradoras de mano más vendidas y mejor calificadas de MercadoLibre Argentina, con las contras reales que cuentan los compradores. Un aviso honesto antes de arrancar: dos de los cuatro modelos de esta guía son publicaciones de catálogo compartido con otros países de la región, así que buena parte de sus reseñas no son específicamente de Argentina. Lo aclaramos en cada ficha para que compres con los ojos abiertos.`,
+      `En esta guía comparamos las aspiradoras de mano más vendidas y mejor calificadas de MercadoLibre Argentina, con las contras reales que cuentan los compradores. Un aviso honesto antes de arrancar: algunas publicaciones de esta guía son de catálogo compartido con otros países de la región, así que buena parte de sus reseñas no son específicamente de Argentina. Lo aclaramos en cada ficha para que compres con los ojos abiertos.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_928530-MLA109897100656_042026-O.webp", alt: `Aspiradora Gadnic JTL60Y 2 en 1, vertical y de mano, la mejor elección general de esta guía`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)**: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás **el precio más bajo e inalámbrica**, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís **la mejor calificada** (con una aclaración importante sobre el origen de sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)** era la opción para lo más potente e inalámbrico de gama alta, pero su publicación ya no existe en MercadoLibre (404 desde el 2026-11-15): queda mencionada más abajo solo como referencia.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)**: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás **el precio más bajo e inalámbrica**, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)**. Si preferís **la mejor calificada** (con una aclaración importante sobre el origen de sus reseñas), la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)** era la opción para lo más potente e inalámbrico de gama alta, pero su publicación ya no existe en MercadoLibre (404 desde el 2026-11-15): queda mencionada más abajo solo como referencia. En su lugar, la **[Xiaomi G20](/producto/xiaomi-aspiradora-vacuum-cleaner-g20-mlau5799421691)** (sin "Lite") ya está disponible, con mayor succión declarada, de Tienda oficial, pero sin reseñas propias todavía.` },
 
       { type: "callout", calloutVariant: "note", calloutTitle: "¿Buscás un robot que limpie solo?", content: `Esta guía es sobre aspiradoras que **usás vos con la mano**: para sillones, autos y rincones. Si buscás un robot que aspire el piso solo, sin que lo empujes, mirá la [guía de robot aspiradora](/guias/robot-aspiradora): son dos productos distintos para necesidades distintas.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos las aspiradoras de mano con más ventas y opiniones reales en MercadoLibre Argentina. Las ordenamos por lo que define la compra: si funcionan con cable o a batería, la potencia, la capacidad del depósito y el precio. Cuando una publicación es de catálogo compartido con otros países de la región (y por lo tanto buena parte de sus reseñas no son de Argentina), lo aclaramos de frente en la ficha correspondiente. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre periódicamente.` },
 
       { type: "h2", title: `Qué mirar antes de comprar una aspiradora de mano`, id: "que-mirar" },
-      { type: "p", content: `Primero, **con cable o inalámbrica**: con cable no depende de batería y suele ser más barata, pero te limita a estar cerca de un tomacorriente; inalámbrica es más práctica pero tiene un límite de autonomía (entre 25 y 45 minutos en esta guía) y cuesta más. Segundo, **la capacidad del depósito**: de 530 mL en las compactas a 1,2 L en las 2 en 1, lo que define cuánto podés limpiar antes de vaciarla. Tercero, **el origen de las reseñas**: en MercadoLibre, algunas publicaciones de marcas internacionales comparten catálogo con otros países de la región, así que un número alto de opiniones no siempre significa que todas sean de compradores argentinos.` },
+      { type: "p", content: `Primero, **con cable o inalámbrica**: con cable no depende de batería y suele ser más barata, pero te limita a estar cerca de un tomacorriente; inalámbrica es más práctica pero tiene un límite de autonomía (entre 25 y 45 minutos declarados en los modelos con historial de reseñas, hasta 60 minutos según el fabricante en la Xiaomi G20, todavía sin confirmar con compradores reales) y cuesta más. Segundo, **la capacidad del depósito**: de 530 mL en las compactas a 1,2 L en las 2 en 1, lo que define cuánto podés limpiar antes de vaciarla. Tercero, **el origen de las reseñas**: en MercadoLibre, algunas publicaciones de marcas internacionales comparten catálogo con otros países de la región, así que un número alto de opiniones no siempre significa que todas sean de compradores argentinos.` },
       { type: "p", content: `Un detalle que se repite en las reseñas de la categoría: ninguna aspiradora de mano reemplaza a una de piso para una casa grande. Sirven para mantenimiento rápido y puntual (sillones, auto, rincones, escaleras), no para un baldeo o limpieza profunda de toda la casa.` },
 
       { type: "h2", title: `Las mejores aspiradoras de mano 2026`, id: "ranking" },
@@ -34802,10 +35222,15 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real, y un dato honesto que hay que aclarar: es una publicación de catálogo compartido con otros países de la región, así que la gran mayoría de esas miles de opiniones son de Brasil, no de Argentina. Encontramos una reseña real de un comprador argentino: avisa que el depósito se llena rápido y el filtro se obstruye.` },
       { type: "pull-quote", content: `"Es impresionante el poder de aspirado que tiene. Es muy buena para un depto. No le doy 5 estrellas porque se llena muy rápido el recipiente y se empieza a obstruir el filtro."`, attribution: `Opinión verificada en MercadoLibre (comprador argentino)` },
 
+      { type: "h3", title: `4. Xiaomi G20 — mayor succión declarada, de Tienda oficial, pero sin reseñas todavía` },
+      { type: "product-card", productMlaId: "MLAU5799421691", label: "Mayor succión declarada", labelColor: "purple", ranking: 4, description: `Hasta 25.000 Pa de succión y 460W de potencia declarados por el fabricante (más del doble que los 215W de la G20 Lite). Vendida por K-VÓRTEX, Tienda oficial con más de 1.000 ventas, pero esta publicación todavía no tiene reseñas propias.` },
+      { type: "p", content: `El escalón siguiente a la G20 Lite dentro de la misma línea de Xiaomi: a alrededor de {{precio:MLAU5799421691:k}}, la ficha técnica oficial de Xiaomi declara **460W** de potencia (más del doble que los 215W de la G20 Lite, dato que coincide entre ML y Xiaomi para ambos modelos) y hasta **25.000 Pa** de succión (más que los 16.000 Pa que indica la publicación de MercadoLibre de la G20 Lite; el sitio oficial de Xiaomi declara 18.000 Pa para la Lite, una cifra distinta a la de ML), con batería de hasta **60 minutos** en modo ahorro y depósito de **600 mL**. La vende **K-VÓRTEX**, Tienda oficial de MercadoLibre con más de 1.000 ventas, un respaldo real del vendedor.` },
+      { type: "p", content: `La honestidad que corresponde: esos números de succión y batería son mediciones de laboratorio interno de Xiaomi (batería llena, modo específico), no un promedio de uso real, porque esta publicación puntual **todavía no tiene ninguna reseña**. El modelo, el vendedor y la ficha técnica son reales y verificables, pero ningún comprador confirmó todavía si se sienten igual en el uso diario. Es la más cara de esta guía por lejos.` },
+
       { type: "h3", title: `Xiaomi G20 Lite — ya no disponible, era la premium inalámbrica` },
       { type: "product-card", productMlaId: "MLA36681158", label: "Ya no disponible (404 desde 2026-11-15)", labelColor: "slate", description: `Era la opción premium inalámbrica: 16.000 Pa de succión declarados y hasta 45 minutos de batería, 4.8 estrellas en {{reviews:MLA36681158}} calificaciones. Su publicación dejó de existir en MercadoLibre.` },
       { type: "p", content: `Era la opción premium de esta guía: aspiradora inalámbrica de pie con **16.000 Pa** de succión declarados y batería de hasta **45 minutos**. Varias reseñas la habían comparado favorablemente contra marcas mucho más caras como Dyson.` },
-      { type: "p", content: `La realidad actual: su publicación en MercadoLibre dejó de existir (error 404 desde el 2026-11-15), y no encontramos todavía la misma línea re-listada bajo otro vendedor o ID. La dejamos en esta guía como referencia, pero hoy no es una opción de compra.` },
+      { type: "p", content: `La realidad actual: su publicación en MercadoLibre dejó de existir (error 404 desde el 2026-11-15), y no encontramos todavía el mismo modelo G20 Lite re-listado bajo otro vendedor o ID con respaldo confiable. La dejamos en esta guía como referencia, pero hoy no es una opción de compra.` },
       { type: "pull-quote", content: `"Tengo una Dyson V15 que cuesta 9 veces esta y falló con errores típicos de Dyson. Esta que vale mucho menos tiene la misma utilidad, duración y eficacia."`, attribution: `Opinión verificada en MercadoLibre` },
 
       { type: "h2", title: `Tabla comparativa: cable, potencia y precio`, id: "tabla-comparativa" },
@@ -34814,32 +35239,34 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         [`[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)`, `{{precio:MLA38465716}}`, `De mano compacta`, `Batería, 25 min`, `530 mL`, `{{rating:MLA38465716}} ({{reviews:MLA38465716}})`, `Sí`],
         [`[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)`, `{{precio:MLA18781059}}`, `2 en 1`, `Cable 6 m`, `1,2 L`, `{{rating:MLA18781059}} ({{reviews:MLA18781059}})`, `Sí`],
         [`[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)`, `{{precio:MLA36681158}}`, `Vertical inalámbrica`, `Batería, 45 min`, `550 mL`, `{{rating:MLA36681158}} ({{reviews:MLA36681158}})`, `No, 404 desde 11/2026`],
+        [`[Xiaomi G20](/producto/xiaomi-aspiradora-vacuum-cleaner-g20-mlau5799421691)`, `{{precio:MLAU5799421691}}`, `Vertical inalámbrica`, `Batería, hasta 60 min (fabricante)`, `600 mL`, `Sin reseñas todavía`, `Sí, Tienda oficial`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu aspiradora de mano`, id: "como-elegir" },
       { type: "h3", title: `¿Con cable o inalámbrica?` },
-      { type: "p", content: `Con cable (Gadnic JTL60Y, Electrolux STK12) no depende de batería y suele salir menos, pero te limita a estar cerca de un tomacorriente. Inalámbrica (Gadnic 9000Pa, Xiaomi G20 Lite) es más práctica para el auto o mover por toda la casa, pero tiene un límite de autonomía y cuesta más, sobre todo en la gama alta.` },
+      { type: "p", content: `Con cable (Gadnic JTL60Y, Electrolux STK12) no depende de batería y suele salir menos, pero te limita a estar cerca de un tomacorriente. Inalámbrica (Gadnic 9000Pa, Xiaomi G20) es más práctica para el auto o mover por toda la casa, pero tiene un límite de autonomía y cuesta más, sobre todo en la gama alta.` },
       { type: "h3", title: `¿Compacta para auto o 2 en 1 para toda la casa?` },
       { type: "p", content: `Si el uso principal es el auto, sillones y rincones puntuales, una compacta como la [Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716) alcanza y sale menos. Si querés que también haga de escoba para el piso todos los días, una 2 en 1 como la [Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897) o la [Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059) rinden más.` },
       { type: "h3", title: `¿De dónde son las reseñas que estás leyendo?` },
-      { type: "p", content: `En MercadoLibre, algunas publicaciones de marcas internacionales (como la Electrolux o la Xiaomi de esta guía) comparten catálogo con otros países de la región: el número de opiniones incluye compradores de Brasil, Chile, Uruguay y otros mercados, no solo Argentina. No significa que el producto sea malo, pero conviene saberlo antes de asumir que todas esas miles de calificaciones son de compradores locales.` },
+      { type: "p", content: `En MercadoLibre, algunas publicaciones de marcas internacionales (como la Electrolux o la Xiaomi G20 Lite histórica de esta guía) comparten catálogo con otros países de la región: el número de opiniones incluye compradores de Brasil, Chile, Uruguay y otros mercados, no solo Argentina. No significa que el producto sea malo, pero conviene saberlo antes de asumir que todas esas miles de calificaciones son de compradores locales. La Xiaomi G20 (sin "Lite") es un caso distinto: no comparte catálogo regional, directamente todavía no tiene ninguna reseña en esta publicación.` },
 
       { type: "h2", title: `Cuánto cuesta una aspiradora de mano en Argentina [2026]`, id: "cuanto-cuesta" },
       { type: "list", content: "Franjas de precio reales", items: [
         `**Alrededor de {{precio:MLA38465716:k}}:** la [Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716), la más barata de esta guía, inalámbrica y compacta.`,
         `**Alrededor de {{precio:MLA45758897:k}} a {{precio:MLA18781059:k}}:** la [Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897) y la [Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059), las dos 2 en 1 con cable.`,
         `**Alrededor de {{precio:MLA36681158:k}} (precio de referencia, ya no disponible):** la [Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158) era la premium inalámbrica, la más cara de esta guía por lejos, pero su publicación dejó de existir en MercadoLibre.`,
+        `**Alrededor de {{precio:MLAU5799421691:k}}:** la [Xiaomi G20](/producto/xiaomi-aspiradora-vacuum-cleaner-g20-mlau5799421691), el escalón siguiente de la línea, con mayor succión declarada y vendida por una Tienda oficial, pero todavía sin reseñas propias; hoy la más cara de esta guía.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** es la compra más segura: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si el precio manda y querés inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)** es la más barata. Si preferís la calificación más alta, sabiendo que buena parte de sus reseñas son regionales y no solo argentinas, la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que era la opción más potente e inalámbrica de gama alta, dejó de estar disponible en MercadoLibre: si volvés a encontrarla, es una opción a tener en cuenta.` },
+      { type: "verdict", content: `Para la mayoría, la **[Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897)** es la compra más segura: 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si el precio manda y querés inalámbrica, la **[Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716)** es la más barata. Si preferís la calificación más alta, sabiendo que buena parte de sus reseñas son regionales y no solo argentinas, la **[Electrolux STK12](/producto/aspiradora-vertical-electrolux-stks-verticais-stk12-1-2l-negra-50hz-60hz-3015akb-mla18781059)**. La **[Xiaomi G20 Lite](/producto/aspiradora-xiaomi-g20-lite-mla36681158)**, que era la opción más potente e inalámbrica de gama alta, dejó de estar disponible en MercadoLibre: si volvés a encontrarla, es una opción a tener en cuenta. En su lugar, la **[Xiaomi G20](/producto/xiaomi-aspiradora-vacuum-cleaner-g20-mlau5799421691)** (sin "Lite") ya está disponible, con mayor succión declarada y vendida por una Tienda oficial, pero todavía sin reseñas propias que lo confirmen: una apuesta razonable si priorizás el respaldo del vendedor por sobre el historial de opiniones.` },
     ],
     faq: [
       { question: `¿Cuál es la mejor aspiradora de mano en Argentina?`, answer: `Para la mayoría, la [Gadnic JTL60Y](/producto/aspiradora-gadnic-jtl60y-2-en-1-vertical-y-de-mano-600w-15kpa-filtro-hepa-lavabl-mla45758897): 2 en 1, 600W, filtro HEPA lavable y reseñas 100% argentinas. Si buscás la más barata, la [Gadnic 9000Pa](/producto/aspiradora-de-mano-portatil-gadnic-9000pa-bateria-duradera-auto-y-hogar-120w-mla38465716).` },
-      { question: `¿Aspiradora de mano con cable o inalámbrica?`, answer: `Con cable no depende de batería y suele salir menos, pero te limita a estar cerca de un tomacorriente. Inalámbrica es más práctica pero tiene un límite de autonomía (25 a 45 minutos en esta guía) y cuesta más.` },
+      { question: `¿Aspiradora de mano con cable o inalámbrica?`, answer: `Con cable no depende de batería y suele salir menos, pero te limita a estar cerca de un tomacorriente. Inalámbrica es más práctica pero tiene un límite de autonomía (25 a 45 minutos en los modelos con reseñas reales de esta guía, hasta 60 minutos según el fabricante en la Xiaomi G20, todavía sin confirmar) y cuesta más.` },
       { question: `¿Es lo mismo una aspiradora de mano que un robot aspiradora?`, answer: `No. La aspiradora de mano la usás vos, para sillones, auto y rincones. El robot aspiradora anda solo por el piso, sin que lo empujes. Son herramientas distintas: mirá la [guía de robot aspiradora](/guias/robot-aspiradora) si buscás esa segunda.` },
       { question: `¿Por qué algunas fichas de esta guía aclaran que las reseñas no son solo de Argentina?`, answer: `Porque la Electrolux STK12 y la Xiaomi G20 Lite son publicaciones de catálogo compartido con otros países de la región: el número de opiniones incluye compradores de Brasil, Chile, Uruguay y otros mercados. Lo aclaramos de frente para que compres con los ojos abiertos.` },
-      { question: `¿Cuánto dura la batería de una aspiradora de mano inalámbrica?`, answer: `Entre 25 minutos (Gadnic 9000Pa, compacta) y 45 minutos (Xiaomi G20 Lite, premium) en los modelos de esta guía. Alcanza para una limpieza rápida completa, pero no para uso continuo por horas.` },
-      { question: `¿Vale la pena pagar por una premium como la Xiaomi G20 Lite?`, answer: `Era una buena opción si la ibas a usar como aspiradora principal de la casa: más potencia, más autonomía y accesorios completos. Hoy no se puede comprar: su publicación dejó de estar disponible en MercadoLibre (error 404 desde el 2026-11-15). Mientras tanto, para una 2 en 1 confiable con cable, la Gadnic JTL60Y o la Electrolux STK12 de esta guía cumplen; para uso ocasional o de auto, la Gadnic 9000Pa (mucho más barata) alcanza.` },
+      { question: `¿Cuánto dura la batería de una aspiradora de mano inalámbrica?`, answer: `Entre 25 minutos (Gadnic 9000Pa, compacta) y 45 minutos (Xiaomi G20 Lite, premium, hoy sin stock) en los modelos con reseñas reales de esta guía. La Xiaomi G20 (sin "Lite") declara hasta 60 minutos según el fabricante, pero esa cifra todavía no está confirmada por ningún comprador. En general, alcanza para una limpieza rápida completa, pero no para uso continuo por horas.` },
+      { question: `¿Vale la pena pagar por una premium como la Xiaomi G20 Lite?`, answer: `Era una buena opción si la ibas a usar como aspiradora principal de la casa: más potencia, más autonomía y accesorios completos. Hoy no se puede comprar: su publicación dejó de estar disponible en MercadoLibre (error 404 desde el 2026-11-15). En su lugar está la Xiaomi G20 (sin "Lite"), con mayor succión declarada y vendida por una Tienda oficial, pero sin reseñas propias todavía: una apuesta razonable si priorizás el respaldo del vendedor por sobre el historial de opiniones. Mientras tanto, para una 2 en 1 confiable con cable, la Gadnic JTL60Y o la Electrolux STK12 de esta guía cumplen; para uso ocasional o de auto, la Gadnic 9000Pa (mucho más barata) alcanza.` },
     ],
     internalLinks: [
       { label: "Robot aspiradora: guía completa y mejores modelos", href: "/guias/robot-aspiradora" },
@@ -40360,7 +40787,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Mesa de ping pong: cuál comprar en Argentina [2026]`,
     seoTitle: `Mesa de Ping Pong: Cuál Comprar en Argentina | Guía 2026`,
-    metaDescription: `Mesa de ping pong: comparamos 5 de MercadoLibre, de {{precio:MLA53396364:k}} a {{precio:MLAU2045380864:k}}. Reglamentaria o mini, qué espesor conviene, cuál se pliega y las contras reales de cada una.`,
+    metaDescription: `Mesa de ping pong: comparamos 5 de MercadoLibre, de {{precio:MLA53396364:k}} a {{precio:MLA53807662:k}}. Reglamentaria o mini, qué espesor conviene, cuál se pliega y las contras reales de cada una.`,
     ogTitle: `Mesa de ping pong: cuál comprar en Argentina`,
     ogDescription: `Reglamentaria o mini: 5 mesas de ping pong de MercadoLibre comparadas por medida, espesor del tablero y reseñas reales, con las contras que las publicaciones no cuentan.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_2X_899892-MLA97091341029_112025-F.webp`,
@@ -40370,11 +40797,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     updatedDate: "2026-11-11",
     hasDisclosure: true,
     readingTime: 11,
-    standfirst: `Una mesa de ping pong en MercadoLibre va de {{precio:MLA53396364:k}} a {{precio:MLAU2045380864:k}}, y la primera decisión no es la marca: es la medida. Comparamos 5 mesas reales y en stock, dos de medida reglamentaria y tres reducidas, con precios en vivo, la ficha técnica leída línea por línea y lo que cuentan los compradores, quejas incluidas.`,
+    standfirst: `Una mesa de ping pong en MercadoLibre va de {{precio:MLA53396364:k}} a {{precio:MLA53807662:k}}, y la primera decisión no es la marca: es la medida. Comparamos 5 mesas, 4 en stock y una quinta (reglamentaria premium) sin stock por ahora, con precios en vivo, la ficha técnica leída línea por línea y lo que cuentan los compradores, quejas incluidas.`,
     quickPicks: [
       { productMlaId: "MLA15276755", label: "Nuestra elección", labelColor: "green", tagline: "Piramydes Global: reglamentaria, 1° en Ping Pong, {{reviews:MLA15276755}} opiniones" },
       { productMlaId: "MLA53396364", label: "Para espacios chicos", labelColor: "blue", tagline: "SurGame Mini: 1,82 x 0,90 m, 24 kg, la más barata de la lista" },
-      { productMlaId: "MLAU2045380864", label: "Reglamentaria premium", labelColor: "purple", tagline: "Double Fish: líneas pintadas y frontón, pero muy pocas opiniones" },
+      { productMlaId: "MLAU2045380864", label: "Sin stock", labelColor: "slate", tagline: "Double Fish: líneas pintadas y frontón, sin stock desde el 4/12" },
       { productMlaId: "MLA53807662", label: "Set completo con paletas", labelColor: "slate", tagline: "Sensei: 2 paletas, 3 pelotas y altura regulable para chicos" },
     ],
     intro: [
@@ -40384,13 +40811,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_899892-MLA97091341029_112025-F.webp", alt: `Mesa de ping pong Piramydes Global Profesional plegable azul, la más vendida de la categoría Ping Pong en MercadoLibre Argentina`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** recorrimos la categoría Ping Pong de MercadoLibre Argentina el 11 de noviembre de 2026 y nos quedamos con 5 mesas en stock que cubren los casos reales: medida reglamentaria, reducida plegable, reducida fija y set con paletas. De cada una leímos la ficha técnica (medidas, espesor, material, si se pliega) y las reseñas de compradores, las de 5 estrellas y las de 1 a 3 por igual. Dejamos afuera las publicaciones repetidas de la misma línea y las que no tenían reseñas verificables: por eso son 5 y no más. Donde la ficha técnica contradice al título, gana la ficha técnica. Los precios se revisan contra MercadoLibre varias veces por semana.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** recorrimos la categoría Ping Pong de MercadoLibre Argentina el 11 de noviembre de 2026 y nos quedamos con 5 mesas que cubren los casos reales: medida reglamentaria, reducida plegable, reducida fija y set con paletas. De cada una leímos la ficha técnica (medidas, espesor, material, si se pliega) y las reseñas de compradores, las de 5 estrellas y las de 1 a 3 por igual. Dejamos afuera las publicaciones repetidas de la misma línea y las que no tenían reseñas verificables: por eso son 5 y no más. Una de las cinco, la Double Fish, quedó sin stock después de publicada esta guía; la dejamos documentada porque suele reponerse. Donde la ficha técnica contradice al título, gana la ficha técnica. Los precios se revisan contra MercadoLibre varias veces por semana.` },
 
       { type: "h2", title: `Reglamentaria o mini: la diferencia que cambia el juego`, id: "reglamentaria-vs-mini" },
       { type: "p", content: `Una mesa reglamentaria, la de los clubes y los torneos, mide **2,74 m de largo, 1,525 m de ancho y 76 cm de alto**. Todo lo que mida menos es una mesa reducida, aunque el título diga "profesional" o "semi profesional". En esta comparativa hay dos reglamentarias y tres reducidas:` },
       { type: "table", headers: [`Mesa`, `Medida`, `Superficie aprox.`, `Frente a una reglamentaria`], rows: [
         [`[Piramydes Global](/producto/mesa-de-ping-pong-piramydes-global-profesional-plegable-fabricada-en-melamina-co-mla15276755)`, `2,74 x 1,52 m`, `4,2 m²`, `Reglamentaria`],
-        [`[Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864)`, `2,74 x 1,525 m`, `4,2 m²`, `Reglamentaria`],
+        [`[Double Fish (sin stock)](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864)`, `2,74 x 1,525 m`, `4,2 m²`, `Reglamentaria`],
         [`[Deportes Brienza](/producto/mesa-de-ping-pong-deportes-brienza-semi-profesional-melamina-18mm-azul-mla15259093)`, `1,85 x 1,10 m`, `2 m²`, `Cerca de la mitad`],
         [`[Sensei](/producto/mini-mesa-ping-pong-sensei-plegable-2-paletas-3-pelotas-color-azul-180-x-102-cm-mla53807662)`, `1,80 x 1,02 m`, `1,8 m²`, `Menos de la mitad`],
         [`[SurGame Mini](/producto/mini-mesa-ping-pong-plegable-azul-surgame-1-82x0-90m-con-red-mla53396364)`, `1,82 x 0,90 m`, `1,6 m²`, `Menos de la mitad`],
@@ -40428,9 +40855,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo honesto: el punto débil son **las patas**. De las cuatro reseñas de 2 y 3 estrellas, tres cuentan que hubo que reforzarlas, aunque hay compradores que la encuentran muy estable. Si la comprás, revisá la estructura al armarla. No trae paletas ni pelotas.` },
       { type: "pull-quote", content: `"Débil de patas. Hay que reforzarlas y también al marco de abajo. Lo demás, cumple suficientemente considerando que es una mesa de uso recreativo."`, attribution: `Opinión verificada en MercadoLibre, 3 estrellas` },
 
-      { type: "h3", title: `5. Double Fish: la reglamentaria con mejor terminación, con pocas reseñas` },
-      { type: "product-card", productMlaId: "MLAU2045380864", label: "Reglamentaria premium", labelColor: "purple", ranking: 5, description: `Medida reglamentaria, MDF de 15 mm con marco perimetral de 30 mm, líneas pintadas, ruedas y modo frontón. Ojo: solo {{reviews:MLAU2045380864}} opiniones.` },
-      { type: "p", content: `Es la otra reglamentaria de la lista, y en el papel tiene mejor terminación que la Piramydes: **líneas pintadas** (no de cinta), pintura laqueada, un marco perimetral de 30 mm debajo del tablero, ruedas que el vendedor describe como reforzadas y la opción de plegar una mitad para jugar solo, tipo frontón. Sale alrededor de {{precio:MLAU2045380864:k}}, con envío gratis.` },
+      { type: "h3", title: `5. Double Fish: la reglamentaria con mejor terminación (sin stock)` },
+      { type: "product-card", productMlaId: "MLAU2045380864", label: "Sin stock", labelColor: "slate", ranking: 5, description: `Medida reglamentaria, MDF de 15 mm con marco perimetral de 30 mm, líneas pintadas, ruedas y modo frontón. Ojo: solo {{reviews:MLAU2045380864}} opiniones.` },
+      { type: "p", content: `Es la otra reglamentaria de la lista, y en el papel tiene mejor terminación que la Piramydes: **líneas pintadas** (no de cinta), pintura laqueada, un marco perimetral de 30 mm debajo del tablero, ruedas que el vendedor describe como reforzadas y la opción de plegar una mitad para jugar solo, tipo frontón. Está sin stock en MercadoLibre desde comienzos de diciembre de 2026; la dejamos documentada porque suele reponerse.` },
       { type: "p", content: `Lo honesto, y es importante. Primero: tiene **solo {{reviews:MLAU2045380864}} opiniones**; su {{rating:MLAU2045380864}} es perfecto, pero con tan pocas no hay base para saber si tiene problemas poco frecuentes. Segundo: su tablero es de **15 mm, igual que el de la Piramydes**, que cuesta la mitad, así que lo que pagás de más es terminación, no un tablero más grueso. Y tercero: el título y la ficha técnica dicen Double Fish, pero la descripción del vendedor la presenta como marca "ARD". Antes de comprar, preguntale al vendedor qué marca te llega.` },
 
       { type: "h2", title: `Tabla comparativa: medida, tablero y para quién es`, id: "tabla-comparativa" },
@@ -40439,7 +40866,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         [`[SurGame Mini](/producto/mini-mesa-ping-pong-plegable-azul-surgame-1-82x0-90m-con-red-mla53396364)`, `{{precio:MLA53396364}}`, `1,82 x 0,90 m, plegable`, `Melamina 16 mm`, `Departamentos y espacios chicos, de a dos`],
         [`[Sensei Mini](/producto/mini-mesa-ping-pong-sensei-plegable-2-paletas-3-pelotas-color-azul-180-x-102-cm-mla53807662)`, `{{precio:MLA53807662}}`, `1,80 x 1,02 m, plegable`, `MDF 12 mm`, `Familias con chicos y quien no tiene paletas`],
         [`[Deportes Brienza](/producto/mesa-de-ping-pong-deportes-brienza-semi-profesional-melamina-18mm-azul-mla15259093)`, `{{precio:MLA15259093}}`, `1,85 x 1,10 m, no plegable`, `Melamina 18 mm`, `Dejarla armada en un quincho o garage`],
-        [`[Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864)`, `{{precio:MLAU2045380864}}`, `2,74 x 1,525 m (reglamentaria), plegable`, `MDF 15 mm + marco`, `Medida completa con líneas pintadas y frontón (pocas reseñas)`],
+        [`[Double Fish (sin stock)](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864)`, `—`, `2,74 x 1,525 m (reglamentaria), plegable`, `MDF 15 mm + marco`, `Medida completa con líneas pintadas y frontón, cuando repongan`],
       ], rowProductIds: ["MLA15276755", "MLA53396364", "MLA53807662", "MLA15259093", "MLAU2045380864"] },
 
       { type: "h2", title: `Cómo elegir tu mesa de ping pong`, id: "como-elegir" },
@@ -40462,11 +40889,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `**Alrededor de {{precio:MLA15259093:k}}:** la reducida no plegable con tablero de 18 mm, la [Deportes Brienza](/producto/mesa-de-ping-pong-deportes-brienza-semi-profesional-melamina-18mm-azul-mla15259093).`,
         `**Alrededor de {{precio:MLA53807662:k}}:** la mini con paletas, pelotas y altura regulable, la [Sensei](/producto/mini-mesa-ping-pong-sensei-plegable-2-paletas-3-pelotas-color-azul-180-x-102-cm-mla53807662).`,
         `**Alrededor de {{precio:MLA15276755:k}}:** la reglamentaria más vendida, la [Piramydes Global](/producto/mesa-de-ping-pong-piramydes-global-profesional-plegable-fabricada-en-melamina-co-mla15276755).`,
-        `**Alrededor de {{precio:MLAU2045380864:k}}:** la reglamentaria con líneas pintadas y frontón, la [Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864).`,
+        `**Sin stock por ahora:** la otra reglamentaria, con líneas pintadas y frontón, la [Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864); era la más cara de la comparativa y la dejamos documentada porque suele reponerse.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál mesa de ping pong comprar`, id: "veredicto" },
-      { type: "verdict", content: `Si tenés el lugar, la **[Piramydes Global](/producto/mesa-de-ping-pong-piramydes-global-profesional-plegable-fabricada-en-melamina-co-mla15276755)**: medida reglamentaria, la más vendida de toda la categoría y la que más opiniones reales tiene, por lejos. Contá con que pesa y que las ruedas son flojas. Si no te entra una de 2,74 m, la **[SurGame Mini](/producto/mini-mesa-ping-pong-plegable-azul-surgame-1-82x0-90m-con-red-mla53396364)** es la más barata para jugar de a dos, y la **[Sensei](/producto/mini-mesa-ping-pong-sensei-plegable-2-paletas-3-pelotas-color-azul-180-x-102-cm-mla53807662)** es la mejor para familias, porque trae paletas y baja de altura. Si tenés un quincho donde dejarla armada, la **[Deportes Brienza](/producto/mesa-de-ping-pong-deportes-brienza-semi-profesional-melamina-18mm-azul-mla15259093)** tiene el tablero más grueso. Y si querés la medida completa con líneas pintadas y frontón, la **[Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864)**, sabiendo que casi no tiene reseñas. El error a evitar: comprar una mini pensando que es "casi lo mismo" que una reglamentaria.` },
+      { type: "verdict", content: `Si tenés el lugar, la **[Piramydes Global](/producto/mesa-de-ping-pong-piramydes-global-profesional-plegable-fabricada-en-melamina-co-mla15276755)**: medida reglamentaria, la más vendida de toda la categoría y la que más opiniones reales tiene, por lejos. Contá con que pesa y que las ruedas son flojas. Si no te entra una de 2,74 m, la **[SurGame Mini](/producto/mini-mesa-ping-pong-plegable-azul-surgame-1-82x0-90m-con-red-mla53396364)** es la más barata para jugar de a dos, y la **[Sensei](/producto/mini-mesa-ping-pong-sensei-plegable-2-paletas-3-pelotas-color-azul-180-x-102-cm-mla53807662)** es la mejor para familias, porque trae paletas y baja de altura. Si tenés un quincho donde dejarla armada, la **[Deportes Brienza](/producto/mesa-de-ping-pong-deportes-brienza-semi-profesional-melamina-18mm-azul-mla15259093)** tiene el tablero más grueso. La otra reglamentaria de esta comparativa, la [Double Fish](/producto/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas-mlau2045380864), con líneas pintadas y frontón, está sin stock por ahora: si reaparece, es la alternativa premium a la Piramydes. El error a evitar: comprar una mini pensando que es "casi lo mismo" que una reglamentaria.` },
       { type: "h2", title: "Preguntas frecuentes", id: "faq" },
     ],
     faq: [

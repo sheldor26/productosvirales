@@ -103970,7 +103970,7 @@ Para quien hornea seguido, en cantidad, y quiere liberar las manos mientras la m
       { label: "Accesorios incluidos", value: "Boquilla, boquilla de esquina" },
       { label: "Con ruedas", value: "No" },
     ],
-    relatedProducts: ["MLA18781059", "MLA38465716", "MLA36681158"],
+    relatedProducts: ["MLA18781059", "MLA38465716", "MLA36681158", "MLAU5799421691"],
     description: "Aspiradora Gadnic JTL60Y 2 en 1, vertical y de mano, 600W con filtro HEPA lavable. La más elegida de esta comparativa entre las de cable, con más de 6.400 calificaciones y buen respaldo de opiniones argentinas.",
     seoTitle: "Gadnic JTL60Y: la aspiradora 2 en 1 vertical y de mano más elegida",
     metaDescription: "Gadnic JTL60Y a {{precio:MLA45758897}}: 600W, filtro HEPA lavable y {{reviews:MLA45758897}} calificaciones. La 2 en 1 con cable más elegida de esta comparativa.",
@@ -104036,7 +104036,7 @@ Para quien busca una 2 en 1 confiable, con cable (sin depender de batería) y fi
       { label: "Certificación de seguridad eléctrica", value: "IRAM" },
       { label: "Con ruedas", value: "No" },
     ],
-    relatedProducts: ["MLA45758897", "MLA38465716", "MLA36681158"],
+    relatedProducts: ["MLA45758897", "MLA38465716", "MLA36681158", "MLAU5799421691"],
     description: "Aspiradora vertical Electrolux STK12, 2 en 1 (vertical y de mano), de la Tienda oficial. La de mayor calificación y volumen de opiniones de esta comparativa: 4.9 estrellas. Ojo: la ficha de MercadoLibre carga mal la potencia, y la mayoría de las reseñas vienen de Brasil, no de Argentina.",
     seoTitle: "Electrolux STK12: la aspiradora vertical mejor calificada, ¿de fiar?",
     metaDescription: "Electrolux STK12 a {{precio:MLA18781059}}: 2 en 1, Tienda oficial, {{reviews:MLA18781059}} calificaciones, 4.9★, la mejor nota (aclaramos el origen de las reseñas).",
@@ -104103,7 +104103,7 @@ Para quien prioriza una marca reconocida con soporte y garantía formal, y no le
       { label: "Uso recomendado", value: "Auto y hogar" },
       { label: "Accesorios incluidos", value: "Manguera, boquilla de esquina, cepillo" },
     ],
-    relatedProducts: ["MLA45758897", "MLA18781059", "MLA36681158"],
+    relatedProducts: ["MLA45758897", "MLA18781059", "MLA36681158", "MLAU5799421691"],
     description: "Aspiradora de mano portátil Gadnic 9000Pa, inalámbrica, para auto y hogar. La más barata de esta comparativa y la única compacta genuinamente sin cable, con más de 3.700 calificaciones argentinas.",
     seoTitle: "Gadnic 9000Pa: la aspiradora de mano inalámbrica más barata",
     metaDescription: "Gadnic 9000Pa a {{precio:MLA38465716}}: inalámbrica, compacta, para auto y hogar, con {{reviews:MLA38465716}} calificaciones. La más barata de esta comparativa.",
@@ -104171,7 +104171,7 @@ Para el auto, sillones, escaleras, rincones y limpiezas rápidas puntuales, sin 
       { label: "Materiales", value: "Tubo metálico, carcasa plástica" },
       { label: "Accesorios incluidos", value: "Vástago, cepillos y soporte de pared" },
     ],
-    relatedProducts: ["MLA45758897", "MLA18781059", "MLA38465716"],
+    relatedProducts: ["MLA45758897", "MLA18781059", "MLA38465716", "MLAU5799421691"],
     description: "Aspiradora Xiaomi G20 Lite, inalámbrica, 16.000 Pa de succión y soporte de pared incluido. La opción premium de esta comparativa, con stock limitado al momento de esta nota.",
     seoTitle: "Xiaomi G20 Lite: la aspiradora inalámbrica premium, ¿vale la pena?",
     metaDescription: "Xiaomi G20 Lite a {{precio:MLA36681158}}: inalámbrica, 16.000 Pa y {{reviews:MLA36681158}} calificaciones. La opción premium de esta comparativa.",
@@ -104210,6 +104210,109 @@ Para quien quiere el salto a una aspiradora inalámbrica de pie con potencia rea
       { question: "¿Hay stock disponible?", answer: "Al momento de esta nota, la publicación mostraba stock muy limitado. Confirmá disponibilidad en MercadoLibre antes de decidirte, porque puede agotarse." },
       { question: "¿Sirve para pelos de mascotas?", answer: "Sí, reseñas confirman que junta pelos de mascota en alfombras sin problema, gracias a la succión de 16.000 Pa declarada." },
       { question: "¿Por qué es tanto más cara que las otras de esta comparativa?", answer: "Es una aspiradora inalámbrica de pie de gama alta, con más potencia, más autonomía de batería y accesorios que las 2 en 1 con cable o la de mano compacta de esta comparativa. El salto de precio corresponde a un salto real de prestaciones." },
+    ],
+  },
+  {
+    // Agregada el 2026-12-14 a pedido de Juan, buscando qué modelo nuevo de
+    // Xiaomi reemplaza a la G20 Lite (sin stock, MLA36681158, arriba). No es
+    // un swap de ese modelo: es el escalón siguiente de la misma línea (G20,
+    // sin "Lite"), con más potencia, vendido por una Tienda Oficial con
+    // trayectoria, pero esta publicación puntual todavía no tiene reseñas.
+    // Se agrega como opción nueva, sin tocar ni reemplazar la G20 Lite.
+    //
+    // Specs nutridas el mismo día con la ficha técnica oficial de Xiaomi
+    // (mi.com/global, modelo D205), corroborada contra las páginas
+    // regionales UK/SG/PH/KE/Global (datos idénticos en las 5: no es un
+    // error de tipeo de una sola página). El modelo alfanumérico que
+    // declara ML ("Cleaner G20") no coincide textualmente con "D205" del
+    // fabricante, pero la potencia (460W) y la capacidad del depósito
+    // (600 mL) matchean exactas entre ML y mi.com, confirmando que es el
+    // mismo producto (regla de docs/fichas.md: usar el dato del fabricante
+    // solo si el modelo matchea). Auditoría trío (2026-12-14, ronda 2):
+    // Codex encontró una reseña independiente real del modelo G20 (sitio
+    // hogarsys.es + video de YouTube), pero reporta cifras distintas
+    // (depósito 550 mL, autonomía ~30/10 min estándar/turbo) y no confirma
+    // el código D205 ni el modelo exacto: no se importan esos números acá,
+    // se deja aclarado en el articleBody en vez de mezclarlos con los del
+    // fabricante. En ML Argentina, esta publicación sigue sin reseñas.
+    // Codex también encontró que "más potente de Xiaomi" era falso (existe
+    // una G20 Max de 520W/180AW) y que "460W, la más alta de la
+    // comparativa" contradecía a la Gadnic JTL60Y (600W): corregido en
+    // toda la ficha a comparaciones acotadas y verificables.
+    id: "MLAU5799421691",
+    title: "Xiaomi Aspiradora Vacuum Cleaner G20",
+    canonicalName: "Xiaomi G20", mpn: "D205", brand: "Xiaomi",
+    price: 645000, currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_849355-MLA95646489233_102025-O.webp",
+    images: ["https://http2.mlstatic.com/D_NQ_NP_849355-MLA95646489233_102025-O.webp"],
+    category: "Hogar", categorySlug: "hogar",
+    permalink: "https://www.mercadolibre.com.ar/xiaomi-aspiradora-vacuum-cleaner-g20-blanco/up/MLAU5799421691",
+    affiliateUrl: "https://meli.la/2Tvcon9",
+    condition: "new", freeShipping: true, rating: 0, reviewCount: 0,
+    pastelColor: "var(--pastel-purple)",
+    priceUpdated: "2026-12-14", priceLastChecked: "2026-12-14", priceStatus: "fresh",
+    specs: [
+      { label: "Marca", value: "Xiaomi" },
+      { label: "Línea", value: "Vacuum Cleaner G20" },
+      { label: "Modelo (fabricante)", value: "D205" },
+      { label: "Tipo", value: "Vertical inalámbrica" },
+      { label: "Potencia del motor", value: "460 W (dato que coincide exacto entre ML y Xiaomi)" },
+      { label: "Succión máxima declarada", value: "150 AW / 25.000 Pa, solo en modo de máxima potencia con batería llena (laboratorio interno de Xiaomi, no verificado por reseñas)" },
+      { label: "Autonomía de batería", value: "Hasta 60 min en modo ahorro con boquilla 2 en 1, 45 min con cepillo motorizado, 25 min en modo estándar, 5 min en máxima potencia (datos de fabricante)" },
+      { label: "Capacidad del depósito", value: "600 mL (dato que coincide exacto entre ML y Xiaomi)" },
+      { label: "Filtración", value: "Sistema de 5 etapas + separador ciclónico de 12 conos, 99,9% según fabricante (partículas de 0,3 a 10 μm)" },
+      { label: "Peso", value: "3,7 kg (dato del fabricante, no declarado en esta publicación de ML)" },
+      { label: "Dimensiones", value: "32,9 x 12,4 x 22,6 cm (dato del fabricante)" },
+      { label: "Accesorios incluidos", value: "Vástago, boquilla 2 en 1, cepillo motorizado con luz LED, mini cepillo eléctrico, cargador y soporte de pared (dato del fabricante)" },
+      { label: "Color", value: "Blanco" },
+      { label: "Con ruedas", value: "Sí" },
+      { label: "Incluye batería", value: "Sí, de fábrica" },
+      { label: "Vendedor", value: "K-VÓRTEX, Tienda Oficial de MercadoLibre con más de 1.000 ventas" },
+    ],
+    relatedProducts: ["MLA36681158", "MLA45758897", "MLA18781059", "MLA38465716"],
+    description: "Xiaomi Vacuum Cleaner G20, inalámbrica, 460W y hasta 25.000 Pa de succión declarados por el fabricante. El escalón siguiente a la G20 Lite de esta comparativa, vendida por una Tienda Oficial, pero esta publicación todavía no acumula reseñas propias.",
+    seoTitle: "Xiaomi G20: la aspiradora con mayor succión declarada de esta comparativa, sin reseñas todavía",
+    metaDescription: "Xiaomi G20 a {{precio:MLAU5799421691}}: 460W, hasta 25.000 Pa según el fabricante, vendida por Tienda Oficial. Todavía sin reseñas propias en esta publicación.",
+    ogTitle: "Xiaomi G20: el salto de potencia sobre la G20 Lite, sin historial propio aún",
+    ogDescription: "460W y hasta 25.000 Pa declarados por Xiaomi, vendida por una Tienda Oficial con más de 1.000 ventas, pero esta publicación puntual recién empieza: cero reseñas todavía.",
+    h1: "Xiaomi G20: la aspiradora con la succión declarada más alta de esta comparativa",
+    verdict: "El escalón siguiente a la G20 Lite dentro de la misma línea de Xiaomi: {{precio:MLAU5799421691}} por 460W de potencia (más del doble que los 215W de la G20 Lite), hasta 25.000 Pa de succión declarados y batería que Xiaomi promete hasta 60 minutos en modo ahorro. La vende K-VÓRTEX, una Tienda Oficial de MercadoLibre con más de 1.000 ventas, lo que da respaldo al vendedor. La honestidad que corresponde: todos esos números de succión y batería salen de pruebas de laboratorio interno de Xiaomi, no de reseñas de compradores, porque esta publicación puntual todavía no tiene ninguna. Para quien quiere entrar ya a la línea G20 con historial de opiniones, la G20 Lite (cuando tenga stock) sigue siendo la opción con reseñas reales.",
+    pros: [
+      "Hasta 25.000 Pa de succión declarados, la cifra más alta de toda esta comparativa",
+      "460W de potencia, la más alta entre las aspiradoras inalámbricas de esta comparativa (la Gadnic JTL60Y, con cable, declara 600W)",
+      "Batería que Xiaomi declara de hasta 60 minutos en modo ahorro (con boquilla 2 en 1) o 45 minutos con el cepillo motorizado",
+      "Depósito de 600 mL, algo más grande que los 550 mL de la G20 Lite, con sistema de filtración de 5 etapas (99,9% según fabricante)",
+      "Vendida por K-VÓRTEX, Tienda Oficial de MercadoLibre con más de 1.000 ventas",
+      "Trae ruedas en el cabezal, luz LED en el cepillo motorizado y batería incluida de fábrica",
+      "Stock disponible al momento de esta nota",
+    ],
+    cons: [
+      "Cero reseñas en esta publicación puntual: no hay compradores reales que confirmen los números del fabricante",
+      "La más cara de toda esta comparativa, bastante por encima incluso de la G20 Lite",
+      "Los 25.000 Pa y los 60 minutos de batería son el máximo teórico (batería llena, modo específico): el propio fabricante aclara que son datos de laboratorio interno, no un promedio de uso real",
+      "Pesa 3,7 kg según el fabricante, más de 1 kg extra contra los 2,4 kg de la G20 Lite",
+      "Pocas unidades disponibles al momento de esta nota",
+    ],
+    articleBody: `## El escalón siguiente a la G20 Lite
+
+La Xiaomi Vacuum Cleaner G20 es la versión sin "Lite" de la línea: {{precio:MLAU5799421691}} por una aspiradora inalámbrica vertical. Según la ficha técnica oficial de Xiaomi (modelo D205, verificada contra 5 páginas regionales del fabricante: Reino Unido, Singapur, Filipinas, Kenia y la global, con los mismos números en las cinco), declara 460W de potencia y hasta 150 AW / 25.000 Pa de succión en modo de máxima potencia con la batería llena, más del doble de potencia que los 215W de la G20 Lite de esta comparativa. El depósito es de 600 mL (contra los 550 mL de la Lite), con un sistema de filtración de 5 etapas y separador ciclónico de 12 conos que Xiaomi declara en 99,9% de eficiencia para partículas de 0,3 a 10 μm. Trae ruedas en el cabezal, cepillo motorizado con luz LED, boquilla 2 en 1, mini cepillo eléctrico y soporte de pared, con batería incluida de fábrica. La vende K-VÓRTEX, Tienda Oficial de MercadoLibre con más de 1.000 ventas, un respaldo real de vendedor.
+
+El dato de potencia (460W) y el de capacidad del depósito (600 mL) coinciden exactos entre la ficha técnica de MercadoLibre y la del fabricante, lo que confirma que es el mismo modelo pese a que ML no muestra el código "D205" que usa Xiaomi internacionalmente.
+
+## Lo que todavía no sabemos
+
+Esta publicación puntual de MercadoLibre no tiene ninguna reseña todavía, así que ningún comprador argentino confirmó si esos 460W y 25.000 Pa se traducen en más succión efectiva en el uso diario, ni si la batería rinde los 60 minutos que promete el fabricante fuera del laboratorio (el propio Xiaomi aclara que esa cifra es "modo ahorro de energía, batería llena, boquilla 2 en 1", no un promedio de uso mixto). Sí existe una reseña independiente internacional de este modelo (un sitio especializado y un video de pruebas), pero reporta cifras algo distintas a las del fabricante (depósito de 550 mL en vez de 600 mL, autonomía de aproximadamente 30 minutos en modo estándar y 10 en modo turbo) y no confirma el código "D205": por esa diferencia, no tomamos sus números como propios de esta ficha, solo los mencionamos para que sepas que esa reseña existe. Tampoco hay reportes de compradores en MercadoLibre Argentina sobre ruido, peso en mano o durabilidad a largo plazo. Por precio e historial de ESTA publicación, hoy sigue siendo una apuesta: el modelo y el vendedor son reales y verificables, la ficha técnica también, pero la experiencia de compra en MercadoLibre Argentina todavía no tiene testigos.
+
+## Para quién es
+
+Para quien quiere el modelo con mayor succión declarada de esta comparativa y prefiere comprarle a una Tienda Oficial antes que a un revendedor, aceptando que paga más y que todavía no hay opiniones de otros compradores para respaldar esos números. Si preferís una base de reseñas real antes de decidir, la G20 Lite (cuando tenga stock) o cualquiera de las otras opciones de esta comparativa con historial de opiniones son la apuesta más segura.`,
+    faq: [
+      { question: "¿La Xiaomi G20 es mejor que la G20 Lite?", answer: "Declara más potencia (460W contra 215W, dato que coincide entre ML y Xiaomi para ambos modelos) y más succión: 25.000 Pa según Xiaomi para la G20, contra los 16.000 Pa que indica la publicación de MercadoLibre de la Lite (el propio sitio de Xiaomi declara 18.000 Pa para la Lite, una cifra distinta a la de ML). También pesa más: 3,7 kg contra 2,4 kg de la Lite. Esta publicación puntual no tiene ninguna reseña todavía, así que no hay forma de confirmar con compradores reales si esa diferencia de potencia y succión se nota en el uso diario." },
+      { question: "¿De dónde salen los datos de succión y batería?", answer: "De la ficha técnica oficial de Xiaomi (mi.com, modelo D205), verificada idéntica en 5 páginas regionales del fabricante. Son mediciones de laboratorio interno de Xiaomi (reporte 0379-24A-01): el máximo de 25.000 Pa y los 60 minutos de batería se dan en condiciones específicas (batería llena, modo puntual), no un promedio garantizado de uso real." },
+      { question: "¿Quién la vende?", answer: "K-VÓRTEX, una Tienda Oficial de MercadoLibre con más de 1.000 ventas en su historial. El respaldo es del vendedor, no de esta publicación puntual en particular." },
+      { question: "¿Cuánto dura la batería?", answer: "Según el fabricante, hasta 60 minutos en modo ahorro de energía con la boquilla 2 en 1, o 45 minutos con el cepillo motorizado. En modo estándar baja a 25 minutos, y en máxima potencia a solo 5 minutos. Son datos de laboratorio, todavía sin confirmar con uso real." },
+      { question: "¿Por qué es tan cara?", answer: "Es el modelo con mayor succión declarada de toda esta comparativa, vendido por una Tienda Oficial. El precio refleja ese posicionamiento, no hay oferta ni liquidación de por medio." },
+      { question: "¿Conviene comprarla sin reseñas?", answer: "Depende de cuánto peso le des al respaldo del vendedor (Tienda Oficial, +1.000 ventas) y a una ficha técnica de fabricante bien documentada, frente a no tener opiniones de otros compradores sobre este modelo puntual. Si preferís esperar a que acumule historial propio, cualquiera de las otras opciones disponibles de esta comparativa con reseñas reales (o la G20 Lite, si vuelve a tener stock) es más segura hoy." },
     ],
   },
   {
@@ -119330,6 +119433,14 @@ Es para vos si tenés poco lugar, querés jugar de a dos de forma casual y no qu
     image: "https://http2.mlstatic.com/D_NQ_NP_2X_747831-MLA108368693661_032026-F.webp",
     category: "Fitness",
     categorySlug: "fitness",
+    // Sin stock desde el 2026-12-04 (verificado en vivo, chequeo diario de productos
+    // caros): "Este producto no está disponible por el momento", sin precio ni botón
+    // de compra. Confirmado de nuevo el 2026-12-14 (10 días después, sin reponer).
+    // Buscado swap de vendedor (regla 2026-10-31): no existe otra publicación de la
+    // marca/modelo Double Fish en ML, solo otras marcas (Harmony, Piramydes, AGM,
+    // Almar, etc.). Marcada deprioritized, no se borra: era la segunda mesa
+    // reglamentaria de la guía `mesa-de-ping-pong`, ahí queda marcada "(sin stock)".
+    // Si vuelve el stock: visibility normal y priceStatus fresh.
     permalink: "https://www.mercadolibre.com.ar/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas/up/MLAU2045380864",
     affiliateUrl: "https://meli.la/1YQ3yeX",
     condition: "new",
@@ -119338,10 +119449,10 @@ Es para vos si tenés poco lugar, querés jugar de a dos de forma casual y no qu
     reviewCount: 7,
     reviewsSampledAt: "2026-11-11",
     soldQuantity: 5,
-    visibility: "normal",
+    visibility: "deprioritized",
     priceUpdated: "2026-11-27",
-    priceLastChecked: "2026-11-27",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-14",
+    priceStatus: "out_of_stock",
     description: "Mesa de ping pong de medida reglamentaria (2,74 x 1,525 m), tablero de MDF de 15 mm con marco perimetral, líneas pintadas, ruedas y modo frontón. Muy pocas reseñas todavía en MercadoLibre.",
     seoTitle: "Double Fish Profesional 15 mm: ¿vale el doble que una Piramydes?",
     metaDescription: "Mesa de ping pong Double Fish reglamentaria a {{precio:MLAU2045380864}}: líneas pintadas, marco perimetral y frontón, pero solo {{reviews:MLAU2045380864}} opiniones. Qué tiene de más, qué no y por qué no la ponemos primera.",

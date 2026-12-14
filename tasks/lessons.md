@@ -43,3 +43,8 @@
 - **Qué pasó:** leí `productosviralesx` = 6 unidades y escribí "la PS5 subió de 4 a 6". Juan me corrigió: esa etiqueta ya tenía una hidrolavadora y un panel solar vendidos antes (del 11/11), así que las 6 unidades son 4 PS5 + 1 hidrolavadora + 1 panel solar. Además puse la fila como "(PS5)" en la tabla.
 - **Regla:** esa etiqueta es un total de la cuenta de X, no del anuncio de la PS5. Para atribuir ventas a un producto hay que abrir "Productos vendidos" y separar por producto (o usar las etiquetas por producto `x*`). Con el total solo se puede decir "unidades de la etiqueta", nunca "unidades de la PS5".
 - **Cómo aplicarla:** en la tarea `control-publicidad-diario` y en cualquier lectura ad-hoc, restar primero lo ya identificado de otros productos (hidrolavadora Trent $12.770,87 y panel solar $4.375,58) y recién ahí hablar de PS5.
+- 2026-12-13: horas de posts anotadas solo en el chat se perdieron (sesion siguio 4h). Regla: timer real + correr date al volver de cualquier espera. Ver memoria redes-horarios-programados-usar-timer-real-y-date.
+
+## 2026-12-14 — No preguntar "¿arranco?" cuando ya tengo todo para arrancar
+- Qué pasó: Juan pasó los cupones del día. Los cargué, commiteé y pagé el push, y después le pregunté "¿armo el plan de posts?". Tenía el cupón, el runbook (`docs/redes/dia-de-posts-estricto.md`) y la orden implícita de "los posts de hoy". Juan: "siempre tengo que estar atrás tuyo".
+- Regla: cuando Juan pasa los cupones del día, la secuencia completa es cargar cupón (runbook) y, sin pedir permiso, armar `plan.md` y empezar a publicar según `dia-de-posts-estricto.md`. Preguntar solo si falta un dato que no se puede resolver solo.
