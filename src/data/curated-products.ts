@@ -120750,7 +120750,7 @@ const curatedProductsChopera: Product[] = [
     customerReviews: [
       { rating: 5, country: "Argentina", date: "hace 1 mes", text: "Nos encantó!! marido chocho." },
     ],
-    relatedProducts: ["MLA2367196420", "MLA2026103582", "MLA688717220", "MLA3378193052"],
+    relatedProducts: ["MLAU154572323", "MLA2026103582", "MLA688717220", "MLA3378193052"],
   },
   {
     id: "MLA2367196420",
@@ -120769,6 +120769,9 @@ const curatedProductsChopera: Product[] = [
     // la nueva muestra +5 vendidos, +5 disponibles y ninguna opinion propia: desfasaje editorial pendiente.
     // permalink viejo: "https://www.mercadolibre.com.ar/chopera-a-hielo-1-canilla-cerveza-serpentina-conservadora-color-azul/p/MLA56487074"
     // affiliateUrl viejo: "https://meli.la/2xutPdo"
+    // 2026-12-14: la publicacion /up/MLAU5716143280 (swap del 17/11) quedo sin stock ("Este producto no esta disponible.
+    // Elige otra variante", sin precio ni boton de compra, verificado a ojo en el chequeo diario). No hay otra publicacion de
+    // Brewery Supplies del mismo modelo: se reemplaza en la guia por la Dundalk Beer MLAU154572323.
     permalink: "https://www.mercadolibre.com.ar/chopera-a-hielo-1-canilla-cerveza-serpentina-20-conservadora/up/MLAU5716143280",
     affiliateUrl: "https://meli.la/1sj2eEH",
     condition: "new",
@@ -120777,10 +120780,10 @@ const curatedProductsChopera: Product[] = [
     reviewCount: 47,
     reviewsSampledAt: "2026-11-12",
     soldQuantity: 5,
-    visibility: "normal",
+    visibility: "deprioritized",
     priceUpdated: "2026-11-17",
     priceLastChecked: "2026-12-08",
-    priceStatus: "fresh",
+    priceStatus: "out_of_stock",
     description: "Conservadora térmica con una serpentina metálica adentro y una canilla: se llena de hielo y la cerveza sale fría, sin enchufe. La vende la tienda oficial Brewery Supplies. Al revisarla (12/11/2026) la publicación mostraba pocas unidades disponibles.",
     pros: [
       "La chopera con más opiniones de esta comparativa ({{reviews:MLA2367196420}}, acumuladas en su publicación anterior) y una de las mejores notas ({{rating:MLA2367196420}})",
@@ -120800,6 +120803,61 @@ const curatedProductsChopera: Product[] = [
       { label: "Color", value: "Azul (también disponible en rojo)" },
       { label: "Sistema de frío", value: "Hielo, sin motor ni enchufe" },
       { label: "Vendedor", value: "Brewery Supplies (tienda oficial, +10 mil ventas)" },
+    ],
+    relatedProducts: ["MLA2026103582", "MLA1497778701", "MLA688717220", "MLA3378193052"],
+  },
+  {
+    id: "MLAU154572323",
+    title: "Chopera A Hielo 1 Canilla Cerveza Serpentina Conservadora",
+    canonicalName: "Chopera a hielo con serpentina Dundalk Beer",
+    brand: "Dundalk Beer",
+    price: 198025,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_887374-MLA52248221001_112022-F.webp",
+    category: "Hogar y Jardín",
+    categorySlug: "hogar-jardin",
+    // Reemplazo (2026-12-14) de la Brewery Supplies MLAU5716143280, que quedo sin stock. Otra marca, mismo tipo de producto.
+    permalink: "https://www.mercadolibre.com.ar/chopera-a-hielo-1-canilla-cerveza-serpentina-conservadora/up/MLAU154572323",
+    affiliateUrl: "https://meli.la/2W9LAEp",
+    condition: "new",
+    freeShipping: true,
+    rating: 5.0,
+    reviewCount: 4,
+    reviewsSampledAt: "2026-12-14",
+    soldQuantity: 5,
+    visibility: "normal",
+    priceUpdated: "2026-12-14",
+    priceLastChecked: "2026-12-14",
+    priceVerifiedAt: "2026-12-14",
+    priceStatus: "fresh",
+    description: "Conservadora térmica de 28 litros con una serpentina de aluminio adentro y una canilla de doble acción: se llena de hielo y la cerveza sale fría, sin enchufe. La vende Dundalk Beer, importador de equipamiento cervecero con +1.000 ventas. Sola no sirve cerveza: según el propio vendedor, hay que sumar mangueras, regulador de CO2, conector y barril.",
+    pros: [
+      "No depende de electricidad: enfría con hielo, sirve para llevar al quincho o al camping",
+      "El vendedor declara qué trae: canilla doble acción con compensador de espuma y regulador de caudal, serpentina de aluminio (15 metros) y acoples rápidos",
+      "28 litros de capacidad y manija para transportarla",
+      "Con stock al revisarla (+10 disponibles) y por debajo del precio de las otras tres choperas que enfrían de esta comparativa",
+      "{{rating:MLAU154572323}} estrellas, aunque en solo {{reviews:MLAU154572323}} opiniones",
+    ],
+    cons: [
+      "Todo el frío depende del hielo: hay que reponerlo durante la reunión, y la ficha no declara cuánto aguanta una carga",
+      "Sola no sirve cerveza: el propio vendedor aclara que hace falta comprar aparte mangueras, regulador de CO2, conector y barril",
+      "El color es \"de acuerdo a disponibilidad\" (rojo, azul o verde): la foto puede no ser la que te llegue",
+      "Muy poca base de opiniones ({{reviews:MLAU154572323}}) y +5 vendidos: la nota casi no dice nada todavía",
+      "Garantía del vendedor de 2 meses, y no es tienda oficial de una marca",
+    ],
+    verdict: "Es la chopera a hielo clásica para un asado, a buen precio y con un vendedor que dice con franqueza qué hay que sumar. Se compra sabiendo que sola no alcanza (falta el equipo de presión y el barril), que depende del hielo y que tiene muy pocas opiniones.",
+    specs: [
+      { label: "Tipo", value: "Chopera a hielo con serpentina (conservadora térmica)" },
+      { label: "Cantidad de canillas", value: "1 (doble acción, con compensador de espuma y regulador de caudal)" },
+      { label: "Capacidad", value: "28 L" },
+      { label: "Serpentina", value: "Aluminio, 15 metros, 3/8 (según el vendedor)" },
+      { label: "Sistema de frío", value: "Hielo, sin motor ni enchufe" },
+      { label: "Color", value: "Según disponibilidad (rojo, azul o verde)" },
+      { label: "Garantía", value: "2 meses (del vendedor)" },
+      { label: "Vendedor", value: "Dundalk Beer (+1.000 ventas)" },
+    ],
+    customerReviews: [
+      { rating: 5, country: "Argentina", date: "hace 3 semanas", text: "Excelente y si se dan mañana le agregan una canilla más." },
     ],
     relatedProducts: ["MLA2026103582", "MLA1497778701", "MLA688717220", "MLA3378193052"],
   },
@@ -120846,7 +120904,7 @@ const curatedProductsChopera: Product[] = [
       { label: "Sistema de frío", value: "Hielo o eléctrico (el título no aclara si incluye el equipo eléctrico)" },
       { label: "Vendedor", value: "Brewery Supplies (tienda oficial, +10 mil ventas)" },
     ],
-    relatedProducts: ["MLA2367196420", "MLA688717220", "MLA1497778701", "MLA3378193052"],
+    relatedProducts: ["MLAU154572323", "MLA688717220", "MLA1497778701", "MLA3378193052"],
   },
   {
     id: "MLA688717220",
@@ -120890,7 +120948,7 @@ const curatedProductsChopera: Product[] = [
       { label: "Garantía", value: "6 meses de fábrica" },
       { label: "Vendedor", value: "Choperas Artesanales (+50 ventas)" },
     ],
-    relatedProducts: ["MLA2367196420", "MLA2026103582", "MLA1497778701", "MLA3378193052"],
+    relatedProducts: ["MLAU154572323", "MLA2026103582", "MLA1497778701", "MLA3378193052"],
   },
   {
     id: "MLA3378193052",
@@ -120934,7 +120992,7 @@ const curatedProductsChopera: Product[] = [
       { label: "Sistema", value: "Gravedad, sin frío ni serpentina" },
       { label: "Vendedor", value: "Oportunidades VIP (+50 mil ventas en general)" },
     ],
-    relatedProducts: ["MLA2367196420", "MLA1497778701", "MLA2026103582", "MLA688717220"],
+    relatedProducts: ["MLAU154572323", "MLA1497778701", "MLA2026103582", "MLA688717220"],
   },
 ];
 
@@ -121797,7 +121855,7 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
       { label: "Regulación de velocidad", value: "No" },
       { label: "Vendedor", value: "Trimac, tienda oficial (+50 mil ventas)" },
     ],
-    relatedProducts: ["MLA12695838", "MLA64189156", "MLA15393813", "MLAU188760199"],
+    relatedProducts: ["MLA12695838", "MLA64189156", "MLA15393813"],
   },
   {
     id: "MLA12695838",
@@ -121849,7 +121907,7 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
       { label: "Garantía", value: "24 meses de fábrica" },
       { label: "Vendedor", value: "perazoli, tienda oficial (+10 mil ventas)" },
     ],
-    relatedProducts: ["MLA25161108", "MLA64189156", "MLA15393813", "MLAU188760199"],
+    relatedProducts: ["MLA25161108", "MLA64189156", "MLA15393813"],
   },
   {
     id: "MLA15393813",
@@ -121901,7 +121959,7 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
       { label: "Mango antivibración", value: "No" },
       { label: "Vendedor", value: "CENTRO DE MATERIALES, tienda oficial (+10 mil ventas)" },
     ],
-    relatedProducts: ["MLA25161108", "MLA12695838", "MLA64189156", "MLAU188760199"],
+    relatedProducts: ["MLA25161108", "MLA12695838", "MLA64189156"],
   },
   {
     id: "MLAU188760199",
@@ -121913,6 +121971,8 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
     image: "https://http2.mlstatic.com/D_NQ_NP_668082-MLA95387874950_102025-O.webp",
     category: "Hogar y Jardín",
     categorySlug: "hogar-jardin",
+    // 2026-12-14: sin stock ("Este producto no esta disponible. Elige otra variante", sin precio ni boton de compra, verificado a ojo).
+    // El mismo modelo (DAF 990103 monofasica 220 V) sigue en publicaciones de reventa de 1 solo ejemplar (MLAU5910239487, MLAU144042238): no se hizo swap.
     permalink: "https://www.mercadolibre.com.ar/amoladora-de-banco-daf-1-hp-x-220v-industria-argentina/up/MLAU188760199",
     affiliateUrl: "https://meli.la/2rEJGfd",
     condition: "new",
@@ -121921,10 +121981,10 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
     reviewCount: 28,
     reviewsSampledAt: "2026-11-12",
     soldQuantity: 50,
-    visibility: "normal",
+    visibility: "deprioritized",
     priceUpdated: "2026-12-10",
     priceLastChecked: "2026-12-10",
-    priceStatus: "fresh",
+    priceStatus: "out_of_stock",
     description: "Amoladora de banco DAF de 1 HP (746 W) y 220 V, apta para disco de 219 mm, 3000 rpm y 12,8 kg. Industria Argentina, vendida por el propio fabricante. La más potente de esta comparativa por lejos, pensada para desbaste pesado en un taller.",
     pros: [
       "746 W declarados (1 HP real), la más potente de esta comparativa por lejos",
@@ -122004,7 +122064,7 @@ const curatedProductsAmoladoraDeBanco: Product[] = [
       { label: "Garantía", value: "12 meses" },
       { label: "Vendedor", value: "Logus, tienda oficial (+50 mil ventas)" },
     ],
-    relatedProducts: ["MLA25161108", "MLA12695838", "MLA15393813", "MLAU188760199"],
+    relatedProducts: ["MLA25161108", "MLA12695838", "MLA15393813"],
   },
 ];
 
