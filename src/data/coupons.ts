@@ -1,20 +1,21 @@
 import type { Coupon } from "@/lib/types";
 
-// Lunes 14/12: MercadoLibre manda un solo cupón (RENOMELI25K, $25.000 OFF con
-// compra mínima de $250.000), pensado para ticket alto. El mensaje no trae
+// Martes 15/12: MercadoLibre manda un solo cupón (NOEL50K, $50.000 OFF con
+// compra mínima de $500.000), pensado para ticket alto. El mensaje no trae
 // vigencia: se asume desde ya (validFrom null) hasta hoy 23:59.
 // `getApplicableCoupon` muestra el badge solo si el producto, por sí solo,
 // supera la mínima:
-//   >= $250.000      -> RENOMELI25K ($25.000)
-//   menos de $250k   -> sin badge
-// Ayer había dos escalones (DOBLESANTA25K / NAVIDOBLE50K); hoy no hay de $50.000.
+//   >= $500.000      -> NOEL50K ($50.000)
+//   menos de $500k   -> sin badge
+// Ayer el cupón era de $25.000 desde $250.000 (RENOMELI25K); hoy no hay
+// escalón de $250.000.
 export const activeCoupons: Coupon[] = [
   {
-    code: "RENOMELI25K",
-    discountAmount: 25000,
-    minPurchase: 250000,
+    code: "NOEL50K",
+    discountAmount: 50000,
+    minPurchase: 500000,
     validFrom: null,
-    validUntil: "2026-12-14T23:59:00-03:00",
+    validUntil: "2026-12-15T23:59:00-03:00",
     active: true,
   },
 ];
