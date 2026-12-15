@@ -6,6 +6,89 @@
 > convertir en guía o ficha. Entradas nuevas arriba.
 
 
+## 2026-12-15
+
+### Perfumes árabes (15 posts únicos de 15 recibidos)
+
+- My top 6😍 @Lattafa Perfumes #affordableperfume #affordablefragrances #arabtiktok #arabianperfume #lattafaperfume
+  - 68.800 likes · 6.797 shares · 40.300 guardados · 464 comentarios
+  - https://www.tiktok.com/@bydazzlinchristine/video/7584611619443887373
+- Los ÚNICOS 5 perfumes árabes que valen la pena (para mi) #perfume #parfum #fragtok #perfumesarabes #fragancias
+  - 78.900 likes · 4.463 shares · 38.200 guardados · 421 comentarios
+  - https://www.tiktok.com/@pedritoacorrea/video/7709320139799317781
+- perfumes árabes que me volvería a comprar. pd: quiero masssss 🫪 #uruguay #perfumesarabes #perfumes #perfumetiktok
+  - 73.900 likes · 3.806 shares · 28.800 guardados · 394 comentarios
+  - https://www.tiktok.com/@bbicco/video/7659542031240334610
+- #arabperfume #lattafa #angham #perfumetok #fragrancetok
+  - 66.600 likes · 1.398 shares · 19.200 guardados · 184 comentarios
+  - https://www.tiktok.com/@adviceperfumedea/video/7689184186229558550
+- Top 10 Arabic perfumes for women Which one deserves the 1 spot on your list? Save this guide for your next fragrance pick. #Lattafa #Armaf #
+  - 36.500 likes · 3.820 shares · 24.600 guardados · 184 comentarios
+  - https://www.tiktok.com/@bloomsy.nl/video/7690312070927011105
+- ❄️ BEST ARAB FRAGRANCES FOR WINTER 🔥 Winter is the perfect time for warm, sweet and powerful fragrances. Vanilla, spices, amber, woods and 
+  - 33.800 likes · 1.920 shares · 8.694 guardados · 702 comentarios
+  - https://www.tiktok.com/@zpch_perfumes/video/7682871228511604000
+- Luxury you can smell #arabianparfum #parfumerie #fyp #fragancelover #lattafaperfumes
+  - 21.000 likes · 1.704 shares · 9.629 guardados · 173 comentarios
+  - https://www.tiktok.com/@iamrosee._/video/7655028312560930080
+- From crown worthy standouts to solid everyday picks, this ranking puts some of the most talked about Arabic fragrances side by side. TOP 1 i
+  - 15.600 likes · 1.117 shares · 7.436 guardados · 163 comentarios
+  - https://www.tiktok.com/@bloomsy.nl/video/7686598120234388768
+
+### Freidora de aire (12 posts únicos de 12 recibidos)
+
+- 🌮 Easy Air Fryer Chicken Fajitas Save and follow for more quick and easy recipes. Perfect for a busy weeknight dinner! Ingredients: Chicken
+  - 358.000 likes · 129.800 shares · 242.000 guardados · 1.193 comentarios
+  - https://www.tiktok.com/@doubleoskitchen/video/7651993347594128662
+- Airfryer no es peligrosa si la usas bien. 🔌🔥 Sigue estos tips y cocina con tranquilidad. 💡 #airfryerrecipes #airfryertips #cocinasaludabl
+  - 171.200 likes · 81.200 shares · 42.300 guardados · 1.533 comentarios
+  - https://www.tiktok.com/@recetas_saludables360/video/7539781246134619448
+- ✨¿Sabías que tu freidora de aire puede hacer mucho más que papitas? 🍟🔥 Aprende recetas fáciles, rápidas y deliciosas que te van a ahorrar 
+  - 120.300 likes · 38.400 shares · 36.900 guardados · 622 comentarios
+  - https://www.tiktok.com/@recetaconairfrayer/video/7548246170192317702
+- sígueme para más recetas para vagos 🙂‍↕️🍳 #recetasparavagos #cocinar #recetasfaciles #recetasrapidas #quecomoenundia
+  - 61.000 likes · 22.800 shares · 45.900 guardados · 167 comentarios
+  - https://www.tiktok.com/@raquelgonla/video/7572528633026235670
+- ¿Llegas a casa cansada y lo primero que piensas es "¿y ahora qué cocino?"? 😩👇 Sé lo que se siente. La freidora de aire llegó para salvarno
+  - 79.500 likes · 32.700 shares · 20.300 guardados · 486 comentarios
+  - https://www.tiktok.com/@cocina.saludable32/video/7612835711141678343
+- Hear that? That's the sound of perfectly crisp meals and easy cleanup. 🔥 With dishwasher-safe baskets and Dual Zone cooking, the NEW Ninja 
+  - 27.000 likes · 12.500 shares · 7.003 guardados · 504 comentarios
+  - https://www.tiktok.com/@ninjakitchen/video/7653941272524115231
+- Unboxing Philips Airfryer 3000 Dual Series Basket @PhilipsRomania @Philips Home Appliances #unboxingasmr #fyp #viral #philips #airfryer
+  - 6.106 likes · 3.059 shares · 2.342 guardados · 30 comentarios
+  - https://www.tiktok.com/@cooksy.cooksy/video/7586987044501458198
+- Casi nadie está hablando de esto… #tiktokshopespaña #ninjacrispi #airfryer #freidoradeaire
+  - 2.000 likes · 946 shares · 573 guardados · 35 comentarios
+  - https://www.tiktok.com/@igor.ugc/video/7666087372970347798
+
+### Aspiradora robot (13 posts únicos de 13 recibidos)
+
+- Set up my personal house cleaner with me! 🫧 200 off until Feb 16! @Roborock #roborock #saros10 #robotvacuum #robotvacuumcleaner #roborockpa
+  - 1.800.000 likes · 436.000 shares · 362.700 guardados · 10.500 comentarios
+  - https://www.tiktok.com/@sam.shan.shops/video/7471045522086710534
+- They climb stairs now... 😳 @Dreame UK The Dreame X60 Pro Ultra Complete is certainly not your normal robot... 🤖 check it out through the l
+  - 119.200 likes · 45.800 shares · 28.300 guardados · 824 comentarios
+  - https://www.tiktok.com/@thejunglebadger/video/7668762108334525718
+- Hoy la encuentran a casi mitad de precio! El link está en mi bio. #dreame #dreametech #dreamex40ultra #cleantok #cleanhome #cleaningmotivati
+  - 66.000 likes · 19.300 shares · 19.800 guardados · 596 comentarios
+  - https://www.tiktok.com/@donka.malena/video/7485816759187115310
+- Nightmare… #robotvacuumcleaner
+  - 15.400 likes · 2.118 shares · 2.272 guardados · 212 comentarios
+  - https://www.tiktok.com/@healthyshopdeals/video/7709602618275941654
+- Headphones on, volume up. 🎧 Listen to the sound of mess disappearing. The Dreame D30 Ultra glides seamlessly between rugs and hardwood, lea
+  - 3.232 likes · 1.978 shares · 1.005 guardados · 55 comentarios
+  - https://www.tiktok.com/@dreame.usa/video/7621403816771980558
+- Legit life changing! #tiktokshopblackfriday #featuredshopcreatorchallenge #EBHVShortVideoBFCMChallenge #booktok #robotvacuum
+  - 3.617 likes · 1.055 shares · 1.549 guardados · 69 comentarios
+  - https://www.tiktok.com/@kaylavashti/video/7711063057388096782
+- Let the Dreame D30 Ultra CE handle the mess. ✨@DreameUS Smart cleaning, less effort, cleaner floors. 🙌 🛍️ Save an extra 5% on Amazon with 
+  - 1.339 likes · 1.214 shares · 448 guardados · 29 comentarios
+  - https://www.tiktok.com/@kate_cleanhome/video/7654663395135851789
+- The one thing I wish I knew sooner 😵 #roborock
+  - 1.129 likes · 342 shares · 424 guardados · 28 comentarios
+  - https://www.tiktok.com/@its.djp82/video/7716870469290347798
+
 ## 2026-12-08
 
 ### Perfumes árabes (15 posts únicos de 15 recibidos)
