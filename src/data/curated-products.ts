@@ -19939,7 +19939,7 @@ Las pegas son claras: 20W para un ambiente, carga lenta 5V 1A y sonido de fiesta
     id: "MLA39962085",
     title: "Auriculares Inalámbricos Xiaomi Redmi Buds 6 Play Negro",
     canonicalName: "Auriculares Xiaomi Redmi Buds 6 Play",
-    price: 25999,
+    price: 35000,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_802305-MLA95679505222_102025-F.jpg",
     images: [
@@ -19973,13 +19973,14 @@ Las pegas son claras: 20W para un ambiente, carga lenta 5V 1A y sonido de fiesta
       { label: "Modo baja latencia", value: "~80 ms (pleno en Android/Xiaomi); único de toda la línea Redmi Buds 6 con este modo" },
     ],
     relatedProducts: ["MLA28026305", "MLA23138487"],
-    priceUpdated: "2026-12-10",
-    priceLastChecked: "2026-12-10",
+    priceUpdated: "2026-12-15",
+    priceLastChecked: "2026-12-15",
+    priceVerifiedAt: "2026-12-15",
     priceStatus: "fresh",
     description: "Auriculares Xiaomi Redmi Buds 6 Play: in-ear inalámbricos, los más vendidos de Argentina (más de 209.000 calificaciones) a precio bajísimo. La compra segura para uso diario.",
     seoTitle: "Xiaomi Redmi Buds 6 Play: el TWS barato más vendido",
     metaDescription: "Análisis honesto de los Xiaomi Redmi Buds 6 Play: inalámbricos baratos para el día a día. Sin cancelación de ruido. 4.8 en {{reviews:MLA39962085}} opiniones.",
-    verdict: "Para quien quiere auriculares inalámbricos baratos, sin complicarse: los Redmi Buds 6 Play son el TWS más vendido de Argentina (4.8 en más de 209.000 opiniones) por poco más de 23 lucas. Conexión Bluetooth 5.4, 36 horas de batería con el estuche y resistencia al sudor. Si buscás cancelación de ruido para el colectivo o el subte, no es para vos: no tienen ANC, solo reducción de ruido en las llamadas. Y si tenés iPhone, perdés el modo de baja latencia para jugar.",
+    verdict: "Para quien quiere auriculares inalámbricos baratos, sin complicarse: los Redmi Buds 6 Play son el TWS más vendido de Argentina (4.8 en más de 209.000 opiniones) por alrededor de {{precio:MLA39962085:k}} (hay vendedores más baratos, con entrega más lenta). Conexión Bluetooth 5.4, 36 horas de batería con el estuche y resistencia al sudor. Si buscás cancelación de ruido para el colectivo o el subte, no es para vos: no tienen ANC, solo reducción de ruido en las llamadas. Y si tenés iPhone, perdés el modo de baja latencia para jugar.",
     pros: [
       "El TWS más vendido de Argentina: 4.8 estrellas en más de 209.000 opiniones",
       "Precio bajísimo para auriculares inalámbricos de marca conocida",
@@ -19997,7 +19998,7 @@ Las pegas son claras: 20W para un ambiente, carga lenta 5V 1A y sonido de fiesta
     ],
     articleBody: `## Qué son y para quién alcanzan
 
-Los Redmi Buds 6 Play son los auriculares inalámbricos más vendidos de Argentina: 4.8 estrellas en más de 209.000 opiniones, por poco más de 23 lucas. Son in-ear TWS (cada auricular suelto, con estuche de carga) de la línea más económica de Xiaomi.
+Los Redmi Buds 6 Play son los auriculares inalámbricos más vendidos de Argentina: 4.8 estrellas en más de 209.000 opiniones, por alrededor de {{precio:MLA39962085:k}} (hay vendedores más baratos, con entrega más lenta). Son in-ear TWS (cada auricular suelto, con estuche de carga) de la línea más económica de Xiaomi.
 
 Son para uso diario: escuchar música en el celular, atender llamadas, ver videos, salir a caminar. Si nunca tuviste inalámbricos y querés probar sin gastar, son la entrada lógica. Marca conocida, precio de los más bajos del mercado.
 
@@ -20065,7 +20066,7 @@ El más vendido por algo: cumplen lo justo, cuestan poco y la marca responde. Bl
       },
       {
         question: "¿Son buenos por el precio?",
-        answer: "Son los más vendidos de Argentina con 4.8 estrellas en más de 209.000 opiniones, a poco más de 23 lucas. Para uso diario (música, llamadas, caminar) cumplen y la marca responde. No esperes calidad de sonido de gama alta ni aislamiento del ruido.",
+        answer: "Son los más vendidos de Argentina con 4.8 estrellas en más de 209.000 opiniones, a alrededor de {{precio:MLA39962085:k}}, aunque hay vendedores más baratos con entrega más lenta. Para uso diario (música, llamadas, caminar) cumplen y la marca responde. No esperes calidad de sonido de gama alta ni aislamiento del ruido.",
       },
     ],
   },
