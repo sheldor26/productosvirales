@@ -182,6 +182,79 @@ function ProductCard({ enlace, stale }: { enlace: Enlace; stale: boolean }) {
   );
 }
 
+// Links sin precio (los videos de Juan, por ejemplo). No son ofertas: no tienen
+// "hace X min", ni cartel de "el precio puede haber cambiado", ni se esconden
+// pasadas las 24hs. Solo los links de MercadoLibre salen como afiliado
+// (rel="sponsored"); un video de YouTube/Instagram/TikTok no lo es.
+const HOST_AFILIADO = /(^|\.)(meli\.la|mercadolibre\.com\.ar)$/i;
+
+function esLinkDeAfiliado(url: string): boolean {
+  try {
+    return HOST_AFILIADO.test(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
+
+function VideoCard({ enlace }: { enlace: Enlace }) {
+  const className =
+    "flex items-center gap-4 rounded-2xl border border-[var(--border)] bg-[var(--bg-primary)] p-3 shadow-sm active:scale-[0.98] transition-transform";
+  const contenido = (
+    <>
+      {enlace.imagen && (
+        <div className="relative w-28 aspect-video shrink-0 rounded-xl bg-[var(--bg-secondary)] overflow-hidden">
+          {esHostDeImagenConfigurado(enlace.imagen) ? (
+            <Image
+              src={enlace.imagen}
+              alt=""
+              fill
+              sizes="112px"
+              className="object-cover"
+            />
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={enlace.imagen}
+              alt=""
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          )}
+        </div>
+      )}
+      <div className="min-w-0 flex-1">
+        <p className="text-sm font-bold text-[var(--text-primary)] line-clamp-2 leading-snug">
+          {enlace.titulo}
+        </p>
+        {enlace.descripcion && (
+          <p className="text-xs text-[var(--text-secondary)] line-clamp-2 mt-1">
+            {enlace.descripcion}
+          </p>
+        )}
+      </div>
+    </>
+  );
+
+  if (esLinkDeAfiliado(enlace.url)) {
+    return (
+      <AffiliateLink href={enlace.url} ctaLocation="enlaces-videos" className={className}>
+        {contenido}
+      </AffiliateLink>
+    );
+  }
+  return (
+    <a
+      href={enlace.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-cta-location="enlaces-videos"
+      className={className}
+    >
+      {contenido}
+    </a>
+  );
+}
+
 export default async function EnlacesPage() {
   // Ya viene filtrado (solo activos) y ordenado (el `orden` más alto primero).
   const sorted = await getEnlaces();
@@ -197,11 +270,15 @@ export default async function EnlacesPage() {
     seenLinks.add(post.url);
     return true;
   });
-  const recentPosts = unique.filter((post) => {
+  // Sin precio = link común (videos): siempre visibles, ordenados por `orden`.
+  // Con precio = oferta: mantiene la lógica de las últimas 24hs de siempre.
+  const videos = unique.filter((post) => post.precioActual == null);
+  const productos = unique.filter((post) => post.precioActual != null);
+  const recentPosts = productos.filter((post) => {
     const ms = msSincePosted(post.creadoEn);
     return ms >= 0 && ms < DAY_MS;
   });
-  const olderPosts = unique.filter((post) => {
+  const olderPosts = productos.filter((post) => {
     const ms = msSincePosted(post.creadoEn);
     return ms < 0 || ms >= DAY_MS;
   });
@@ -238,6 +315,17 @@ export default async function EnlacesPage() {
       <div className="w-full mb-6">
         <SwitchBlock variant="bio" />
       </div>
+
+      {videos.length > 0 && (
+        <div className="w-full flex flex-col gap-3 mb-8">
+          <p className="text-center text-xs font-bold uppercase tracking-wide text-[var(--text-muted)] mb-1">
+            Mis videos
+          </p>
+          {videos.map((video) => (
+            <VideoCard key={video.url} enlace={video} />
+          ))}
+        </div>
+      )}
 
       <div className="w-full flex flex-col gap-4">
         {recentPosts.length === 0 && (
