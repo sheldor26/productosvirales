@@ -1,12 +1,12 @@
 import type { SocialPost } from "@/lib/types";
 
 /**
- * Productos posteados hoy en Threads/X/Instagram, para la página /enlaces.
- * Sumar una entrada acá cada vez que se genera un post nuevo para redes —
- * `postedAt` es la hora real de publicación (no la de generación de la
- * imagen), y es lo único que decide si el producto sigue apareciendo: la
- * página filtra sola a las últimas 24hs en cada request, así que entradas
- * viejas no hay que borrarlas a mano, van cayendo solas.
+ * Productos posteados en Threads/X/Instagram. HISTÓRICO Y RESPALDO.
+ * Desde el 2026-12-15 la página /enlaces lee sus links de la tabla `enlaces`
+ * de Neon (scripts/db/007_enlaces.sql): los posts nuevos se cargan ahí, NO acá.
+ * Este archivo solo se usa como respaldo si la tabla todavía no existe
+ * (src/lib/enlaces.ts) y como registro de lo que ya salió.
+ * `postedAt` es la hora real de publicación (no la de generación de la imagen).
  */
 export const socialPosts: SocialPost[] = [
   {
