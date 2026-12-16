@@ -8,6 +8,34 @@
 > Entradas nuevas arriba.
 
 
+## 2026-12-16
+
+- **river vs belgrano** — 100 mil+ búsquedas (+1.000%, 3 d)
+- **psg - mamelodi sundowns** — 20 mil+ búsquedas (+1.000%, 6 h)
+- **16 de diciembre** — 20 mil+ búsquedas (+1.000%, 8 h)
+- **avengers doomsday** — 20 mil+ búsquedas (+100%, ayer)
+- **psg vs mamelodi** — 20 mil+ búsquedas (+700%, 5 h)
+- **liverpool - bournemouth** — 10 mil+ búsquedas (+1.000%, 2 h)
+- **arosa sociedad cultural contra atlético de madrid** — 10 mil+ búsquedas (+1.000%, 1 h)
+- **eva de dominici** — 10 mil+ búsquedas (+1.000%, ayer)
+- **psg** — 10 mil+ búsquedas (+1.000%, 5 h)
+- **napoli - fiorentina** — 5 mil+ búsquedas (+1.000%, 2 h)
+- **china suárez** — 5 mil+ búsquedas (+1.000%, 40 min)
+- **daniel rossi** — 5 mil+ búsquedas (+900%, 9 h)
+- **posiciones de al feiha contra al-nassr** — 5 mil+ búsquedas (+1.000%, 3 h)
+- **indio solari** — 5 mil+ búsquedas (+1.000%, 4 h)
+- **discapacidad** — 5 mil+ búsquedas (+1.000%, 15 h)
+- **temporada 2027 de fórmula 1** — 5 mil+ búsquedas (+800%, ayer)
+- **chile** — 5 mil+ búsquedas (+600%, 4 h)
+- **mercado de divisas** — 5 mil+ búsquedas (+700%, 1 h)
+- **crystal palace - sunderland afc** — 2 mil+ búsquedas (+1.000%, 2 h)
+- **nueva york** — 2 mil+ búsquedas (+1.000%, 4 h)
+- **colegio en belgrano st martin in the fields school** — 2 mil+ búsquedas (+1.000%, 4 h)
+- **franco colapinto** — 2 mil+ búsquedas (+300%, 4 h)
+- **manuel adorni** — 2 mil+ búsquedas (+800%, 7 h)
+- **sant andreu - valencia c. f.** — 1 mil+ búsquedas (+1.000%, 1 h)
+- **liverpool fc contra afc bournemouth** — 1 mil+ búsquedas (+1.000%, 40 min)
+
 ## 2026-12-03
 
 - **boca juniors - platense** — 1 M+ búsquedas (+1.000%, 17 h)
