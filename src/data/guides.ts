@@ -2054,6 +2054,7 @@ export const guides: Guide[] = [
       { question: `¿Sirve un horno eléctrico para hacer pizza o pan?`, answer: `Sí, y bastante bien, sobre todo los que tienen convección y llegan a 250°C. Para pizza, un modelo de 40 litros o más con buena temperatura anda perfecto; para pan y repostería, la convección (como en el [Smartlife 50L](https://meli.la/25fVep5)) ayuda a que leve y se cocine parejo. Los compradores destacan justamente el pan, los bizcochuelos y las pizzas.` },
     ],
     internalLinks: [
+      { label: "Horno eléctrico: precio en Argentina", href: "/guias/cocina/horno-electrico-precio" },
       { label: "Horno eléctrico Atma: cuál comprar (la marca más vendida)", href: "/guias/cocina/horno-atma" },
       { label: "Microondas: cuál comprar y cuál conviene", href: "/guias/cocina/microondas" },
       { label: "Microondas Atma: cuál comprar", href: "/guias/cocina/microondas-atma" },
@@ -2067,14 +2068,94 @@ export const guides: Guide[] = [
     internalLinksTitle: "Más para la cocina",
   },
 
-  // Guía satélite horno-electrico-precio — silo cocina
-  // Keyword validada: Ubersuggest "horno electrico precio" 6600-8100/mes
-  // (el numero mas alto de la cola este tramo). Catalogo real 4 (el
-  // pilar tiene 5 productMlaId pero MLA18193159 es en realidad el
-  // producto #1 del pilar microondas, solo aparece de referencia
-  // cruzada, no es uno de los 4 hornos rankeados). Angulo: el de mayor
-  // capacidad (Bonn, 70L) no es ni el mas caro ni el segundo mas caro
-  // -> los dos que cuestan mas tienen menos litros.
+  // ─────────────────────────────────────────────────────────
+  // SATÉLITE horno-electrico-precio — silo cocina (tanda 3, dic 2026)
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "horno-electrico-precio",
+    category: "horno-electrico",
+    silo: "cocina",
+    title: `Horno eléctrico: precio en Argentina [2026]`,
+    seoTitle: `Horno Eléctrico: Precio en Argentina | Guía 2026`,
+    metaDescription: `Cuánto cuesta un horno eléctrico en Argentina: desde el Ultracomb de 17 litros hasta el Smartlife de 50, con precios reales de MercadoLibre.`,
+    ogTitle: `Horno eléctrico: precio en Argentina`,
+    ogDescription: `Los 4 precios reales de MercadoLibre, del más barato al más caro. Un dato para mirar antes de pagar de más: el de mayor capacidad no es el más caro.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_787565-MLA99576477638_122025-F.jpg`,
+    h1: `Horno eléctrico: precio en Argentina [2026]`,
+    directAnswer: `El horno eléctrico más barato de esta comparativa es el [Ultracomb 17L](/producto/horno-electrico-de-mesa-ultracomb-uc-17-17litros-rojo-negro-1280w-mla23096996), a {{precio:MLA23096996}}. El más caro es el [Smartlife 50L](/producto/horno-electrico-smartlife-conveccion-spiedo-50l-6-funciones-mla14259153), a {{precio:MLA14259153}}, pero con menos litros declarados que el [Bonn de 70L](/producto/horno-electrico-bonn-70l-con-conveccion-grill-y-2-anafes-mla15198684), que cuesta {{preciodif:MLA14259153:MLA15198684}} menos.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Los precios reales de 4 hornos eléctricos de sobremesa populares en Argentina, del más barato al más caro, con un dato para mirar antes de pagar de más: el de mayor capacidad de la comparativa no es el más caro.`,
+    quickPicks: [
+      { productMlaId: "MLA23096996", label: "El precio más bajo", labelColor: "blue", tagline: "Ultracomb 17L: la entrada de la gama, para una persona" },
+      { productMlaId: "MLA15198684", label: "Más litros por menos", labelColor: "green", tagline: "Bonn 70L con 2 anafes: la mayor capacidad de la comparativa, y no es el más caro" },
+      { productMlaId: "MLA27167036", label: "Mayor respaldo de opiniones", labelColor: "amber", tagline: "Atma 45L con grill: el de mayor respaldo de opiniones de esta comparativa" },
+      { productMlaId: "MLA14259153", label: "El precio más alto", labelColor: "purple", tagline: "Smartlife 50L con convección y spiedo: el tope de la comparativa" },
+    ],
+    intro: [
+      `Si ya sabés que querés un horno eléctrico de sobremesa y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de 4 modelos populares en Argentina, ordenados de menor a mayor.`,
+      `El dato que conviene mirar antes de pagar de más: subir de precio no siempre significa más litros. El horno con mayor capacidad de esta comparativa (70 litros) cuesta menos que los dos más caros, que declaran 45 y 50 litros.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_787565-MLA99576477638_122025-F.jpg", alt: `Horno eléctrico de sobremesa Atma de 45 litros con grill`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** 4 hornos eléctricos de sobremesa populares en Argentina en MercadoLibre, ordenados de menor a mayor precio. Las calificaciones son de compradores reales. Los precios se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Potencia`, `Convección`], rows: [
+        [`[Ultracomb 17L](https://meli.la/275n9Me)`, `{{precio:MLA23096996}}`, `17 L`, `1280 W`, `No`],
+        [`[Bonn 70L + 2 anafes](https://meli.la/23Pktc8)`, `{{precio:MLA15198684}}`, `70 L`, `2200 W`, `Sí`],
+        [`[Atma 45L grill](https://meli.la/14iWweG)`, `{{precio:MLA27167036}}`, `45 L`, `1400 W`, `No`],
+        [`[Smartlife 50L](https://meli.la/25fVep5)`, `{{precio:MLA14259153}}`, `50 L (35 útiles)`, `2000 W`, `Sí, forzada`],
+      ] },
+
+      { type: "callout", calloutVariant: "warning", content: `Pagar más no siempre significa más litros. El Bonn de 70 litros, a {{precio:MLA15198684}}, tiene más capacidad declarada que el Atma de 45 litros ({{precio:MLA27167036}}) y que el Smartlife de 50 litros ({{precio:MLA14259153}}), los dos más caros de la comparativa. Y el Smartlife, el más caro de los cuatro, declara 35 litros útiles reales según su propia ficha: la mitad de los 70 litros declarados del Bonn, aunque en el título anuncia 50.` },
+
+      { type: "h2", title: `Precio de cada horno eléctrico`, id: "precios" },
+
+      { type: "h3", title: `Ultracomb 17L (UC-17) — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA23096996", label: "El precio más bajo", labelColor: "blue", ranking: 1, description: `17 litros, el más chico y el más barato de la comparativa. {{rating:MLA23096996}} estrellas en {{reviews:MLA23096996}} calificaciones.` },
+      { type: "p", content: `El [Ultracomb 17L](/producto/horno-electrico-de-mesa-ultracomb-uc-17-17litros-rojo-negro-1280w-mla23096996) es el más barato de los cuatro, a {{precio:MLA23096996}}. Es también el de menor potencia (1280 W) y no trae convección: para una persona o cocina reducida, no para una familia.` },
+
+      { type: "h3", title: `Bonn 70L con convección y 2 anafes — más litros por menos` },
+      { type: "product-card", productMlaId: "MLA15198684", label: "Más litros por menos", labelColor: "green", ranking: 2, description: `70 litros con convección y 2 anafes arriba: la mayor capacidad de la comparativa, y no el más caro. {{rating:MLA15198684}} estrellas en {{reviews:MLA15198684}} calificaciones.` },
+      { type: "p", content: `El [Bonn 70L](/producto/horno-electrico-bonn-70l-con-conveccion-grill-y-2-anafes-mla15198684) suma {{preciodif:MLA15198684:MLA23096996}} al precio del Ultracomb, a alrededor de {{precio:MLA15198684:k}}. A cambio da el salto más grande de la comparativa: de 17 a 70 litros, suma convección, grill y 2 anafes (hornallas) arriba. Ojo: esta misma publicación existe también con un vendedor particular más barato ($259.000) que tiene calificación floja de atención en MercadoLibre; el precio que mostramos acá corresponde a un MercadoLíder sin esa queja.` },
+
+      { type: "h3", title: `Atma 45L con grill (HGAB4523PI) — mayor respaldo de opiniones` },
+      { type: "product-card", productMlaId: "MLA27167036", label: "Mayor respaldo de opiniones", labelColor: "amber", ranking: 3, description: `45 litros con grill, sin convección: el de mayor respaldo de opiniones de esta comparativa. {{rating:MLA27167036}} estrellas en {{reviews:MLA27167036}} calificaciones.` },
+      { type: "p", content: `El [Atma 45L](/producto/horno-grill-electrico-atma-hgab4523pi-45l-1400w-negro-mla27167036) suma {{preciodif:MLA27167036:MLA15198684}} al precio del Bonn, a alrededor de {{precio:MLA27167036:k}}. Pese a costar más, declara menos litros (45 contra los 70 del Bonn) y tampoco trae convección. Es el de mayor respaldo de opiniones de esta comparativa: {{reviews:MLA27167036}} calificaciones.` },
+
+      { type: "h3", title: `Smartlife 50L con convección y spiedo — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA14259153", label: "El precio más alto", labelColor: "purple", ranking: 4, description: `50 litros declarados (35 útiles según su ficha), con convección forzada y spiedo: el precio más alto de la comparativa. {{rating:MLA14259153}} estrellas en {{reviews:MLA14259153}} calificaciones.` },
+      { type: "p", content: `El [Smartlife 50L](/producto/horno-electrico-smartlife-conveccion-spiedo-50l-6-funciones-mla14259153) suma {{preciodif:MLA14259153:MLA27167036}} al precio del Atma, a alrededor de {{precio:MLA14259153:k}}: el tope de esta comparativa. Suma convección forzada y spiedo motorizado, que ninguno de los otros tres trae. Pero su propia ficha aclara que de los 50 litros declarados, 35 son útiles reales: la mitad de los 70 litros declarados del Bonn, que cuesta {{preciodif:MLA14259153:MLA15198684}} menos. Tiene, eso sí, la garantía más larga de la comparativa: 24 meses, contra los 6 del Ultracomb.` },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si solo buscás litros al menor precio` },
+      { type: "p", content: `El [Bonn 70L](/producto/horno-electrico-bonn-70l-con-conveccion-grill-y-2-anafes-mla15198684) tiene la mayor capacidad declarada de la comparativa a un precio menor que los otros dos más caros, y suma convección y 2 anafes arriba. Ojo con la salvedad de vendedor ya mencionada si ves esta misma publicación más barata en otra oferta.` },
+      { type: "h3", title: `Si priorizás convección forzada, spiedo y garantía larga` },
+      { type: "p", content: `El [Smartlife 50L](/producto/horno-electrico-smartlife-conveccion-spiedo-50l-6-funciones-mla14259153), el tope de la comparativa, suma convección forzada, spiedo motorizado y 24 meses de garantía, al precio de que su capacidad útil real (35 litros) sea menor que la declarada y menor que la del Bonn.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "preguntas-frecuentes" },
+    ],
+    faq: [
+      { question: `¿Cuál es el horno eléctrico más barato de esta comparativa?`, answer: `El [Ultracomb 17L](https://meli.la/275n9Me), a {{precio:MLA23096996}}. Es también el de menor capacidad (17 litros) y sin convección, pensado para una persona o cocina chica.` },
+      { question: `¿Cuál es el horno eléctrico más caro de esta comparativa?`, answer: `El [Smartlife 50L](https://meli.la/25fVep5), a {{precio:MLA14259153}}. Suma convección forzada y spiedo, pero su propia ficha declara 35 litros útiles reales de los 50 anunciados.` },
+      { question: `¿Pagar más siempre significa más litros?`, answer: `No. El [Bonn de 70 litros](https://meli.la/23Pktc8), a {{precio:MLA15198684}}, tiene más capacidad declarada que el Atma de 45 litros y que el Smartlife de 50, los dos más caros de esta comparativa. El precio en un horno eléctrico depende también de la convección, el spiedo, los anafes y la garantía, no solo de los litros.` },
+      { question: `¿Vale la pena pagar más por convección?`, answer: `Si cocinás seguido, horneás pan o repostería, sí: la convección reparte el calor y cocina más parejo. De esta comparativa, el [Bonn](https://meli.la/23Pktc8) y el [Smartlife](https://meli.la/25fVep5) la traen; el Ultracomb y el Atma no.` },
+      { question: `¿Por qué el Atma, con el mayor respaldo de opiniones de esta comparativa, no es el de mayor capacidad?`, answer: `Porque el precio de venta no depende solo de los litros: el Atma tiene el mayor respaldo de opiniones de esta comparativa ({{reviews:MLA27167036}} calificaciones), aunque declara menos litros que el Bonn (45 contra 70) y no trae convección.` },
+      { question: `¿Cuánto hay que pagar de más para pasar de 17 a 70 litros?`, answer: `{{preciodif:MLA15198684:MLA23096996}} más: del Ultracomb de 17 litros ({{precio:MLA23096996}}) al Bonn de 70 litros con convección y 2 anafes ({{precio:MLA15198684}}).` },
+    ],
+    internalLinks: [
+      { label: "Horno eléctrico: cuál comprar en Argentina", href: "/guias/cocina/horno-electrico" },
+      { label: "Horno eléctrico Atma: cuál comprar", href: "/guias/cocina/horno-atma" },
+      { label: "Microondas: cuál comprar y cuál conviene", href: "/guias/cocina/microondas" },
+      { label: "Microondas: precio en Argentina", href: "/guias/cocina/microondas-precio" },
+      { label: "Horno eléctrico vs microondas: cuál conviene", href: "/guias/cocina/horno-electrico-vs-microondas" },
+    ],
+    internalLinksTitle: "Más para la cocina",
+  },
 
   // ─────────────────────────────────────────────────────────
   // COMPARATIVO horno-electrico-vs-microondas — silo cocina — STAGED
@@ -27033,6 +27114,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Vienen con estuche?`, answer: `Ninguno de los 4 confirma estuche incluido en su ficha; una reseña del Omron HEM-6124 lo señala explícitamente como ausente.` },
     ],
     internalLinks: [
+      { label: "Tensiómetro digital: precio en Argentina", href: "/guias/salud-bienestar/tensiometro-digital-precio" },
       { label: "Balanza digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/balanza-digital" },
       { label: "Nebulizador: cuál comprar en Argentina", href: "/guias/salud-bienestar/nebulizador" },
       { label: "Termómetro digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/termometro-digital" },
@@ -27043,15 +27125,92 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
-  // Satélite tensiometro-digital-precio — silo salud-bienestar,
-  // categoria "tensiometros". Origen: expansión de silos de un solo
-  // guide (silos-single-guide-expansion.md), 2026-12-09. Keyword
-  // "tensiometro digital precio" confirmada en Keyword Planner oficial
-  // (4.400/mes, HIGH) y en GSC (479 impresiones + variantes). Mismos 4
-  // productos del pilar (sin sumar catálogo nuevo). Se descartó un
-  // ángulo de marca (Omron) porque el pilar solo tiene 2 Omron, no
-  // alcanza profundidad de catálogo para un satélite propio.
+  // SATÉLITE tensiometro-digital-precio — silo salud-bienestar (tanda 3, dic 2026)
   // ─────────────────────────────────────────────────────────
+  {
+    slug: "tensiometro-digital-precio",
+    category: "tensiometros",
+    silo: "salud-bienestar",
+    title: `Tensiómetro digital: precio en Argentina [2026]`,
+    seoTitle: `Tensiómetro Digital: Precio en Argentina | Guía 2026`,
+    metaDescription: `Cuánto cuesta un tensiómetro digital en Argentina: desde el más económico de muñeca hasta el líder Omron, con precios reales de MercadoLibre.`,
+    ogTitle: `Tensiómetro digital: precio en Argentina`,
+    ogDescription: `Los 4 precios reales de MercadoLibre. Dos modelos cuestan casi lo mismo, con un respaldo de opiniones muy distinto.`,
+    ogImage: `https://http2.mlstatic.com/D_Q_NP_866786-MLU72565713896_112023-F.webp`,
+    h1: `Tensiómetro digital: precio en Argentina [2026]`,
+    directAnswer: `El tensiómetro más barato de esta comparativa es la [Coronet YK-BPW4](/producto/tensiometro-digital-de-muneca-medidor-de-presion-arterial-color-blanco-mla22255575) (de muñeca), a {{precio:MLA22255575}}. El más caro es el [Omron HEM-6124](/producto/tensiometro-digital-de-muneca-automatico-omron-hem-6124-gris-mla24111585), también de muñeca, a {{precio:MLA24111585}}. En el medio, el [Omron HEM-7142](/producto/omron-tensiometro-hem-7142-digital-automatico-de-brazo-color-blanco-mla24044627) y el [Microlife BP A200 AFIB](/producto/tensiometro-digital-de-brazo-microlife-bp-a200-afib-blanco-mla24533653) cuestan prácticamente lo mismo ({{preciodif:MLA24044627:MLA24533653}} de diferencia), pese a que el Omron tiene {{reviews:MLA24044627}} opiniones y el Microlife apenas {{reviews:MLA24533653}}.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Los precios reales de 4 tensiómetros digitales populares en Argentina, de menor a mayor, con un dato para comparar antes de pagar: dos de los cuatro cuestan prácticamente lo mismo, con un historial de opiniones muy distinto.`,
+    quickPicks: [
+      { productMlaId: "MLA22255575", label: "El precio más bajo", labelColor: "blue", tagline: "Coronet YK-BPW4: de muñeca, menos de un tercio del más caro" },
+      { productMlaId: "MLA24533653", label: "Precio similar al líder", labelColor: "green", tagline: "Microlife BP A200 AFIB: casi el mismo precio que el Omron de brazo, con mucho menos respaldo" },
+      { productMlaId: "MLA24044627", label: "Mayor respaldo de opiniones", labelColor: "amber", tagline: "Omron HEM-7142: de brazo, el mayor respaldo de opiniones de la comparativa" },
+      { productMlaId: "MLA24111585", label: "El precio más alto", labelColor: "purple", tagline: "Omron HEM-6124: de muñeca, el tope de esta comparativa" },
+    ],
+    intro: [
+      `Si ya sabés qué tipo de tensiómetro digital querés y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de 4 modelos populares en Argentina, ordenados de menor a mayor.`,
+      `El dato que conviene mirar antes de pagar: dos de los cuatro modelos cuestan prácticamente lo mismo, pero uno tiene un respaldo de opiniones muchísimo mayor que el otro. Esta guía no da consejo médico ni valida precisión clínica de ningún modelo; consultá siempre con un profesional de la salud sobre tu monitoreo de presión arterial.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_Q_NP_866786-MLU72565713896_112023-F.webp", alt: `Tensiómetro digital de brazo Omron HEM-7142`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** 4 tensiómetros digitales populares en Argentina en MercadoLibre, ordenados de menor a mayor precio. Reportamos solo datos técnicos objetivos de cada ficha; no validamos ni afirmamos precisión clínica de ningún modelo. Los precios se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Memorias`], rows: [
+        [`[Coronet YK-BPW4](https://meli.la/2b7F7xr)`, `{{precio:MLA22255575}}`, `Muñeca`, `99`],
+        [`[Microlife BP A200 AFIB](https://meli.la/2PzFbym)`, `{{precio:MLA24533653}}`, `Brazo`, `200`],
+        [`[Omron HEM-7142](https://meli.la/2HBdvKn)`, `{{precio:MLA24044627}}`, `Brazo`, `14`],
+        [`[Omron HEM-6124](https://meli.la/2gBoQMa)`, `{{precio:MLA24111585}}`, `Muñeca`, `30`],
+      ] },
+
+      { type: "callout", calloutVariant: "warning", content: `El Omron HEM-7142 y el Microlife BP A200 AFIB cuestan prácticamente lo mismo ({{preciodif:MLA24044627:MLA24533653}} de diferencia), pero no tienen el mismo respaldo: el Omron suma {{reviews:MLA24044627}} opiniones reales, contra apenas {{reviews:MLA24533653}} del Microlife. Y el formato no define el precio: de los cuatro, el más barato y el más caro son los dos de muñeca.` },
+
+      { type: "h2", title: `Precio de cada tensiómetro digital`, id: "precios" },
+
+      { type: "h3", title: `Coronet YK-BPW4 — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA22255575", label: "El precio más bajo", labelColor: "blue", ranking: 1, description: `De muñeca, 99 memorias, el más barato de la comparativa. {{rating:MLA22255575}} estrellas en {{reviews:MLA22255575}} calificaciones.` },
+      { type: "p", content: `La [Coronet YK-BPW4](/producto/tensiometro-digital-de-muneca-medidor-de-presion-arterial-color-blanco-mla22255575) es la más barata de los cuatro, a {{precio:MLA22255575}}. De muñeca, con 99 memorias y buen respaldo de opiniones reales para su precio.` },
+
+      { type: "h3", title: `Microlife BP A200 AFIB — precio similar al líder` },
+      { type: "product-card", productMlaId: "MLA24533653", label: "Precio similar al líder", labelColor: "green", ranking: 2, description: `De brazo, con tecnología PAD declarada en ficha. {{rating:MLA24533653}} estrellas, pero con base de opiniones chica ({{reviews:MLA24533653}}).` },
+      { type: "p", content: `El [Microlife BP A200 AFIB](/producto/tensiometro-digital-de-brazo-microlife-bp-a200-afib-blanco-mla24533653) suma {{preciodif:MLA24533653:MLA22255575}} al precio de la Coronet, a alrededor de {{precio:MLA24533653:k}}. Prácticamente el mismo precio que el Omron HEM-7142 de esta comparativa, pero con una base de opiniones mucho más chica: {{reviews:MLA24533653}} contra {{reviews:MLA24044627}} del Omron.` },
+
+      { type: "h3", title: `Omron HEM-7142 — mayor respaldo de opiniones` },
+      { type: "product-card", productMlaId: "MLA24044627", label: "Mayor respaldo de opiniones", labelColor: "amber", ranking: 3, description: `De brazo, el mayor respaldo de opiniones reales de la comparativa. {{rating:MLA24044627}} estrellas en {{reviews:MLA24044627}} calificaciones.` },
+      { type: "p", content: `El [Omron HEM-7142](/producto/omron-tensiometro-hem-7142-digital-automatico-de-brazo-color-blanco-mla24044627) cuesta prácticamente lo mismo que el Microlife ({{preciodif:MLA24044627:MLA24533653}} de diferencia), a alrededor de {{precio:MLA24044627:k}}. Es, de lejos, el de mayor respaldo de esta comparativa: {{reviews:MLA24044627}} opiniones reales, muy por encima de cualquier otro modelo.` },
+
+      { type: "h3", title: `Omron HEM-6124 — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA24111585", label: "El precio más alto", labelColor: "purple", ranking: 4, description: `De muñeca, el tope de la comparativa pese al formato compacto. {{rating:MLA24111585}} estrellas en {{reviews:MLA24111585}} calificaciones.` },
+      { type: "p", content: `El [Omron HEM-6124](/producto/tensiometro-digital-de-muneca-automatico-omron-hem-6124-gris-mla24111585) suma {{preciodif:MLA24111585:MLA24044627}} al precio del HEM-7142, a alrededor de {{precio:MLA24111585:k}}: el más caro de los cuatro, de la misma marca que el HEM-7142 pero en formato de muñeca. El formato compacto y la marca tienen acá un costo extra, no un descuento.` },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si el precio manda` },
+      { type: "p", content: `La [Coronet YK-BPW4](/producto/tensiometro-digital-de-muneca-medidor-de-presion-arterial-color-blanco-mla22255575) es la más barata de los cuatro y cubre lo esencial (medición y memorias), con buen respaldo de opiniones para su precio.` },
+      { type: "h3", title: `Si buscás el mayor respaldo de compradores reales` },
+      { type: "p", content: `El [Omron HEM-7142](/producto/omron-tensiometro-hem-7142-digital-automatico-de-brazo-color-blanco-mla24044627) cuesta prácticamente lo mismo que el Microlife, pero con un historial de opiniones muchísimo más grande ({{reviews:MLA24044627}} contra {{reviews:MLA24533653}}).` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "preguntas-frecuentes" },
+    ],
+    faq: [
+      { question: `¿Cuál es el tensiómetro digital más barato de esta comparativa?`, answer: `La [Coronet YK-BPW4](https://meli.la/2b7F7xr), de muñeca, a {{precio:MLA22255575}}.` },
+      { question: `¿Cuál es el tensiómetro digital más caro de esta comparativa?`, answer: `El [Omron HEM-6124](https://meli.la/2gBoQMa), de muñeca, a {{precio:MLA24111585}}. Es más caro que el Omron HEM-7142 de brazo de la misma marca.` },
+      { question: `¿Por qué el Omron HEM-7142 y el Microlife BP A200 AFIB cuestan casi lo mismo?`, answer: `Son {{preciodif:MLA24044627:MLA24533653}} de diferencia entre sí, prácticamente el mismo precio. Pero tienen un respaldo de opiniones muy distinto: el Omron suma {{reviews:MLA24044627}} calificaciones reales, mientras que el Microlife tiene apenas {{reviews:MLA24533653}}.` },
+      { question: `¿El tensiómetro de muñeca es siempre más barato que el de brazo?`, answer: `No. De esta comparativa, el más barato (la Coronet) y el más caro (el Omron HEM-6124) son los dos de muñeca. El formato no determina el precio; depende más de la marca y las funciones.` },
+      { question: `¿Conviene elegir el Microlife por la tecnología PAD al mismo precio que el Omron?`, answer: `Depende de si tu profesional de salud te indicó monitorear irregularidades de pulso; la tecnología PAD no diagnostica arritmia por sí sola. El Microlife cuesta prácticamente lo mismo que el Omron HEM-7142, pero con una base de opiniones mucho más chica ({{reviews:MLA24533653}} contra {{reviews:MLA24044627}}).` },
+      { question: `¿Cuánto hay que pagar de más para pasar del tensiómetro más barato al más caro?`, answer: `{{preciodif:MLA24111585:MLA22255575}} más: de la Coronet YK-BPW4 ({{precio:MLA22255575}}) al Omron HEM-6124 ({{precio:MLA24111585}}).` },
+    ],
+    internalLinks: [
+      { label: "Tensiómetro digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/tensiometro-digital" },
+      { label: "Balanza digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/balanza-digital" },
+      { label: "Nebulizador: cuál comprar en Argentina", href: "/guias/salud-bienestar/nebulizador" },
+      { label: "Termómetro digital: cuál comprar en Argentina", href: "/guias/salud-bienestar/termometro-digital" },
+    ],
+    internalLinksTitle: "Más para tu salud en casa",
+  },
 
   // ─────────────────────────────────────────────────────────
   // Guía nueva termotanque-a-gas — silo agua-caliente, categoria
@@ -33023,6 +33182,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: "¿Qué significa que una cocina sea industrial?", answer: "En el caso de la Usman de esta guía, una construcción distinta: ladrillos refractarios en el horno, rejillas de hierro y mesa de acero inoxidable, contra el enlozado y el alambre de las domésticas. La contrapartida es que declara no tener válvulas de seguridad y que su horno es el más chico de la comparativa." },
     ],
     internalLinks: [
+      { label: `Cocina a gas: precio en Argentina`, href: `/guias/cocina/cocina-a-gas-precio` },
       { label: `Freezer vertical: cuál comprar en Argentina`, href: `/guias/cocina/freezer-vertical` },
       { label: `Microondas: cuál comprar en Argentina`, href: `/guias/cocina/microondas` },
       { label: `Horno eléctrico: cuál comprar`, href: `/guias/cocina/horno-electrico` },
@@ -33032,17 +33192,103 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // ─────────────────────────────────────────────────────────
-  // Guía nueva cocina-a-gas-precio — satélite de precio del pilar
-  // cocina-a-gas (silo cocina). Origen: research propio 2026-12-10.
-  // "precios de cocinas a gas" 1.300/mes, "precio cocinas a gas" 590/mes
-  // (Keyword Planner). Eje central: la capacidad del horno no sube con
-  // el precio al tope de la escalera (la Drean con air fryer, la más
-  // cara, tiene MENOS litros de horno que su hermana sin air fryer,
-  // que cuesta bastante menos).
+  // SATÉLITE cocina-a-gas-precio — silo cocina (tanda 3, dic 2026)
   // ─────────────────────────────────────────────────────────
+  {
+    slug: "cocina-a-gas-precio",
+    category: "cocinas",
+    silo: "cocina",
+    title: `Cocina a gas: precio en Argentina [2026]`,
+    seoTitle: `Cocina a Gas: Precio en Argentina | Guía 2026`,
+    metaDescription: `Cuánto cuesta una cocina a gas en Argentina: desde la Escorial de gas natural hasta la Drean con air fryer, con precios reales de MercadoLibre.`,
+    ogTitle: `Cocina a gas: precio en Argentina`,
+    ogDescription: `Los 6 precios reales de MercadoLibre. La más cara no tiene el horno más grande.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_681386-MLA100457531586_122025-O.webp`,
+    h1: `Cocina a gas: precio en Argentina [2026]`,
+    directAnswer: `La cocina a gas más barata de esta comparativa es la [Escorial Candor S2](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509) (solo gas natural), a {{precio:MLA6056509}}. La más cara es la [Drean CD5617AI0](/producto/cocina-drean-cd5617ai0-56-cm-air-fryer-grill-electrico-y-encendido-automatico-mla48950671), con air fryer integrada, a {{precio:MLA48950671}}. Pero cuesta {{preciodif:MLA48950671:MLA63018001}} más que la [Drean CD5603AN0](/producto/cocina-drean-cd5603an0-56-cm-encendido-electronico-horno-de-74-litros-mla63018001) y tiene menos litros de horno: 65,5 L contra 74 L.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 7,
+    standfirst: `Los precios reales de 6 cocinas a gas populares en Argentina, de menor a mayor, con un dato para mirar antes de pagar de más: la más cara de la comparativa no tiene el horno más grande.`,
+    quickPicks: [
+      { productMlaId: "MLA6056509", label: "El precio más bajo", labelColor: "blue", tagline: "Escorial Candor S2: la más vendida de MercadoLibre Argentina en esta categoría, solo para gas natural de red" },
+      { productMlaId: "MLA8791802", label: "El punto medio", labelColor: "slate", tagline: "Florencia 5518F: acero inoxidable, sin saltar de precio" },
+      { productMlaId: "MLA63018001", label: "Más horno por menos", labelColor: "green", tagline: "Drean CD5603AN0: 74 L de horno, más que la Drean más cara" },
+      { productMlaId: "MLA48950671", label: "El precio más alto", labelColor: "purple", tagline: "Drean CD5617AI0: air fryer integrada, y menos litros de horno que su hermana" },
+    ],
+    intro: [
+      `Si ya sabés qué cocina a gas querés y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de 6 modelos populares en Argentina, ordenadas de menor a mayor.`,
+      `El dato que conviene mirar antes de pagar de más: subir de precio no siempre significa más horno. La cocina más cara de esta comparativa declara menos litros de horno que una del mismo fabricante que cuesta bastante menos.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_681386-MLA100457531586_122025-O.webp", alt: `Cocina a gas de cuatro hornallas con horno con visor`, imageSize: "hero" },
 
-  // SATÉLITE cocina-multigas (silo cocina, pilar: cocina-a-gas)
-  // SATÉLITE cocina-drean (silo cocina, pilar: cocina-a-gas)
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** 6 cocinas a gas populares en Argentina en MercadoLibre, ordenadas de menor a mayor precio. Las calificaciones son de compradores reales. Los precios se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "table", headers: [`Modelo`, `Precio`, `¿Garrafa?`, `Horno`], rows: [
+        [`[Escorial Candor S2](https://meli.la/2PTi6PX)`, `{{precio:MLA6056509}}`, `No`, `52,6 L`],
+        [`[Siam Essential](https://meli.la/1yzSDYp)`, `{{precio:MLA61348769}}`, `Sí`, `No declarada`],
+        [`[Usman Industrial](https://meli.la/28merHk)`, `{{precio:MLA36486302}}`, `Sí`, `50 L`],
+        [`[Florencia 5518F](https://meli.la/1VfvUv7)`, `{{precio:MLA8791802}}`, `Sí`, `65 L`],
+        [`[Drean CD5603AN0](https://meli.la/1Z7fiim)`, `{{precio:MLA63018001}}`, `Sí`, `74 L`],
+        [`[Drean CD5617AI0](https://meli.la/1VEVrXH)`, `{{precio:MLA48950671}}`, `Sí`, `65,5 L`],
+      ] },
+
+      { type: "callout", calloutVariant: "warning", content: `La [Drean CD5617AI0](/producto/cocina-drean-cd5617ai0-56-cm-air-fryer-grill-electrico-y-encendido-automatico-mla48950671), la más cara de la comparativa a {{precio:MLA48950671}}, declara 65,5 litros de horno: menos que la [Drean CD5603AN0](/producto/cocina-drean-cd5603an0-56-cm-encendido-electronico-horno-de-74-litros-mla63018001), que cuesta {{preciodif:MLA48950671:MLA63018001}} menos y declara 74 litros. Son del mismo fabricante y el mismo ancho (56 cm): la diferencia de precio paga la air fryer integrada y el grill eléctrico, no más horno.` },
+
+      { type: "h2", title: `Precio de cada cocina a gas`, id: "precios" },
+
+      { type: "h3", title: `Escorial Candor S2 — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA6056509", label: "El precio más bajo", labelColor: "blue", ranking: 1, description: `La más barata y la de mayor respaldo de opiniones de esta comparativa, pero solo para gas natural de red. {{rating:MLA6056509}} estrellas en {{reviews:MLA6056509}} calificaciones.` },
+      { type: "p", content: `La [Escorial Candor S2](/producto/cocina-escorial-candor-s2-51-cm-4-hornallas-solo-gas-natural-mla6056509) es la más barata de las seis, a {{precio:MLA6056509}}. Es también la de mayor respaldo de opiniones de la comparativa: {{reviews:MLA6056509}} calificaciones. La salvedad real: su ficha declara que no convierte a garrafa, solo gas natural de red.` },
+
+      { type: "h3", title: `Siam Essential — angosta y multigas` },
+      { type: "product-card", productMlaId: "MLA61348769", label: "49,3 cm de ancho", labelColor: "slate", ranking: 2, description: `La más angosta de la comparativa, multigas. {{rating:MLA61348769}} estrellas en {{reviews:MLA61348769}} calificaciones.` },
+      { type: "p", content: `La [Siam Essential](/producto/cocina-siam-essential-csi-cn50b-blanca-49-cm-multigas-4-hornallas-mla61348769) suma {{preciodif:MLA61348769:MLA6056509}} al precio de la Escorial, a alrededor de {{precio:MLA61348769:k}}. Es multigas (convierte a garrafa) y la más angosta de las seis, con 49,3 cm. Su propia ficha no declara la capacidad del horno.` },
+
+      { type: "h3", title: `Usman Industrial — la única industrial` },
+      { type: "product-card", productMlaId: "MLA36486302", label: "Sin válvulas de seguridad", labelColor: "amber", ranking: 3, description: `Construcción industrial, pero su ficha declara que no tiene válvulas de seguridad. {{rating:MLA36486302}} estrellas en {{reviews:MLA36486302}} calificaciones.` },
+      { type: "p", content: `La [Usman Industrial](/producto/cocina-industrial-usman-compact-52-cm-4-hornallas-sin-valvulas-de-seguridad-mla36486302) suma {{preciodif:MLA36486302:MLA61348769}} al precio de la Siam, a alrededor de {{precio:MLA36486302:k}}. Convierte a garrafa y declara 50 litros de horno. La salvedad real: su ficha declara "Con válvulas de seguridad: No", la única de las seis sin esa protección.` },
+
+      { type: "h3", title: `Florencia 5518F — el punto medio` },
+      { type: "product-card", productMlaId: "MLA8791802", label: "El punto medio", labelColor: "green", ranking: 4, description: `Acero inoxidable, 65 litros de horno, sin contras graves. {{rating:MLA8791802}} estrellas en {{reviews:MLA8791802}} calificaciones.` },
+      { type: "p", content: `La [Florencia 5518F](/producto/cocina-florencia-5518f-56-cm-acero-inoxidable-horno-de-65-litros-mla8791802) suma {{preciodif:MLA8791802:MLA36486302}} al precio de la Usman, a alrededor de {{precio:MLA8791802:k}}. Mesa de acero inoxidable, 65 litros de horno y válvulas de seguridad, sin ninguna contra grave de las que aparecen en el resto de la comparativa.` },
+
+      { type: "h3", title: `Drean CD5603AN0 — más horno por menos` },
+      { type: "product-card", productMlaId: "MLA63018001", label: "Más horno por menos", labelColor: "purple", ranking: 5, description: `74 litros de horno, la mayor capacidad declarada de la comparativa, y no la más cara. {{rating:MLA63018001}} estrellas en {{reviews:MLA63018001}} calificaciones.` },
+      { type: "p", content: `La [Drean CD5603AN0](/producto/cocina-drean-cd5603an0-56-cm-encendido-electronico-horno-de-74-litros-mla63018001) suma {{preciodif:MLA63018001:MLA8791802}} al precio de la Florencia, a alrededor de {{precio:MLA63018001:k}}. Tiene la mayor capacidad de horno declarada de la comparativa (74 litros; la Siam no declara la suya) y encendido electrónico, pese a no ser la más cara de la comparativa.` },
+
+      { type: "h3", title: `Drean CD5617AI0 — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA48950671", label: "El precio más alto", labelColor: "purple", ranking: 6, description: `Air fryer integrada y grill eléctrico, el tope de la comparativa, con menos horno que su hermana más barata. {{rating:MLA48950671}} estrellas en {{reviews:MLA48950671}} calificaciones.` },
+      { type: "p", content: `La [Drean CD5617AI0](/producto/cocina-drean-cd5617ai0-56-cm-air-fryer-grill-electrico-y-encendido-automatico-mla48950671) suma {{preciodif:MLA48950671:MLA63018001}} al precio de la CD5603AN0, a alrededor de {{precio:MLA48950671:k}}: la más cara de las seis. Es la única de esta comparativa que declara air fryer integrada y grill eléctrico. Pero declara 65,5 litros de horno, menos que la CD5603AN0 del mismo fabricante.` },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si solo buscás horno grande al menor precio` },
+      { type: "p", content: `La [Drean CD5603AN0](/producto/cocina-drean-cd5603an0-56-cm-encendido-electronico-horno-de-74-litros-mla63018001) tiene la mayor capacidad de horno declarada de la comparativa a un precio menor que la Drean con air fryer.` },
+      { type: "h3", title: `Si priorizás la air fryer integrada` },
+      { type: "p", content: `La [Drean CD5617AI0](/producto/cocina-drean-cd5617ai0-56-cm-air-fryer-grill-electrico-y-encendido-automatico-mla48950671), el tope de la comparativa, suma air fryer y grill eléctrico, al precio de tener menos litros de horno que su hermana más barata. La ventaja real es que no ocupa mesada, algo que una freidora de aire aparte sí necesita.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "preguntas-frecuentes" },
+    ],
+    faq: [
+      { question: `¿Cuál es la cocina a gas más barata de esta comparativa?`, answer: `La [Escorial Candor S2](https://meli.la/2PTi6PX), a {{precio:MLA6056509}}. Solo funciona con gas natural de red, no convierte a garrafa.` },
+      { question: `¿Cuál es la cocina a gas más cara de esta comparativa?`, answer: `La [Drean CD5617AI0](https://meli.la/1VEVrXH), con air fryer integrada, a {{precio:MLA48950671}}.` },
+      { question: `¿Pagar más siempre significa más horno?`, answer: `No. La [Drean CD5617AI0](https://meli.la/1VEVrXH), la más cara de esta comparativa, declara 65,5 litros de horno: menos que la [Drean CD5603AN0](https://meli.la/1Z7fiim), que cuesta {{preciodif:MLA48950671:MLA63018001}} menos y declara 74 litros. El precio de una cocina a gas depende también del encendido, la air fryer y el grill, no solo de los litros de horno.` },
+      { question: `¿Vale la pena pagar más por la air fryer integrada?`, answer: `Depende de si tu mesada tiene lugar para una freidora de aire aparte. La [Drean CD5617AI0](https://meli.la/1VEVrXH) cuesta {{preciodif:MLA48950671:MLA63018001}} más que la CD5603AN0 y tiene menos horno; a cambio no ocupa mesada, algo que una freidora de aire sí necesita.` },
+      { question: `¿Todas estas cocinas a gas convierten a garrafa?`, answer: `No. De las seis, cinco declaran convertir a GLP (garrafa); la [Escorial Candor S2](https://meli.la/2PTi6PX), la más barata, declara textualmente que no convierte: es solo para gas natural de red.` },
+      { question: `¿Cuánto hay que pagar de más para pasar de la cocina más barata a la más cara?`, answer: `{{preciodif:MLA48950671:MLA6056509}} más: de la Escorial Candor S2 ({{precio:MLA6056509}}) a la Drean CD5617AI0 con air fryer ({{precio:MLA48950671}}).` },
+    ],
+    internalLinks: [
+      { label: "Cocina a gas: cuál comprar en Argentina", href: "/guias/cocina/cocina-a-gas" },
+      { label: "Microondas: cuál comprar en Argentina", href: "/guias/cocina/microondas" },
+      { label: "Horno eléctrico: cuál comprar", href: "/guias/cocina/horno-electrico" },
+      { label: "Horno eléctrico: precio en Argentina", href: "/guias/cocina/horno-electrico-precio" },
+    ],
+    internalLinksTitle: "Más de cocina",
+  },
+
   {
     slug: "colchon-2-plazas",
     category: "colchones",
@@ -33955,6 +34201,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Por qué las medidas de la ficha no coinciden con el equipo?`, answer: `Porque en varias publicaciones MercadoLibre carga la medida del embalaje y no la del producto. Pasa en esta misma comparativa: la ficha del [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) declara 67,5 cm de ancho, pero un comprador aclara que el lavarropas mide 60 cm. Si estás midiendo un hueco justo, conviene buscar la medida real en las reseñas o en la web del fabricante antes de descartar un modelo.` },
     ],
     internalLinks: [
+      { label: "Lavarropas automático: precio en Argentina", href: "/guias/hogar/lavarropas-automatico-precio" },
       { label: "Secarropas: cuál comprar en Argentina", href: "/guias/hogar/secarropas" },
       { label: "Cortadora de césped: cuál comprar", href: "/guias/hogar-jardin/cortadora-de-cesped" },
       { label: "Lavarropas: carga frontal o superior", href: "/guias/hogar/lavarropas-carga-frontal-o-superior" },
@@ -33963,12 +34210,101 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     internalLinksTitle: "Más para la casa",
   },
 
-  // Guía satélite lavarropas-automatico-precio — silo hogar
-  // Keyword validada: doble-fuente EXACTA (Ubersuggest 8100, Keyword
-  // Planner 8100), la demanda mas alta de todo el proyecto en esta
-  // ronda de expansion. Catalogo real 5/5. Angulo: la capacidad no sube
-  // en linea recta con el precio (el WWI16CS, segundo mas barato, carga
-  // 10kg, mas que el WNQ80AS, el mas caro, que carga solo 8kg).
+  // ─────────────────────────────────────────────────────────
+  // SATÉLITE lavarropas-automatico-precio — silo hogar (tanda 3, dic 2026)
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "lavarropas-automatico-precio",
+    category: "lavarropas",
+    silo: "hogar",
+    title: `Lavarropas automático: precio en Argentina [2026]`,
+    seoTitle: `Lavarropas Automático: Precio en Argentina | Guía 2026`,
+    metaDescription: `Cuánto cuesta un lavarropas automático en Argentina: desde el Drean de 6 kg hasta el Samsung Serie 4, con precios reales de MercadoLibre.`,
+    ogTitle: `Lavarropas automático: precio en Argentina`,
+    ogDescription: `Los 5 precios reales de MercadoLibre. El segundo más barato carga más kilos que uno de los más caros.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp`,
+    h1: `Lavarropas automático: precio en Argentina [2026]`,
+    directAnswer: `El lavarropas más barato de esta comparativa es el [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) (6 kg), a {{precio:MLA6348146}}. El más caro es el [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) (7 kg), a {{precio:MLA20798476}}. Pero el segundo más barato, el [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) de 10 kg, cuesta {{preciodif:MLA21651412:MLA36014732}} menos que el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) de 8 kg: menos plata por más capacidad.`,
+    publishedDate: "2026-12-16",
+    updatedDate: "2026-12-16",
+    sitemapLastmod: "2026-12-16",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `Los precios reales de 5 lavarropas automáticos populares en Argentina, de menor a mayor, con un dato para mirar antes de pagar de más: la capacidad no sube en línea recta con el precio.`,
+    quickPicks: [
+      { productMlaId: "MLA6348146", label: "El precio más bajo", labelColor: "blue", tagline: "Drean Next 6.06 Eco: 6 kg, el más elegido de la comparativa" },
+      { productMlaId: "MLA36014732", label: "Más kilos por menos", labelColor: "green", tagline: "Whirlpool WWI16CS: 10 kg de carga superior, más barato que uno de 8 kg" },
+      { productMlaId: "MLA21651412", label: "Menos kilos por más", labelColor: "amber", tagline: "Whirlpool WNQ80AS: 8 kg con inverter, más caro que el de 10 kg" },
+      { productMlaId: "MLA20798476", label: "El precio más alto", labelColor: "purple", tagline: "Samsung Serie 4: 7 kg, el tope de la comparativa" },
+    ],
+    intro: [
+      `Si ya sabés qué lavarropas automático querés y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de 5 modelos populares en Argentina, ordenados de menor a mayor.`,
+      `El dato que conviene mirar antes de pagar de más: subir de precio no siempre significa más capacidad. El segundo lavarropas más barato de esta comparativa carga 10 kg, más que uno de los dos más caros, que carga solo 8.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp", alt: `Lavarropas automático Drean Next 6.06 Eco`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** 5 lavarropas automáticos populares en Argentina en MercadoLibre, ordenados de menor a mayor precio. Las calificaciones son de compradores reales. Los precios se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Carga`, `Centrifugado`], rows: [
+        [`[Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5)`, `{{precio:MLA6348146}}`, `6 kg`, `Frontal`, `600 rpm`],
+        [`[Whirlpool WWI16CS](https://meli.la/2hEwYVN)`, `{{precio:MLA36014732}}`, `10 kg`, `Superior`, `740 rpm`],
+        [`[Samsung Inverter 7 kg](https://meli.la/1QSnScX)`, `{{precio:MLA22827012}}`, `7 kg`, `Frontal`, `No declara`],
+        [`[Whirlpool WNQ80AS](https://meli.la/32yAB2w)`, `{{precio:MLA21651412}}`, `8 kg`, `Frontal`, `No declara`],
+        [`[Samsung Serie 4](https://meli.la/18yegmj)`, `{{precio:MLA20798476}}`, `7 kg`, `Frontal`, `1.400 rpm`],
+      ] },
+
+      { type: "callout", calloutVariant: "warning", content: `El Whirlpool WWI16CS, el segundo más barato de la comparativa a {{precio:MLA36014732}}, carga 10 kg: más que el Whirlpool WNQ80AS, que cuesta {{preciodif:MLA21651412:MLA36014732}} más y carga solo 8 kg. La capacidad no sube en línea recta con el precio: acá depende más del tipo de carga (superior o frontal) y de extras como el inverter.` },
+
+      { type: "h2", title: `Precio de cada lavarropas automático`, id: "precios" },
+
+      { type: "h3", title: `Drean Next 6.06 Eco — el precio más bajo` },
+      { type: "product-card", productMlaId: "MLA6348146", label: "El precio más bajo", labelColor: "blue", ranking: 1, description: `6 kg, el más barato y el más elegido de la comparativa. {{rating:MLA6348146}} estrellas en {{reviews:MLA6348146}} calificaciones.` },
+      { type: "p", content: `El [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) es el más barato de los cinco, a {{precio:MLA6348146}}. Es también el de mayor respaldo de opiniones de la comparativa: {{reviews:MLA6348146}} calificaciones. A cambio, es el de menor capacidad (6 kg) y menor centrifugado declarado (600 rpm; dos de los cinco no declaran el dato), pensado para una o dos personas.` },
+
+      { type: "h3", title: `Whirlpool WWI16CS — más kilos por menos` },
+      { type: "product-card", productMlaId: "MLA36014732", label: "Más kilos por menos", labelColor: "green", ranking: 2, description: `10 kg de carga superior, la mayor capacidad de la comparativa, y no el más caro. {{rating:MLA36014732}} estrellas en {{reviews:MLA36014732}} calificaciones.` },
+      { type: "p", content: `El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) suma {{preciodif:MLA36014732:MLA6348146}} al precio del Drean, a alrededor de {{precio:MLA36014732:k}}. A cambio da un salto grande de capacidad: de 6 a 10 kg, de carga frontal a superior. La contra real: declara eficiencia D, la más baja de la comparativa entre los que la publican.` },
+
+      { type: "h3", title: `Samsung Inverter 7 kg — el del medio` },
+      { type: "product-card", productMlaId: "MLA22827012", label: "7 kg, carga frontal", labelColor: "slate", ranking: 3, description: `7 kg, carga frontal, 55 cm de profundidad. {{rating:MLA22827012}} estrellas en {{reviews:MLA22827012}} calificaciones.` },
+      { type: "p", content: `El [Samsung Inverter de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012) suma {{preciodif:MLA22827012:MLA36014732}} al precio del Whirlpool WWI16CS, a alrededor de {{precio:MLA22827012:k}}. Pese a costar más, declara 3 kg menos de capacidad que el Whirlpool de 10 kg. Es el menos profundo de los que declaran el dato en esta comparativa.` },
+
+      { type: "h3", title: `Whirlpool WNQ80AS — menos kilos por más` },
+      { type: "product-card", productMlaId: "MLA21651412", label: "Menos kilos por más", labelColor: "amber", ranking: 4, description: `8 kg con inverter y 14 programas, más caro que el de 10 kg de esta comparativa. {{rating:MLA21651412}} estrellas en {{reviews:MLA21651412}} calificaciones.` },
+      { type: "p", content: `El [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma {{preciodif:MLA21651412:MLA22827012}} al precio del Samsung de 7 kg, a alrededor de {{precio:MLA21651412:k}}. Pese a ser el segundo más caro de la comparativa, carga menos kilos (8) que el Whirlpool WWI16CS, que cuesta {{preciodif:MLA21651412:MLA36014732}} menos. Lo que suma a cambio es motor inverter y 14 programas de lavado.` },
+
+      { type: "h3", title: `Samsung Serie 4 — el precio más alto` },
+      { type: "product-card", productMlaId: "MLA20798476", label: "El precio más alto", labelColor: "purple", ranking: 5, description: `7 kg con centrifugado de 1.400 rpm, el tope de la comparativa. {{rating:MLA20798476}} estrellas en {{reviews:MLA20798476}} calificaciones.` },
+      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) suma {{preciodif:MLA20798476:MLA21651412}} al precio del Whirlpool WNQ80AS, a alrededor de {{precio:MLA20798476:k}}: el más caro de los cinco. Con 7 kg, menos que varios de esta comparativa, pero con el centrifugado declarado más rápido (1.400 rpm; dos de los cinco no declaran el dato), más del doble que el Drean.` },
+
+      { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
+      { type: "h3", title: `Si solo buscás capacidad al menor precio` },
+      { type: "p", content: `El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) tiene la mayor capacidad de la comparativa a un precio menor que tres de los otros cuatro. La contra: declara la eficiencia energética más baja del grupo entre los que la publican.` },
+      { type: "h3", title: `Si priorizás centrifugado rápido e inverter` },
+      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476), el tope de la comparativa, centrifuga a 1.400 rpm, la más rápida declarada de las cinco; el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma motor inverter y más programas, al precio de cargar menos kilos que el Whirlpool de 10.` },
+
+      { type: "h2", title: `Preguntas frecuentes`, id: "preguntas-frecuentes" },
+    ],
+    faq: [
+      { question: `¿Cuál es el lavarropas automático más barato de esta comparativa?`, answer: `El [Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5), de 6 kg, a {{precio:MLA6348146}}.` },
+      { question: `¿Cuál es el lavarropas automático más caro de esta comparativa?`, answer: `El [Samsung Serie 4](https://meli.la/18yegmj), de 7 kg con 1.400 rpm, a {{precio:MLA20798476}}.` },
+      { question: `¿Pagar más siempre significa más capacidad?`, answer: `No. El [Whirlpool WWI16CS](https://meli.la/2hEwYVN), de 10 kg, cuesta {{preciodif:MLA21651412:MLA36014732}} menos que el [Whirlpool WNQ80AS](https://meli.la/32yAB2w), que carga solo 8 kg. El precio depende también del tipo de carga, el centrifugado y el inverter, no solo de los kilos.` },
+      { question: `¿Vale la pena pagar más por carga frontal en vez de superior?`, answer: `Depende de lo que busques: la frontal entra bajo mesada y suele centrifugar más fuerte; la superior es más cómoda para cargar sin agacharse. De esta comparativa, el único de carga superior ([Whirlpool WWI16CS](https://meli.la/2hEwYVN)) es además el de mayor capacidad y uno de los más baratos.` },
+      { question: `¿Por qué el Whirlpool WNQ80AS cuesta más que uno con más capacidad?`, answer: `Porque el precio no depende solo de los kilos: suma motor inverter y 14 programas de lavado, extras que el Whirlpool WWI16CS de 10 kg no declara. Ojo: algunos compradores de este modelo reportan ruido fuerte al arrancar, así que el inverter no elimina ese reclamo.` },
+      { question: `¿Cuánto hay que pagar de más para pasar del lavarropas más barato al más caro?`, answer: `{{preciodif:MLA20798476:MLA6348146}} más: del Drean de 6 kg ({{precio:MLA6348146}}) al Samsung Serie 4 de 7 kg con 1.400 rpm ({{precio:MLA20798476}}).` },
+    ],
+    internalLinks: [
+      { label: "Lavarropas automático: cuál comprar en Argentina", href: "/guias/hogar/lavarropas-automatico" },
+      { label: "Secarropas: cuál comprar en Argentina", href: "/guias/hogar/secarropas" },
+      { label: "Lavarropas: carga frontal o superior", href: "/guias/hogar/lavarropas-carga-frontal-o-superior" },
+    ],
+    internalLinksTitle: "Más para la casa",
+  },
+
+  // ─────────────────────────────────────────────────────────
+  // PILAR heladera-no-frost — silo hogar
+  // ─────────────────────────────────────────────────────────
   {
     slug: "heladera-no-frost",
     category: "heladeras",
