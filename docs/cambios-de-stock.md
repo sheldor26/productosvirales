@@ -7,6 +7,24 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-16
+
+- 🟢 VOLVIO EL STOCK — **MLA23318618** Freidora De Aire Peabody Con Grill 6 Litros 1600 Watts Pe-afg01ix Color Plateado
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-peabody-con-grill-6-litros-1600-watts-pe-afg01ix-color-plateado/p/MLA23318618
+  - Sitio: https://productosvirales.com.ar/producto/MLA23318618
+- 🟢 VOLVIO EL STOCK — **MLA44142280** Freidora De Aire Gadnic 6.5 L 1400w 220 240v Temperatura 80 A 200 C Temporizador 60 Minutos Pinza Incluida
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-gadnic-65-l-1400w-220-240v-temperatura-80-a-200-c-temporizador-60-minutos-pinza-incluida/p/MLA44142280
+  - Sitio: https://productosvirales.com.ar/producto/MLA44142280
+- 🟢 VOLVIO EL STOCK — **MLA28034275** Nivel Láser Dakota 25m Autonivelante Con Trípode Y Bolso
+  - ML: https://www.mercadolibre.com.ar/nivel-laser-dakota-25m-autonivelante-con-tripode-y-bolso/p/MLA28034275
+  - Sitio: https://productosvirales.com.ar/producto/MLA28034275
+- 🟢 VOLVIO EL STOCK — **MLA15257170** Cortadora de Césped Eléctrica Lüsqtoff LCO-1640B 1600 W — Corte de 40 cm, Bolsa de 40 L
+  - ML: https://www.mercadolibre.com.ar/cortadora-de-pasto-electrica-lusqtoff-1600w-lco-1640b-con-bolsa-recolectora/p/MLA15257170
+  - Sitio: https://productosvirales.com.ar/producto/MLA15257170
+- 🟢 VOLVIO EL STOCK — **MLAU2045380864** Mesa Ping Pong Double Fish Profesional Plegable 15mm Ruedas
+  - ML: https://www.mercadolibre.com.ar/mesa-ping-pong-double-fish-profesional-plegable-15mm-ruedas/up/MLAU2045380864
+  - Sitio: https://productosvirales.com.ar/producto/MLAU2045380864
+
 ## 2026-12-03
 
 - 🟢 VOLVIO EL STOCK — **MLA47759077** Power Bank Energizer Ultimate Cargador Portatil Powerbank 10000mah Carga Rapida 22.5W Color Negro
