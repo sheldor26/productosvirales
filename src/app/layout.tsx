@@ -9,6 +9,7 @@ import { NewsletterBanner } from "@/components/widgets/NewsletterBanner";
 import { OfflineBanner } from "@/components/widgets/OfflineBanner";
 import { SavedToast } from "@/components/widgets/SavedToast";
 import { AffiliateTracker } from "@/components/analytics/AffiliateTracker";
+import { PinterestTag } from "@/components/analytics/PinterestTag";
 import { ScrollDepthTracker } from "@/components/analytics/ScrollDepthTracker";
 import { CtaTracker } from "@/components/analytics/CtaTracker";
 import { ChannelTracker } from "@/components/analytics/ChannelTracker";
@@ -131,6 +132,7 @@ export default function RootLayout({
           <NewsletterBanner />
         </ThemeProvider>
         <Analytics />
+        <PinterestTag />
         <AffiliateTracker />
         <ScrollDepthTracker />
         <CtaTracker />
