@@ -66,4 +66,10 @@ export const PINTEREST_LINKS: Record<string, string> = {
   "https://meli.la/1trGuqr": "https://meli.la/1B1sp7t", // MLA51335717
   "https://meli.la/2gAJvWX": "https://meli.la/2qGy3i5", // MLA47054851
   "https://meli.la/2LNZHhK": "https://meli.la/2YvZTcA", // MLA37908577
+  "https://meli.la/1BzsFJE": "https://meli.la/1SbYUxr", // MLA16122300
+  "https://meli.la/26owfqo": "https://meli.la/1ikPXN1", // MLA19715215
+  "https://meli.la/1wXbvft": "https://meli.la/2xuCF2S", // MLA15141564
+  "https://meli.la/2P1uH4q": "https://meli.la/1R1zbvd", // MLA41606856
+  "https://meli.la/2petJ4z": "https://meli.la/1CCQsuN", // MLA26272858
+  "https://meli.la/27kZKkr": "https://meli.la/14N3HsF", // MLA44129880
 };
