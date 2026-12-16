@@ -5,6 +5,38 @@
 > toca el catálogo. Entradas nuevas arriba.
 
 
+## 2026-12-16
+
+### Freidora de aire (ML) [ml] (15 productos)
+
+- ![Rejilla Escurridora Acero 20 Cm Freidora Aire Plateado](https://http2.mlstatic.com/D_Q_NP_2X_684110-CBT118006796372_102026-E.webp) — $21.908
+- ![Freidora eléctrica AFON-12L-BG Horno Mondial negro de 12 litros](https://http2.mlstatic.com/D_Q_NP_2X_629513-MLA99946514763_112025-E.webp) — $189.999
+- OFERTA IMPERDIBLE — $209.990
+- ![Tapetes Silicona Reutilizables X2 Freidora Aire](https://http2.mlstatic.com/D_Q_NP_2X_839857-CBT119838979401_102026-E.webp) — $24.042
+- China Internacional China Enviado por FULL — $112.323
+- ![Bandeja Divisoria Silicona Para Freidora De Aire](https://http2.mlstatic.com/D_Q_NP_2X_861329-CBT120691155760_112026-E.webp) — $16.788
+- ![Freidora De Aire Atma Fr246awp 1750w 6 Litros Y Control Táctil](https://http2.mlstatic.com/D_Q_NP_2X_600370-MLA99991512887_112025-E.webp) — $174.999
+- ![Freidora De Aire 8 L Pastalinda Cucina Air Fryer Crema 220 V](https://http2.mlstatic.com/D_Q_NP_2X_956918-MLA99478394178_112025-E.webp) — $249.999
+- ](https://www.mercadolibre.com.ar/easyways-chic-prime-5-l-con-visor-negro/p/MLA78848202?offer_type=BEST_INSTALLMENTS#wid=MLA3921446248&sid=search) — $98.899
+- ![Freidora De Aire Horno Dual Multifuncion 28lts Zego 1900w](https://http2.mlstatic.com/D_Q_NP_2X_680103-MLA112640359754_062026-E.webp) — $520.000
+- ![Freidora De Aire Oster Digital 10 L Con Ventana](https://http2.mlstatic.com/D_Q_NP_2X_961424-MLA118213501704_102026-E.webp) — $299.999
+- ![Freidora De Aire Philips Phna13000 Xl Series 6.2 L Negra](https://http2.mlstatic.com/D_Q_NP_2X_634677-MLA99397737062_112025-E.webp) — $299.999
+- ![Freidora De Aire Kent 4,2 L Cocina Air Fryer Negro](https://http2.mlstatic.com/D_Q_NP_2X_940874-MLA111729201662_062026-E.webp) — $79.999
+- ![Freidora de aire Electrolux Experience EAF90 de 12L color grafito](https://http2.mlstatic.com/D_Q_NP_2X_812870-MLA99464980602_112025-E.webp) — $319.990
+- ![Freidora De Aire Digital Oster Con Ventana 7.5 Litros](https://http2.mlstatic.com/D_Q_NP_2X_916718-MLA99505955530_112025-E.webp) — $371.734
+
+### Aspiradora robot (ML) [ml] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Kitchen & Dining bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Home & Kitchen bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
 ## 2026-10-13
 
 ### Freidora de aire (ML) [ml] (15 productos)
