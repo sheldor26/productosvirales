@@ -31862,7 +31862,7 @@ Robot Xiaomi Vacuum H40, base de autovaciado con bolsa de polvo de 4 L, control 
       { label: 'Control', value: 'App Xiaomi Home (WiFi) + voz (Alexa, Google Assistant) + control remoto' },
       { label: 'Fregado', value: 'Depósito de agua de 210 mL · 3 niveles de flujo' },
       { label: 'Filtro', value: 'HEPA' },
-      { label: 'Apto alfombras / pelo de mascota', value: 'Sí (detección automática) / Sí (sistema antienredos)' },
+      { label: 'Apto alfombras / pelo de mascota', value: 'Sí, pero no las detecta solo / Sí (sistema antienredos)' },
       { label: 'Batería', value: '5.200 mAh · hasta 180 min · carga automática' },
       { label: 'Funciones adicionales', value: 'Paredes virtuales, zonas restringidas, bloqueo para niños, historial de limpieza' },
       { label: 'Potencia', value: '70 W' },
@@ -49807,7 +49807,7 @@ Robot Atma, cepillo principal (rodillo central), mopa, base de carga, control re
     rating: 4.7,
     reviewCount: 107,
     reviewsWithPhotos: 1,
-    description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 (aspira y trapea) con mapeo láser LiDAR, control por app ATMA vía WiFi, 2.000 Pa de succión, filtro HEPA, sensores anticaída y antichoque, depósito de polvo de 450 mL y tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base. Es el Atma con mapeo láser, distinto de los modelos básicos sin mapa.',
+    description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 (aspira y trapea) con mapeo láser LiDAR, control por app ATMA vía WiFi, 2.000 Pa de succión, sensores anticaída y antichoque, depósito de polvo de 600 mL y tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base. Es el Atma con mapeo láser, distinto de los modelos básicos sin mapa.',
     aiReviewSummary: 'Las primeras opiniones la describen como buena para mantener la limpieza del piso: aspira bien el polvo y trapea de forma correcta siempre que se humedezca el paño antes. Es amigable con las mascotas. Es un modelo nuevo, con pocas calificaciones todavía, así que conviene tomar las reseñas como una muestra chica.',
     seoTitle: 'Aspiradora Robot Atma con Mapeo Láser 2 en 1: análisis',
     metaDescription: 'Aspiradora robot Atma Smart con mapeo láser LiDAR: el Atma que arma el plano de la casa. Aspira y trapea, app WiFi, 220V sin adaptador. Precio y ficha.',
@@ -49817,9 +49817,9 @@ Robot Atma, cepillo principal (rodillo central), mopa, base de carga, control re
     pros: [
       'Mapeo láser LiDAR de verdad: arma el plano de la casa, lo guarda y recorre ordenado (a diferencia de los Atma básicos)',
       'Marca local Atma: service y garantía en Argentina, enchufe 220V sin adaptador extranjero',
-      '2 en 1: aspira y trapea; depósito de polvo grande (450 mL) y tanque de agua de 250 mL',
-      'Filtro HEPA y apto para pelo de mascota',
-      'Slim (7,5 cm): entra bajo camas y sillones; hasta 100 min de autonomía y vuelve sola a la base',
+      '2 en 1: aspira y trapea; depósito de polvo grande (600 mL) y tanque de agua de 250 mL',
+      'Apto para pelo de mascota, según el fabricante',
+      'Slim (7,5 cm): entra bajo camas y sillones; hasta 120 min de autonomía y vuelve sola a la base',
       'App ATMA: programás horarios, elegís modos y seguís el recorrido desde el celular',
     ],
     cons: [
@@ -49846,7 +49846,7 @@ Trae hasta cuatro modos (Auto, Bordes, Spot y Manual) según la ficha extendida,
 
 ## Aspira y trapea: el 2 en 1
 
-Aspira con 2.000 Pa (2 kPa) y trapea en la misma corrida, con depósitos independientes: uno de polvo de 450 mL (grande, de los más amplios de su rango) y un tanque de agua de 250 mL para el fregado. Los 2.000 Pa son una succión correcta para mantenimiento de polvo, pelusa y pelo de mascota, aunque queda por debajo de los 3.000 Pa o más de una [Gadnic AspiRob con LiDAR](/producto/aspiradora-robot-trapeadora-gadnic-aspirob-recargable-inteligente-detecta-obstac-mla36838658) o una Xiaomi.
+Aspira con 2.000 Pa (2 kPa) y trapea en la misma corrida, con depósitos independientes: uno de polvo de 600 mL (grande, de los más amplios de su rango) y un tanque de agua de 250 mL para el fregado. Los 2.000 Pa son una succión correcta para mantenimiento de polvo, pelusa y pelo de mascota, aunque queda por debajo de los 3.000 Pa o más de una [Gadnic AspiRob con LiDAR](/producto/aspiradora-robot-trapeadora-gadnic-aspirob-recargable-inteligente-detecta-obstac-mla36838658) o una Xiaomi.
 
 Sobre el trapeado, la primera reseña es clara y conviene tenerla en cuenta: funciona bien **siempre que humedezcas el paño antes** con líquido; si lo ponés seco, tarda un rato en mojarse y todo ese tiempo no trapea bien. Como en casi todos los robots de este tipo, es un trapeado de mantenimiento, no reemplaza un repaso a mano.
 
@@ -49856,7 +49856,7 @@ Acá está uno de sus argumentos más fuertes. Atma es una marca con presencia y
 
 ## Slim y autonomía
 
-Con 7,5 cm de alto entra bajo camas, sillones y muebles bajos, donde no llega la escoba. La batería es de 2.600 mAh y da hasta 100 minutos de limpieza, suficiente para cubrir una casa mediana con una carga, y al terminar vuelve sola a la base. Pesa 3 kg. Como todo robot con torreta LiDAR, esa torre suma unos milímetros arriba, así que bajo muebles muy bajos puede no entrar.
+Con 7,5 cm de alto entra bajo camas, sillones y muebles bajos, donde no llega la escoba. La batería es de 2.600 mAh y el fabricante declara hasta 120 minutos de limpieza, suficiente para cubrir una casa mediana con una carga, y al terminar vuelve sola a la base. Pesa 3 kg. Como todo robot con torreta LiDAR, esa torre suma unos milímetros arriba, así que bajo muebles muy bajos puede no entrar.
 
 ## Modelo nuevo: qué dicen las primeras opiniones
 
@@ -49878,10 +49878,10 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
       { label: 'Modos de limpieza', value: 'Auto, Bordes, Spot, Manual (vía app)' },
       { label: 'Control', value: 'App ATMA por WiFi' },
       { label: 'Fregado', value: 'Tanque de agua de 250 mL' },
-      { label: 'Depósito de polvo', value: '450 mL' },
-      { label: 'Filtro', value: 'HEPA' },
+      { label: 'Depósito de polvo', value: '600 mL' },
+      { label: 'Filtro HEPA', value: 'No, según la ficha del fabricante' },
       { label: 'Apto pelo de mascota', value: 'Sí' },
-      { label: 'Batería', value: '2.600 mAh · hasta 100 min · retorno automático' },
+      { label: 'Batería', value: '2.600 mAh · hasta 120 min · retorno automático' },
       { label: 'Sensores', value: 'Anticaída y antichoque (de obstáculos)' },
       { label: 'Dimensiones', value: '7,5 cm de alto (diseño slim)' },
       { label: 'Peso', value: '3 kg' },
@@ -49890,9 +49890,9 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
     faq: [
       { question: '¿La Atma Smart hace mapeo de verdad? ¿Guarda el plano?', answer: 'Sí. Tiene mapeo láser LiDAR: el sensor de la torreta arma el plano de la casa, lo recuerda y recorre ordenado en lugar de moverse al azar. Desde la app ATMA ves el mapa, elegís el modo y programás horarios. Es la única Atma del catálogo con mapeo láser; las otras dos (Atar21c1pi y Atar21c1dh) navegan sin mapa.' },
       { question: '¿En qué se diferencia de las otras Atma (Atar21c1pi y Atar21c1dh)?', answer: 'La diferencia principal es la navegación. Las Atar21c1pi y Atar21c1dh son más económicas pero no mapean: se guían por sensores y se mueven sin un plano. Esta Atma Smart tiene mapeo láser LiDAR, así que arma y guarda el plano y recorre ordenado por zonas. Si querés recorrido prolijo, esta; si te alcanza con un robot básico de mantenimiento, las otras dos.' },
-      { question: '¿Aspira fuerte? ¿Alcanzan los 2.000 Pa?', answer: '2.000 Pa (2 kPa) es una succión correcta para mantenimiento: levanta bien polvo, pelusa y pelo de mascota en el día a día. Queda por debajo de los 3.000 Pa o más de algunas Gadnic o Xiaomi con LiDAR, así que para suciedad muy pesada es más de mantenimiento que de limpieza profunda. El depósito de polvo es grande (450 mL).' },
+      { question: '¿Aspira fuerte? ¿Alcanzan los 2.000 Pa?', answer: '2.000 Pa (2 kPa) es una succión correcta para mantenimiento: levanta bien polvo, pelusa y pelo de mascota en el día a día. Queda por debajo de los 3.000 Pa o más de algunas Gadnic o Xiaomi con LiDAR, así que para suciedad muy pesada es más de mantenimiento que de limpieza profunda. El depósito de polvo es grande (600 mL).' },
       { question: '¿Trapea bien?', answer: 'Trapea en la misma pasada con un tanque de agua de 250 mL, pero rinde mejor si humedecés el paño antes con líquido. Si lo ponés seco, tarda un rato en mojarse y ese tiempo no trapea bien. Es un trapeado de mantenimiento: repasa el piso, no saca manchas pegadas ni reemplaza un trapeado a mano.' },
-      { question: '¿Sirve para pelo de mascota?', answer: 'Sí, es apto para pelo de mascota y con filtro HEPA retiene ácaros y partículas finas. La primera reseña, de una familia con dos perros y dos gatos, confirma que es amigable con las mascotas y buena para mantener el piso. Como con todos, conviene revisar las escobillas porque el pelo largo se enreda.' },
+      { question: '¿Sirve para pelo de mascota?', answer: 'Sí, el fabricante lo declara apto para mascotas, pero su ficha indica que no trae filtro HEPA. La primera reseña, de una familia con dos perros y dos gatos, confirma que es amigable con las mascotas y buena para mantener el piso. Como con todos, conviene revisar las escobillas porque el pelo largo se enreda.' },
       { question: '¿Es de marca local? ¿Tiene service en Argentina?', answer: 'Sí. Atma es una marca con presencia y service en Argentina, así que la garantía y los repuestos los resolvés localmente, y funciona a 220V sin adaptador ni transformador. Es la ventaja frente a muchos robots con mapeo importados, donde el enchufe y el soporte posventa pueden complicarse.' },
       { question: '¿Entra bajo los muebles?', answer: 'Mide 7,5 cm de alto, así que entra bajo camas, sillones y muebles bajos. Eso sí, como todo robot con mapeo láser, la torreta del sensor suma unos milímetros arriba, por lo que bajo muebles muy bajos puede no pasar. Conviene medir la luz libre antes de comprar.' },
       { question: '¿Cuántas opiniones tiene? ¿Es confiable?', answer: 'Es un modelo nuevo y todavía tiene pocas opiniones ({{reviews:MLA53579189}} calificaciones, 4.3 estrellas), así que hay menos respaldo de comunidad que en otros robots del catálogo. Las primeras reseñas son buenas, pero conviene tomarlas como una muestra chica. Si necesitás muchas opiniones antes de decidir, quizás prefieras un modelo más probado.' },
@@ -49906,7 +49906,7 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: 'Aspiradora Robot Atma Smart ATAR2123PI con Mapeo Láser',
-      description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 con mapeo láser LiDAR, 2.000 Pa de succión, app ATMA por WiFi, filtro HEPA, sensores anticaída y antichoque, depósito de polvo de 450 mL, tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base.',
+      description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 con mapeo láser LiDAR, 2.000 Pa de succión, app ATMA por WiFi, sensores anticaída y antichoque, depósito de polvo de 600 mL, tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base.',
       brand: { '@type': 'Brand', name: 'Atma' },
       model: 'Smart (ATAR2123PI)',
       sku: 'MLA53579189',
@@ -50608,7 +50608,7 @@ Base de carga, 2 cepillos laterales, control remoto, 1 paño para trapear en sec
       'Brazo y cepillo extensibles: se estiran para limpiar esquinas y zócalos donde otros no llegan',
       'Mapeo láser LDS: recorre ordenado, con habitaciones, zonas prohibidas y mapas multinivel',
       'Aspira y friega a la vez con doble mopa rotatoria (180 RPM) que se eleva en alfombras',
-      '180 min de autonomía y control total por app Xiaomi Home y voz (Google, Alexa)',
+      'Hasta 180 min aspirando en silencioso (hasta 120 aspirando y trapeando) y control total por app Xiaomi Home y voz (Google, Alexa)',
     ],
     cons: [
       'Precio premium: es el robot más caro del catálogo',
@@ -50637,7 +50637,7 @@ Es lo opuesto a un robot económico sin mapeo como la [Kärcher RCV 1](/producto
 
 ## Autonomía y capacidad
 
-La batería es de 5200 mAh y da hasta 180 minutos, suficiente para casas grandes con una sola carga. El depósito de polvo es de 430 mL y el tanque de agua de 310 mL.
+La batería es de 5200 mAh y da hasta 180 minutos aspirando en modo silencioso, o hasta 120 aspirando y trapeando. Xiaomi además declara un sistema doble antienredos para el pelo. El depósito de polvo es de 430 mL y el tanque de agua de 310 mL.
 
 Un punto a tener en cuenta: el S40 Pro no trae base de autovaciado. Vacía el cajón de polvo a mano. Si querés que el robot se vacíe solo durante semanas, esa función la tiene la [Samsung Jet Bot+](/producto/aspiradora-robot-samsung-jetbot-lidar-mapping-dig-inverter-mla26504431) con su estación, aunque con menos succión y sin brazo extensible.
 
@@ -50668,7 +50668,7 @@ Robot Xiaomi S40 Pro, base de carga, depósito de polvo, tanque de agua, mopas r
       { label: 'Control', value: 'App Xiaomi Home (WiFi) + voz (Google, Alexa)' },
       { label: 'Sensores', value: 'Obstáculo + anticaídas' },
       { label: 'Apto alfombras / pelo de mascota', value: 'Sí / Sí' },
-      { label: 'Batería', value: '5200 mAh · hasta 180 min · retorno y reanudación' },
+      { label: 'Batería', value: '5200 mAh · hasta 180 min en silencioso, 120 con trapeado · retorno y reanudación' },
       { label: 'Altura / supera obstáculos', value: '99 mm / hasta 20 mm' },
       { label: 'Color', value: 'Blanco' },
     ],
@@ -50696,7 +50696,7 @@ Robot Xiaomi S40 Pro, base de carga, depósito de polvo, tanque de agua, mopas r
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: 'Aspiradora Robot Xiaomi Robot Vacuum S40 Pro',
-      description: 'Aspiradora robot y trapeador Xiaomi Robot Vacuum S40 Pro con 15.000 Pa de succión, navegación láser LDS con mapeo multinivel, cepillo y mopa extensibles, doble mopa rotatoria a 180 RPM, app Xiaomi Home, control por voz, batería de 5200 mAh y hasta 180 minutos de autonomía.',
+      description: 'Aspiradora robot y trapeador Xiaomi Robot Vacuum S40 Pro con 15.000 Pa de succión, navegación láser LDS con mapeo multinivel, cepillo y mopa extensibles, doble mopa rotatoria a 180 RPM, app Xiaomi Home, control por voz, batería de 5200 mAh, sistema antienredos doble y hasta 180 minutos de autonomía en modo silencioso.',
       brand: { '@type': 'Brand', name: 'Xiaomi' },
       model: 'S40 Pro (OV71GL)',
       sku: 'MLA66281403',
