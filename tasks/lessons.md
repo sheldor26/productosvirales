@@ -48,3 +48,7 @@
 ## 2026-12-14 — No preguntar "¿arranco?" cuando ya tengo todo para arrancar
 - Qué pasó: Juan pasó los cupones del día. Los cargué, commiteé y pagé el push, y después le pregunté "¿armo el plan de posts?". Tenía el cupón, el runbook (`docs/redes/dia-de-posts-estricto.md`) y la orden implícita de "los posts de hoy". Juan: "siempre tengo que estar atrás tuyo".
 - Regla: cuando Juan pasa los cupones del día, la secuencia completa es cargar cupón (runbook) y, sin pedir permiso, armar `plan.md` y empezar a publicar según `dia-de-posts-estricto.md`. Preguntar solo si falta un dato que no se puede resolver solo.
+
+## 2026-12-17 — Que una ficha no mencione algo no significa que no lo tenga
+
+Escribi que el Xiaomi S40 Pro no declaraba antienredos porque la ficha del catalogo no lo decia; mi.com si lo declara. Regla: antes de publicar una guia, contrastar cada modelo con la pagina del fabricante, sobre todo las frases en negativo ("no declara", "el unico que").

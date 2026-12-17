@@ -1,5 +1,12 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-17 — Guia NUEVA `robot-aspiradora-pelos-mascotas` (experimento)
+
+- Baseline: guia nueva, sin datos en GSC. Publicada el 2026-12-17. Medir el 2027-01-14 (se cruza con los core updates de diciembre y enero).
+- Control: `mejor-aspiradora-robot`. No agregarle link a la nueva hasta medir.
+- Medir 28 dias despues de publicada: % de visitas con clic a Mercado Libre (principal), impresiones y posicion.
+- Lo que se prueba: ficha "para quien es / por que me gusta / la contra", comparando contra el modelo anterior, 6 modelos.
+
 ## 2026-12-09 — Silo movilidad: 2 guías satélite nuevas para `bicicleta-rodado-29` (item #6 de la cola de expansión de silos)
 
 Origen: cola priorizada de expansión de silos de un solo guide (`silos-single-guide-expansion.md`, memoria del proyecto). Item #6: `bicicleta-rodado-29` tenía 1 sola guía pilar; se valida demanda real en GSC + Keyword Planner y se escriben satélites solo donde el catálogo (6 productos) y el volumen lo sostienen.
