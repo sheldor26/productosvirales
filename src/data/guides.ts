@@ -178,7 +178,7 @@ export const guides: Guide[] = [
     updatedDate: "2026-12-04",
     hasDisclosure: true,
     readingTime: 11,
-    standfirst: `Verificamos cinco guitarras de marca reconocida con stock real en MercadoLibre Argentina, de {{precio:MLA23305108}} a {{precio:MLA18258523}}: más de ocho veces de diferencia entre la más barata y la más cara. Acá está qué separa a cada escalón, por qué Squier no es una imitación de Fender sino la propia Fender, y por qué en este rubro casi todo lo que es un Gibson o un Gretsch real aparece con una sola unidad en stock.`,
+    standfirst: `Verificamos cinco guitarras de marca reconocida con stock real en MercadoLibre Argentina, de {{precio:MLA23305108}} a {{precio:MLA18258523}}: más de once veces de diferencia entre la más barata y la más cara. Acá está qué separa a cada escalón, por qué Squier no es una imitación de Fender sino la propia Fender, y por qué en este rubro casi todo lo que es un Gibson o un Gretsch real aparece con una sola unidad en stock.`,
     quickPicks: [
       { productMlaId: "MLA23305108", label: "La entrada real", labelColor: "green", tagline: "Squier Stratocaster Sonic: es Fender, no una imitación" },
       { productMlaId: "MLA46518777", label: "Gretsch de entrada", labelColor: "blue", tagline: "Streamliner G2622T: semihueco con trémolo, línea accesible" },
@@ -224,26 +224,26 @@ export const guides: Guide[] = [
       { type: "callout", calloutVariant: "warning", calloutTitle: "Última unidad, y es lo normal", content: `Su publicación avisaba última unidad en stock al momento de verificarla. En Gibson real esto no es la excepción: es la norma. Si te interesa, conviene moverse rápido y no esperar a que aparezca "una opción mejor" más adelante, porque probablemente sea la misma historia.` },
 
       { type: "h3", title: `Gretsch Streamliner G2622T` },
-      { type: "product-card", productMlaId: "MLA46518777", label: "Gretsch de entrada", labelColor: "blue", ranking: 2, description: `Cuerpo semihueco Center Block, la línea accesible de Gretsch. {{rating:MLA46518777}} estrellas en {{reviews:MLA46518777}} calificaciones.` },
+      { type: "product-card", productMlaId: "MLA46518777", label: "Gretsch de entrada", labelColor: "blue", ranking: 2, description: `Cuerpo semihueco Center Block, la línea accesible de Gretsch. Vendida por tienda oficial con +10 mil ventas; esta publicación puntual todavía no tiene reseñas propias.` },
       { type: "p", content: `Es la entrada real a Gretsch: cuerpo semihueco Center Block, que reduce el feedback típico de una hollow body a volumen alto, con palanca de trémolo de fábrica. Es de origen Indonesia, la línea más accesible de la marca; para la fabricación en Japón o Estados Unidos hay que subir varios escalones más de precio, fuera de esta comparativa.` },
-      { type: "p", content: `Tiene apenas {{reviews:MLA46518777}} calificaciones, una de las bases más chicas de esta comparativa, y su publicación también avisaba última unidad al momento de verificarla.` },
+      { type: "p", content: `Sin stock al 2026-12-17: el vendedor que usábamos cambió, por eso esta publicación todavía no tiene reseñas propias. Lo que sí tiene es respaldo de tienda oficial (+10 mil ventas), aunque eso no reemplaza una calificación directa del producto.` },
 
       { type: "h2", title: `Por qué la Squier tiene tantas más reseñas que el resto` },
-      { type: "p", content: `No es casualidad ni mala suerte de una publicación puntual. La Squier tiene {{reviews:MLA23305108}} calificaciones. Ninguna de las otras cuatro pasa de 15: ni siquiera la más cara de todas, la American Professional II. La brecha está entre la Squier y el resto, no en un orden estricto de precio contra reseñas: es una señal de cuánta gente puede pagar cada tramo, no de que las más caras sean peores.` },
+      { type: "p", content: `No es casualidad ni mala suerte de una publicación puntual. La Squier tiene {{reviews:MLA23305108}} calificaciones. Ninguna de las otras pasa de 15: ni siquiera la más cara de todas, la American Professional II. La brecha está entre la Squier y el resto, no en un orden estricto de precio contra reseñas: es una señal de cuánta gente puede pagar cada tramo, no de que las más caras sean peores. La Gretsch es un caso aparte: tiene 0 porque cambió de vendedor hace poco, no porque nadie la compre.` },
       { type: "list", items: [
         `**{{reviews:MLA23305108}} calificaciones:** la [Squier Stratocaster Sonic](/producto/guitarra-electrica-fender-squier-stratocaster-sonic-hss-mla23305108), por lejos la base más grande de esta comparativa.`,
         `**{{reviews:MLA18258523}} calificaciones:** la [Fender American Professional II](/producto/guitarra-electrica-fender-american-professional-ii-stratocaster-mla18258523).`,
-        `**{{reviews:MLA46518777}} calificaciones:** la [Gretsch Streamliner](/producto/guitarra-electrica-gretsch-streamliner-g2622t-mla46518777).`,
+        `**Sin reseñas todavía (publicación nueva tras un cambio de vendedor):** la [Gretsch Streamliner](/producto/guitarra-electrica-gretsch-streamliner-g2622t-mla46518777).`,
         `**{{reviews:MLA47298027}} calificaciones (de su publicación anterior):** la [Fender Standard Telecaster](/producto/guitarra-electrica-fender-standard-telecaster-mla47298027).`,
         `**{{reviews:MLA17453014}} calificaciones:** la [Gibson Les Paul Tribute](/producto/guitarra-electrica-gibson-les-paul-tribute-mla17453014), la base más chica de esta comparativa.`,
       ] },
 
       { type: "table", headers: [`Guitarra`, `Precio`, `Origen`, `Forma`, `Rating`, `Calificaciones`], rows: [
         [`[Squier Stratocaster Sonic](https://meli.la/32ybTfy)`, `{{precio:MLA23305108}}`, `No especificado`, `Stratocaster`, `{{rating:MLA23305108}}`, `{{reviews:MLA23305108}}`],
-        [`[Gretsch Streamliner G2622T](https://meli.la/1WUDwib)`, `{{precio:MLA46518777}}`, `Indonesia`, `Semihueco Center Block`, `{{rating:MLA46518777}}`, `{{reviews:MLA46518777}}`],
+        [`[Gretsch Streamliner G2622T](https://meli.la/2qwrahk)`, `{{precio:MLA46518777}}`, `Indonesia`, `Semihueco Center Block`, `Sin reseñas`, `0`],
         [`[Fender Standard Telecaster](https://meli.la/1kQdsov)`, `{{precio:MLA47298027}} más impuestos`, `Indonesia`, `Telecaster`, `{{rating:MLA47298027}}`, `{{reviews:MLA47298027}} (publicación anterior)`],
         [`[Gibson Les Paul Tribute](https://meli.la/1at8Kzm)`, `{{precio:MLA17453014}}`, `**Estados Unidos**`, `Les Paul`, `{{rating:MLA17453014}}`, `{{reviews:MLA17453014}}`],
-        [`[Fender American Professional II](https://meli.la/1MsT68z)`, `{{precio:MLA18258523}}`, `**Estados Unidos**`, `Stratocaster`, `{{rating:MLA18258523}}`, `{{reviews:MLA18258523}}`],
+        [`[Fender American Professional II](https://meli.la/1uY9xoh)`, `{{precio:MLA18258523}}`, `**Estados Unidos**`, `Stratocaster`, `{{rating:MLA18258523}}`, `{{reviews:MLA18258523}}`],
       ] },
 
       { type: "h2", title: `Cómo elegir` },
@@ -348,9 +348,9 @@ export const guides: Guide[] = [
       { type: "callout", calloutVariant: "warning", calloutTitle: "Su publicación avisaba última unidad", content: `Al momento de verificar esta ficha (2026-08-26), la publicación de la Ibanez declaraba **última unidad en stock**. Si te interesa, no convendría esperar mucho: puede agotarse antes de que vuelva a haber otra publicación del mismo modelo.` },
 
       { type: "h3", title: `Guitarra eléctrica Epiphone SG Special` },
-      { type: "product-card", productMlaId: "MLA18068441", label: "Forma SG", labelColor: "blue", ranking: 7, description: `Cuerpo de caoba maciza, dos humbucker. {{rating:MLA18068441}} estrellas en {{reviews:MLA18068441}} calificaciones.` },
-      { type: "p", content: `Es la forma SG: más liviana y filosa que una Les Paul, con el mismo fabricante detrás. Es la única de las ocho con cuerpo de caoba maciza. La Yamaha también declara caoba, pero su ficha no aclara si es maciza o laminada; el resto usa aliso, álamo o tilo.` },
-      { type: "callout", calloutVariant: "warning", calloutTitle: "Su 5.0 de rating todavía no tiene base", content: `Tiene apenas {{reviews:MLA18068441}} calificaciones. Un puntaje perfecto sobre esa base dice bastante menos que el {{rating:MLA17488700}} del Jackson, que se apoya en {{reviews:MLA17488700}} opiniones. Más abajo en esta comparativa, la Yamaha Pacifica tiene {{rating:MLA23214055}} con {{reviews:MLA23214055}} calificaciones, bastante menos que el Jackson pero más que esta SG, la Melody Maker o la Parquer. Su ficha declara explícitamente que no incluye estuche.` },
+      { type: "product-card", productMlaId: "MLA18068441", label: "Forma SG", labelColor: "blue", ranking: 7, description: `Cuerpo de caoba sólida, dos humbucker. Vendida por un vendedor con +10 mil ventas; esta publicación todavía no tiene reseñas propias.` },
+      { type: "p", content: `Es la forma SG: más liviana y filosa que una Les Paul, con el mismo fabricante detrás. Es la única de las ocho con cuerpo de caoba sólida. La Yamaha también declara caoba, pero su ficha no aclara si es maciza o laminada; el resto usa aliso, álamo o tilo.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Publicación nueva, sin reseñas todavía", content: `Esta publicación puntual no tiene reseñas propias (cambió de vendedor tras quedarse sin stock la anterior). Para comparar con respaldo real: el Jackson tiene {{rating:MLA17488700}} con {{reviews:MLA17488700}} opiniones, y la Yamaha Pacifica {{rating:MLA23214055}} con {{reviews:MLA23214055}}. Su ficha declara explícitamente que no incluye estuche.` },
 
       { type: "h3", title: `Guitarra eléctrica Yamaha Pacifica PAC012` },
       { type: "product-card", productMlaId: "MLA23214055", label: "La más cara", labelColor: "slate", ranking: 8, description: `Marca de mayor trayectoria de la comparativa, Stratocaster con un humbucker. {{rating:MLA23214055}} estrellas en {{reviews:MLA23214055}} calificaciones.` },
@@ -379,10 +379,10 @@ export const guides: Guide[] = [
         [`[Femmto EG001 negra](https://meli.la/29gX2tC)`, `{{precio:MLA17375288}}`, `No lo lista`, `3 simple coil`, `**Sí**`, `{{reviews:MLA17375288}}`],
         [`[Femmto EG001 azul](https://meli.la/2Kp4CaA)`, `{{precio:MLA25602058}}`, `No lo lista`, `3 simple coil`, `**Sí**`, `{{reviews:MLA25602058}}`],
         [`[Parquer ST300](https://meli.la/2cRvrNi)`, `{{precio:MLA40731408}}`, `Stratocaster`, `No lo lista`, `No lo lista`, `{{reviews:MLA40731408}}`],
-        [`[Jackson JS11](https://meli.la/1DA1jBH)`, `{{precio:MLA17488700}}`, `Dinky`, `2 humbucker`, `No lo lista`, `{{reviews:MLA17488700}}`],
+        [`[Jackson JS11](https://meli.la/2b1ocCL)`, `{{precio:MLA17488700}}`, `Dinky`, `2 humbucker`, `No lo lista`, `{{reviews:MLA17488700}}`],
         [`[Epiphone Melody Maker](https://meli.la/2LCPE1U)`, `{{precio:MLA17473751}}`, `Les Paul`, `2 simple coil`, `No lo lista`, `{{reviews:MLA17473751}}`],
         [`[Ibanez GRX40](https://meli.la/2awVNA4)`, `{{precio:MLA17469502}}`, `SuperStrat`, `1 humbucker + 2 simple`, `No lo lista`, `{{reviews:MLA17469502}}`],
-        [`[Epiphone SG Special](https://meli.la/2HWf8Ya)`, `{{precio:MLA18068441}}`, `SG`, `2 humbucker`, `No lo lista`, `{{reviews:MLA18068441}}`],
+        [`[Epiphone SG Special](https://meli.la/165zjyX)`, `{{precio:MLA18068441}}`, `SG`, `2 humbucker`, `No lo lista`, `Sin reseñas`],
         [`[Yamaha Pacifica PAC012](https://meli.la/2fXmV8M)`, `{{precio:MLA23214055}}`, `Stratocaster`, `1 humbucker + 2 simple`, `No lo lista`, `{{reviews:MLA23214055}}`],
       ] },
 
@@ -405,7 +405,7 @@ export const guides: Guide[] = [
       { question: `¿Qué necesito comprar además de la guitarra eléctrica?`, answer: `Las otras seis no listan amplificador incluido en su publicación, así que si no elegís una de las dos [Femmto EG001](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288), probablemente necesites sumar uno, o un pedal con salida de auriculares. También conviene sumar una funda: la [Femmto negra](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) tiene una contradicción sobre este punto en su propia ficha, y la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441), la [Ibanez](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) y la [Yamaha](/producto/guitarra-electrica-yamaha-pacifica-pac012-mla23214055) declaran explícitamente que no la incluyen, y el [Jackson](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) y la [Epiphone Melody Maker](/producto/guitarra-electrica-epiphone-les-paul-melody-maker-mla17473751) simplemente no la listan.` },
       { question: `¿Qué diferencia hay entre una Stratocaster y una Les Paul?`, answer: `La forma del cuerpo y el tipo de puente. La Stratocaster, como la [Parquer ST300](/producto/guitarra-electrica-stratocaster-parquer-st300-con-funda-mla40731408), tiene dos cortes y puente con palanca de trémolo. La Les Paul, como la [Epiphone Melody Maker](/producto/guitarra-electrica-epiphone-les-paul-melody-maker-mla17473751), tiene un solo corte, es más pesada y usa puente fijo, sin palanca. La SG, como la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441), es una versión más liviana de la Les Paul con el mismo tipo de puente fijo.` },
       { question: `¿Humbucker o simple coil, cuál conviene?`, answer: `Depende del sonido que busques. Los micrófonos humbucker, como los del [Jackson](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) y la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441), rinden mejor con distorsión y sonidos pesados. Los simple coil, como los de las dos [Femmto EG001](/producto/guitarra-electrica-femmto-eg001-con-amplificador-negra-mla17375288) y la [Epiphone Melody Maker](/producto/guitarra-electrica-epiphone-les-paul-melody-maker-mla17473751), dan un sonido más brillante y limpio. La [Ibanez GRX40](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) combina los dos tipos para tener las dos opciones en la misma guitarra.` },
-      { question: `¿Cuál es la guitarra eléctrica con mejor rating?`, answer: `El puntaje nominal más alto es 5.0, de la [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441) con {{reviews:MLA18068441}} calificaciones, muy pocas para sacar conclusiones firmes. La [Yamaha Pacifica](/producto/guitarra-electrica-yamaha-pacifica-pac012-mla23214055) tiene {{rating:MLA23214055}} con {{reviews:MLA23214055}} calificaciones, bastante menos que el Jackson pero más que las dos Epiphone o la Parquer. Si buscás un rating alto con respaldo, el [Jackson JS11](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) tiene {{rating:MLA17488700}} estrellas y {{reviews:MLA17488700}} calificaciones, la base más sólida entre las marcas internacionales; la [Ibanez GRX40](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) queda un poco debajo, en {{rating:MLA17469502}} con {{reviews:MLA17469502}}.` },
+      { question: `¿Cuál es la guitarra eléctrica con mejor rating?`, answer: `Con respaldo real, el [Jackson JS11](/producto/guitarra-electrica-jackson-js11-dinky-de-alamo-mla17488700) tiene {{rating:MLA17488700}} estrellas con {{reviews:MLA17488700}} calificaciones, la base más sólida entre las marcas internacionales. La [Yamaha Pacifica](/producto/guitarra-electrica-yamaha-pacifica-pac012-mla23214055) empata ese {{rating:MLA23214055}} pero con {{reviews:MLA23214055}} calificaciones, bastante menos; la [Ibanez GRX40](/producto/guitarra-electrica-ibanez-rg-gio-grx40-superstrat-mla17469502) queda un poco debajo, en {{rating:MLA17469502}} con {{reviews:MLA17469502}}. La [Epiphone SG Special](/producto/guitarra-electrica-epiphone-sg-special-mla18068441) cambió de vendedor hace poco y su publicación actual todavía no tiene reseñas propias, así que no entra en esta comparación.` },
     ],
     internalLinksTitle: `Las fichas, una por una`,
     internalLinks: [
@@ -2467,33 +2467,34 @@ export const guides: Guide[] = [
     silo: "cocina",
     title: `Microondas Atma: cuál comprar en Argentina [2026]`,
     seoTitle: `Microondas Atma: Cuál Comprar en Argentina | Guía 2026`,
-    metaDescription: `Descubrí qué microondas Atma comprar: 20, 23 o 25 litros, con o sin grill, cuál conviene y a qué precio. Compará la gama Atma con datos reales.`,
+    metaDescription: `Descubrí qué microondas Atma comprar: 20 o 23 litros, con o sin grill, cuál conviene y a qué precio. Compará la gama Atma con datos reales.`,
     ogTitle: `Microondas Atma: cuál comprar en Argentina`,
-    ogDescription: `La gama de microondas Atma comparada: del 20 litros básico al 25 con grill. Cuál conviene según el tamaño y si querés dorar, con precios reales de MercadoLibre.`,
+    ogDescription: `La gama de microondas Atma comparada: del 20 litros básico al 23 con grill. Cuál conviene según el tamaño y si querés dorar, con precios reales de MercadoLibre.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_852430-MLA99447789936_112025-F.jpg`,
     h1: `Microondas Atma: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)** (alrededor de {{precio:MLA41009857:k}}): el más elegido de la marca, para calentar y descongelar. Si querés que además dore, el **[Atma Easy Cook 23L con grill](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)** (alrededor de {{precio:MLA8891728:k}}). Si buscás el más barato, el **[Atma 20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)** (alrededor de {{precio:MLA28645101:k}}). Y si querés el más grande, el **[Atma 25L full screen con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513)** (alrededor de {{precio:MLA56215513:k}}).`,
+    directAnswer: `Para la mayoría conviene el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)** (alrededor de {{precio:MLA41009857:k}}): el más elegido de la marca, para calentar y descongelar. Si querés que además dore, el **[Atma Easy Cook 23L con grill](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)** (alrededor de {{precio:MLA8891728:k}}). Si buscás el más barato, el **[Atma 20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)** (alrededor de {{precio:MLA28645101:k}}). El Atma de 25 litros con grill que recomendábamos para el que quería más espacio está sin stock al 2026-12-17, y no hay reemplazo del mismo modelo: el catálogo de Atma hoy salta de 23 a 28 litros.`,
     publishedDate: "2026-07-22",
-    updatedDate: "2026-12-03",
+    updatedDate: "2026-12-17",
     hasDisclosure: true,
     readingTime: 6,
-    standfirst: `Atma es una de las marcas de microondas más elegidas de Argentina, con service en el país y precios accesibles. Te mostramos su gama (de 20 a 25 litros, con o sin grill) y cuál conviene según para qué lo querés, con precios reales de MercadoLibre.`,
+    standfirst: `Atma es una de las marcas de microondas más elegidas de Argentina, con service en el país y precios accesibles. Te mostramos su gama (20 o 23 litros, con o sin grill) y cuál conviene según para qué lo querés, con precios reales de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA41009857", label: "El más vendido", labelColor: "green", tagline: "Atma 20L digital: el más elegido de la marca, para calentar y descongelar" },
       { productMlaId: "MLA8891728", label: "Con grill", labelColor: "purple", tagline: "Atma Easy Cook 23L: suma grill para dorar, con descongelado por peso" },
       { productMlaId: "MLA28645101", label: "El más barato", labelColor: "blue", tagline: "Atma 20L rotativo: la opción más económica de la marca" },
-      { productMlaId: "MLA56215513", label: "El más grande", labelColor: "amber", tagline: "Atma 25L full screen: el más grande, con grill y panel digital" },
     ],
     intro: [
-      `Si querés un microondas Atma, la marca tiene una gama clara: modelos de 20 litros (para calentar y descongelar), de 23 con grill, y de 25 con grill y panel digital. Todos comparten lo de Atma: marca conocida, **service en el país** y precios accesibles.`,
+      `Si querés un microondas Atma, la marca tiene una gama clara: modelos de 20 litros (para calentar y descongelar) y de 23 con grill. Todos comparten lo de Atma: marca conocida, **service en el país** y precios accesibles.`,
       `Acá ordenamos los Atma más vendidos para que elijas según el tamaño y si querés que además dore. Si querés ver otras marcas (BGH, Samsung, LG), mirá la [guía general de microondas](/guias/cocina/microondas).`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_852430-MLA99447789936_112025-F.jpg", alt: `Microondas Atma, una de las marcas más elegidas de Argentina`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)**: el más elegido de la marca. Si querés que además **dore**, el **[Easy Cook 23L con grill](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)**. Si buscás **lo más barato**, el **[20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)**. Y si querés **el más grande**, el **[25L full screen con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513)**.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría, el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)**: el más elegido de la marca. Si querés que además **dore**, el **[Easy Cook 23L con grill](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)**. Si buscás **lo más barato**, el **[20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)**.` },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los microondas Atma con más ventas y opiniones reales en MercadoLibre Argentina, y los ordenamos por lo que define la elección dentro de la marca: la **capacidad** (20, 23, 25 litros), si traen **grill**, el control y el precio. Las calificaciones son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Sin stock: Atma 25L full screen con grill", content: `El Atma de 25 litros con grill y panel digital que recomendábamos para el que quería más espacio está [sin stock al 2026-12-17](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513). Buscamos otro vendedor del mismo modelo exacto y no encontramos: el catálogo de Atma hoy salta de 23 a 28 litros, sin nada en el medio. Si necesitás más capacidad que los 23 litros del Easy Cook, hoy la opción dentro de la marca es un salto directo a 28 litros, fuera de esta comparativa.` },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los microondas Atma con más ventas y opiniones reales en MercadoLibre Argentina, y los ordenamos por lo que define la elección dentro de la marca: la **capacidad** (20 o 23 litros), si traen **grill**, el control y el precio. Las calificaciones son de compradores reales. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
 
       { type: "h2", title: `Los mejores microondas Atma 2026`, id: "ranking" },
 
@@ -2514,38 +2515,32 @@ export const guides: Guide[] = [
       { type: "p", content: `Si querés un Atma gastando lo mínimo, el [de 20 litros con plato giratorio](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101) es el más barato de la marca, a alrededor de {{precio:MLA28645101:k}}. Hace lo esencial (calentar, descongelar) con el respaldo de Atma, sin pagar de más.` },
       { type: "p", content: `Contra honesta de la ficha: es el modelo de entrada, así que no trae **luz interior** ni **reloj**, y el control es mecánico (a perillas), sin programación al minuto exacto. Si eso no te molesta, es la compra más racional de la gama.` },
 
-      { type: "h3", title: `4. Atma 25L full screen con grill — el más grande` },
-      { type: "product-card", productMlaId: "MLA56215513", label: "El más grande", labelColor: "amber", ranking: 4, description: `25 litros, 850 W, con grill y panel digital full screen. 4.8 estrellas. El más grande y completo de la gama Atma.` },
-      { type: "p", content: `Si querés el Atma más grande y completo, el [de 25 litros](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513) suma capacidad (entra una fuente más holgada), grill para dorar y un panel digital full screen, a alrededor de {{precio:MLA56215513:k}}. Para quien quiere espacio y la función de gratinar dentro de la marca.` },
-      { type: "p", content: `Contra honesta de la ficha: mide 59,5 cm de ancho y pesa 18,5 kg, necesita un lugar fijo en la mesada (no es para cocina chica); la base de opiniones es más modesta que la de otros Atma ({{reviews:MLA56215513}} calificaciones); y la puerta espejada se marca con huellas.` },
-
       { type: "h2", title: `Tabla comparativa: la gama Atma`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Grill`, `Ideal para`], rows: [
         [`[Atma 20L rotativo](https://meli.la/2XmTv5R)`, `{{precio:MLA28645101}}`, `20 L`, `No`, `El más barato de la marca`],
         [`[Atma 20L digital](https://meli.la/2Gh5aGU)`, `{{precio:MLA41009857}}`, `20 L`, `No`, `El más vendido, digital`],
-        [`[Atma 25L full screen](https://meli.la/19aHgDm)`, `{{precio:MLA56215513}}`, `25 L`, `Sí`, `El más grande, con grill`],
         [`[Atma Easy Cook 23L](https://meli.la/21neHpi)`, `{{precio:MLA8891728}}`, `23 L`, `Sí`, `Dorar, con parrilla incluida`],
+        [`[Atma 25L full screen](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513)`, `Sin stock`, `25 L`, `Sí`, `Sin stock al 2026-12-17`],
       ] },
 
       { type: "h2", title: `Cuánto cuesta un microondas Atma en Argentina [2026]`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA28645101:k}}:** el [Atma 20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101), el más barato de la marca, control mecánico, sin grill.`,
         `**Alrededor de {{precio:MLA41009857:k}}:** el [Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857), el más vendido, para calentar y descongelar.`,
-        `**Alrededor de {{precio:MLA56215513:k}}:** el [Atma 25L full screen con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513), el más grande de la gama.`,
         `**Alrededor de {{precio:MLA8891728:k}}:** el [Atma Easy Cook 23L con grill](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728), con descongelado por peso.`,
       ] },
 
       { type: "h2", title: `Cómo elegir tu Atma`, id: "como-elegir" },
-      { type: "p", content: `Definí dos cosas: el **tamaño** (20 litros para una persona o pareja; 23 a 25 si querés más espacio o sos familia) y si querés **grill** (para dorar y gratinar, no solo calentar). Si buscás lo más barato, el [rotativo de 20 litros](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101); si querés el más completo, el [de 25 con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513). Y si dudás entre Atma y otra marca, en la [guía general](/guias/cocina/microondas) está la comparación con BGH, Samsung y LG.` },
+      { type: "p", content: `Definí dos cosas: el **tamaño** (20 litros para una persona o pareja; 23 si querés más espacio) y si querés **grill** (para dorar y gratinar, no solo calentar). Si buscás lo más barato, el [rotativo de 20 litros](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101); si querés que dore, el [Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728). Y si dudás entre Atma y otra marca, en la [guía general](/guias/cocina/microondas) está la comparación con BGH, Samsung y LG.` },
 
       { type: "h2", title: `Veredicto: cuál microondas Atma comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)**: el más vendido de la marca, simple y con buen respaldo. Si querés **dorar**, el **[Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)** con grill; si buscás **lo más barato**, el **[20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)**; y si querés **el más grande**, el **[25L con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513)**. Toda la gama tiene el service de Atma en el país. Para comparar con otras marcas, mirá la [guía general de microondas](/guias/cocina/microondas).` },
+      { type: "verdict", content: `Para la mayoría, el **[Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857)**: el más vendido de la marca, simple y con buen respaldo. Si querés **dorar**, el **[Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728)** con grill; si buscás **lo más barato**, el **[20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101)**. El de 25 litros con grill que era "el más grande" de esta gama está sin stock al 2026-12-17, sin reemplazo del mismo modelo. Toda la gama tiene el service de Atma en el país. Para comparar con otras marcas, mirá la [guía general de microondas](/guias/cocina/microondas).` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor microondas Atma?`, answer: `Para la mayoría, el [Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857): el más vendido de la marca, simple y confiable. Si querés grill para dorar, el [Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728); el más barato es el [20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101); y el más grande, el [25L con grill](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513).` },
+      { question: `¿Cuál es el mejor microondas Atma?`, answer: `Para la mayoría, el [Atma 20L digital](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857): el más vendido de la marca, simple y confiable. Si querés grill para dorar, el [Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728); el más barato es el [20L rotativo](/producto/microondas-rotativo-matrb20an-20lts-700w-negro-atma-mla28645101).` },
       { question: `¿Atma es buena marca de microondas?`, answer: `Sí, es una de las marcas más elegidas de Argentina, con service en el país y precios accesibles. Juega en la misma franja que BGH y suele ser un poco más económica. Es una compra confiable; si querés el escalón premium, Samsung o LG, que ves en la [guía general de microondas](/guias/cocina/microondas).` },
-      { question: `¿Qué microondas Atma tiene grill?`, answer: `El [Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728) (que viene con parrilla) y el [25L full screen](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513). Los de 20 litros son para calentar y descongelar, sin grill. Si querés que además dore o gratine, andá a los de 23 o 25 litros.` },
-      { question: `¿Cuántos litros de microondas Atma necesito?`, answer: `Para una persona o pareja, los [20 litros](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857) alcanzan de sobra. Para familia o si querés más espacio, andá directo a los [23](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728) o [25 litros](/producto/microondas-atma-25l-full-screen-con-grill-digital-negro-mla56215513).` },
+      { question: `¿Qué microondas Atma tiene grill?`, answer: `El [Easy Cook 23L](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728) (que viene con parrilla). Los de 20 litros son para calentar y descongelar, sin grill. El Atma de 25 litros con grill está sin stock al 2026-12-17, sin reemplazo del mismo modelo.` },
+      { question: `¿Cuántos litros de microondas Atma necesito?`, answer: `Para una persona o pareja, los [20 litros](/producto/microondas-atma-matdb20uap-20l-700w-negro-mla41009857) alcanzan de sobra. Para familia o si querés más espacio, andá directo a los [23 litros](/producto/microondas-grill-atma-easy-cook-md1723gn-blanco-23l-mla8891728), hoy la capacidad más grande de la marca con stock real.` },
     ],
     internalLinks: [
       { label: "Microondas: la guía completa (todas las marcas)", href: "/guias/cocina/microondas" },
@@ -2730,7 +2725,6 @@ export const guides: Guide[] = [
     standfirst: `Atma es la marca de hornos eléctricos de sobremesa más vendida y buscada de Argentina. Te mostramos su gama (de 23 a 50 litros, con grill o hasta freidora de aire) y cuál conviene según cuántos sean en casa, con precios reales de MercadoLibre.`,
     quickPicks: [
       { productMlaId: "MLA27167036", label: "El más vendido", labelColor: "green", tagline: "Atma 45L con grill: el horno más vendido del país, entra un pollo entero" },
-      { productMlaId: "MLA20010900", label: "El premium", labelColor: "amber", tagline: "Atma 50L: el tope de la gama en capacidad, con dorado arriba o abajo" },
       { productMlaId: "MLA29108606", label: "Horno + freidora", labelColor: "purple", tagline: "Atma 23L 2 en 1: horno y freidora de aire en un solo aparato" },
       { productMlaId: "MLA21789761", label: "El intermedio", labelColor: "blue", tagline: "Atma 30L con grill: el tamaño intermedio, para pareja" },
     ],
@@ -2751,36 +2745,33 @@ export const guides: Guide[] = [
       { type: "p", content: `Trae luz interior para ver cómo va la comida sin abrir la puerta, algo que no todos los hornos de este rango tienen. Sigue siendo el más recomendado de la marca.` },
       { type: "pull-quote", content: `"Muy lindo, la verdad me encantó. Es súper amplio, te entran las dos bandejas redondas pizzeras grandes."`, attribution: `Opinión verificada en MercadoLibre` },
 
-      { type: "h3", title: `2. Atma 50L con grill (HGA5021N) — el premium` },
-      { type: "product-card", productMlaId: "MLA20010900", label: "El premium", labelColor: "amber", ranking: 2, description: `50 litros, 1400 W, con grill y temperatura hasta 200 °C. 4.7 estrellas en más de 1.500 calificaciones. Elegís dorar arriba, abajo o ambos.` },
-      { type: "p", content: `Si buscás más espacio que el de 45, el Atma de **50 litros** suma capacidad y la opción de **elegir dónde dorar** (resistencia de arriba, de abajo o ambas), con timer e intensidad. Ojo con un dato honesto: hoy cuesta alrededor de {{precio:MLA20010900:k}}, y el precio del 45L viene oscilando fuerte de un chequeo a otro (a veces bastante por debajo del 50L, a veces casi igual). Compará los dos el día que compres: si están parejos, el 50L te da más espacio y la opción de elegir dónde dorar por la misma plata; si el 45L está más barato, sigue siendo la compra lógica. Calienta rápido y parejo, con muy buen respaldo de opiniones.` },
-      { type: "pull-quote", content: `"Calienta híper bien y rápido. Podés elegir dónde dorar, arriba o abajo, timer e intensidad. Diez mil menos que en una cadena súper conocida."`, attribution: `Opinión verificada en MercadoLibre` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Sin stock: Atma 50L con grill (HGA5021N)", content: `El Atma de **50 litros** que era el premium de la gama está sin stock al 2026-12-17. Buscamos otro vendedor del mismo modelo y solo encontramos la publicación en condición usada; el sucesor nuevo de la marca (HG5022API, también 50L) agrega 2 anafes y cuesta más del doble, así que no es un reemplazo real. [Ver ficha](/producto/horno-electrico-atma-91hga5021n-grill-50lts-200-c-negro-mla20010900) para más detalles.` },
 
-      { type: "h3", title: `3. Atma 23L con freidora de aire (HGFA2323PI) — 2 en 1` },
-      { type: "product-card", productMlaId: "MLA29108606", label: "Horno + freidora", labelColor: "purple", ranking: 3, description: `23 litros que además es freidora de aire: dos aparatos en uno, con grill. 4.6 estrellas en más de 590 calificaciones.` },
+      { type: "h3", title: `2. Atma 23L con freidora de aire (HGFA2323PI) — 2 en 1` },
+      { type: "product-card", productMlaId: "MLA29108606", label: "Horno + freidora", labelColor: "purple", ranking: 2, description: `23 litros que además es freidora de aire: dos aparatos en uno, con grill. 4.6 estrellas en más de 590 calificaciones.` },
       { type: "p", content: `Si te tienta tener **horno y freidora de aire en un solo aparato**, este Atma de 23 litros lo resuelve: horneás como en cualquier horno chico y además freís con aire (más sano, sin tanto aceite), a alrededor de {{precio:MLA29108606:k}}. Ideal si querés las dos cosas sin ocupar dos lugares en la mesada.` },
       { type: "p", content: `Es más chico (23 litros), así que para una familia grande queda corto; pero como combo horno + freidora para una pareja o cocina chica, es una solución práctica que pocos ofrecen.` },
 
-      { type: "h3", title: `4. Atma 30L con grill (HGA3022) — el intermedio` },
-      { type: "product-card", productMlaId: "MLA21789761", label: "El tamaño intermedio", labelColor: "blue", ranking: 4, description: `30 litros con grill, llega hasta 250 °C y trae timer. 4.7 estrellas en más de 700 calificaciones.` },
+      { type: "h3", title: `3. Atma 30L con grill (HGA3022) — el intermedio` },
+      { type: "product-card", productMlaId: "MLA21789761", label: "El tamaño intermedio", labelColor: "blue", ranking: 3, description: `30 litros con grill, llega hasta 250 °C y trae timer. 4.7 estrellas en más de 700 calificaciones.` },
       { type: "p", content: `Si el de 45 te sobra y querés algo más compacto, el Atma de **30 litros** es el intermedio: alcanza para una pareja o cosas que no entran en uno chico, con grill, hasta 250 °C y timer. Ojo con el precio: hoy figura a alrededor de {{precio:MLA21789761:k}}, más caro que el 45L y el 50L, un valor inflado que no se corresponde con su tamaño. Hasta que vuelva a un precio lógico, para una pareja conviene más el 23L 2 en 1 o directamente el 45L.` },
 
       { type: "h2", title: `Tabla comparativa: la gama Atma`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Litros`, `Extra`, `Ideal para`], rows: [
         [`[Atma 45L grill](https://meli.la/14iWweG)`, `{{precio:MLA27167036}}`, `45 L`, `Grill`, `El más vendido, familia`],
-        [`[Atma 50L grill](https://meli.la/2gXMCyC)`, `{{precio:MLA20010900}}`, `50 L`, `Dorar arriba/abajo`, `El premium de la gama`],
         [`[Atma 30L grill](https://meli.la/1fbEnsF)`, `{{precio:MLA21789761}}`, `30 L`, `Hasta 250 °C`, `Pareja, tamaño intermedio`],
         [`[Atma 23L + freidora](https://meli.la/1HfsMm2)`, `{{precio:MLA29108606}}`, `23 L`, `Freidora de aire`, `Horno y freidora en uno`],
+        [`[Atma 50L grill](/producto/horno-electrico-atma-91hga5021n-grill-50lts-200-c-negro-mla20010900)`, `Sin stock`, `50 L`, `Dorar arriba/abajo`, `Sin stock al 2026-12-17`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu horno Atma`, id: "como-elegir" },
-      { type: "p", content: `Definí el **tamaño** según cuántos son: 23 a 30 litros para una pareja o cosas chicas; 45 a 50 si sos familia o cocinás en cantidad. Y mirá las **funciones**: el de 23 suma freidora de aire (dos en uno), el de 50 te deja elegir dónde dorar. El más vendido (45L) es el equilibrio para la mayoría; el 50L suma espacio y dorado a elección, pero compará su precio con el del 45L el día que compres, porque viene cambiando mucho. Y revisá el precio del 30L antes de elegirlo: hoy está inflado. Si dudás entre Atma y otra marca, en la [guía general](/guias/cocina/horno-electrico) está la comparación con BGH, Ultracomb y Smartlife.` },
+      { type: "p", content: `Definí el **tamaño** según cuántos son: 23 a 30 litros para una pareja o cosas chicas; 45 litros si sos familia o cocinás en cantidad. Y mirá las **funciones**: el de 23 suma freidora de aire (dos en uno). El más vendido (45L) es el equilibrio para la mayoría. Y revisá el precio del 30L antes de elegirlo: hoy está inflado. Si dudás entre Atma y otra marca, en la [guía general](/guias/cocina/horno-electrico) está la comparación con BGH, Ultracomb y Smartlife.` },
 
       { type: "h2", title: `Veredicto: cuál horno Atma comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **Atma 45L con grill**: el más vendido y el tamaño justo para familia. Si querés **más espacio**, el **50L** (compará su precio con el del 45L, que viene oscilando); si te tienta **horno + freidora de aire** en uno, el **23L 2 en 1**; y para una pareja, el **30L** intermedio, siempre que su precio vuelva a un valor lógico (hoy está inflado, más caro que el 45L). Toda la gama tiene el service de Atma en el país. Para comparar con otras marcas, mirá la [guía general de hornos eléctricos](/guias/cocina/horno-electrico).` },
+      { type: "verdict", content: `Para la mayoría, el **Atma 45L con grill**: el más vendido y el tamaño justo para familia. Si te tienta **horno + freidora de aire** en uno, el **23L 2 en 1**; y para una pareja, el **30L** intermedio, siempre que su precio vuelva a un valor lógico (hoy está inflado, más caro que el 45L). El **50L**, que era la opción con más espacio, está sin stock al 2026-12-17. Toda la gama tiene el service de Atma en el país. Para comparar con otras marcas, mirá la [guía general de hornos eléctricos](/guias/cocina/horno-electrico).` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor horno eléctrico Atma?`, answer: `Para la mayoría, el [Atma 45L con grill](https://meli.la/14iWweG): el más vendido del país y el tamaño justo para familia. Si querés más espacio, el [50L](https://meli.la/2gXMCyC) (compará su precio con el del 45L antes de decidir); si querés horno y freidora de aire en uno, el [23L 2 en 1](https://meli.la/1HfsMm2); y para una pareja, el [30L](https://meli.la/1fbEnsF), aunque hoy su precio está inflado y conviene esperar a que baje.` },
+      { question: `¿Cuál es el mejor horno eléctrico Atma?`, answer: `Para la mayoría, el [Atma 45L con grill](https://meli.la/14iWweG): el más vendido del país y el tamaño justo para familia. Si querés horno y freidora de aire en uno, el [23L 2 en 1](https://meli.la/1HfsMm2); y para una pareja, el [30L](https://meli.la/1fbEnsF), aunque hoy su precio está inflado y conviene esperar a que baje. El 50L, que sumaba más espacio, está sin stock al 2026-12-17.` },
       { question: `¿Atma es buena marca de hornos eléctricos?`, answer: `Sí, es la marca de hornos eléctricos de sobremesa más vendida y buscada de Argentina, con service en el país y precios accesibles. Es la opción confiable para la mayoría. En la [guía general de hornos eléctricos](/guias/cocina/horno-electrico) la comparamos con BGH, Ultracomb y Smartlife.` },
       { question: `¿Hay un horno Atma que sea también freidora de aire?`, answer: `Sí, el [Atma 23L HGFA2323PI](https://meli.la/1HfsMm2) es horno y freidora de aire en un solo aparato: horneás y además freís con aire (más sano, sin tanto aceite). Es de 23 litros, así que para familia grande queda chico, pero como dos en uno para una pareja o cocina chica es muy práctico.` },
     ],
@@ -2941,9 +2932,9 @@ export const guides: Guide[] = [
       { type: "p", content: `Lo honesto: es la de rating más bajo de la comparativa (4.6 contra 4.7 y 4.9 de las otras), y en esta franja de precio la gomaespuma es justa y las costuras no son las más robustas, así que con uso intensivo de años puede ceder. No es una silla "de por vida", pero por lo que sale y la cantidad de gente conforme, es la entrada más segura.` },
       
 
-      { type: "h3", title: `2. Cougar Armor Elite Royal — la premium que dura` },
-      { type: "product-card", productMlaId: "MLA26019250", label: "La premium que dura", labelColor: "purple", ranking: 2, description: `Premium robusta: soporta hasta 120 kg, cuero PVC transpirable, materiales de larga duración. 4.9 estrellas en más de 1.100 calificaciones.` },
-      { type: "p", content: `Si querés calidad que dure años y no te importa pagarla, la Cougar Armor Elite es la mejor valorada de la guía (**4.9 estrellas** en más de 1.100 opiniones). Soporta **hasta 120 kg**, usa cuero PVC transpirable (no se calienta tanto como el sintético común) y los compradores destacan la solidez de los materiales. A alrededor de {{precio:MLA26019250:k}}, es la inversión de quien quiere una silla seria.` },
+      { type: "h3", title: `2. Cougar Armor Elite — la premium que dura` },
+      { type: "product-card", productMlaId: "MLA26019250", label: "La premium que dura", labelColor: "purple", ranking: 2, description: `Premium robusta: soporta hasta 120 kg, base de acero, cuero sintético. {{rating:MLA26019250}} estrellas en {{reviews:MLA26019250}} calificaciones.` },
+      { type: "p", content: `Si querés calidad que dure años y no te importa pagarla, la Cougar Armor Elite es la mejor valorada de la guía (**{{rating:MLA26019250}} estrellas** en {{reviews:MLA26019250}} opiniones). Soporta **hasta 120 kg**, con base de acero de 5 estrellas y respaldo sincrónico hasta 160°. A alrededor de {{precio:MLA26019250:k}}, es la inversión de quien quiere una silla seria.` },
       { type: "p", content: `Es más del doble que la Alpina PRE-FT055, así que la elegís si valorás la durabilidad y el confort de una marca gamer de verdad, o si pesás más y necesitás una estructura robusta. Para uso liviano, la Alpina alcanza; para uso intensivo y que dure, esta los justifica.` },
       { type: "pull-quote", content: `"Materiales de extrema calidad y súper cómoda. Es un precio elevado, pero cuando llega te das cuenta de que vale cada centavo: se nota que durará años."`, attribution: `Opinión verificada en MercadoLibre` },
 
@@ -2968,7 +2959,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         [`[Alpina PRE-FT055](https://meli.la/2CJ8LqU)`, `{{precio:MLA47084299}}`, `Cuero sintético`, `150 kg`, `La más elegida`],
         [`[Circle Line CL-GC001](https://meli.la/2K8JpdU)`, `{{precio:MLA51876967}}`, `Cuero sintético`, `No declarado`, `La única con apoya pies`],
         [`[Cougar Fusion EX](https://meli.la/1drE2G6)`, `{{precio:MLA69124616}}`, `Tela (fresca)`, `Uso intensivo`, `No transpirar / verano`],
-        [`[Cougar Armor Elite](https://meli.la/1Z2hdW6)`, `{{precio:MLA26019250}}`, `Cuero PVC transpirable`, `Hasta 120 kg`, `Premium que dura`],
+        [`[Cougar Armor Elite](https://meli.la/2SvXjGk)`, `{{precio:MLA26019250}}`, `Cuero sintético`, `Hasta 120 kg`, `Premium que dura`],
         [`[Corsair T3 Rush](https://meli.la/1fUDsKj)`, `{{precio:MLA16171813}}`, `Tela (transpirable)`, `Uso intensivo`, `Premium de marca top`],
       ] },
 
@@ -2983,7 +2974,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Cuánto cuesta una silla gamer en Argentina [agosto 2026]`, id: "precios" },
       { type: "list", items: [
         `**{{precio:MLA51876967:k}} a {{precio:MLA47084299:k}}:** las de entrada y media, la franja que conviene para la mayoría. La [Circle Line CL-GC001](https://meli.la/2K8JpdU) (la más barata, única con apoya pies) y la [Alpina PRE-FT055](https://meli.la/2CJ8LqU) (la más elegida), las dos en cuero sintético.`,
-        `**{{precio:MLA69124616:k}} a {{precio:MLA26019250:k}}:** las premium. La [Cougar Fusion EX](https://meli.la/1drE2G6) (tela, fresca) y la [Cougar Armor Elite](https://meli.la/1Z2hdW6) (robusta, 120 kg, la mejor valorada).`,
+        `**{{precio:MLA69124616:k}} a {{precio:MLA26019250:k}}:** las premium. La [Cougar Fusion EX](https://meli.la/1drE2G6) (tela, fresca) y la [Cougar Armor Elite](https://meli.la/2SvXjGk) (robusta, 120 kg, la mejor valorada).`,
         `**{{precio:MLA16171813:k}} o más:** la de marca tope. La [Corsair T3 Rush](https://meli.la/1fUDsKj), solo si querés lo mejor sin mirar el precio.`,
       ] },
 
@@ -2991,9 +2982,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "verdict", content: `Para la mayoría, la **Alpina PRE-FT055**: la más elegida y de las más accesibles, cómoda para el día a día (sabiendo que no es de por vida). Si te sirve poder **estirar las piernas sin levantarte**, la **Circle Line CL-GC001** es, además de la más barata de las cinco, la única con apoya pies. Si querés **calidad premium que dure y soporte más peso**, la **Cougar Armor Elite** (120 kg, la mejor valorada) es la inversión. Si te molesta el **calor**, una de **tela** como la **Cougar Fusion EX**. Y si vas por una **marca tope** sin mirar precio, la **Corsair T3 Rush**. El error a evitar: comprar la más barata para uso intensivo de muchas horas, o pagar una premium si solo la usás un rato.` },
     ],
     faq: [
-      { question: `¿Cuál es la mejor silla gamer en Argentina?`, answer: `Para la mayoría, la [Alpina PRE-FT055](https://meli.la/2CJ8LqU): la más elegida de esta comparativa (más de 1.800 opiniones) y de las más accesibles. Si buscás el precio más bajo, hoy es la [Circle Line CL-GC001](https://meli.la/2K8JpdU). Si querés calidad premium que dure y soporte hasta 120 kg, la [Cougar Armor Elite](https://meli.la/1Z2hdW6) es la mejor valorada (4.9). Para no transpirar, una de tela como la [Cougar Fusion EX](https://meli.la/1drE2G6).` },
+      { question: `¿Cuál es la mejor silla gamer en Argentina?`, answer: `Para la mayoría, la [Alpina PRE-FT055](https://meli.la/2CJ8LqU): la más elegida de esta comparativa (más de 1.800 opiniones) y de las más accesibles. Si buscás el precio más bajo, hoy es la [Circle Line CL-GC001](https://meli.la/2K8JpdU). Si querés calidad premium que dure y soporte hasta 120 kg, la [Cougar Armor Elite](https://meli.la/2SvXjGk) es la mejor valorada (4.9). Para no transpirar, una de tela como la [Cougar Fusion EX](https://meli.la/1drE2G6).` },
       { question: `¿Qué es mejor para una silla gamer, cuero sintético o tela?`, answer: `Depende de qué te moleste. El cuero sintético es más fácil de limpiar y más barato, pero se calienta y se pega en verano. La tela es más fresca y transpirable, ideal para muchas horas o zonas calurosas, a cambio de juntar más polvo. Si transpirás, andá a tela ([Cougar Fusion](https://meli.la/1drE2G6) o [Corsair](https://meli.la/1fUDsKj)); si priorizás precio y limpieza, cuero sintético ([Alpina](https://meli.la/2CJ8LqU)).` },
-      { question: `¿Cuánto peso soporta una silla gamer?`, answer: `Las de entrada aguantan el uso normal, pero no siempre publican el máximo; las premium lo declaran: la [Cougar Armor Elite](https://meli.la/1Z2hdW6), por ejemplo, soporta hasta 120 kg. Si pesás bastante o la vas a usar muchas horas, conviene una con buen peso declarado y base sólida, para que no se hunda ni se rompa el pistón.` },
+      { question: `¿Cuánto peso soporta una silla gamer?`, answer: `Las de entrada aguantan el uso normal, pero no siempre publican el máximo; las premium lo declaran: la [Cougar Armor Elite](https://meli.la/2SvXjGk), por ejemplo, soporta hasta 120 kg. Si pesás bastante o la vas a usar muchas horas, conviene una con buen peso declarado y base sólida, para que no se hunda ni se rompa el pistón.` },
       { question: `¿Vale la pena una silla gamer o conviene una silla de oficina?`, answer: `Para jugar, estudiar y trabajar combinado, una buena silla gamer cumple las dos funciones: respaldo alto, reclinación y comodidad para muchas horas. Una ergonómica de oficina apunta más a la postura pura (malla, lumbar regulable) y suele costar más a igual calidad. Si tu prioridad absoluta es la espalda para 8 horas de oficina, comparamos 4 opciones reales en nuestra [guía de sillas ergonómicas](/guias/oficina/silla-ergonomica); si no, la gamer rinde.` },
       { question: `¿Las sillas gamer son cómodas para trabajar muchas horas?`, answer: `Sí, sobre todo las de gama media para arriba, que traen mejor gomaespuma, respaldo reclinable y soporte lumbar. Las más baratas (como la Alpina PRE-FT055) cumplen para uso normal, pero si te sentás 8 horas todos los días conviene una premium con tela transpirable o cuero de calidad y buen soporte lumbar, para no terminar con dolor de espalda.` },
     ],
@@ -11275,7 +11266,6 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { productMlaId: "MLA32066541", label: "Mejor de cuerpo completo", labelColor: "green", tagline: "Gadnic Titanium L Shape: 20 programas, 22 airbags y gravedad cero, el más vendido del segmento" },
       { productMlaId: "MLA67779238", label: "Reclinable más accesible", labelColor: "blue", tagline: "Majestic Excalibur manual: el sillón reclinable con masaje, {{rating:MLA67779238}} estrellas, el mejor rating de la guía" },
       { productMlaId: "MLA60221167", label: "El más barato", labelColor: "amber", tagline: "Nictom: silla de oficina con masaje, la mayor base de opiniones de la guía" },
-      { productMlaId: "MLA44945188", label: "Premium con rodillos", labelColor: "purple", tagline: "Melfit Maui: rodillos, calor y Bluetooth, la otra opción de cuerpo completo" },
     ],
     intro: [
       `"Sillón masajeador" agrupa tres cosas muy distintas, y confundirlas es el error que más caro sale. Está el **reclinable robótico de cuerpo completo**, esos sillones que reclinan hacia atrás y te masajean de la nuca a los pies con rodillos y airbags; está el **reclinable más simple**, con masaje por vibración y reclinación manual; y está la **silla de oficina con masaje**, que no reclina como un sillón pero suma vibración al respaldo por una fracción del precio.`,
@@ -11303,13 +11293,10 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Si querés un sillón para reclinarte y relajarte con masaje, esta es la opción manual. La Majestic Excalibur es un **reclinable con masaje por vibración** y reclinación manual: no tiene los rodillos en riel ni los airbags de un cuerpo completo, pero cumple lo esencial (sentarte, reclinar y relajar), a {{precio:MLA67779238:k}}. Tiene el rating más alto de toda la guía, {{rating:MLA67779238}} estrellas.` },
       { type: "p", content: `Lo honesto: hoy el precio dejó de ser una ventaja clara. Cuesta casi lo mismo que la Gadnic de cuerpo completo ({{preciodif:MLA67779238:MLA32066541}} de diferencia), así que si el presupuesto no es el problema, conviene comparar bien qué estás llevando: acá es masaje por vibración y reclinación manual, en la Gadnic es riel en L, airbags y gravedad cero. Donde sigue rindiendo es si valorás el formato sillón cómodo con un plus de masaje y no te interesa pagar por la tecnología robótica.` },
 
-      { type: "h3", title: `3. Melfit Maui — premium con rodillos y calor` },
-      { type: "product-card", productMlaId: "MLA44945188", label: "Premium con rodillos", labelColor: "purple", ranking: 3, description: `Sillón masajeador con sistema de rodillos, terapia de calor y Bluetooth. {{rating:MLA44945188}} estrellas en {{reviews:MLA44945188}} calificaciones: la otra alternativa de cuerpo completo de esta guía.` },
-      { type: "p", content: `Es la alternativa directa a la Gadnic en la gama premium. La Melfit Maui suma **rodillos** para el amasado, **terapia de calor** y conectividad **Bluetooth**, con {{rating:MLA44945188}} estrellas, empatada con la Gadnic como el rating más alto entre los sillones de cuerpo completo de la guía. Melfit es una marca con buena reputación en el rubro masajeadores en Argentina, lo que suma confianza en un producto de este precio (ronda los {{precio:MLA44945188:k}}, hoy el más caro de los cuatro).` },
-      { type: "p", content: `Tiene menos opiniones que la Gadnic ({{reviews:MLA44945188}} contra {{reviews:MLA32066541}}), así que la base de validación es más chica, pero las que hay son muy positivas. La elegís sobre la Gadnic si te cierra más el diseño o la marca; hoy no la elegís por precio, porque sale más cara. Entre las dos premium no hay una mala: son dos caminos al mismo lugar, el masaje completo en casa.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Melfit Maui: sin stock, verificado el 17/12", content: `Era la alternativa premium a la Gadnic (rodillos, calor y Bluetooth, {{rating:MLA44945188}} estrellas en {{reviews:MLA44945188}} calificaciones). Buscamos un swap de vendedor del mismo modelo y no existe más en el catálogo de Melfit en ML: hoy solo venden Aruba, Milo y Jamaica, ninguno con este precio ni esta ficha técnica. Si buscás la experiencia robótica de cuerpo completo, la Gadnic Titanium L Shape sigue siendo la recomendada.` },
 
-      { type: "h3", title: `4. Nictom Ejecutivo — masaje en la silla de oficina` },
-      { type: "product-card", productMlaId: "MLA60221167", label: "El más barato", labelColor: "amber", ranking: 4, description: `Silla de oficina ejecutiva con masaje por vibración en el respaldo. {{rating:MLA60221167}} estrellas en {{reviews:MLA60221167}} calificaciones, la mayor base de opiniones de la guía, a {{precio:MLA60221167:k}}.` },
+      { type: "h3", title: `3. Nictom Ejecutivo — masaje en la silla de oficina` },
+      { type: "product-card", productMlaId: "MLA60221167", label: "El más barato", labelColor: "amber", ranking: 3, description: `Silla de oficina ejecutiva con masaje por vibración en el respaldo. {{rating:MLA60221167}} estrellas en {{reviews:MLA60221167}} calificaciones, la mayor base de opiniones de la guía, a {{precio:MLA60221167:k}}.` },
       { type: "p", content: `Es otra categoría, y conviene entenderlo: **no es un sillón para tirarse a relajar**, es una silla de escritorio que suma masaje por vibración en el respaldo. Pero por eso mismo es la entrada más barata al masaje, a {{precio:MLA60221167:k}}, una fracción de lo que cuesta un sillón reclinable. Y tiene la mayor base de opiniones de toda la guía: {{reviews:MLA60221167}} calificaciones con {{rating:MLA60221167}} estrellas.` },
       { type: "p", content: `Es la elección perfecta si pasás muchas horas frente a la computadora y querés aliviar la espalda mientras trabajás, sin destinar un millón de pesos ni el espacio de un sillón. No esperes el amasado profundo de un robótico, pero como silla de oficina con un plus de masaje y respaldo de cientos de compradores, es imbatible en precio.` },
 
@@ -11317,7 +11304,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Rating`, `Ideal para`], rows: [
         [`[Gadnic Titanium L Shape](https://meli.la/2YXhP9t)`, `{{precio:MLA32066541}}`, `Cuerpo completo`, `{{rating:MLA32066541}} ({{reviews:MLA32066541}})`, `La experiencia robótica completa`],
         [`[Majestic Excalibur](https://meli.la/2Vzmd15)`, `{{precio:MLA67779238}}`, `Reclinable manual`, `{{rating:MLA67779238}} ({{reviews:MLA67779238}})`, `Reclinar y relajar en formato manual`],
-        [`[Melfit Maui](https://meli.la/1JfTxZv)`, `{{precio:MLA44945188}}`, `Premium con rodillos`, `{{rating:MLA44945188}} ({{reviews:MLA44945188}})`, `Alternativa premium a la Gadnic`],
+        [`[Melfit Maui](/producto/sillon-masajeador-melfit-maui-rodillos-calor-bluetooth-color-negro-maui-mla44945188)`, `Sin stock`, `Premium con rodillos`, `{{rating:MLA44945188}} ({{reviews:MLA44945188}})`, `Sin stock desde el 17/12`],
         [`[Nictom Ejecutivo](https://meli.la/2qYKbAj)`, `{{precio:MLA60221167}}`, `Silla de oficina`, `{{rating:MLA60221167}} ({{reviews:MLA60221167}})`, `Masaje en el escritorio, lo más barato`],
       ] },
 
@@ -11333,17 +11320,17 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "list", items: [
         `**Alrededor de {{precio:MLA60221167:k}}:** la entrada. La [Nictom](https://meli.la/2qYKbAj), silla de oficina con masaje por vibración. Lo más barato para sumar masaje, sin ser un sillón para relajarse tirado.`,
         `**Alrededor de {{precio:MLA67779238:k}}:** el reclinable manual. La [Majestic Excalibur](https://meli.la/2Vzmd15), para reclinar y relajar con masaje por vibración, hoy casi al mismo precio que los robóticos de cuerpo completo (comparalos antes de elegir).`,
-        `**Desde {{precio:MLA32066541:k}}:** cuerpo completo robótico. La [Gadnic Titanium](https://meli.la/2YXhP9t) (riel en L, airbags, gravedad cero) y la [Melfit Maui](https://meli.la/1JfTxZv) (rodillos, calor, hoy la más cara de las cuatro). La experiencia completa.`,
+        `**Desde {{precio:MLA32066541:k}}:** cuerpo completo robótico. La [Gadnic Titanium](https://meli.la/2YXhP9t) (riel en L, airbags, gravedad cero) es la recomendada; la Melfit Maui (rodillos, calor), la otra opción de este segmento, está sin stock desde el 17/12. La experiencia completa.`,
         `**Si buscás solo aliviar una zona:** quizás no necesitás un sillón. Un [masajeador de espalda](/guias/masajeador-espalda) o un asiento masajeador cuestan mucho menos y resuelven el dolor puntual.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál sillón masajeador comprar`, id: "veredicto" },
-      { type: "verdict", content: `Depende de cuánto quieras gastar y de qué buscás. Para la **experiencia robótica completa**, la **Gadnic Titanium L Shape**: riel en L, 22 airbags, gravedad cero y calor, con la mayor base de opiniones del segmento cuerpo completo ({{reviews:MLA32066541}}, {{rating:MLA32066541}}★). Si querés un **reclinable manual**, la **Majestic Excalibur** a {{precio:MLA67779238:k}}, con el rating más alto de la guía, aunque hoy casi al mismo precio que la Gadnic (compará bien qué lleva cada una). ¿Masaje mientras trabajás? La **Nictom** silla de oficina a {{precio:MLA60221167:k}} es imbatible en precio. Y como alternativa premium a la Gadnic, la **Melfit Maui** con rodillos y calor, hoy la más cara de las cuatro. Dos consejos: elegí el tipo según tu espacio y presupuesto antes que las funciones, y si solo querés aliviar una zona puntual, un [masajeador de espalda](/guias/masajeador-espalda) sale mucho menos que un sillón entero.` },
+      { type: "verdict", content: `Depende de cuánto quieras gastar y de qué buscás. Para la **experiencia robótica completa**, la **Gadnic Titanium L Shape**: riel en L, 22 airbags, gravedad cero y calor, con la mayor base de opiniones del segmento cuerpo completo ({{reviews:MLA32066541}}, {{rating:MLA32066541}}★). Si querés un **reclinable manual**, la **Majestic Excalibur** a {{precio:MLA67779238:k}}, con el rating más alto de la guía, aunque hoy casi al mismo precio que la Gadnic (compará bien qué lleva cada una). ¿Masaje mientras trabajás? La **Nictom** silla de oficina a {{precio:MLA60221167:k}} es imbatible en precio. (La Melfit Maui, la otra alternativa premium a la Gadnic, está sin stock desde el 17/12 y no encontramos swap.) Dos consejos: elegí el tipo según tu espacio y presupuesto antes que las funciones, y si solo querés aliviar una zona puntual, un [masajeador de espalda](/guias/masajeador-espalda) sale mucho menos que un sillón entero.` },
     ],
     faq: [
       { question: `¿Cuánto cuesta un sillón masajeador en Argentina?`, answer: `Depende del tipo. Una silla de oficina con masaje como la [Nictom](https://meli.la/2qYKbAj) arranca en {{precio:MLA60221167:k}}; un reclinable manual como la [Majestic Excalibur](https://meli.la/2Vzmd15) ronda los {{precio:MLA67779238:k}}; y un sillón robótico de cuerpo completo como la [Gadnic Titanium](https://meli.la/2YXhP9t) se va desde {{precio:MLA32066541:k}}. Definí el tipo según tu presupuesto antes de elegir modelo.` },
       { question: `¿Qué significan riel en L, airbags y gravedad cero?`, answer: `Son las funciones que definen un buen sillón de cuerpo completo. El riel en L hace que los rodillos masajeen de la nuca a los glúteos (un riel corto solo cubre la espalda alta). Los airbags aprietan brazos, manos y piernas. Y la gravedad cero es una posición reclinada que reparte el peso y descomprime la columna. La [Gadnic Titanium](https://meli.la/2YXhP9t) trae las tres.` },
-      { question: `¿Cuál es el mejor sillón masajeador?`, answer: `Para la experiencia completa, la [Gadnic Titanium L Shape](https://meli.la/2YXhP9t): es la más equipada (riel en L, 22 airbags, gravedad cero, calor) y la más probada del segmento, con {{reviews:MLA32066541}} opiniones. La [Melfit Maui](https://meli.la/1JfTxZv) es la otra opción de cuerpo completo, empatada en rating ({{rating:MLA44945188}}) pero hoy más cara. Si buscás un reclinable manual sin la parte robótica, la [Majestic Excalibur](https://meli.la/2Vzmd15) tiene el rating más alto de la guía.` },
+      { question: `¿Cuál es el mejor sillón masajeador?`, answer: `Para la experiencia completa, la [Gadnic Titanium L Shape](https://meli.la/2YXhP9t): es la más equipada (riel en L, 22 airbags, gravedad cero, calor) y la más probada del segmento, con {{reviews:MLA32066541}} opiniones. La Melfit Maui, la otra opción de cuerpo completo, está sin stock desde el 17/12. Si buscás un reclinable manual sin la parte robótica, la [Majestic Excalibur](https://meli.la/2Vzmd15) tiene el rating más alto de la guía.` },
       { question: `¿Conviene un sillón masajeador o un asiento masajeador?`, answer: `Depende del uso. Un sillón es para relajarte de cuerpo entero y es una inversión grande (desde $1.000.000 los buenos). Un asiento o [masajeador de espalda](/guias/masajeador-espalda) se coloca sobre una silla común, cuesta una fracción y resuelve el dolor puntual de espalda o cuello. Si querés la experiencia completa y tenés espacio, el sillón; si querés aliviar una zona sin gastar tanto, el asiento.` },
       { question: `¿Los sillones masajeadores necesitan mucho espacio?`, answer: `Los de cuerpo completo sí: reclinan bastante hacia atrás y son pesados, así que conviene dejar lugar libre detrás (algunos se deslizan hacia adelante al reclinar para ahorrar espacio, vale chequearlo). Un reclinable compacto o una silla de oficina con masaje como la [Nictom](https://meli.la/2qYKbAj) ocupan mucho menos y son más fáciles de ubicar en un ambiente chico.` },
       { question: `¿Las sillas de oficina con masaje sirven de verdad?`, answer: `Para lo que son, sí. La [Nictom](https://meli.la/2qYKbAj) suma vibración al respaldo y alivia la tensión de pasar horas sentado frente a la computadora, con {{reviews:MLA60221167}} opiniones que lo respaldan. No esperes el amasado profundo de un sillón robótico: es un plus de masaje en una silla de trabajo, a un precio muy accesible. Para ese uso, es la opción más sensata.` },
@@ -11949,14 +11936,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     ogDescription: `Las dos marcas nacionales, comparadas con datos: 6 modelos, potencia, red de service, garantía de 2 años y precios reales en MercadoLibre. Cuál conviene según dónde vivís.`,
     h1: `¿Atma o Peabody? Cuál freidora de aire conviene comprar en Argentina`,
     publishedDate: "2026-05-09",
-    updatedDate: "2026-10-27",
+    updatedDate: "2026-12-17",
     hasDisclosure: true,
     standfirst: `Atma y Peabody son las dos marcas nacionales de freidora de aire con más presencia en Argentina. Comparamos los modelos vigentes, uno por uno, para que elijas según dónde vivís y qué priorizás.`,
     quickPicks: [
       { productMlaId: "MLA39932833", label: "Mejor para el interior", labelColor: "green", tagline: "6L con ventana, red de service nacional" },
       { productMlaId: "MLA44703897", label: "Mejor diseño y funciones", labelColor: "blue", tagline: "Visor 360°, pantalla táctil" },
       { productMlaId: "MLA37004216", label: "Mejor grill", labelColor: "amber", tagline: "Más potencia, resultado más parejo" },
-      { productMlaId: "MLA40161710", label: "Mayor capacidad disponible", labelColor: "purple", tagline: "8.5L en doble canasta, Atma" },
     ],
     intro: [
       `Cuando te ponés a buscar freidora de aire en Argentina, rápido aparecen Atma y Peabody. Las dos son marcas nacionales, las dos tienen garantía que podés reclamar en el país, y las dos metieron buena plata en investigación. Pero no son iguales, y dependiendo de dónde vivís, una puede convenirte mucho más que la otra.`,
@@ -11969,7 +11955,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `**Vivís en el interior:** [Atma FR246AWP](https://meli.la/33RaeXc) — red de service nacional, no solo AMBA, y más potencia (1.750 W vs 1.500 W).`,
         `**Te importa el diseño:** [Peabody PE-AFD650N](https://meli.la/2zaHWZ2) — visor 360°, algo que la Atma no tiene.`,
         `**Querés grill:** [Atma FR901DP](https://meli.la/1gGXWsc) — más potencia (1800W vs 1500W), resultado más parejo.`,
-        `**Familia numerosa:** [Atma FRD248AP Doble](https://meli.la/2aw3uVJ) — 8.5 litros en doble canasta. La Peabody PE-AFDL102N (10L) es la de mayor capacidad de las dos marcas pero está sin stock por ahora.`,
+        `**Familia numerosa:** al 2026-12-17, ninguna de las dos marcas tiene doble canasta en stock: la Atma FRD248AP y la Peabody PE-AFDL102N (10L) están sin stock por ahora. Para doble canasta con stock real hoy, mirá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta).`,
       ] },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** enfrentamos los modelos equivalentes de Atma y Peabody disponibles hoy con stock real en MercadoLibre Argentina, mirando potencia, capacidad, red de service (clave si vivís fuera de AMBA) y qué dicen las calificaciones públicas de compradores reales. Los precios se revisan periódicamente.` },
@@ -11988,10 +11974,9 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "product-card", productMlaId: "MLA23318618", label: "Sin stock", labelColor: "slate", ranking: 4, description: `6 litros con grill, acabado plateado, pantalla táctil. 4.9 estrellas en 2.902 calificaciones.` },
       { type: "p", content: `La Atma tiene más potencia (1800W vs 1500W), lo que se nota en tiempo de cocción. La Peabody suma pantalla táctil. Ninguna de las dos reemplaza una parrilla de verdad — el grill acá es una placa que calienta desde arriba, útil para marcar carnes magras o vegetales, no para un asado.` },
 
-      { type: "h3", title: `Atma FRD248AP vs Peabody PE-AFDL102N — doble canasta` },
-      { type: "product-card", productMlaId: "MLA40161710", label: "Doble canasta", labelColor: "purple", ranking: 5, description: `8.5 litros en dos canastas independientes, 2200W. 4.9 estrellas en 730 calificaciones.` },
-      { type: "p", content: `La Peabody PE-AFDL102N (10 litros en doble piso, la mayor capacidad de las dos marcas) está sin stock en Mercado Libre por el momento. Con la Peabody agotada, la Atma FRD248AP de arriba pasa a ser la opción de mayor capacidad disponible entre las dos marcas.` },
-      { type: "p", content: `Ambas te dejan cocinar dos preparaciones distintas al mismo tiempo, a temperaturas diferentes. La Peabody tenía medio litro más de capacidad total; la Atma tiene más potencia (2200W). Para familias grandes o quien cocina para varios platos a la vez, cualquiera de las dos cambia la dinámica de la cocina.` },
+      { type: "h3", title: `Atma FRD248AP vs Peabody PE-AFDL102N — doble canasta (las dos sin stock)` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Ninguna de las dos tiene stock hoy", content: `Al 2026-12-17, ni la Atma FRD248AP ni la Peabody PE-AFDL102N tienen stock real en Mercado Libre Argentina: la Atma marca "Este producto no está disponible. Elige otra variante" sin otra opción a la que saltar, y buscamos otro vendedor con el mismo modelo exacto sin encontrar ninguno. Si necesitás doble canasta con stock real hoy, revisá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta), que incluye otras marcas disponibles.` },
+      { type: "p", content: `Cuando tenían stock, ambas dejaban cocinar dos preparaciones distintas al mismo tiempo, a temperaturas diferentes: la Peabody con 1,5 litros más de capacidad total, la Atma con más potencia (2200W). Dejamos esta sección documentada para cuando alguna de las dos vuelva a reponerse.` },
 
       { type: "h2", title: `Tabla comparativa: Atma vs Peabody`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Potencia`, `Ideal para`], rows: [
@@ -11999,7 +11984,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         [`[Peabody PE-AFD650N](https://meli.la/2zaHWZ2)`, `{{precio:MLA44703897}}`, `6.5 L`, `1.500 W`, `Diseño, visor 360° y más potencia`],
         [`[Atma FR901DP Grill](https://meli.la/1gGXWsc)`, `{{precio:MLA37004216}}`, `6.3 L`, `1800W`, `Más potencia con grill`],
         [`[Peabody PE-AFG01IX Grill](https://meli.la/1afZm1r)`, `{{precio:MLA23318618}}`, `6 L`, `1500W`, `Grill con pantalla táctil`],
-        [`[Atma FRD248AP Doble](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `8.5 L`, `2200W`, `Doble canasta, más potencia`],
+        [`[Atma FRD248AP Doble (sin stock)](/producto/freidora-de-aire-atma-pro-doble-canasta-8-5-litros-2200w-frd248a-mla40161710)`, `—`, `8.5 L`, `2200W`, `Doble canasta, cuando repongan`],
         [`[Peabody PE-AFDL102N Doble (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `—`, `10 L`, `2000W`, `Máxima capacidad, cuando repongan`],
       ]},
 
@@ -12026,7 +12011,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       ]},
 
       { type: "h2", title: `Veredicto: cuál elegir`, id: "veredicto" },
-      { type: "verdict", content: `Si vivís en el interior del país y priorizás servicio técnico cercano, la [Atma FR246AWP](https://meli.la/33RaeXc). Si estás en AMBA y te importa el visor 360°, la [Peabody PE-AFD650N](https://meli.la/2zaHWZ2). Para familia numerosa, la [Atma FRD248AP](https://meli.la/2aw3uVJ) con 8.5 litros en doble canasta (la Peabody PE-AFDL102N de 10L está sin stock). Ambas marcas son opciones serias, no hay riesgo de perder plata con ninguna.` },
+      { type: "verdict", content: `Si vivís en el interior del país y priorizás servicio técnico cercano, la [Atma FR246AWP](https://meli.la/33RaeXc). Si estás en AMBA y te importa el visor 360°, la [Peabody PE-AFD650N](https://meli.la/2zaHWZ2). Para familia numerosa, al 2026-12-17 ninguna doble canasta de las dos marcas tiene stock (ni la Atma FRD248AP ni la Peabody PE-AFDL102N): mirá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta) para otras marcas disponibles. Ambas marcas son opciones serias, no hay riesgo de perder plata con ninguna.` },
       { type: "p", content: `Si querés explorar más allá de estos dos, revisá nuestra [comparativa de mejores freidoras de aire en Argentina](/guias/mejores-freidoras-de-aire-argentina). Y si andás por modelos específicos de cada marca, tenemos análisis a fondo de [Atma freidoras](/guias/atma-freidoras-de-aire-review) y [Peabody freidoras](/guias/peabody-freidoras-de-aire-review).` },
     ],
     faq: [
@@ -12236,13 +12221,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     metaDescription: `Freidoras de aire de gran capacidad en Argentina: Novohome 8.5L, Philco 9L, Peabody 10L, Philips 9L. Cuánto espacio ocupan y para cuántas personas sirven.`,
     h1: `Freidoras de aire gran capacidad: Cocina para 4 a 8 personas en una sola tanda`,
     publishedDate: "2026-06-11",
-    updatedDate: "2026-10-27",
+    updatedDate: "2026-12-17",
     hasDisclosure: true,
     standfirst: `Comparamos las freidoras de aire de 7.6 a 10 litros disponibles hoy en Argentina, simples y de doble canasta, para que elijas según cuánta gente cocinás y cuánto espacio tenés en la mesada.`,
     quickPicks: [
       { productMlaId: "MLA42522966", label: "Mejor precio con ventana", labelColor: "green", tagline: "8.5L con ventana, más barata que la Philco y la más vendida de Novohome en control táctil" },
       { productMlaId: "MLA45520216", label: "Más potente, sin ventana", labelColor: "blue", tagline: "9L y 2kW, la más potente del segmento económico" },
-      { productMlaId: "MLA28709303", label: "Mejor doble canasta económica", labelColor: "purple", tagline: "7.6L en dos cestas al precio más accesible del segmento doble" },
+      { productMlaId: "MLA28709303", label: "Doble canasta, más historial", labelColor: "purple", tagline: "7.6L, marca con mucho más recorrido de reseñas" },
+      { productMlaId: "MLA50264682", label: "Doble canasta, mejor precio", labelColor: "purple", tagline: "9L, la más barata del segmento doble, con menos reseñas acumuladas" },
       { productMlaId: "MLA55779230", label: "Premium y máxima capacidad disponible", labelColor: "amber", tagline: "9L, mejor distribución de aire, pantalla táctil y app" },
     ],
     intro: [
@@ -12255,14 +12241,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "list", items: [
         `**Mejor precio con ventana:** [Novohome AH 802 WIX](/producto/freidora-de-aire-novohome-ah-802-wix-8-5-litros-1-7-kw-con-ventana-mla42522966) — 8.5L con ventana, más barata que la Philco y la más vendida de Novohome en control táctil.`,
         `**Más potente, sin ventana:** [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216) — 9L, 2kW, la más potente del segmento económico.`,
-        `**Mejor doble canasta económica:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L en dos cestas al precio más accesible del segmento.`,
+        `**Doble canasta, más historial:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, marca con mucho más recorrido de reseñas que la Gadnic, aunque cuesta más y tiene menos litros.`,
+        `**Doble canasta, mejor precio:** [Gadnic FREI024](https://meli.la/1SQYfqX) — 9L, la más barata del segmento doble, con bastante menos historial de reseñas.`,
         `**Premium y máxima capacidad disponible:** [Philips PHNA35100](https://meli.la/15VAU5a) — 9L, mejor distribución de aire, pantalla táctil y app (la Peabody 10L y la Suono 10L están sin stock).`,
       ] },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las freidoras de gran capacidad (7.6L en adelante) disponibles hoy en MercadoLibre Argentina, mirando volumen útil real, potencia, distribución de aire (clave en modelos grandes) y espacio que ocupan en la mesada. Los precios se revisan periódicamente.` },
 
       { type: "h2", title: `Diferencia clave: doble canasta vs doble piso` },
-      { type: "p", content: `Doble canasta (Atma, Oster, Philips): dos cestas lado a lado. Ocupan espacio horizontal. Cada una recibe aire del ventilador, pero compiten por distribución. Doble piso (Peabody): una canasta encima de otra. El aire circula de abajo hacia arriba — la inferior recibe aire mejor que la superior. Ocupa menos espacio horizontal, más vertical.` },
+      { type: "p", content: `Doble canasta (Oster, Gadnic, Philips): dos cestas lado a lado. Ocupan espacio horizontal. Cada una recibe aire del ventilador, pero compiten por distribución. Doble piso (Peabody): una canasta encima de otra. El aire circula de abajo hacia arriba — la inferior recibe aire mejor que la superior. Ocupa menos espacio horizontal, más vertical.` },
 
       { type: "h2", title: `El ranking: mejores freidoras de gran capacidad`, id: "ranking" },
 
@@ -12271,17 +12258,18 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Cuesta {{preciodif:MLA45520216:MLA42522966}} menos que la Philco y suma ventana transparente, algo que la Philco no tiene. A cambio, tiene medio litro menos de capacidad y 300 W menos de potencia. El título de la publicación promete "12 funciones"; la ficha técnica de ML solo confirma 10 — lo marcamos porque es justo el tipo de exageración que conviene chequear antes de comprar por esa cifra.` },
 
       { type: "h3", title: `2. Philco FR259PH — más potente, sin ventana` },
-      { type: "product-card", productMlaId: "MLA45520216", label: "Más potente, sin ventana", labelColor: "blue", ranking: 2, description: `9 litros, 2 kW, la más potente entre las simples económicas (la Atma FRD248AP de doble canasta declara 2,2 kW), sin ventana. {{rating:MLA45520216}} en {{reviews:MLA45520216}} calificaciones.` },
+      { type: "product-card", productMlaId: "MLA45520216", label: "Más potente, sin ventana", labelColor: "blue", ranking: 2, description: `9 litros, 2 kW, la más potente entre las simples económicas, sin ventana. {{rating:MLA45520216}} en {{reviews:MLA45520216}} calificaciones.` },
       { type: "callout", calloutVariant: "warning", calloutTitle: "La línea Atma de 8L (FR248) no tiene stock", content: `Esta guía recomendaba antes la Atma FR248AWP de 8 litros como la opción económica. Al 2026-10-27, ningún vendedor la tiene en stock en Mercado Libre Argentina (ni la blanca ni la negra FR248ABP): la publicación marca "Este producto no está disponible" sin otra variante a la que saltar. Hoy esa franja de precio la cubren la Novohome AH 802 WIX (con ventana) y esta Philco (más potencia y capacidad, sin ventana).` },
       { type: "p", content: `Máquina de trabajo: fríe bien, la cantidad es real. No tiene lujos (sin pantalla táctil sofisticada, sin ventana) pero es confiable. Una reseña reporta que a los 5 o 6 usos se le empezó a pelar la rejilla interior, un dato de durabilidad real que vale la pena saber.` },
 
-      { type: "h3", title: `3. Oster Dual DiamondForce — mejor doble canasta económica` },
-      { type: "product-card", productMlaId: "MLA28709303", label: "Doble canasta económica", labelColor: "purple", ranking: 3, description: `7.6 litros en dos canastas independientes, recubrimiento DiamondForce. {{rating:MLA28709303}} en {{reviews:MLA28709303}} calificaciones.` },
-      { type: "p", content: `Es la doble canasta más accesible del grupo. Buen candidato si querés cocinar dos cosas a la vez sin pagar lo que pide Philips o el doble piso de Peabody.` },
+      { type: "h3", title: `3. Oster Dual DiamondForce — doble canasta con más historial` },
+      { type: "product-card", productMlaId: "MLA28709303", label: "Doble canasta, más historial", labelColor: "purple", ranking: 3, description: `7.6 litros en dos canastas independientes, recubrimiento DiamondForce. {{rating:MLA28709303}} en {{reviews:MLA28709303}} calificaciones.` },
+      { type: "p", content: `Cuesta más y tiene menos litros que la Gadnic de más abajo, pero suma muchísimo más historial de reseñas. Buen candidato si preferís pagar de más por una marca más probada.` },
 
-      { type: "h3", title: `4. Atma FRD248AP — doble canasta nacional` },
-      { type: "product-card", productMlaId: "MLA40161710", label: "Doble canasta nacional", labelColor: "blue", ranking: 4, description: `8.5 litros en dos canastas de 2200W, más potencia que la Oster. {{rating:MLA40161710}} en {{reviews:MLA40161710}} calificaciones.` },
-      { type: "p", content: `Más potencia (2200W) que la Oster, y la ventaja de la red de service de Atma en todo el país. Las cestas no tienen divisores de aire independientes, así que la distribución no siempre es perfectamente pareja entre las dos.` },
+      { type: "h3", title: `4. Gadnic FREI024 — doble canasta, más litros y mejor precio` },
+      { type: "product-card", productMlaId: "MLA50264682", label: "Doble canasta, mejor precio", labelColor: "purple", ranking: 4, description: `9 litros en dos cestas de 4.5L, panel digital con 8 programas, 2000W. {{rating:MLA50264682}} en {{reviews:MLA50264682}} calificaciones.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La Atma FRD248AP ya no tiene stock", content: `Esta guía recomendaba antes la Atma FRD248AP como la doble canasta del grupo. Al 2026-12-17, ningún vendedor la tiene en stock (marca "Elige otra variante" sin ninguna opción real) y no encontramos otro vendedor con el mismo modelo. La reemplaza la Gadnic FREI024: más barata y con más litros totales (9L vs 8.5L), aunque con muchas menos reseñas acumuladas ({{reviews:MLA50264682}} contra más de 700 que tenía la Atma). La publicación de MercadoLibre no menciona una función de sincronización de final de cocción, pero el manual oficial del fabricante sí la describe para el modelo.` },
+      { type: "p", content: `Más barata que la Oster y con más capacidad total (9L contra 7.6L). Panel táctil digital con 8 programas y temperatura y tiempo independientes por cesta. La contra real es el historial: {{reviews:MLA50264682}} calificaciones es bastante menos que las de Oster o Philips.` },
 
       { type: "h3", title: `5. Suono Airfryer 10L — sin stock` },
       { type: "p", content: `10 litros, doble resistencia, 12 programas, {{rating:MLA54106293}} en {{reviews:MLA54106293}} calificaciones. Es una sola canasta grande (no doble piso), así que no tiene el problema de distribución desigual entre niveles. La contra: service técnico menos consolidado que Atma o Peabody si algo falla fuera de garantía. Está sin stock en Mercado Libre por el momento — la dejamos documentada porque suele reponerse. [Ver ficha](/producto/airfryer-suono-digital-y-doble-resistencia-12-programas-10l-negro-mla54106293) para chequear disponibilidad.` },
@@ -12303,7 +12291,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `5-6 personas moderado`,
         `Papas crujientes = alcanza más volumen`,
       ]},
-      { type: "p", content: `8.5-9 litros (Dobles Atma, Philips):` },
+      { type: "p", content: `9 litros (Dobles Gadnic, Philips):` },
       { type: "list", items: [
         `5-6 personas normales`,
         `6-7 con dos cosas (plato + guarnición)`,
@@ -12324,7 +12312,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `Altura: 32-35cm`,
         `Espacio real en mesada: bastante, como microondas grande`,
       ]},
-      { type: "p", content: `Doble canasta (Atma 8.5L, Philips 9L):` },
+      { type: "p", content: `Doble canasta (Gadnic 9L, Philips 9L):` },
       { type: "list", items: [
         `Ancho: 45-50cm (dos cestas lado a lado)`,
         `Profundidad: 32-35cm`,
@@ -12342,7 +12330,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Distribución de aire: Por qué no todas cocinan igual` },
       { type: "p", content: `Freidora de 8L simple con un ventilador calienta parejo. Freidora de 10L con un ventilador lucha porque aire tiene que llegar a más espacio.` },
       { type: "p", content: `Acá conviene mirar los números reales, porque están más cerca de lo que parece: la Philco de 9 litros declara 2 kW y la Novohome de 8,5 litros, 1.700 W. Lo que cambia la distribución es el diseño del ventilador y cuán llena esté la canasta, no esa diferencia de potencia.` },
-      { type: "p", content: `Dobles (Atma 8.5, Philips 9) tienen mejor distribución por diseño de dos cestas.` },
+      { type: "p", content: `Dobles (Gadnic 9, Philips 9) tienen mejor distribución por diseño de dos cestas.` },
       { type: "p", content: `Resultado: En papas fritas, diferencia es 1-2 minutos de cocción. No es crítico pero se nota.` },
       { type: "h2", title: `Potencia: por qué pesa menos de lo que parece` },
       { type: "p", content: `Entre las dos opciones económicas de esta comparativa hay 300 W de diferencia a favor de la Philco: 2 kW contra 1.700 W de la Novohome. En la práctica no alcanza para que notes un cambio drástico en el tiempo de cocción.` },
@@ -12369,8 +12357,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "list", items: [
         `**Presupuesto ajustado, con ventana:** [Novohome AH 802 WIX](/producto/freidora-de-aire-novohome-ah-802-wix-8-5-litros-1-7-kw-con-ventana-mla42522966) — 8.5L con ventana, más barata que la Philco.`,
         `**Presupuesto ajustado, más potencia:** [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216) — 9L, la más potente del segmento económico, sin ventana.`,
-        `**Doble canasta sin gastar de más:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — dos cestas al precio más accesible del segmento doble.`,
-        `**Versatilidad y potencia (5-6 personas):** [Atma FRD248AP](https://meli.la/2aw3uVJ) — doble canasta con 2200W y service nacional.`,
+        `**Doble canasta, la más barata y con más litros:** [Gadnic FREI024](https://meli.la/1SQYfqX) — 9L, panel digital, menos reseñas acumuladas que Oster o Philips.`,
+        `**Doble canasta de marca más probada:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, más historial de reseñas, aunque cuesta más y tiene menos capacidad que la Gadnic.`,
         `**Máxima capacidad para reuniones (6-8 personas):** [Philips PHNA35100](https://meli.la/15VAU5a) — 9L, la de mayor capacidad disponible hoy (la Peabody PE-AFDL102N y la Suono, ambas de 10L, están sin stock).`,
       ]},
 
@@ -12378,15 +12366,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Tipo`, `Ideal para`], rows: [
         [`[Novohome AH 802 WIX](/producto/freidora-de-aire-novohome-ah-802-wix-8-5-litros-1-7-kw-con-ventana-mla42522966)`, `{{precio:MLA42522966}}`, `8.5 L`, `Simple`, `Mejor precio con ventana`],
         [`[Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216)`, `{{precio:MLA45520216}}`, `9 L`, `Simple`, `Más potencia, sin ventana`],
-        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `7.6 L`, `Doble canasta`, `Doble canasta económica`],
-        [`[Atma FRD248AP](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `8.5 L`, `Doble canasta`, `Más potencia, service nacional`],
+        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `7.6 L`, `Doble canasta`, `Más historial de reseñas`],
+        [`[Gadnic FREI024](https://meli.la/1SQYfqX)`, `{{precio:MLA50264682}}`, `9 L`, `Doble canasta`, `Más barata y más litros`],
         [`[Suono Airfryer (sin stock)](/producto/airfryer-suono-digital-y-doble-resistencia-12-programas-10l-negro-mla54106293)`, `—`, `10 L`, `Canasta única`, `Máxima capacidad, cuando repongan`],
         [`[Peabody PE-AFDL102N (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `—`, `10 L`, `Doble piso`, `Máxima capacidad, cuando repongan`],
         [`[Philips PHNA35100](https://meli.la/15VAU5a)`, `{{precio:MLA55779230}}`, `9 L`, `Doble canasta`, `Premium y máxima capacidad disponible`],
       ]},
 
       { type: "h2", title: `Veredicto: cuál comprar`, id: "veredicto" },
-      { type: "verdict", content: `Si el presupuesto manda, no necesitás doble canasta y querés ver la cocción sin abrir el canasto, la [Novohome AH 802 WIX](/producto/freidora-de-aire-novohome-ah-802-wix-8-5-litros-1-7-kw-con-ventana-mla42522966). Si preferís algo más de capacidad y potencia y no te importa no tener ventana, la [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216). Si querés cocinar dos cosas a la vez sin gastar de más, la [Oster Dual DiamondForce](https://meli.la/1rwaoYB). Para reuniones o familias de 6-8, la [Philips PHNA35100](https://meli.la/15VAU5a) de 9 litros es la de mayor capacidad disponible hoy (la Peabody PE-AFDL102N y la Suono, ambas de 10L, están sin stock) y además tiene la mejor distribución de aire del grupo.` },
+      { type: "verdict", content: `Si el presupuesto manda, no necesitás doble canasta y querés ver la cocción sin abrir el canasto, la [Novohome AH 802 WIX](/producto/freidora-de-aire-novohome-ah-802-wix-8-5-litros-1-7-kw-con-ventana-mla42522966). Si preferís algo más de capacidad y potencia y no te importa no tener ventana, la [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216). Si querés doble canasta gastando lo menos posible y con más litros, la [Gadnic FREI024](https://meli.la/1SQYfqX); si preferís una marca con mucho más historial de reseñas aunque cueste más, la [Oster Dual DiamondForce](https://meli.la/1rwaoYB). Para reuniones o familias de 6-8, la [Philips PHNA35100](https://meli.la/15VAU5a) de 9 litros es la de mayor capacidad disponible hoy (la Peabody PE-AFDL102N y la Suono, ambas de 10L, están sin stock) y además tiene la mejor distribución de aire del grupo.` },
     ],
     faq: [
       {
@@ -12547,15 +12535,15 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     category: "freidoras-de-aire",
     title: `Freidora de aire doble canasta: ¿vale la pena? (2026)`,
     seoTitle: `Freidora de aire doble canasta: ¿vale la pena? (2026)`,
-    metaDescription: `Vale la pena si cocinás para 5 o más o querés dos platos a la vez; para 2-3 personas alcanza una simple. Atma, Peabody, Philips y Oster comparadas.`,
+    metaDescription: `Vale la pena si cocinás para 5 o más o querés dos platos a la vez; para 2-3 personas alcanza una simple. Gadnic, Oster, Peabody y Philips comparadas.`,
     h1: `Freidoras con doble canasta: ¿Vale la pena o es marketing?`,
     publishedDate: "2026-05-30",
-    updatedDate: "2026-12-02",
+    updatedDate: "2026-12-17",
     hasDisclosure: true,
     standfirst: `Las freidoras con doble canasta prometen cocinar dos platos a la vez. Comparamos las 3 de doble canasta lateral y la de doble piso disponibles en Argentina para que sepas si realmente la necesitás.`,
     quickPicks: [
-      { productMlaId: "MLA40161710", label: "La más elegida", labelColor: "green", tagline: "8.5L, más potencia, service en todo el país, hoy al mismo precio que la Oster" },
-      { productMlaId: "MLA28709303", label: "Si sale más barata", labelColor: "blue", tagline: "7.6L, la opción más simple cuando realmente cuesta menos que la Atma" },
+      { productMlaId: "MLA50264682", label: "La más barata y con más litros", labelColor: "green", tagline: "9L, panel digital, menos reseñas acumuladas que Oster" },
+      { productMlaId: "MLA28709303", label: "Marca con más historial", labelColor: "blue", tagline: "7.6L, más reseñas acumuladas, aunque cuesta más y tiene menos litros" },
       { productMlaId: "MLA55779230", label: "Máxima capacidad disponible", labelColor: "purple", tagline: "9L, app HomeID y canastas aptas para lavavajillas" },
     ],
     intro: [
@@ -12566,27 +12554,28 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Resumen rápido: ¿vale la pena la doble canasta?`, id: "resumen-rapido" },
       { type: "list", items: [
-        `**La más elegida:** [Atma FRD248AP](https://meli.la/2aw3uVJ) — 8.5L, más potencia, service en todo el país, hoy al mismo precio que la Oster.`,
-        `**Si sale más barata:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, la opción más simple cuando realmente cuesta menos que la Atma.`,
+        `**La más barata y con más litros:** [Gadnic FREI024](https://meli.la/1SQYfqX) — 9L, panel digital con 8 programas, bastante menos reseñas acumuladas que Oster.`,
+        `**Marca con más historial:** [Oster Dual DiamondForce](https://meli.la/1rwaoYB) — 7.6L, más de 600 reseñas, aunque cuesta más y tiene menos capacidad.`,
         `**Premium y mayor capacidad disponible:** [Philips PHNA35100](https://meli.la/15VAU5a) — 9L, app HomeID y canastas aptas para lavavajillas, aunque pide circuito de 20A (la Peabody PE-AFDL102N de 10L en doble piso está sin stock).`,
       ] },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** analizamos las freidoras de doble canasta y doble piso disponibles hoy en MercadoLibre Argentina, mirando si la distribución de aire es realmente independiente entre compartimentos o si es marketing, y comparando el costo extra contra comprar dos freidoras simples. Los precios se revisan periódicamente.` },
 
       { type: "h2", title: `Diferencia crucial: doble canasta vs doble piso` },
-      { type: "p", content: `Doble canasta (Atma, Oster, Philips): dos cestas colocadas una al lado de la otra, lateralmente. Ocupan espacio horizontal. Las tres de esta comparativa tienen control de temperatura y tiempo independiente por canasta, aunque con distinta cantidad de funciones extra arriba de eso.` },
+      { type: "p", content: `Doble canasta (Gadnic, Oster, Philips): dos cestas colocadas una al lado de la otra, lateralmente. Ocupan espacio horizontal. Las tres de esta comparativa tienen control de temperatura y tiempo independiente por canasta, aunque con distinta cantidad de funciones extra arriba de eso.` },
       { type: "p", content: `Doble piso (Peabody): una canasta encima de otra, apiladas verticalmente. Ocupa menos espacio horizontal pero más vertical. Cada piso tiene su propio control de temperatura y tiempo (modo Independiente), igual que las de doble canasta lateral.` },
       { type: "p", content: `La diferencia real entre los dos formatos es de espacio y de cómo se accede a cada compartimento, no de si podés cocinar dos cosas distintas: eso ya lo resuelven las cuatro freidoras de esta guía con control independiente por canasta o por piso.` },
 
       { type: "h2", title: `El ranking: mejores freidoras de doble canasta`, id: "ranking" },
 
-      { type: "h3", title: `1. Atma FRD248AP — la más elegida` },
-      { type: "product-card", productMlaId: "MLA40161710", label: "La más elegida", labelColor: "green", ranking: 1, description: `8.5 litros en dos cestas de 4.2L cada una, 2200W. 4.9 estrellas en {{reviews:MLA40161710}} calificaciones.` },
-      { type: "p", content: `Hoy cuesta igual o parecido a la Oster, y suma más potencia, la red de service de Atma en todo el país y dos cosas que la Oster no tiene: ventanas con luz en ambas canastas y el modo SYNC, que retrasa el arranque de la canasta más rápida para que las dos terminen juntas. El modo DUAL le da temperatura y tiempo totalmente independientes a cada cesta, igual que la Oster y la Philips. A precio parecido, da más que la Oster.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La Atma FRD248AP ya no tiene stock", content: `Hasta el 2026-12-17 esta guía recomendaba la Atma FRD248AP como "la más elegida": más potencia, red de service nacional y modo SYNC. Hoy ningún vendedor la tiene en stock (marca "Elige otra variante" sin ninguna opción real) y no encontramos otro vendedor con el mismo modelo exacto. La reemplaza la Gadnic FREI024 en el puesto de mejor precio y capacidad; no confirmamos que tenga la misma red de service nacional que Atma, aunque el manual oficial del fabricante sí describe una función de sincronización similar al modo SYNC.` },
+      { type: "h3", title: `1. Gadnic FREI024 — la más barata y con más litros` },
+      { type: "product-card", productMlaId: "MLA50264682", label: "La más barata y con más litros", labelColor: "green", ranking: 1, description: `9 litros en dos cestas de 4.5L cada una, panel digital, 2000W. {{rating:MLA50264682}} en {{reviews:MLA50264682}} calificaciones.` },
+      { type: "p", content: `Cuesta bastante menos que la Oster y tiene más litros (9L contra 7.6L). El modo DualZone le da temperatura y tiempo independientes a cada cesta, igual que la Oster y la Philips. La contra real es el historial: {{reviews:MLA50264682}} calificaciones es mucho menos que las {{reviews:MLA28709303}} de la Oster. La publicación de MercadoLibre no menciona un modo que sincronice el final de la cocción entre las dos cestas, pero el manual oficial del fabricante sí lo describe para el modelo.` },
 
-      { type: "h3", title: `2. Oster Dual DiamondForce — si sale más barata` },
-      { type: "product-card", productMlaId: "MLA28709303", label: "Si sale más barata", labelColor: "blue", ranking: 2, description: `7.6 litros en dos canastas, recubrimiento DiamondForce. 4.7 estrellas en {{reviews:MLA28709303}} calificaciones.` },
-      { type: "p", content: `Suele ser la más accesible de las cuatro, aunque hoy su precio está prácticamente empatado con el de la Atma — conviene comparar los dos antes de decidir, porque si están igualados la Atma da más por la misma plata. Potencia más baja que las demás, así que los tiempos de cocción son un poco más largos. Sí tiene temperatura y tiempo independientes por canasta (cocinás dos cosas distintas en paralelo), pero sin las funciones extra de las otras dos: no sincroniza los finales ni tiene ventanas para ver la cocción. Tiene sentido cuando realmente sale más barata.` },
+      { type: "h3", title: `2. Oster Dual DiamondForce — la marca con más historial` },
+      { type: "product-card", productMlaId: "MLA28709303", label: "Marca con más historial", labelColor: "blue", ranking: 2, description: `7.6 litros en dos canastas, recubrimiento DiamondForce. {{rating:MLA28709303}} estrellas en {{reviews:MLA28709303}} calificaciones.` },
+      { type: "p", content: `Cuesta más y tiene menos litros que la Gadnic, pero suma muchísimo más historial de reseñas (más de 600). Potencia más baja que las demás, así que los tiempos de cocción son un poco más largos. Sí tiene temperatura y tiempo independientes por canasta (cocinás dos cosas distintas en paralelo), pero sin ventanas para ver la cocción. Tiene sentido si preferís pagar de más por una marca con más trayectoria probada.` },
 
       { type: "h3", title: `3. Peabody PE-AFDL102N — máxima capacidad (sin stock)` },
       { type: "p", content: `10 litros en doble piso, la freidora que más comida lleva en Argentina, 4.9 estrellas. Está sin stock en Mercado Libre por el momento — la dejamos documentada porque suele reponerse. Tiene 3 modos: Independiente (cada piso con su propia temperatura y tiempo), Match (replica el mismo programa en los dos) y Sync (sincroniza para que terminen juntos), así que si aparece disponible, también sirve para cocinar dos platos distintos, no solo para hacer más cantidad de lo mismo. [Ver ficha](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810) para chequear disponibilidad.` },
@@ -12613,20 +12602,20 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `Presupuesto apretado`,
       ]},
       { type: "h2", title: `Comparación: ¿mejor gastar más en doble o comprar dos simples?` },
-      { type: "p", content: `Opción A: [Atma FRD248AP](https://meli.la/2aw3uVJ) doble ({{precio:MLA40161710}}). Dos cestas, un motor. Opción B: dos [Atma FR246AWP](https://meli.la/33RaeXc) simples (6L cada una).` },
-      { type: "p", content: `Con opción B, si una se daña la otra sigue andando, y cada una es una máquina completa e independiente. Con opción A, el modo DUAL ya te da temperatura y tiempo independientes por canasta, así que en resultado de cocción la diferencia es chica: la ventaja real de la opción A es una sola máquina, menos desorden y menos energía consumida — y hoy sale bastante menos que comprar dos simples.` },
+      { type: "p", content: `Opción A: una freidora de doble canasta como la Gadnic FREI024 ({{precio:MLA50264682}}), dos cestas con un solo motor. Opción B: dos freidoras simples de 6-9L cada una, separadas.` },
+      { type: "p", content: `Con opción B, si una se daña la otra sigue andando, y cada una es una máquina completa e independiente. Con opción A, el control independiente por canasta ya te da temperatura y tiempo distintos en cada una, así que en resultado de cocción la diferencia con dos simples es chica: la ventaja real de la opción A es una sola máquina, menos desorden y menos energía consumida.` },
       { type: "p", content: `¿Qué recomiendo? Depende. Si cocinás mucho y tenés espacio, dos simples te dan más litros totales y la redundancia de que si una se rompe la otra sigue andando. Si espacio y presupuesto son el límite, la doble canasta es la solución.` },
 
       { type: "h2", title: `Tabla comparativa`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Tipo`, `Capacidad`, `Ideal para`], rows: [
-        [`[Atma FRD248AP](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `Doble canasta`, `8.5 L`, `La más elegida: más potencia y service nacional`],
-        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `Doble canasta`, `7.6 L`, `La más simple, si sale más barata`],
+        [`[Gadnic FREI024](https://meli.la/1SQYfqX)`, `{{precio:MLA50264682}}`, `Doble canasta`, `9 L`, `La más barata y con más litros`],
+        [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `{{precio:MLA28709303}}`, `Doble canasta`, `7.6 L`, `Marca con más historial`],
         [`[Peabody PE-AFDL102N (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `—`, `Doble piso`, `10 L`, `Máxima capacidad, cuando repongan`],
         [`[Philips PHNA35100](https://meli.la/15VAU5a)`, `{{precio:MLA55779230}}`, `Doble canasta`, `9 L`, `RapidAir Plus, app y canastas al lavavajillas (pide 20A)`],
       ]},
 
       { type: "h2", title: `Veredicto: ¿vale la pena la doble canasta?`, id: "veredicto" },
-      { type: "verdict", content: `Vale la pena si cocinás para 5 o más personas o necesitás dos platos listos al mismo tiempo con frecuencia. Las tres de doble canasta (Oster, Atma y Philips) tienen temperatura y tiempo independientes por cesta, así que ese ya no es el criterio para elegir. La [Atma FRD248AP](https://meli.la/2aw3uVJ) es la más elegida: hoy cuesta igual que la Oster y suma potencia, service nacional y el modo SYNC; la [Oster Dual DiamondForce](https://meli.la/1rwaoYB) tiene sentido si en el momento de comprar sale realmente más barata; la [Philips PHNA35100](https://meli.la/15VAU5a) es la de mayor capacidad disponible ahora y suma app y canastas al lavavajillas, a cambio de pedir circuito de 20A (la Peabody PE-AFDL102N de 10L está sin stock). Para 2-3 personas, una freidora simple alcanza y sobra.` },
+      { type: "verdict", content: `Vale la pena si cocinás para 5 o más personas o necesitás dos platos listos al mismo tiempo con frecuencia. Las tres de doble canasta (Gadnic, Oster y Philips) tienen temperatura y tiempo independientes por cesta, así que ese ya no es el criterio para elegir. La [Gadnic FREI024](https://meli.la/1SQYfqX) es la más barata y con más litros, aunque con bastante menos historial de reseñas; la [Oster Dual DiamondForce](https://meli.la/1rwaoYB) tiene sentido si preferís una marca con mucho más recorrido aunque cueste más y tenga menos capacidad; la [Philips PHNA35100](https://meli.la/15VAU5a) es la de mayor capacidad disponible ahora y suma app y canastas al lavavajillas, a cambio de pedir circuito de 20A (la Peabody PE-AFDL102N de 10L está sin stock). Para 2-3 personas, una freidora simple alcanza y sobra.` },
       { type: "h2", title: `Alternativas: Pensar fuera de la caja` },
       { type: "p", content: `Si realmente necesitás capacidad pero no doble canasta, revisá nuestro artículo sobre [freidoras gran capacidad](/guias/freidoras-de-aire-gran-capacidad). Una Philco FR259PH de 9 litros simple a veces es mejor que una doble más cara.` },
       { type: "p", content: `Y si buscas comparar con otras opciones, revisá [mejores freidoras Argentina](/guias/mejores-freidoras-de-aire-argentina) y [Atma vs Peabody](/guias/atma-vs-peabody-freidora-de-aire).` },
@@ -12638,7 +12627,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: `¿Puedo cocinar cosas con temperaturas distintas en cada cesta?`,
-        answer: `Sí, en las cuatro de esta guía: cada canasta tiene su propio control de temperatura y tiempo (en la Atma y la Peabody se llama modo DUAL/Independiente). Lo que varía es si además suman funciones extra, como el modo SYNC de la Atma (sincroniza cuándo termina cada canasta) y los modos Match (replica el mismo programa en los dos pisos) y Sync de la Peabody, o el app y las canastas al lavavajillas de la Philips.`,
+        answer: `Sí, en las cuatro de esta guía: cada canasta tiene su propio control de temperatura y tiempo (en la Gadnic se llama DualZone, en la Peabody modo Independiente). Lo que varía es si además suman funciones extra, como los modos Match (replica el mismo programa en los dos pisos) y Sync de la Peabody, o el app y las canastas al lavavajillas de la Philips.`,
       },
       {
         question: `¿Cuánto más consume de energía una doble?`,
@@ -14124,8 +14113,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: `Las mejores freidoras de aire en Argentina [2026]`,
     directAnswer: `La mejor freidora de aire en Argentina para la mayoría es la **Atma FR246AWP de 6 litros** (alrededor de {{precio:MLA39932833:k}}): control táctil, ventana con luz, garantía local y tamaño que alcanza para una familia chica a mediana. Es el modelo que Mercado Libre marca hoy como más vendido en control táctil — la versión de 8 litros (blanca FR248AWP y negra FR248ABP) está sin stock en todo Mercado Libre desde octubre de 2026. Si priorizás cocción pareja, elegí la Ninja Crispi (la Philips HD9270 que ocupaba este lugar está sin stock); si buscás la entrada más barata a la categoría, la de 4,2 litros a precio de entrada.`,
     publishedDate: "2026-04-15",
-    updatedDate: "2026-10-27",
-    sitemapLastmod: "2026-10-27",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
     hasDisclosure: true,
     standfirst: `Comparamos los 20 modelos de freidora de aire disponibles hoy en Argentina, de Atma a Philips, para que elijas según tu presupuesto y cuántas personas cocinás.`,
     quickPicks: [
@@ -14144,7 +14133,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `La mejor freidora de aire para la mayoría de los hogares en Argentina es la Atma FR246AWP de 6 litros: la mejor relación capacidad, precio y garantía local hoy que la versión de 8 litros está sin stock. Si cocinás todos los días y el presupuesto da, la Ninja Crispi cocina más parejo (la Philips HD9270 que ocupaba este lugar está sin stock, ver nota abajo). Para familia numerosa, la Philips PHNA35100 de 9L doble canasta (la Kanji Home que ocupaba este lugar duplicó su precio en agosto, ver nota abajo). Abajo, el detalle según tu caso.` },
       { type: "list", items: [
         `Mejor relación precio/calidad para 2-4 personas: [Atma FR246AWP 6L](/guias/atma-freidoras-de-aire-review)`,
-        `Mejor opción con doble canasta: [Atma Pro Doble FRD248AP](/guias/atma-freidoras-de-aire-review) o [Philips PHNA35100](/guias/philips-freidoras-de-aire-review)`,
+        `Mejor opción con doble canasta: [Gadnic FREI024](/guias/mejores-freidoras-de-aire-doble-canasta) o [Philips PHNA35100](/guias/philips-freidoras-de-aire-review) (la Atma Pro Doble FRD248AP está sin stock)`,
         `Mejor freidora con función grill: [Atma FR901DP Grill](/guias/atma-freidoras-de-aire-review) o [Peabody PE-AFG01IX](/guias/peabody-freidoras-de-aire-review)`,
         `Mejor freidora grande (familia numerosa): [Philips PHNA35100 9L](/guias/philips-freidoras-de-aire-review) (la Suono Digital 10L está sin stock; la Kanji Home 8L ya no es la opción económica que era, ver nota abajo)`,
         `Mejor marca premium: [Ninja Crispi 5.2L](/guias/ninja-crispi-review) (la Philips HD9270 está sin stock)`,
@@ -14197,7 +14186,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Atma FR246AWP — 6 litros El modelo que Mercado Libre marca como más vendido en control táctil hoy. Pantalla digital, ventana con luz, temperatura ajustable de 75°C a 200°C. La versión de 8 litros (FR248AWP) está sin stock desde octubre de 2026. [Ver en Mercado Libre](https://meli.la/33RaeXc)` },
       { type: "p", content: `Atma Pro FR60AR — 6.5 litros Versión intermedia con acabado "Pro". Misma tecnología pero menor capacidad. Buena para hogares de 3 a 5 personas que no necesitan los 8 litros. [Ver en Mercado Libre](https://meli.la/2H5RRoD)` },
       { type: "p", content: `Atma FR901DP Grill — 6.3 litros La diferencia acá es la placa grill incluida. Podés hacer a la parrilla dentro de la freidora, lo que amplía bastante el tipo de preparaciones. El resultado en carnes y vegetales a la plancha es notablemente mejor que sin el accesorio. [Ver en Mercado Libre](https://meli.la/1gGXWsc)` },
-      { type: "p", content: `Atma Pro Doble FRD248AP — 8.5 litros (doble canasta) La más completa de Atma. Dos canastas independientes que podés controlar por separado. Cocinás proteína y guarnición al mismo tiempo, a distintas temperaturas y tiempos. Para familias grandes o para quienes cocinan varios platos a la vez, esto cambia la dinámica completamente. [Ver en Mercado Libre](https://meli.la/2aw3uVJ)` },
+      { type: "p", content: `Atma Pro Doble FRD248AP — 8.5 litros (doble canasta) La más completa de Atma. Dos canastas independientes que podés controlar por separado. **Sin stock al 2026-12-17** (ningún vendedor la tiene, no encontramos otro vendedor con el mismo modelo). Para doble canasta con stock real hoy, mirá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta). [Ver ficha](/producto/freidora-de-aire-atma-pro-doble-canasta-8-5-litros-2200w-frd248a-mla40161710) para chequear disponibilidad.` },
       { type: "p", content: `→ Análisis completo: [Freidoras de aire Atma: todos los modelos](/guias/atma-freidoras-de-aire-review)` },
       { type: "h3", title: `Peabody — 4 modelos` },
       { type: "p", content: `Peabody tiene presencia fuerte en el mercado argentino de electrodomésticos. Sus freidoras tienen diseños más modernos que las Atma y algunos modelos con características que pocas marcas ofrecen a ese precio.` },
@@ -14215,7 +14204,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `[Philips HD9270 Essential](/producto/freidora-de-aire-6-2-litros-philips-essential-hd927091-negro-mla19630911) — 6.2 litros **Sin stock, verificado el 31/08:** todas las publicaciones de este modelo en MercadoLibre muestran "última unidad" con el botón de compra deshabilitado, en cualquier vendedor. Fue durante mucho tiempo el modelo Philips de entrada equilibrada; hoy, si querés Philips sin pagar el tope de la línea, la opción disponible es la PHNA23100.` },
       { type: "p", content: `→ Análisis completo: [Freidoras de aire Philips: todos los modelos](/guias/philips-freidoras-de-aire-review)` },
       { type: "h3", title: `Oster — 2 modelos` },
-      { type: "p", content: `Oster Dual 7.6L DiamondForce Doble canasta con recubrimiento DiamondForce (más resistente que el antiadherente estándar, según la marca). 7.6 litros totales. Buen candidato para quienes quieren doble canasta a un precio menor que el de Philips o Atma Pro. [Ver en Mercado Libre](https://meli.la/1rwaoYB)` },
+      { type: "p", content: `Oster Dual 7.6L DiamondForce Doble canasta con recubrimiento DiamondForce (más resistente que el antiadherente estándar, según la marca). 7.6 litros totales. Buen candidato para quienes quieren doble canasta a un precio menor que el de Philips, aunque hoy la Gadnic FREI024 cuesta menos todavía. [Ver en Mercado Libre](https://meli.la/1rwaoYB)` },
       { type: "p", content: `Oster Digital con Ventana — 4 litros Ventana en la puerta para ver la cocción sin interrumpirla. Formato compacto de 4 litros, pantalla digital, para 2 a 3 personas. La ventana no es un gimmick en este caso: ayuda a no sobrecocinar, especialmente con preparaciones cortas. [Ver en Mercado Libre](https://meli.la/1s4Hmke)` },
       { type: "p", content: `→ Análisis completo: [Freidoras de aire Oster: review](/guias/oster-freidoras-de-aire-review)` },
       { type: "h3", title: `Ninja Crispi — 5.2 litros` },
@@ -14239,7 +14228,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         [`[Atma FR246AWP](https://meli.la/33RaeXc)`, `6 L`, `1.750W`, `Digital, ventana`, `3-4`, `$`],
         [`[Atma Pro FR60AR](https://meli.la/2H5RRoD)`, `6.5 L`, `~1.500W`, `Digital`, `3-5`, `$`],
         [`[Atma FR901DP Grill](https://meli.la/1gGXWsc)`, `6.3 L`, `~1.500W`, `Digital + Grill`, `3-5`, `$$`],
-        [`[Atma Pro Doble FRD248AP](https://meli.la/2aw3uVJ)`, `8.5 L (doble)`, `~2.000W`, `Digital doble canasta`, `4-6`, `$$`],
+        [`[Atma Pro Doble FRD248AP (sin stock)](/producto/freidora-de-aire-atma-pro-doble-canasta-8-5-litros-2200w-frd248a-mla40161710)`, `8.5 L (doble)`, `~2.000W`, `Digital doble canasta`, `4-6`, `$$`],
         [`[Peabody PE-AFD650N](https://meli.la/2zaHWZ2)`, `6.5 L`, `1.400W`, `Digital`, `3-5`, `$`],
         [`[Peabody PE-AFD720N](https://meli.la/1tZqZqD)`, `7.2 L`, `1.500W`, `Digital + Visor 360°`, `4-6`, `$$`],
         [`[Peabody PE-AFDL102N (sin stock)](/producto/freidora-doble-piso-pe-afdl102n-capacidad-10-l-peabody-negro-mla53776810)`, `10 L (doble piso)`, `2.000W`, `Digital doble nivel`, `5-7`, `$$$`],
@@ -14313,7 +14302,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { label: `Freidoras Atma: análisis de los 4 modelos`, href: "/guias/atma-freidoras-de-aire-review" },
       { label: `Freidoras Peabody: análisis de los 4 modelos`, href: "/guias/peabody-freidoras-de-aire-review" },
       { label: `Freidoras Philips: análisis de los 5 modelos`, href: "/guias/philips-freidoras-de-aire-review" },
-      { label: `Oster Dual vs Atma Pro Doble: comparativa de doble canasta`, href: "/guias/mejores-freidoras-de-aire-doble-canasta" },
+      { label: `Oster Dual vs Gadnic FREI024: comparativa de doble canasta`, href: "/guias/mejores-freidoras-de-aire-doble-canasta" },
       { label: `Atma Grill vs Peabody Grill: cuál conviene`, href: "/guias/freidoras-de-aire-con-grill-argentina" },
       { label: `Las mejores freidoras de aire económicas en Argentina`, href: "/guias/mejores-freidoras-de-aire-economicas-argentina" },
       { label: `Freidoras de gran capacidad (8L, 9L y 10L): comparativa`, href: "/guias/freidoras-de-aire-gran-capacidad" },
@@ -14332,20 +14321,19 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     seoTitle: `Freidoras de aire Atma: los 3 modelos más vendidos (2026)`,
     metaDescription: `Review completa de las freidoras de aire Atma: FR246AWP 6L con ventana, Grill 6.3L y doble canasta. Cuál comprar según tu hogar. Argentina 2026.`,
     h1: `Freidoras de aire Atma: análisis de los modelos vigentes en Argentina`,
-    directAnswer: `Las freidoras de aire Atma tienen buenas opiniones: los modelos que se consiguen hoy están en **4.8 o 4.9 estrellas**, y entre todos suman más de 15.000 calificaciones en MercadoLibre. Un cambio importante: al 2026-10-27, **ningún vendedor tiene en stock en Mercado Libre Argentina la línea FR248 de 8 litros** (ni la blanca FR248AWP ni la negra FR248ABP, verificado en vivo, "Este producto no está disponible" sin otra variante a la que saltar). Mercado Libre le asigna hoy la insignia de más vendida en control táctil a la **[Atma FR246AWP de 6 litros](/producto/freidora-de-aire-atma-fr246awp-6-litros-1-75-kw-blanca-con-ventana-mla39932833)**, con {{reviews:MLA39932833}} opiniones y {{rating:MLA39932833}} estrellas, a {{precio:MLA39932833}}: es prácticamente la misma máquina que la de 8 litros (mismo motor de 1,75 kW, misma ventana transparente), en un cuerpo más chico. Para más litros hay que pasar a la doble canasta FRD248AP. Una contra a tener en cuenta: son ruidosas, sobre todo la doble canasta. Atma cumple, pero no es de las marcas silenciosas.`,
+    directAnswer: `Las freidoras de aire Atma tienen buenas opiniones: los modelos que se consiguen hoy están en **4.8 o 4.9 estrellas**, y entre todos suman más de 15.000 calificaciones en MercadoLibre. Dos cambios importantes: al 2026-10-27, **ningún vendedor tiene en stock en Mercado Libre Argentina la línea FR248 de 8 litros** (ni la blanca FR248AWP ni la negra FR248ABP); y al 2026-12-17, **tampoco la doble canasta FRD248AP de 8.5 litros** tiene stock, y no encontramos otro vendedor con el mismo modelo exacto. Mercado Libre le asigna hoy la insignia de más vendida en control táctil a la **[Atma FR246AWP de 6 litros](/producto/freidora-de-aire-atma-fr246awp-6-litros-1-75-kw-blanca-con-ventana-mla39932833)**, con {{reviews:MLA39932833}} opiniones y {{rating:MLA39932833}} estrellas, a {{precio:MLA39932833}}: es prácticamente la misma máquina que la de 8 litros (mismo motor de 1,75 kW, misma ventana transparente), en un cuerpo más chico. Para doble canasta con stock real hoy, hay que mirar otras marcas. Una contra a tener en cuenta: son ruidosas, sobre todo la doble canasta. Atma cumple, pero no es de las marcas silenciosas.`,
     publishedDate: "2026-04-18",
-    updatedDate: "2026-10-27",
-    sitemapLastmod: "2026-10-30",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
     hasDisclosure: true,
     standfirst: `Comparamos los modelos de Atma disponibles hoy en Argentina: capacidad, consumo y para quién sirve cada uno, según precio, presupuesto y espacio en la mesada.`,
     quickPicks: [
       { productMlaId: "MLA39932833", label: "Nuestra elección", labelColor: "green", tagline: "6L con ventana, la más vendida de la marca" },
       { productMlaId: "MLA37004216", label: "Con grill", labelColor: "amber", tagline: "6.3L, freidora y grill en uno" },
-      { productMlaId: "MLA40161710", label: "Familias grandes", labelColor: "purple", tagline: "8.5L en doble canasta" },
     ],
     intro: [
       `Atma es de esas marcas que están en casi toda cocina argentina. Llevan décadas haciendo electrodomésticos que aguantan, y sus freidoras de aire no son la excepción. En este artículo te cuento qué ofrece cada modelo, dónde andan bien y dónde te pegan con el pualá, así decidís según tu presupuesto y necesidades.`,
-      `Los modelos que vas a encontrar en Mercado Libre son bastante variados: desde la clásica de 6 litros con ventana hasta la doble canasta profesional. No es lo mismo freír para dos que para una familia grande, así que vamos a verlo todo.`,
+      `Los modelos de Atma son bastante variados: desde la clásica de 6 litros con ventana hasta la doble canasta profesional (hoy sin stock). No es lo mismo freír para dos que para una familia grande, así que vamos a verlo todo.`,
     ],
     sections: [
       { type: "image", src: "/images/freidoras/atma-fr248abp-8l.webp", alt: `Freidoras de aire Atma - los modelos disponibles en Argentina` },
@@ -14367,7 +14355,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Lo que muchos no dicen es que la zona de grill funciona mejor con cosas que sueltan poca grasa. Si querés asado de tira todos los días, este no es tu aliado. Pero para una milanesa, un corambre, un bife de chorizo de vez en cuando, la rompe.` },
       { type: "p", content: `Mejor para: Quien quiere algo versátil, no tiene mucho espacio, le atrae la idea de freír y hacer a la parrilla en el mismo equipo.` },
       { type: "h2", title: `Atma Pro Doble FRD248AP 8.5L: para quien cocina de verdad` },
-      { type: "product-card", productMlaId: "MLA40161710", label: "Familias grandes", labelColor: "purple", ranking: 3, description: `8.5 litros en dos canastas independientes, 2200W. 4.9 estrellas en 743 calificaciones.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Sin stock al 2026-12-17", content: `Ningún vendedor tiene hoy la FRD248AP en stock en Mercado Libre Argentina (marca "Elige otra variante" sin ninguna opción real), y no encontramos otro vendedor con el mismo modelo exacto. Dejamos la descripción documentada para cuando vuelva a reponerse; para doble canasta con stock real hoy, mirá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta).` },
       { type: "p", content: `Este es el heavy. Doble canasta, 8.5 litros de capacidad total, consumo importante.` },
       { type: "p", content: `La verdadera ventaja es que podés cocinar dos cosas a la vez con temperaturas diferentes. Freidora en una, papas en la otra. Tomates rellenos en una canasta a 180 grados, empanadas en la otra a 200. Sin esperar.` },
       { type: "p", content: `El tamaño es considerable. Es casi como tener dos freidoras normales pegadas. Si tu cocina es chica, esto no entra o entra con los santos en la procesión. Pero si tenés espacio, el retorno es enorme en tiempo de cocción.` },
@@ -14380,14 +14368,13 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Ideal para`], rows: [
         [`[FR246AWP](https://meli.la/33RaeXc)`, `{{precio:MLA39932833}}`, `6L`, `Con ventana, parejas y hogares chicos`],
         [`[FR901DP](https://meli.la/1gGXWsc)`, `{{precio:MLA37004216}}`, `6.3L + grill`, `Versátiles, sin mucho espacio`],
-        [`[FRD248AP Doble](https://meli.la/2aw3uVJ)`, `{{precio:MLA40161710}}`, `8.5L (2 canastas)`, `Familias grandes, negocios`],
+        [`[FRD248AP Doble (sin stock)](/producto/freidora-de-aire-atma-pro-doble-canasta-8-5-litros-2200w-frd248a-mla40161710)`, `—`, `8.5L (2 canastas)`, `Familias grandes, cuando repongan`],
       ]},
       { type: "h2", title: `Dónde comprar y ofertas actuales` },
-      { type: "p", content: `Todos estos modelos los encontrás en Mercado Libre con envío rápido y garantía del vendedor. Los precios varían bastante según épocas, así que te dejo los enlaces actualizados:` },
+      { type: "p", content: `Estos modelos los encontrás en Mercado Libre con envío rápido y garantía del vendedor. Los precios varían bastante según épocas, así que te dejo los enlaces actualizados:` },
       { type: "list", items: [
         `[Atma FR246AWP 6L con ventana en Mercado Libre](https://meli.la/33RaeXc)`,
         `[Atma FR901DP Grill 6.3L en Mercado Libre](https://meli.la/1gGXWsc)`,
-        `[Atma Pro Doble FRD248AP 8.5L en Mercado Libre](https://meli.la/2aw3uVJ)`,
       ]},
       { type: "p", content: `Generalmente en [Black Friday](/guias/hogar/black-friday-cybermonday-argentina) y a fin de año hay descuentos interesantes. Si no te apura, es buen momento para esperar.` },
       { type: "h2", title: `Pros y contras generales de las freidoras Atma` },
@@ -14407,7 +14394,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `Algunos accesorios que prometen no funcionan tan bien como lo publicitado`,
       ]},
       { type: "h2", title: `Veredicto: cuál elegir`, id: "veredicto" },
-      { type: "verdict", content: `Si tenés presupuesto ajustado y querés algo que funcione, la [FR246AWP](https://meli.la/33RaeXc) es la opción obvia, y hoy es el modelo que Mercado Libre marca como más vendido en control táctil. Si cocinás para muchos y tenés dónde ponerla, la [FRD248AP doble canasta](https://meli.la/2aw3uVJ) te ahorra un montón de tiempo. El [grill FR901DP](https://meli.la/1gGXWsc) es más para experimentar que para necesidad real, pero si te atrae la idea, dale. Cualquiera que elijas va a durar: Atma no es lo más moderno del mercado, pero es confiable. Si priorizás más capacidad en una sola canasta por sobre la marca, la [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216) de 9 litros rinde más que cualquier Atma de esta lista.` },
+      { type: "verdict", content: `Si tenés presupuesto ajustado y querés algo que funcione, la [FR246AWP](https://meli.la/33RaeXc) es la opción obvia, y hoy es el modelo que Mercado Libre marca como más vendido en control táctil. El [grill FR901DP](https://meli.la/1gGXWsc) es más para experimentar que para necesidad real, pero si te atrae la idea, dale. La doble canasta FRD248AP sigue sin stock al 2026-12-17; para doble canasta con stock real hoy, mirá nuestra [comparativa de freidoras de doble canasta](/guias/mejores-freidoras-de-aire-doble-canasta). Cualquiera que elijas va a durar: Atma no es lo más moderno del mercado, pero es confiable. Si priorizás más capacidad en una sola canasta por sobre la marca, la [Philco FR259PH](/producto/freidora-de-aire-philco-fr259ph-9-litros-2-kw-mla45520216) de 9 litros rinde más que cualquier Atma de esta lista.` },
     ],
     faq: [
       {
@@ -15042,7 +15029,6 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     standfirst: `Comparamos los 5 modelos Philips disponibles en Argentina: tecnología Rapid Air, capacidad y precio, para que sepas exactamente qué estás pagando.`,
     quickPicks: [
       { productMlaId: "MLA61393261", label: "La opción compacta", labelColor: "blue", tagline: "4.2L, para 1-3 personas" },
-      { productMlaId: "MLA19630913", label: "Wi-Fi y Alexa", labelColor: "green", tagline: "6.2L, la única del catálogo con control por app y voz" },
       { productMlaId: "MLA55779230", label: "Doble canasta + Sync", labelColor: "amber", tagline: "9L, la máxima capacidad de la línea" },
     ],
     intro: [
@@ -15062,24 +15048,22 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Lo que ves es un diseño funcional sin pretensiones. La temperatura llega hasta 200°C, tiene temporizador de 30 minutos y funciona con una única canasta. Si vivís solo o en pareja, este es tu modelo. No vas a cocinar un asado de papas para una cena con amigos, pero para el día a día funciona bien.` },
       { type: "h3", title: `Philips HD9270 Essential 6.2L: el balance más popular (sin stock)` },
       { type: "callout", calloutVariant: "note", calloutTitle: "Sin stock en toda MercadoLibre, verificado el 31/08", content: `Fue el modelo que más se veía en cocinas argentinas: 6.2 litros con Rapid Air y controles táctiles, el equilibrio entre precio y capacidad para 4 personas. Hoy todas las publicaciones de este modelo (nuevas y usadas, de cualquier vendedor) muestran "última unidad" con el botón de compra deshabilitado — no es un vendedor puntual, el modelo está agotado en toda la góndola. Queda descripto acá como referencia; la [PHNA23100](https://meli.la/2LJBpLs) tiene la misma capacidad de 6.2L si buscás algo parecido.` },
-      { type: "h3", title: `Philips HD9280/90 Essential XL: la única con Wi-Fi y Alexa` },
-      { type: "product-card", productMlaId: "MLA19630913", label: "Wi-Fi y Alexa", labelColor: "green", ranking: 2, description: `6.2 litros con conectividad Wi-Fi confirmada: controlás la cocción desde la app NutriU y es la única freidora del catálogo compatible con Amazon Alexa. 2000W, 7 presets con nombre y {{reviews:MLA19630913}} calificaciones.` },
-      { type: "p", content: `El HD9280/90 tiene la misma capacidad que la PHNA23100 (6.2 litros), pero su diferencial no es el tamaño, es la conectividad: desde la app NutriU podés elegir una receta, enviarla a la freidora y monitorear la cocción desde el sofá, con alerta cuando termina. Es también la única freidora de este catálogo con control por voz vía Amazon Alexa.` },
-      { type: "p", content: `A cambio, tiene el rango de temperatura más estrecho de la línea (150°C a 200°C, no apta para deshidratar) y mantiene caliente como máximo 30 minutos. Si no usás el ecosistema Wi-Fi/Alexa, la PHNA23100 te da la misma capacidad a bastante menos precio.` },
+      { type: "h3", title: `Philips HD9280/90 Essential XL: la única con Wi-Fi y Alexa (sin stock)` },
+      { type: "callout", calloutVariant: "note", calloutTitle: "Sin stock, verificado el 17/12", content: `Era la única freidora del catálogo con conectividad Wi-Fi confirmada y control por voz vía Amazon Alexa (misma capacidad que la PHNA23100, 6.2 litros, pero con el diferencial de la app NutriU). Hoy la publicación muestra "Elige otra variante" sin botón de compra en ningún vendedor. No encontramos otro Philips con Wi-Fi/Alexa que la reemplace: si ese ecosistema no es un requisito para vos, la [PHNA23100](https://meli.la/2LJBpLs) da la misma capacidad de 6.2L con stock. Queda [la ficha](/producto/airfryer-hd9280-90-essential-xl-color-negro-philips-mla19630913) como referencia por si repone.` },
       { type: "h3", title: `Philips PHNA23100 13-en-1 6.2L: la que promete más` },
-      { type: "product-card", productMlaId: "MLA53675940", label: "13 funciones preestablecidas", labelColor: "amber", ranking: 3, description: `6.2 litros con 13 programas preconfigurados (papas, pollo, pescado, deshidratar, postres, etc.). La versatilidad es real, no solo marketing — las temperaturas bajas para deshidratar funcionan bien con frutas y verduras.` },
+      { type: "product-card", productMlaId: "MLA53675940", label: "13 funciones preestablecidas", labelColor: "amber", ranking: 2, description: `6.2 litros con 13 programas preconfigurados (papas, pollo, pescado, deshidratar, postres, etc.). La versatilidad es real, no solo marketing — las temperaturas bajas para deshidratar funcionan bien con frutas y verduras.` },
       { type: "p", content: `Este modelo en particular tiene 13 funciones de cocción preestablecidas: papas, pollo, pescado, vegetales, carnes, postres, etc. El tamaño es de 6.2 litros pero la forma es diferente porque Philips lo diseñó para permitir varios tipos de cocinado sin necesidad de ajustar manualmente.` },
       { type: "p", content: `La verdad sobre estas funciones preestablecidas es que muchas veces es marketing. Salvo que seas alguien que realmente no sabe cocinar, vas a terminar ajustando temperatura y tiempo igual. Pero si querés apoyo y guía, las funciones están ahí. La capacidad sigue siendo 6.2 litros, la misma que tenía la HD9270, solo que distribuido diferente.` },
       { type: "h3", title: `Philips PHNA35100 Doble Canasta 9L: la cañera` },
-      { type: "product-card", productMlaId: "MLA55779230", label: "Doble canasta + Sync", labelColor: "amber", ranking: 4, description: `El máximo del catálogo Philips: 9 litros totales en dos compartimentos independientes con función Sync para terminar ambas preparaciones al mismo tiempo. Para asado, familia grande o quienes reciben gente seguido.` },
+      { type: "product-card", productMlaId: "MLA55779230", label: "Doble canasta + Sync", labelColor: "amber", ranking: 3, description: `El máximo del catálogo Philips: 9 litros totales en dos compartimentos independientes con función Sync para terminar ambas preparaciones al mismo tiempo. Para asado, familia grande o quienes reciben gente seguido.` },
       { type: "p", content: `Este es el modelo que te da el máximo de capacidad en la línea Philips. Doble canasta de 9 litros totales, lo que te permite cocinar para un asado tranquilamente. Dos compartimentos independientes significa que cocinas papas en uno y milanesas en el otro al mismo tiempo, cada una a su propia temperatura si querés.` },
-      { type: "p", content: `La doble canasta tiene un precio mayor que la PHNA23100 o la NA120/00, y ocupa bastante espacio, pero cambia el juego si la familia es grande o si recibís gente frecuentemente. La tecnología Rapid Air sigue siendo la que mueve el aire caliente uniformemente en ambas secciones. Este modelo tiene la mayor capacidad de la línea (9 litros totales), aunque no es la más cara: eso hoy es el HD9280/90 por su Wi-Fi y Alexa.` },
+      { type: "p", content: `La doble canasta ocupa bastante espacio en la mesada, pero cambia el juego si la familia es grande o si recibís gente frecuentemente. La tecnología Rapid Air sigue siendo la que mueve el aire caliente uniformemente en ambas secciones. Este modelo tiene la mayor capacidad de la línea (9 litros totales) y, pese a eso, es el más barato de los que siguen con stock: la PHNA23100 cuesta bastante más.` },
       { type: "h2", title: `Comparativa rápida de los 5 modelos Philips`, id: "tabla-comparativa" },
       { type: "p", content: `Si querés decidir de un vistazo, esta tabla resume precio, capacidad y panel de cada modelo.` },
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Ideal para`], rows: [
         [`[Philips NA120/00](https://meli.la/2gU6JZ1)`, `{{precio:MLA61393261}}`, `4.2 L`, `Solo o pareja`],
         [`[Philips HD9270 Essential (sin stock)](/producto/freidora-de-aire-6-2-litros-philips-essential-hd927091-negro-mla19630911)`, `—`, `6.2 L`, `Familia de 4 (el balance, hoy sin stock)`],
-        [`[Philips HD9280/90 Essential XL](https://meli.la/15xe1UZ)`, `{{precio:MLA19630913}}`, `6.2 L`, `Wi-Fi y Amazon Alexa`],
+        [`[Philips HD9280/90 Essential XL (sin stock)](/producto/airfryer-hd9280-90-essential-xl-color-negro-philips-mla19630913)`, `—`, `6.2 L`, `Wi-Fi y Alexa, hoy sin stock`],
         [`[Philips PHNA23100 13-en-1](https://meli.la/2LJBpLs)`, `{{precio:MLA53675940}}`, `6.2 L`, `Quien quiere programas listos`],
         [`[Philips PHNA35100 Doble](https://meli.la/15VAU5a)`, `{{precio:MLA55779230}}`, `9 L (2 canastas)`, `Familia grande, asado`],
       ]},
@@ -19133,24 +19117,24 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     silo: "hogar",
     title: "Lavarropas de carga frontal o superior: cuál conviene según cómo lavás",
     seoTitle: "Lavarropas carga frontal o superior: cuál conviene (2026)",
-    metaDescription: "Qué cambia de verdad entre carga frontal y superior: revoluciones, capacidad por peso, espacio y precio, con los modelos que se venden hoy en Argentina.",
+    metaDescription: "Qué cambia de verdad entre carga frontal y superior: revoluciones, capacidad por peso, espacio y precio, con modelos reales verificados en Argentina.",
     h1: "Lavarropas de carga frontal o superior: qué cambia de verdad y cuál te conviene (2026)",
-    directAnswer: `Lo que más se nota al usarlo son las **revoluciones de centrifugado**, porque deciden cuán mojada sale la ropa. Pero ojo con la conclusión fácil: **el formato no predice las revoluciones**. En esta comparativa el de carga superior declara 740 rpm y hay un frontal que declara 600, o sea menos. El rango de los frontales va de 600 a 1.400 y el superior cae adentro de ese rango. Elegí por el número, no por la puerta. Lo que sí define el formato es otra cosa: el superior es el de **mayor capacidad del grupo con 10 kg** y no es el más caro, y el frontal es el único que se empotra bajo la mesada.`,
+    directAnswer: `Lo que más se nota al usarlo son las **revoluciones de centrifugado**, porque deciden cuán mojada sale la ropa. Pero ojo con la conclusión fácil: **el formato no predice las revoluciones**. En esta comparativa el de carga superior declara 740 rpm y hay un frontal que declara 600, o sea menos. El rango de los frontales va de 600 a 1.400 y el superior cae adentro de ese rango. Elegí por el número, no por la puerta. Lo que sí define el formato es otra cosa: el superior es el de **mayor capacidad del grupo con 10 kg** y no era el más caro, y el frontal es el único que se empotra bajo la mesada. El modelo de carga superior que seguimos está sin stock hoy (ver detalle más abajo).`,
     publishedDate: "2026-08-20",
-    updatedDate: "2026-11-11",
-    sitemapLastmod: "2026-11-11",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
     hasDisclosure: true,
-    standfirst: `Revoluciones, capacidad, espacio y precio comparados sobre los cinco lavarropas que seguimos con precio verificado en Mercado Libre Argentina.`,
+    standfirst: `Revoluciones, capacidad, espacio y precio comparados sobre cinco lavarropas verificados en Mercado Libre Argentina.`,
     quickPicks: [
-      { productMlaId: "MLA36014732", label: "El único de carga superior", labelColor: "green", tagline: "Whirlpool WWI16CS: 10 kg, la mayor capacidad de la comparativa, con 740 rpm." },
       { productMlaId: "MLA20798476", label: "El de centrifugado más alto", labelColor: "blue", tagline: "Samsung Serie 4 WW70AA46BX: 7 kg y 1.400 rpm, el centrifugado más rápido del grupo." },
       { productMlaId: "MLA6348146", label: "El más accesible", labelColor: "purple", tagline: "Drean Next 6.06 Eco: 6 kg, la menor capacidad del grupo y también el precio más bajo." },
     ],
     intro: [
       `La discusión suele plantearse como una cuestión de gusto o de costumbre, y en realidad hay dos o tres números que deciden casi todo. El más importante ni siquiera aparece en la publicidad.`,
-      `Comparamos los cinco lavarropas que seguimos con precio verificado, cuatro de carga frontal y uno de carga superior, para ver dónde está la diferencia real y para quién conviene cada formato.`,
+      `Comparamos cinco lavarropas con precio verificado, cuatro de carga frontal y uno de carga superior (hoy sin stock, ver más abajo), para ver dónde está la diferencia real y para quién conviene cada formato.`,
     ],
     sections: [
+      { type: "callout", calloutVariant: "warning", calloutTitle: "El de carga superior está sin stock al 2026-12-17", content: `El Whirlpool WWI16CS, el único modelo de carga superior de esta comparativa, está sin stock. Buscamos un reemplazo: encontramos varias publicaciones del modelo sucesor Whirlpool WWI16BS, una excluida del Programa de Afiliados y las demás con comisión activa, pero todas muestran "última unidad", vendedores chicos y precios entre 12% y 37% más caros que el original — ninguna es un reemplazo estable. Dejamos sus números reales (740 rpm, 10 kg) como referencia de formato, no como recomendación de compra.` },
       { type: "h2", title: `Las revoluciones deciden, pero no las decide el formato`, id: "revoluciones" },
       { type: "p", content: `El centrifugado es lo último que hace el lavarropas y determina **cuánta agua le queda a la ropa cuando la sacás**. Se mide en revoluciones por minuto, y es el dato que más te va a cambiar el día a día.` },
       { type: "p", content: `Acá viene lo que contradice el sentido común. En esta comparativa el de carga superior declara **740 rpm**, el frontal más rápido llega a **1.400**, y el frontal más lento se queda en **600**. O sea que **el superior centrifuga más que uno de los frontales**: no hay una línea que separe los formatos, el superior cae dentro del rango de los frontales.
@@ -19158,12 +19142,11 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar de estar lista en unas horas a necesitar todo el día. Pero esa diferencia está **entre modelos, no entre formatos**.` },
       { type: "callout", calloutVariant: "tip", calloutTitle: "El criterio corto", content: `**Si colgás afuera y tenés sol, las revoluciones importan poco.** Si secás adentro, en un lavadero sin ventilación o en invierno, son lo que más te va a cambiar la vida. Pero no busques la respuesta en el formato: **buscá el número de rpm en la ficha**, porque hay frontales de 600 y superiores de 740.` },
       { type: "h2", title: `Dónde gana el de carga superior`, id: "donde-gana-superior" },
-      { type: "product-card", productMlaId: "MLA36014732", label: "El único de carga superior", labelColor: "amber", ranking: 1, description: "Whirlpool WWI16CS: 10 kg, la mayor capacidad de la comparativa, con 740 rpm. {{rating:MLA36014732}} en {{reviews:MLA36014732}} opiniones. Cuesta {{precio:MLA36014732}}." },
-      { type: "p", content: `Acá está su argumento: **es el que más ropa entra y no es el más caro del grupo**. Contra el Samsung Serie 4, que es frontal y de 7 kg, tiene tres kilos más de capacidad y sale {{preciodif:MLA36014732:MLA20798476}} menos.` },
+      { type: "p", content: `El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) (sin stock, ver arriba) era el único de carga superior de esta comparativa. Cuando tenía stock, acá estaba su argumento: **es el que más ropa entra y no era el más caro del grupo**. Contra el Samsung Serie 4, que es frontal y de 7 kg, tenía tres kilos más de capacidad por un precio similar.` },
       { type: "p", content: `Sumale dos ventajas prácticas que no se ven en la ficha: **cargás sin agacharte**, que si tenés problemas de espalda o rodillas no es un detalle menor, y **podés abrir para sumar una prenda olvidada** con el ciclo empezado, algo que en un frontal con el tambor lleno de agua no siempre se puede.` },
       { type: "h2", title: `Dónde gana el frontal`, id: "donde-gana-frontal" },
-      { type: "product-card", productMlaId: "MLA20798476", label: "El de centrifugado más alto", labelColor: "green", ranking: 2, description: "Samsung Serie 4 WW70AA46BX: 7 kg y 1.400 rpm, el centrifugado más rápido del grupo. {{rating:MLA20798476}} en {{reviews:MLA20798476}} opiniones." },
-      { type: "product-card", productMlaId: "MLA6348146", label: "El más accesible", labelColor: "blue", ranking: 3, description: "Drean Next 6.06 Eco: 6 kg, la menor capacidad del grupo y también el precio más bajo, a {{precio:MLA6348146}}. {{rating:MLA6348146}} en {{reviews:MLA6348146}} opiniones." },
+      { type: "product-card", productMlaId: "MLA20798476", label: "El de centrifugado más alto", labelColor: "green", ranking: 1, description: "Samsung Serie 4 WW70AA46BX: 7 kg y 1.400 rpm, el centrifugado más rápido del grupo. {{rating:MLA20798476}} en {{reviews:MLA20798476}} opiniones." },
+      { type: "product-card", productMlaId: "MLA6348146", label: "El más accesible", labelColor: "blue", ranking: 2, description: "Drean Next 6.06 Eco: 6 kg, la menor capacidad del grupo y también el precio más bajo, a {{precio:MLA6348146}}. {{rating:MLA6348146}} en {{reviews:MLA6348146}} opiniones." },
       { type: "p", content: `El frontal gana en dos cosas que sí son del formato: **se puede empotrar bajo la mesada** porque la tapa es frontal y no de arriba, y suele traer más programas y motor inverter en la misma franja de precio. Lo que **no** es una ventaja del formato es el secado: el frontal más rápido de acá llega a 1.400 rpm, pero el más lento se queda en 600, por debajo del superior.` },
       { type: "p", content: `La contra real es el espacio de apertura: la puerta abre hacia afuera y necesita medio metro libre por delante. En un lavadero angosto eso decide la compra más que cualquier spec.` },
       { type: "h2", title: `Qué se vende de verdad en Argentina`, id: "que-se-vende" },
@@ -19171,7 +19154,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo que sí notamos es que **los de carga superior del listado se concentran en capacidades chicas**, entre 4 y 6,5 kg, mientras los frontales cubren de 6 a 12 kg con inverter. El Whirlpool de 10 kg que comparamos es la excepción, no la regla del formato.` },
       { type: "h2", title: `Entonces, ¿cuál comprar?`, id: "cual-comprar" },
       { type: "list", boxed: true, items: [
-        `**Colgás afuera y sos familia grande:** carga superior. Más kilos por peso gastado y las revoluciones bajas no te afectan.`,
+        `**Colgás afuera y sos familia grande:** carga superior da más kilos por peso gastado y las revoluciones bajas no te afectan, aunque el modelo que seguimos está sin stock hoy (ver arriba).`,
         `**Secás adentro o el lavadero es húmedo:** mirá las revoluciones antes que el formato y antes que la marca. Buscá 1.000 rpm o más, sea frontal o superior.`,
         `**El lavarropas va bajo la mesada:** frontal, es el único que se empotra.`,
         `**Te cuesta agacharte:** carga superior, por la altura de carga.`,
@@ -19181,7 +19164,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** las revoluciones, la capacidad y el formato de carga salen de la ficha técnica de cada publicación de Mercado Libre, no de la descripción del vendedor. Los precios se verifican solos contra ML. El reparto entre frontales y superiores sale de contar los veinte más vendidos de la categoría el 2026-08-20. Una salvedad de honestidad: **seguimos cuatro frontales y un solo modelo de carga superior**, así que cuando decimos "el de carga superior de esta comparativa" hablamos de ese equipo, no del formato entero.` },
     ],
     faq: [
-      { question: "¿Cuál es mejor, un lavarropas de carga frontal o de carga superior?", answer: "Depende de tu lavadero, no del formato en sí. El de carga superior de esta comparativa (Whirlpool WWI16CS) tiene la mayor capacidad del grupo (10 kg) y se carga sin agacharte; el frontal gana en que se puede empotrar bajo la mesada y, en esta muestra, llega a centrifugados más altos (hasta 1.400 rpm). Ojo con asumir que el formato define las revoluciones: acá el superior centrifuga más rápido (740 rpm) que uno de los frontales (600 rpm)." },
+      { question: "¿Cuál es mejor, un lavarropas de carga frontal o de carga superior?", answer: "Depende de tu lavadero, no del formato en sí. El de carga superior de esta comparativa (Whirlpool WWI16CS, hoy sin stock) tiene la mayor capacidad del grupo (10 kg) y se carga sin agacharte; el frontal gana en que se puede empotrar bajo la mesada y, en esta muestra, llega a centrifugados más altos (hasta 1.400 rpm). Ojo con asumir que el formato define las revoluciones: acá el superior centrifuga más rápido (740 rpm) que uno de los frontales (600 rpm)." },
+      { question: "¿Hay algún lavarropas de carga superior con stock hoy?", answer: "El Whirlpool WWI16CS que seguimos en esta comparativa está sin stock. Encontramos publicaciones del modelo sucesor WWI16BS en MercadoLibre (una excluida del Programa de Afiliados, otras con comisión activa), pero todas muestran última unidad, vendedores chicos y precios bastante más altos: no las recomendamos como reemplazo estable. Si aparece una opción confiable, actualizamos esta guía." },
     ],
     internalLinks: [
       { label: `Lavarropas automático: cuál comprar`, href: "/guias/hogar/lavarropas-automatico" },
@@ -20334,6 +20318,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Cuánto dura la batería de una robot aspiradora?`, answer: `Los modelos de gama media-alta rinden entre 120 y 180 minutos por carga. El Gadnic AC800, por ejemplo, da unos 140 minutos con su batería de 3.200 mAh, suficiente para una casa mediana. Cuando se queda sin carga, los modelos con mapeo vuelven solos a la base y, en algunos casos, retoman donde dejaron.` },
     ],
     internalLinks: [
+      { label: `Robot aspiradora para pelos de mascotas`, href: `/guias/robot-aspiradora-pelos-mascotas` },
       { label: "Mejor aspiradora robot: la guía de decisión rápida", href: "/guias/mejor-aspiradora-robot" },
       { label: "Mejores robot aspiradora trapeadora", href: "/guias/mejores-robot-aspiradora-trapeadora" },
       { label: "Robot aspiradora: precios en Argentina", href: "/guias/robot-aspiradora-precio-argentina" },
@@ -21296,6 +21281,147 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { label: `Cámaras de seguridad exterior: cuál comprar`, href: `/guias/seguridad/camara-de-seguridad-exterior` },
       ],
     },
+  {
+    slug: "robot-aspiradora-pelos-mascotas",
+    category: "aspiradoras-robot",
+    title: `Robot aspiradora para pelos de mascotas: cuál comprar`,
+    seoTitle: `Robot aspiradora para pelos de mascotas: cuál comprar`,
+    metaDescription: `Compará 6 robots aspiradora para pelo de perro y gato: cuál es para cada casa, cuál trae antienredos y cuál se vacía solo. Elegí el tuyo según casa y presupuesto.`,
+    ogTitle: `Robot aspiradora para pelos de mascotas: cuál comprar`,
+    ogDescription: `Seis robots para casas con perro o gato, con la contra de cada uno y lo que cuentan quienes ya conviven con pelos.`,
+    h1: `Robot aspiradora para pelos de mascotas: cuál comprar si tenés perro o gato`,
+    directAnswer: `Para la mayoría de las casas con perro o gato conviene el **[Xiaomi S40c](https://meli.la/1eGBJox)** (alrededor de {{precio:MLA61420449:k}}): mapea con láser y aspira con 5.000 Pa. Si querés gastar lo menos posible, la **[Fika Nexos](https://meli.la/2P2DXaC)** ({{precio:MLA63784269:k}}). Si no querés vaciar el depósito todos los días, el **[Xiaomi H40](https://meli.la/1G3s36X)** ({{precio:MLA59149674:k}}) se vacía solo en su base. Con pelo largo, mirá el H40 o el S40 Pro: son los dos que declaran sistema antienredos.`,
+    publishedDate: "2026-12-17",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
+    hasDisclosure: true,
+    standfirst: `Seis robots para casas donde el pelo aparece todos los días. De cada uno: para quién es, por qué me gusta y cuál es la contra.`,
+    intro: [
+      `Con mascotas, el problema no es limpiar una vez: es que al día siguiente hay pelo de nuevo. Un robot sirve para eso, para pasar seguido sin que tengas que agarrar la escoba.`,
+    ],
+    quickPicks: [
+      { productMlaId: `MLA61420449`, label: `Para la mayoría`, labelColor: `green`, tagline: `Mapeo láser y 5.000 Pa` },
+      { productMlaId: `MLA63784269`, label: `Gastar menos`, labelColor: `blue`, tagline: `Trae cepillos y filtros de repuesto` },
+      { productMlaId: `MLA59149674`, label: `Se vacía solo`, labelColor: `amber`, tagline: `Base con bolsa de 4 litros` },
+      { productMlaId: `MLA51988922`, label: `Autovaciado por menos`, labelColor: `purple`, tagline: `LiDAR y bolsa de 3 litros` },
+      { productMlaId: `MLA53579189`, label: `Mapa con poca plata`, labelColor: `slate`, tagline: `Láser y depósito de 600 mL` },
+      { productMlaId: `MLA66281403`, label: `Más succión`, labelColor: `blue`, tagline: `15.000 Pa y cepillo extensible` },
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_671364-MLA106837875582_022026-F.webp", alt: `Robot aspiradora para pelos de mascotas: rodillo levantando suciedad del piso`, imageSize: "hero" },
+
+      { type: "h2", title: `Los 6 robots para pelo de perro y gato`, id: "ranking" },
+
+      { type: "h3", title: `1. Xiaomi S40c: para la mayoría de las casas con mascotas` },
+      { type: "product-card", productMlaId: "MLA61420449", label: "Para la mayoría", labelColor: "green", ranking: 1, description: `Mapeo láser, 5.000 Pa y app para marcar zonas prohibidas.` },
+      { type: "p", content: `**Para quién es:** tenés un departamento o casa chica a mediana, uno o dos animales, y querés que el robot recorra ordenado sin rebotar contra todo.` },
+      { type: "p", content: `**Por qué me gusta:** mapea con láser, así que podés mandarlo solo a la zona donde duerme el perro o bloquear el sector de los platos. Tiene 5.000 Pa en cuatro modos y un depósito de 520 mL.` },
+      { type: "p", content: `**La contra:** el depósito tiene divisiones internas y a veces hay que sacar el pelo a mano. Mide 9,7 cm de alto, así que puede no entrar bajo un mueble muy bajo. Los repuestos cuestan de conseguir. Tampoco declara sistema antienredos. Las {{reviews:MLA61420449}} calificaciones vienen de la publicación anterior del mismo modelo, no de la que está a la venta hoy.` },
+      { type: "pull-quote", content: `Pero para los pelos, de repente dejé de tener bolas de pelo por todos lados, es el paraíso.`, attribution: `— Comprador de Argentina con dos gatos` },
+
+      { type: "h3", title: `2. Fika Nexos: la opción para gastar menos` },
+      { type: "product-card", productMlaId: "MLA63784269", label: "Gastar menos", labelColor: "blue", ranking: 2, description: `Sin mapa, pero junta pelo y viene con repuestos.` },
+      { type: "p", content: `**Para quién es:** querés probar si un robot te sirve sin poner mucha plata, en una casa sin demasiadas vueltas.` },
+      { type: "p", content: `**Por qué me gusta:** frente al S40c te ahorrás {{preciodif:MLA61420449:MLA63784269}}. Mide 7,4 cm, entra bajo camas y sillones, y trae 4 cepillos, 2 mopas y 2 filtros de repuesto. Con pelo de por medio, eso se usa.` },
+      { type: "p", content: `**La contra:** perdés el mapa. Cada limpieza arranca de cero y no podés marcarle zonas. El depósito es de 250 mL, menos de la mitad que el del S40c, así que lo vas a vaciar seguido. Además, vincular la app a veces cuesta, la base es liviana y la batería real ronda una hora.` },
+      { type: "pull-quote", content: `Tengo dos gatos y para mantener sin pelos es excelente.`, attribution: `— Comprador de Argentina` },
+
+      { type: "h3", title: `3. Xiaomi H40: pelo largo y sin vaciar el depósito` },
+      { type: "product-card", productMlaId: "MLA59149674", label: "Se vacía solo", labelColor: "amber", ranking: 3, description: `Base de autovaciado, 10.000 Pa y sistema antienredos.` },
+      { type: "p", content: `**Para quién es:** tenés varios animales, pelo largo o uno que larga mucho, y vaciar el depósito a diario te va a hacer abandonar el robot.` },
+      { type: "p", content: `**Por qué me gusta:** frente al S40c sumás la base de autovaciado, con bolsa de 4 litros que, según el fabricante, dura hasta 90 días (con varios animales, contá con menos). También declara 10.000 Pa, sistema antienredos y mapeo láser. El cepillo lateral antienredos no es para alfombras: en la caja viene uno común para cambiarlo. Lo recomiendo para pelo largo por lo que declara la ficha; entre las opiniones hay dueños con varios animales conformes, aunque casi ninguno aclara el largo del pelo.` },
+      { type: "p", content: `**La contra:** cuesta {{preciodif:MLA59149674:MLA61420449}} más que el S40c, el enchufe es de tipo europeo (vas a necesitar adaptador), las bolsas son un gasto que se repite, el tanque de agua no admite jabón y no reconoce solo las alfombras. Las opiniones que tenemos citadas en la ficha son de compradores de Brasil y Uruguay, no de Argentina.` },
+
+      { type: "h3", title: `4. Tapo RV30 Max Plus: autovaciado por menos` },
+      { type: "product-card", productMlaId: "MLA51988922", label: "Autovaciado por menos", labelColor: "purple", ranking: 4, description: `LiDAR, 5.300 Pa y base que se vacía sola.` },
+      { type: "p", content: `**Para quién es:** querés olvidarte del depósito y no llegar al precio del H40.` },
+      { type: "p", content: `**Por qué me gusta:** frente al H40 te ahorrás {{preciodif:MLA59149674:MLA51988922}}. Mapea con LiDAR, la base guarda el polvo en una bolsa sellada de 3 litros (hasta 2 meses según el fabricante, menos con animales) y sube la succión sola cuando detecta alfombra.` },
+      { type: "p", content: `**La contra:** tiene un cepillo común que junta pelo y hay que limpiar a mano, son 5.300 Pa contra los 10.000 del H40 y el depósito del robot es de 300 mL. Mide 10 cm y no siempre detecta cables finos.` },
+
+      { type: "h3", title: `5. Atma con mapeo láser: un mapa sin gastar tanto` },
+      { type: "product-card", productMlaId: "MLA53579189", label: "Mapa con poca plata", labelColor: "slate", ranking: 5, description: `Mapeo láser, depósito grande y marca local.` },
+      { type: "p", content: `**Para quién es:** la Fika te queda corta porque querés mapa, pero el S40c se te va de presupuesto.` },
+      { type: "p", content: `**Por qué me gusta:** frente al S40c te ahorrás {{preciodif:MLA61420449:MLA53579189}} y seguís teniendo mapeo láser. El depósito es de 600 mL y es de una marca argentina.` },
+      { type: "p", content: `**La contra:** son 2.000 Pa, la succión más baja de esta guía, y según la ficha del fabricante no tiene filtro HEPA. Tiene pocas opiniones todavía ({{reviews:MLA53579189}} calificaciones) y puede trabarse bajo muebles muy bajos o entre patas finas.` },
+      { type: "pull-quote", content: `Es amigable con las mascotas: somos 2 adultos, 2 perros y 2 gatos.`, attribution: `— Comprador de Argentina` },
+
+      { type: "h3", title: `6. Xiaomi S40 Pro: el de más succión` },
+      { type: "product-card", productMlaId: "MLA66281403", label: "Más succión", labelColor: "blue", ranking: 6, description: `15.000 Pa, brazo extensible y mapeo láser.` },
+      { type: "p", content: `**Para quién es:** tenés una casa grande, pelo en rincones y zócalos, y presupuesto.` },
+      { type: "p", content: `**Por qué me gusta:** declara 15.000 Pa, el número más alto de los seis, y estira el cepillo lateral para llegar a las esquinas, que es donde el pelo se junta. Xiaomi además declara un sistema doble antienredos. La autonomía es de hasta 180 minutos aspirando en silencioso y hasta 120 si además trapea.` },
+      { type: "p", content: `**La contra:** cuesta {{preciodif:MLA66281403:MLA59149674}} más que el H40 y no se vacía solo: los 430 mL se vacían a mano. Mide casi 10 cm.` },
+      { type: "pull-quote", content: `Mi casa es grande y con mascotas, y la deja todos los días impecable.`, attribution: `— Comprador de Argentina` },
+
+      { type: "h2", title: `Qué dicen sobre el pelo quienes ya los usan`, id: "opiniones" },
+      { type: "p", content: `El 17 de diciembre de 2026 revisamos las opiniones con texto que Mercado Libre nos mostró de cada modelo y separamos las que mencionan pelo o mascotas. Casi todas son de cuatro o cinco estrellas, porque son las que la plataforma muestra primero: sirven para saber qué se repite, no para medir cuántos quedan disconformes. Algunas están traducidas del portugués.` },
+      { type: "table", headers: [`Modelo`, `Opiniones revisadas`, `Hablan de pelo o mascotas`, `A favor`, `Lo que se quejan`], rows: [
+        [`[Fika Nexos](https://meli.la/2P2DXaC)`, `315`, `58`, `Junta pelo de perro y gato a diario`, `Depósito chico y pelos en los cepillos`],
+        [`[Xiaomi H40](https://meli.la/1G3s36X)`, `315`, `35`, `Aguanta casas con varios animales`, `No apareció una queja repetida sobre pelo`],
+        [`[Tapo RV30 Max Plus](https://meli.la/1WYYPbZ)`, `193`, `15`, `Levanta el pelo en casas con perros y gatos`, `Con pelo largo puede trabarse`],
+        [`[Atma láser](https://meli.la/14txuhx)`, `63`, `9`, `Sirve para mantener el piso, también con perros y gatos`, `A una casa con un perro y cinco gatos le costó`],
+        [`[Xiaomi S40 Pro](https://meli.la/117oW5y)`, `266`, `8`, `Bien con perros y gatos en el uso diario`, `Puede esquivar mechones grandes`],
+      ] },
+      { type: "p", content: `Del Xiaomi S40c no pudimos revisar opiniones: la publicación que está a la venta hoy casi no tiene, y las que citamos arriba vienen de nuestra ficha.` },
+      { type: "pull-quote", content: `Además, el cepillo anti-enredos resolvió el problema de los cabellos y pelos de mascotas enredados.`, attribution: `— Comprador del Xiaomi H40, cuatro estrellas` },
+      { type: "pull-quote", content: `Si tenes vivís en zonas de mucha arena o tenes animales con pelo largo se traca bastante seguido y debes limpiarla más asiduamente.`, attribution: `— Comprador del Tapo RV30 Max Plus, cuatro estrellas` },
+
+      { type: "h2", title: `Cuál te conviene según tu casa`, id: "comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Succión`, `Navegación`, `Se vacía solo`, `Ideal para`], rows: [
+        [`[Xiaomi S40c](https://meli.la/1eGBJox)`, `{{precio:MLA61420449}}`, `5.000 Pa`, `Láser`, `No`, `La mayoría`],
+        [`[Fika Nexos](https://meli.la/2P2DXaC)`, `{{precio:MLA63784269}}`, `Unos 3.000 Pa`, `Giroscopio, sin mapa`, `No`, `Gastar menos`],
+        [`[Xiaomi H40](https://meli.la/1G3s36X)`, `{{precio:MLA59149674}}`, `10.000 Pa`, `Láser`, `Sí`, `Varios animales o pelo largo`],
+        [`[Tapo RV30 Max Plus](https://meli.la/1WYYPbZ)`, `{{precio:MLA51988922}}`, `5.300 Pa`, `Láser`, `Sí`, `Autovaciado por menos`],
+        [`[Atma láser](https://meli.la/14txuhx)`, `{{precio:MLA53579189}}`, `2.000 Pa`, `Láser`, `No`, `Mapa con poca plata`],
+        [`[Xiaomi S40 Pro](https://meli.la/117oW5y)`, `{{precio:MLA66281403}}`, `15.000 Pa`, `Láser`, `No`, `Casa grande y rincones`],
+      ] },
+      { type: "list", items: [
+        `**Un gato en un monoambiente:** Fika Nexos alcanza.`,
+        `**Un perro y varios ambientes:** Xiaomi S40c, por el mapa.`,
+        `**Pelo largo, dos o más animales o poca paciencia:** Xiaomi H40.`,
+        `**Querés autovaciado gastando menos y sin pelo largo:** Tapo RV30 Max Plus.`,
+        `**Querés mapa gastando menos:** Atma láser.`,
+        `**Casa grande, muchos rincones o pelo largo con presupuesto:** Xiaomi S40 Pro.`,
+      ] },
+
+      { type: "h2", title: `Qué mirar en un robot si tenés mascotas`, id: "como-elegir" },
+      { type: "p", content: `Lo que más pesa en el día a día es cada cuánto lo tenés que atender. Un robot con mucha succión y un depósito chico igual te obliga a estar encima.` },
+      { type: "list", items: [
+        `**Depósito:** cuanto más pelo, más grande o con base de autovaciado.`,
+        `**Cepillo:** el sistema antienredos ayuda, pero ninguno te salva de revisar el rodillo.`,
+        `**Mapa:** sirve para mandarlo a repasar donde se junta pelo y para esquivar los platos.`,
+        `**Filtro HEPA:** retiene el polvo fino, útil si además sos alérgico.`,
+        `**Repuestos:** cepillos y filtros se gastan antes con pelo. Fijate que los consigas.`,
+      ] },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Antes de la primera pasada", content: `Revisá el piso por accidentes de tu mascota. El robot no siempre los esquiva y los desparrama por toda la casa. Levantá también juguetes chicos y cables.` },
+
+      { type: "h2", title: `Los que quedaron afuera`, id: "afuera" },
+      { type: "p", content: `El **[Gadnic AC800](https://meli.la/2UjN3FV)** ({{precio:MLA62126950:k}}) también se vacía solo y es más barato que el H40. Lo dejé afuera porque entre las opiniones aparece que con pelo largo el rodillo se enreda y que, con pelo apelmazado, a veces no descarga bien en la base. Si en tu casa no hay pelo largo que se enrosque, miralo.` },
+
+      { type: "p", content: `El **[Roborock Q7 L5](https://meli.la/1E4qB2m)** promete doble cepillo antienredos, pero en la prueba de laboratorio de Vacuum Wars (actualizada en octubre de 2026) se le enroscó el 56% del pelo largo en los cepillos, contra un promedio de 21%, y levantó solo el 12% del pelo de mascota aplastado en alfombra. En la ficha hay compradores conformes, pero con esos números no lo recomiendo para una casa con pelo.` },
+
+      { type: "h2", title: `Cómo comparamos`, id: "como-comparamos" },
+      { type: "trust-block", trustVariant: "methodology", content: `No probamos estos robots. Comparamos las fichas de Mercado Libre Argentina, las especificaciones que declara cada fabricante y lo que cuentan los compradores en las opiniones. Contrastamos las especificaciones con las páginas de Xiaomi, TP-Link y Newsan (Atma); de Fika no encontramos página oficial y usamos lo que publica en Mercado Libre. La succión en Pa la declara cada marca y no es una medición comparable entre ellas. Los precios se actualizan solos con los de nuestras fichas, así que confirmalos en la publicación antes de comprar.` },
+
+      { type: "h2", title: `Cambios de esta guía`, id: "cambios" },
+      { type: "list", items: [`**17 de diciembre de 2026:** publicamos la guía con seis modelos con stock verificado ese día.`] },
+
+      { type: "verdict", content: `Para la mayoría con perro o gato, el [Xiaomi S40c](https://meli.la/1eGBJox). Si la plata manda, la [Fika Nexos](https://meli.la/2P2DXaC). Con pelo largo, o si vaciar el depósito te cansa, andá directo al [Xiaomi H40](https://meli.la/1G3s36X).` },
+    ],
+    faq: [
+      { question: `¿Qué robot aspiradora conviene si tengo perro o gato?`, answer: `Para la mayoría, uno con mapeo láser y buen depósito como el Xiaomi S40c. Si tenés varios animales, conviene sumar base de autovaciado, como la del Xiaomi H40.` },
+      { question: `¿El pelo largo se enreda en el robot?`, answer: `Sí, puede enredarse en el rodillo. Los sistemas antienredos lo reducen, pero igual conviene revisar el cepillo cada pocos días.` },
+      { question: `¿Sirven para sacar pelo de las alfombras?`, answer: `El S40 Pro detecta la alfombra y levanta las mopas, y el Tapo sube la succión cuando la detecta. El H40 no las reconoce solo y el S40c conviene usarlo lejos de las de pelo largo. La Fika figura como apta y en el Atma no se aclara. Funcionan mejor en alfombras bajas; en pelo de alfombra largo no cuentes con una limpieza a fondo.` },
+      { question: `¿Cada cuánto hay que vaciar el depósito?`, answer: `Depende de cuánto pelo haya: con animales que largan mucho puede ser después de cada pasada. Con base de autovaciado, lo que se estira a semanas es el cambio de bolsa. El cepillo, los filtros y la mopa igual piden limpieza.` },
+      { question: `¿Un robot reemplaza a la aspiradora común?`, answer: `No del todo. Mantiene el piso, pero no limpia sillones ni el auto. Para eso mirá la [guía de aspiradoras de mano](/guias/hogar/aspiradora-de-mano).` },
+      { question: `¿Puedo dejarlo andando cuando no estoy?`, answer: `Sí, se puede programar. Antes revisá que no haya accidentes de tu mascota en el piso, porque el robot los puede desparramar.` },
+    ],
+    internalLinksTitle: "Seguí comparando",
+    internalLinks: [
+      { label: `Guía completa de robots aspiradora`, href: `/guias/robot-aspiradora` },
+      { label: `Robot aspiradora con mapeo láser`, href: `/guias/robot-aspiradora-con-mapeo-laser` },
+      { label: `Precios de robots aspiradora en Argentina`, href: `/guias/robot-aspiradora-precio-argentina` },
+    ],
+  },
   {
       slug: "robot-aspiradora-roomba",
       category: "aspiradoras-robot",
@@ -24433,7 +24559,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     sitemapLastmod: "2026-12-04",
     hasDisclosure: true,
     readingTime: 10,
-    standfirst: `En esta guía los ventiladores de techo van de {{precio:MLA57722520:k}} (el industrial de quincho) a {{precio:MLA45342519:k}} (el retráctil premium con motor DC), y la decisión real no es el precio sino el formato: retráctil moderno con luz LED, clásico de palas metálicas o industrial para el quincho. Te mostramos cuál conviene en cada caso, con precios reales de MercadoLibre verificados este mes.`,
+    standfirst: `En esta guía los ventiladores de techo van de {{precio:MLA57722520:k}} (el industrial de quincho) a {{precio:MLA44033885:k}} (el retráctil con mayor diámetro), y la decisión real no es el precio sino el formato: retráctil moderno con luz LED, clásico de palas metálicas o industrial para el quincho. Te mostramos cuál conviene en cada caso, con precios reales de MercadoLibre verificados este mes.`,
     quickPicks: [
       { productMlaId: "MLA44033885", label: "Mejor elección general", labelColor: "green", tagline: "Etheos retráctil: luz LED 3 tonos, control remoto y el mayor diámetro de la guía" },
       { productMlaId: "MLA54423759", label: "El mejor precio con respaldo", labelColor: "blue", tagline: "Novohome NH-VTR: la base de opiniones más grande entre los retráctiles y 20 dB, bastante más barato" },
@@ -24471,7 +24597,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `3. Iluma Zenith DC — el motor DC más accesible` },
       { type: "product-card", productMlaId: "MLA66266614", label: "Motor DC más accesible", labelColor: "purple", ranking: 3, description: `El motor DC más barato de la guía. 6 velocidades, aspas reversibles y luz LED de 3 temperaturas. {{rating:MLA66266614}} estrellas, con base de opiniones chica ({{reviews:MLA66266614}}).` },
-      { type: "p", content: `Si el **motor DC** es lo que buscás al mejor precio, este es el más barato de la guía con esa tecnología, a alrededor de {{precio:MLA66266614:k}} (el otro motor DC de la guía, el Peabody PE-VTRDC410B, sale bastante más). El DC consume menos de la mitad que un AC y baja mucho el ruido en las velocidades chicas, que es lo que importa en un dormitorio. Suma 6 velocidades, aspas reversibles y LED en 3 temperaturas.` },
+      { type: "p", content: `Si el **motor DC** es lo que buscás al mejor precio, este es el más barato de la guía con esa tecnología, a alrededor de {{precio:MLA66266614:k}} (el otro motor DC de la guía, el Peabody PE-VTRDC410B, está sin stock). El DC consume menos de la mitad que un AC y baja mucho el ruido en las velocidades chicas, que es lo que importa en un dormitorio. Suma 6 velocidades, aspas reversibles y LED en 3 temperaturas.` },
       { type: "p", content: `Lo honesto: su base de {{reviews:MLA66266614}} calificaciones es de lejos la más chica entre los retráctiles de la guía, contra las {{reviews:MLA54423759}} del Novohome o las {{reviews:MLA44033885}} del Etheos. Es de los motores DC más baratos con el historial de compradores más flaco. Si el ruido bajo te alcanza sin necesidad de que diga "DC", el [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) declara 20 dB y sale menos.` },
 
       { type: "h3", title: `4. Axel 4 palas — el clásico para dormitorio` },
@@ -24491,10 +24617,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Para quinchos, galpones y talleres: aspas de metal, 3 velocidades y, a diferencia de la mayoría de los industriales, **luz LED integrada con su propio interruptor**. Las reseñas coinciden en que tira mucho viento y es silencioso, con construcción íntegramente en metal. A alrededor de {{precio:MLA57722520:k}} es además el más barato de la guía.` },
       { type: "p", content: `Avisos: el **caño de montaje que trae es corto**, avisa una reseña, así que si tu techo es alto conviene sumar uno más largo o empalmarlo. Su base de {{reviews:MLA57722520}} calificaciones es chica, aunque casi toda en 5 estrellas.` },
 
-      { type: "h3", title: `7. Peabody PE-VTRDC410B — el premium con motor DC` },
-      { type: "product-card", productMlaId: "MLA45342519", label: "El premium con motor DC", labelColor: "slate", ranking: 7, description: `Retráctil con motor DC, 6 velocidades y luz LED. {{rating:MLA45342519}} estrellas en {{reviews:MLA45342519}} calificaciones, la base más grande entre los motores DC de esta guía, a cambio del precio más alto.` },
-      { type: "p", content: `Es el otro motor DC de esta guía, además del Iluma, y llega con mucho más respaldo: {{reviews:MLA45342519}} calificaciones a {{rating:MLA45342519}} estrellas, a alrededor de {{precio:MLA45342519:k}}. Es, por lejos, el más caro de toda la guía. El modelo que recomendábamos antes, el PE-VTRDC425B, quedó discontinuado: este PE-VTRDC410B es el que Peabody vende hoy en ese rol.` },
-      { type: "p", content: `La contra real, que repiten varias reseñas: la ficha promociona un dimmer para regular la intensidad de la luz que en la práctica no existe, la luz es de intensidad fija. Si el motor DC te alcanza sin pagar de más, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) cuesta bastante menos; si preferís más respaldo de opiniones aunque cueste más, este es el que conviene.` },
+      { type: "h3", title: `Peabody PE-VTRDC410B: sin stock` },
+      { type: "callout", calloutVariant: "warning", content: `El Peabody PE-VTRDC410B (el otro motor DC de esta guía, con más respaldo de opiniones que el Iluma) está sin stock al 2026-12-17: la única publicación activa es de un vendedor con 0 ventas pidiendo casi 40 veces el precio habitual, un precio no genuino. Buscamos el modelo hermano PE-VTRDC411B en dos publicaciones con buen respaldo, pero las dos se agotaron durante la verificación. Si el motor DC te alcanza, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) sigue disponible y cuesta menos. Dejamos [la ficha del Peabody](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519) como referencia por si repone.` },
 
       { type: "h2", title: `Tabla comparativa: formato, motor y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Formato`, `Luz`, `Ideal para`], rows: [
@@ -24504,14 +24628,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         [`[Axel 4 palas](https://meli.la/19LHBrY)`, `{{precio:MLA11828901}}`, `Clásico 4 palas, 5 vel.`, `Sí, 1 lámpara`, `Dormitorio en velocidades bajas`],
         [`[Liliana VTHI513](https://meli.la/1KwoBQf)`, `{{precio:MLA17380375}}`, `Clásico 3 palas, 1,4 m`, `Sí, 1 lámpara`, `Ambientes grandes y techos altos`],
         [`[Protalia industrial](https://meli.la/235rYPV)`, `{{precio:MLA57722520}}`, `Industrial`, `Sí, LED + interruptor`, `Quincho, galpón, taller`],
-        [`[Peabody PE-VTRDC410B](https://meli.la/27YN6Zf)`, `{{precio:MLA45342519}}`, `Retráctil, motor DC`, `Sí, LED + remoto`, `Más respaldo entre los DC, el más caro de la guía`],
+        [`[Peabody PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519)`, `—`, `Retráctil, motor DC`, `Sí, LED + remoto`, `Sin stock desde el 17/12`],
       ] },
 
       { type: "h2", title: `Cómo elegir tu ventilador de techo`, id: "como-elegir" },
       { type: "h3", title: `1. El formato: retráctil, clásico o industrial` },
       { type: "p", content: `El **retráctil** es lámpara y ventilador a la vez: estética moderna, luz LED regulable y control remoto, para living y dormitorio. Qué maneja de verdad el control de cada modelo (dimmer, temporizador, modo invierno) lo detallamos en nuestra guía de ventilador de techo con control remoto. El **clásico de palas metálicas** es caudal bruto: el Liliana de 1,4 m es imbatible en cantidad de aire, aunque hoy ya no es la opción barata que supo ser. El **industrial** es para espacios abiertos: quincho, galpón, taller, y suele ser lo más barato porque prescinde de electrónica (aunque el de esta guía sí trae luz LED). Si alquilás y no podés instalar nada en el techo, o necesitás mover el aire de ambiente en ambiente, un [ventilador de pie](/guias/climatizacion/ventilador-de-pie) resuelve sin obra y a un precio bastante más bajo.` },
       { type: "h3", title: `2. El motor: AC o DC` },
-      { type: "p", content: `Los motores **AC** son el estándar: robustos y baratos. Los **DC** consumen menos de la mitad, son más silenciosos en velocidades bajas y suman más control fino. Si el ventilador va a un dormitorio y sos sensible al ruido, el DC vale la diferencia, y hoy además no cuesta más: el Iluma de esta guía es DC y sale menos que varios AC. Ojo con un detalle: **muchos retráctiles no declaran el tipo de motor**. El [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759), por ejemplo, no lo dice en ninguna parte de su ficha, aunque sí declara 20 dB en velocidad mínima, que es el dato que en la práctica te importa. Si el tipo de motor es un requisito para vos, quedate con el que lo pone por escrito: en esta guía, el Iluma o el Peabody PE-VTRDC410B.` },
+      { type: "p", content: `Los motores **AC** son el estándar: robustos y baratos. Los **DC** consumen menos de la mitad, son más silenciosos en velocidades bajas y suman más control fino. Si el ventilador va a un dormitorio y sos sensible al ruido, el DC vale la diferencia, y hoy además no cuesta más: el Iluma de esta guía es DC y sale menos que varios AC. Ojo con un detalle: **muchos retráctiles no declaran el tipo de motor**. El [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759), por ejemplo, no lo dice en ninguna parte de su ficha, aunque sí declara 20 dB en velocidad mínima, que es el dato que en la práctica te importa. Si el tipo de motor es un requisito para vos, quedate con el que lo pone por escrito: en esta guía, el Iluma.` },
       { type: "h3", title: `3. Los dos detalles eléctricos que nadie avisa` },
       { type: "p", content: `Salen de las reseñas y se repiten entre marcas: primero, el **soporte o caño de montaje** incluido no siempre alcanza (en el Liliana lo dicen sin filtro, y en el Protalia una reseña avisa que el caño es corto para techos altos); comprar uno más largo o robusto sale monedas y evita sustos. Segundo, para prender la **luz por separado** del motor necesitás **3 cables** hasta la llave de pared; si tu instalación tiene 2, la luz y el ventilador van a encender juntos.` },
       { type: "h3", title: `4. El consumo: la mitad de la historia` },
@@ -24523,24 +24647,23 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "list", items: [
         `**Alrededor de {{precio:MLA57722520:k}}:** el escalón más bajo de la guía, y es el [industrial Protalia](https://meli.la/235rYPV) para quincho o galpón, con luz LED incluida. Sale poco porque no trae control remoto.`,
         `**Alrededor de {{precio:MLA54423759:k}} a {{precio:MLA44033885:k}}:** los retráctiles con luz LED y control remoto, el formato que más creció. Acá se juega la compra de la mayoría: el [Novohome](https://meli.la/1sBAiap) (el más barato de los tres, con {{reviews:MLA54423759}} opiniones), el [Iluma DC](https://meli.la/2j5EPn1) (el motor DC más accesible, base de opiniones chica) y el [Etheos](https://meli.la/2qxbftx) (el de mayor diámetro de los retráctiles).`,
-        `**Alrededor de {{precio:MLA17380375:k}} a {{precio:MLA11828901:k}}:** los clásicos de palas metálicas: el [Liliana](https://meli.la/1KwoBQf) (1,4 m, el mayor caudal) y el [Axel](https://meli.la/19LHBrY) (5 velocidades, dormitorio). Ojo con esto: los clásicos dejaron de ser lo barato que fueron, hoy cuestan casi lo mismo que los retráctiles con luz; el más caro de toda la guía es el Peabody PE-VTRDC410B, no un clásico.`,
-        `**Alrededor de {{precio:MLA45342519:k}}:** el techo de precio de la guía, el [Peabody PE-VTRDC410B](https://meli.la/27YN6Zf), el retráctil DC con más respaldo de opiniones, aunque sale bastante más que el resto.`,
+        `**Alrededor de {{precio:MLA17380375:k}} a {{precio:MLA11828901:k}}:** los clásicos de palas metálicas: el [Liliana](https://meli.la/1KwoBQf) (1,4 m, el mayor caudal) y el [Axel](https://meli.la/19LHBrY) (5 velocidades, dormitorio). Ojo con esto: los clásicos dejaron de ser lo barato que fueron, hoy cuestan casi lo mismo que los retráctiles con luz; el más caro de toda la guía es el [Etheos](https://meli.la/2qxbftx), un retráctil.`,
         `**Sumá al presupuesto:** un soporte de techo decente (el incluido suele ser flojo) y, si querés luz independiente, verificá que lleguen 3 cables a la llave de pared.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál ventilador de techo comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)**: luz LED de 3 tonos, control remoto y el mayor diámetro entre los retráctiles modernos. Si querés **gastar menos y sumar más respaldo**, el **[Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759)**: puntaje parecido y más opiniones que el Etheos, bastante más barato, a cambio de 13 centímetros menos de diámetro. Si el **ruido del dormitorio** es tu tema y querés motor DC al mejor precio, el **[Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614)**, con la contra de una base de opiniones chica; el **[Axel](/producto/ventilador-techo-axel-blanco-1-luz-4-palas-metal-5-vel-diametro-120-cm-frecuenci-mla11828901)** es la alternativa clásica, silencioso en velocidades 1 y 2. Si tenés un **ambiente grande o techo alto**, el **[Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375)** de 1,4 metros mueve más aire que cualquier otro de acá (comprale un soporte decente). Para el **quincho o galpón**, el **[Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520)**, que además de ser el más barato trae luz LED. Si priorizás **más respaldo de opiniones en un motor DC** aunque cueste más, el **[Peabody PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519)** es la opción, con la ficha mejor calificada de toda la guía. Los errores a evitar: instalar con un soporte o caño de montaje que no alcanza para tu techo, descubrir tarde que la luz independiente necesita un tercer cable, y dar por sentado que el clásico de palas es la opción económica, porque ya no lo es.` },
+      { type: "verdict", content: `Para la mayoría, el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)**: luz LED de 3 tonos, control remoto y el mayor diámetro entre los retráctiles modernos. Si querés **gastar menos y sumar más respaldo**, el **[Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759)**: puntaje parecido y más opiniones que el Etheos, bastante más barato, a cambio de 13 centímetros menos de diámetro. Si el **ruido del dormitorio** es tu tema y querés motor DC al mejor precio, el **[Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614)**, con la contra de una base de opiniones chica; el **[Axel](/producto/ventilador-techo-axel-blanco-1-luz-4-palas-metal-5-vel-diametro-120-cm-frecuenci-mla11828901)** es la alternativa clásica, silencioso en velocidades 1 y 2. Si tenés un **ambiente grande o techo alto**, el **[Liliana VTHI513](/producto/ventilador-de-techo-liliana-vthi513-blanco-con-3-palas-metal-diametro-1-4-m-mla17380375)** de 1,4 metros mueve más aire que cualquier otro de acá (comprale un soporte decente). Para el **quincho o galpón**, el **[Protalia industrial](/producto/ventilador-de-techo-protalia-industrial-3-palas-blanco-1-2m-mla57722520)**, que además de ser el más barato trae luz LED. (El Peabody PE-VTRDC410B, el otro motor DC de la guía, está sin stock al 2026-12-17.) Los errores a evitar: instalar con un soporte o caño de montaje que no alcanza para tu techo, descubrir tarde que la luz independiente necesita un tercer cable, y dar por sentado que el clásico de palas es la opción económica, porque ya no lo es.` },
       { type: "p", content: `Si podés esperar unas semanas, conviene revisar [Black Friday 2026 en Argentina: cómo saber si el descuento es real](/guias/hogar/black-friday-cybermonday-argentina) antes de comprar, para confirmar con el historial real si el precio bajó de verdad.` },
     ],
     faq: [
       { question: `¿Cuál es el mejor ventilador de techo en Argentina?`, answer: `Para la mayoría, el [Etheos retráctil](https://meli.la/2qxbftx): luz LED de 3 tonos, control remoto y {{reviews:MLA44033885}} calificaciones con {{rating:MLA44033885}} estrellas. Si querés gastar menos con más respaldo, el [Novohome NH-VTR](https://meli.la/1sBAiap) ({{rating:MLA54423759}} en {{reviews:MLA54423759}} opiniones); si querés motor DC al mejor precio, el [Iluma Zenith](https://meli.la/2j5EPn1); y si buscás el mayor caudal bruto, el clásico [Liliana VTHI513](https://meli.la/1KwoBQf) de 1,4 metros.` },
       { question: `¿Qué es un ventilador de techo retráctil?`, answer: `Un ventilador cuyas aspas acrílicas se despliegan al encenderlo y se esconden dentro del plafón al apagarlo: apagado parece una lámpara de techo moderna. Suman luz LED regulable en tonos y control remoto. Son el formato que más creció en Argentina.` },
       { question: `¿Cuánto consume un ventilador de techo?`, answer: `Entre 35 W (motor DC, como el [Iluma](https://meli.la/2j5EPn1)) y unos 100 W (motor AC): una fracción de lo que consume un aire acondicionado. Es el electrodoméstico más barato de usar para refrescar un ambiente completo.` },
-      { question: `¿Qué diferencia hay entre motor AC y DC?`, answer: `El AC es el estándar: robusto y más barato de fabricar. El DC consume menos de la mitad, es más silencioso en velocidades bajas y permite más niveles de velocidad. Para dormitorios vale la diferencia, y en esta guía no hace falta pagar de más por él: el [Iluma Zenith](https://meli.la/2j5EPn1) es DC y sale menos que varios modelos de motor AC (el otro DC de la guía, el [Peabody PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519), es la excepción: cuesta más que todos).` },
+      { question: `¿Qué diferencia hay entre motor AC y DC?`, answer: `El AC es el estándar: robusto y más barato de fabricar. El DC consume menos de la mitad, es más silencioso en velocidades bajas y permite más niveles de velocidad. Para dormitorios vale la diferencia, y en esta guía no hace falta pagar de más por él: el [Iluma Zenith](https://meli.la/2j5EPn1) es DC y sale menos que varios modelos de motor AC.` },
       { question: `¿Sirve un ventilador de techo en invierno?`, answer: `Sí, si tiene aspas reversibles como los retráctiles de esta guía: girando al revés en velocidad baja, bajan el aire caliente acumulado en el techo y reparten mejor la calefacción. Combina bien con una [estufa eléctrica](/guias/climatizacion/estufas-electricas).` },
       { question: `¿Necesito un electricista para instalarlo?`, answer: `Varias reseñas lo instalan por su cuenta "con un poquito de maña". Los dos puntos de atención: usar un soporte de techo firme (el incluido suele ser flojo) y, si querés manejar la luz por separado, que lleguen 3 cables a la llave de pared, no 2.` },
       { question: `¿Ventilador de techo o aire acondicionado?`, answer: `No compiten: el ventilador consume 10 a 20 veces menos y alcanza para calor moderado; el aire enfría de verdad en olas de calor. La jugada eficiente es combinarlos: el aire a 25-26 grados y el ventilador repartiendo. Mirá también nuestra guía de [aire acondicionado portátil](/guias/climatizacion/aire-acondicionado-portatil).` },
-      { question: `¿Qué pasó con el Peabody PE-VTRDC425B que recomendaban antes?`, answer: `Quedó discontinuado: su publicación en MercadoLibre figura como no disponible y ningún vendedor lo tiene activo. Peabody vende hoy el [PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519) en ese mismo rol: motor DC, 6 velocidades y luz LED, con {{reviews:MLA45342519}} calificaciones a {{rating:MLA45342519}} estrellas, aunque sale bastante más caro que el resto de la guía. Si preferís pagar menos por el motor DC, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) cumple lo mismo a un precio más bajo.` },
+      { question: `¿Qué pasó con el Peabody PE-VTRDC425B que recomendaban antes?`, answer: `Quedó discontinuado: su publicación en MercadoLibre figura como no disponible y ningún vendedor lo tiene activo. Peabody vendía en ese mismo rol el [PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519) (motor DC, 6 velocidades y luz LED), pero también está sin stock al 2026-12-17. Si buscás motor DC con stock, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614) cumple lo mismo a un precio más bajo.` },
     ],
     internalLinks: [
       { label: "Ventilador de techo: precio en Argentina", href: "/guias/climatizacion/ventilador-de-techo-precio" },
@@ -34088,10 +34211,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ogDescription: `5 lavarropas comparados por capacidad, eficiencia energética, revoluciones de centrifugado y medidas reales. Con las contras que dicen los compradores.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp`,
     h1: `Lavarropas automático: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene el **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** (alrededor de {{precio:MLA6348146:k}}): es el más elegido de esta comparativa por lejos, con más de 3.200 opiniones, el más barato de los cinco y el de mejor eficiencia energética declarada. Si son familia, el **[Whirlpool de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)** con 14 programas. Si querés la ropa lo más seca posible, el **[Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** con 1.400 rpm. Y si necesitás 10 kg, el **[Whirlpool de carga superior](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732)**, sabiendo que declara eficiencia D.`,
+    directAnswer: `Para la mayoría conviene el **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** (alrededor de {{precio:MLA6348146:k}}): es el más elegido de esta comparativa por lejos, con más de 3.200 opiniones, el más barato de los cinco y el de mejor eficiencia energética declarada. Si son familia, el **[Whirlpool de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)** con 14 programas. Si querés la ropa lo más seca posible, el **[Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** con 1.400 rpm. Y si necesitás 10 kg, al 2026-12-17 no hay una opción de carga superior con stock real a precio similar (ver nota en el ranking).`,
     publishedDate: "2026-08-20",
-    updatedDate: "2026-11-21",
-    sitemapLastmod: "2026-11-21",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
     hasDisclosure: true,
     readingTime: 11,
     standfirst: `Un lavarropas automático va de {{precio:MLA6348146:k}} a {{precio:MLA20798476:k}}. Comparamos 5 modelos reales de MercadoLibre Argentina por **capacidad, eficiencia energética, revoluciones de centrifugado, programas y medidas reales**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Hogar](/categoria/hogar).`,
@@ -34099,29 +34222,28 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { productMlaId: "MLA6348146", label: "El más elegido", labelColor: "green", tagline: "Drean Next 6.06 Eco: más de 3.200 opiniones, el más barato y eficiencia A+" },
       { productMlaId: "MLA21651412", label: "Para familia", labelColor: "blue", tagline: "Whirlpool WNQ80AS: 8 kg, inverter y 14 programas" },
       { productMlaId: "MLA20798476", label: "Mejor centrifugado", labelColor: "slate", tagline: "Samsung Serie 4: 1.400 rpm, la ropa sale mucho menos mojada" },
-      { productMlaId: "MLA36014732", label: "Mayor capacidad", labelColor: "purple", tagline: "Whirlpool WWI16CS: 10 kg de carga superior, pero eficiencia D" },
     ],
     intro: [
       `Elegir un **lavarropas automático** parece una decisión de kilos y termina siendo una de consumo y de medidas. La capacidad se lee en el título; la eficiencia energética y las revoluciones de centrifugado están abajo en la ficha, y son las que definen cuánto vas a pagar de luz todos los meses y cuánto va a tardar la ropa en secarse.`,
-      `Comparamos 5 lavarropas reales de MercadoLibre Argentina y verificamos, uno por uno, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **el más elegido del grupo es también el más barato**, y el de mayor capacidad es el que declara la peor eficiencia energética de las cuatro que la publican.`,
+      `Comparamos 5 lavarropas reales de MercadoLibre Argentina y verificamos, uno por uno, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **el más elegido del grupo es también el más barato**. (Nota: al 2026-12-17 el de carga superior de 10 kg está sin stock; lo dejamos documentado en el ranking por si repone, pero no está disponible para comprar.)`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp", alt: `Lavarropas automático de carga frontal blanco visto de frente`, imageSize: "hero" },
 
       { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: el **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** es el más elegido de los cinco, con más de 3.200 opiniones, **es el más barato** y tiene **la mejor eficiencia energética de las cuatro que la declaran, A+**. La contra a saber antes de comprar: con **6 kg es la capacidad más chica** y con **600 rpm el centrifugado más lento** de los que lo declaran. Es excelente para una o dos personas, no para una familia que lava sábanas seguido.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "La eficiencia energética no se mira y se paga todos los meses", content: `Este es el dato que más se saltea. El **[Drean](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** declara **A+**, la **[Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012)** y la **[Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** declaran **A**, y el **[Whirlpool de 10 kg](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732)** declara **D**. Es el de mayor capacidad del grupo y el que peor consume de los cuatro que publican el dato. Un lavarropas se usa una o dos veces por semana durante años: esa diferencia no se paga al comprarlo, se paga en cada factura. Si igual necesitás los 10 kg, compralo sabiéndolo.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La eficiencia energética no se mira y se paga todos los meses", content: `Este es el dato que más se saltea. El **[Drean](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** declara **A+**, y la **[Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012)** y la **[Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** declaran **A**. Un lavarropas se usa una o dos veces por semana durante años: esa diferencia no se paga al comprarlo, se paga en cada factura.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos del rubro de lavarropas de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-08-17: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos especialmente cinco campos que deciden la compra: **capacidad**, **eficiencia energética**, **revoluciones de centrifugado**, **cantidad de programas** y **medidas reales**. Cuando un dato no está en la ficha lo decimos en vez de estimarlo, y acá pasa seguido: solo tres de los cinco publican las revoluciones y solo cuatro la eficiencia. Los precios se verifican automáticamente contra MercadoLibre.` },
 
       { type: "callout", calloutVariant: "update", calloutTitle: "Precio y stock, en vivo", content: `El precio de cada lavarropas se actualiza solo cuando entrás a su ficha, no queda guardado de una revisión vieja. Si estás por comprar, confirmá el de hoy antes de decidirte: en MercadoLibre estos precios se mueven seguido.` },
 
       { type: "h2", title: `¿Cuál es el mejor lavarropas automático en Argentina?`, id: "cual-es-el-mejor" },
-      { type: "p", content: `El **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** es el mejor lavarropas automático para la mayoría: es el más elegido de esta comparativa con {{reviews:MLA6348146}} opiniones, casi seis veces el segundo, el más barato de los cinco y el de mejor eficiencia energética declarada (A+). Su límite es la capacidad: con **6 kg** es para una o dos personas. Si son familia, conviene el **[Whirlpool WNQ80AS de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)**, y si necesitás 10 kg, el **[Whirlpool de carga superior](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732)**, sabiendo que declara la eficiencia más baja del grupo.` },
+      { type: "p", content: `El **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)** es el mejor lavarropas automático para la mayoría: es el más elegido de esta comparativa con {{reviews:MLA6348146}} opiniones, casi seis veces el segundo, el más barato de los cinco y el de mejor eficiencia energética declarada (A+). Su límite es la capacidad: con **6 kg** es para una o dos personas. Si son familia, conviene el **[Whirlpool WNQ80AS de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)**. Si necesitás 10 kg, al 2026-12-17 no hay una opción de carga superior con stock real a precio similar (ver nota en el ranking).` },
 
       { type: "h2", title: `Los cinco datos que deciden la compra`, id: "que-mirar" },
       { type: "p", content: `**Capacidad.** Va de 6 a 10 kg en esta comparativa. La regla práctica: 6 kg para una o dos personas, 7 a 8 kg para una familia tipo, 10 kg si lavás acolchados y ropa de cama seguido.` },
-      { type: "p", content: `**Eficiencia energética.** El dato que más plata mueve a largo plazo y el que menos se mira. Acá van de A+ a D entre los cuatro que la declaran. En un equipo que usás todas las semanas durante años, esa diferencia se acumula en cada factura.` },
+      { type: "p", content: `**Eficiencia energética.** El dato que más plata mueve a largo plazo y el que menos se mira. Entre los que siguen con stock va de A a A+. En un equipo que usás todas las semanas durante años, esa diferencia se acumula en cada factura.` },
       { type: "p", content: `**Revoluciones de centrifugado.** Definen cuán mojada sale la ropa. Entre los tres que publican el dato hay de 600 a 1.400 rpm: más del doble. Con 1.400 rpm la ropa sale casi seca; con 600 vas a necesitar bastante más tiempo de tendido.` },
       { type: "p", content: `**Cantidad de programas.** Va de 6 a 14 entre los cuatro que lo declaran. Más programas no es mejor por sí solo, pero sí importa que estén los que vas a usar de verdad: ropa de cama, delicados y un lavado rápido.` },
       { type: "p", content: `**Medidas reales.** Acá hay una trampa concreta. Un comprador del [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) avisa que **la ficha publica el ancho del embalaje, no el del equipo**: dice 67,5 cm cuando el lavarropas mide 60. Si estás midiendo un hueco justo, conviene chequearlo antes.` },
@@ -34130,11 +34252,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "table", headers: ["Modelo", "Precio", "Carga", "Eficiencia", "Centrifugado", "Ideal para"], rows: [
         ["[Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5)", "{{precio:MLA6348146}}", "Frontal 6 kg", "A+", "600 rpm", "Una o dos personas: el más elegido y el más barato"],
         ["[Whirlpool WNQ80AS](https://meli.la/32yAB2w)", "{{precio:MLA21651412}}", "Frontal 8 kg", "No la declara", "No la declara", "Familia: 14 programas e inverter"],
-        ["[Whirlpool WWI16CS](https://meli.la/2hEwYVN)", "{{precio:MLA36014732}}", "Superior 10 kg", "D", "740 rpm", "Quien necesita 10 kg y tiene altura"],
+        ["[Whirlpool WWI16CS (sin stock)](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732)", "—", "Superior 10 kg", "D", "740 rpm", "Sin stock desde el 17/12"],
         ["[Samsung Inverter 7 kg](https://meli.la/1QSnScX)", "{{precio:MLA22827012}}", "Frontal 7 kg", "A", "No la declara", "Lavadero angosto: 55 cm de profundidad"],
         ["[Samsung Serie 4](https://meli.la/18yegmj)", "{{precio:MLA20798476}}", "Frontal 7 kg", "A", "1.400 rpm", "Quien quiere la ropa lo más seca posible"],
       ] },
-      { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre. Abajo está el detalle de los cinco, en el mismo orden: qué hace bien cada uno y dónde se queda corto.` },
+      { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre, salvo el que está sin stock (lleva a su ficha). Abajo está el detalle de los cinco, en el mismo orden: qué hace bien cada uno y dónde se queda corto.` },
 
       { type: "h2", title: `El ranking`, id: "ranking" },
 
@@ -34150,10 +34272,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "pull-quote", content: `"Cuando pongo a lavar la ropa, al momento de iniciar el lavado hace más ruido que mi vecino, después ya no hace más."`, attribution: `Comprador del Whirlpool WNQ80AS, calificación 4/5` },
       { type: "p", content: `El ruido al arrancar aparece en varias reseñas, siempre con la misma aclaración de que después se silencia. La otra contra es de logística: con **70,8 kg es el más pesado de los cuatro que declaran peso**, así que la instalación no es cosa de una persona sola. Y su ficha **no publica la eficiencia energética**, así que ese dato no lo damos por bueno.` },
 
-      { type: "h3", title: `3. Whirlpool WWI16CS` },
-      { type: "product-card", productMlaId: "MLA36014732", label: "Mayor capacidad", labelColor: "purple", ranking: 3, description: "El único de carga superior de esta comparativa y el de mayor capacidad, 10 kg, con sistema Impeller sin agitador central." },
-      { type: "p", content: `Es **el único de carga superior** de los cinco y **el de mayor capacidad, 10 kg**, y por precio queda prácticamente empatado con el frontal de 8 kg. Los compradores confirman el tamaño con ejemplos concretos: uno cuenta que le entra hasta un colchón. Varios destacan que **la ropa sale casi seca** pese a no ser lavasecarropas. Con **41,5 kg es el más liviano de los cuatro que declaran peso**.` },
-      { type: "p", content: `Ahora los dos datos que hay que decir antes de comprarlo. El primero: declara **eficiencia energética D, la más baja de las cuatro que la publican**, contra el A+ del Drean. El segundo es de espacio: con **1,05 m es el más alto de los cuatro que declaran altura** y **se carga por arriba**, así que no puede ir abajo de una mesada. Suma que con {{reviews:MLA36014732}} opiniones tiene el respaldo más chico del grupo.` },
+      { type: "h3", title: `3. Whirlpool WWI16CS: sin stock` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Sin stock al 2026-12-17", content: `Era el único de carga superior de esta comparativa y el de mayor capacidad, 10 kg. Buscamos otro vendedor del mismo modelo: encontramos varias publicaciones del sucesor Whirlpool WWI16BS (una excluida del Programa de Afiliados, otras con comisión activa), pero todas con vendedor chico, última unidad en stock y precios entre 12% y 37% más caros, así que ninguna llega al estándar para recomendarla. Lo dejamos documentado acá por si el WWI16CS repone stock.` },
+      { type: "p", content: `Cuando tenía stock, era **el único de carga superior** de los cinco y **el de mayor capacidad, 10 kg**, y por precio quedaba prácticamente empatado con el frontal de 8 kg. Los compradores confirmaban el tamaño con ejemplos concretos: uno contaba que le entraba hasta un colchón. Varios destacaban que **la ropa salía casi seca** pese a no ser lavasecarropas. Con **41,5 kg era el más liviano de los cuatro que declaran peso**.` },
+      { type: "p", content: `Los dos datos a saber antes de comprarlo, cuando tenía stock. El primero: declaraba **eficiencia energética D, la más baja de las cuatro que la publican**, contra el A+ del Drean. El segundo es de espacio: con **1,05 m era el más alto de los cuatro que declaran altura** y **se cargaba por arriba**, así que no podía ir abajo de una mesada.` },
 
       { type: "h3", title: `4. Samsung Inverter 7 kg` },
       { type: "product-card", productMlaId: "MLA22827012", label: "Para lavadero angosto", labelColor: "amber", ranking: 4, description: "Carga frontal de 7 kg con eficiencia A y 55 cm de profundidad, el menos profundo de los que la declaran. Comparte la mejor nota del grupo." },
@@ -34180,12 +34302,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Cuánto cuesta un lavarropas automático en Argentina`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA6348146:k}}:** el [Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5), el más barato de la comparativa y el que más compradores eligen.`,
-        `**Entre {{precio:MLA21651412:k}} y {{precio:MLA36014732:k}}:** el [Whirlpool WNQ80AS](https://meli.la/32yAB2w) y el [Whirlpool WWI16CS](https://meli.la/2hEwYVN), donde por casi el mismo precio elegís entre 8 kg de carga frontal o 10 kg de carga superior.`,
+        `**Alrededor de {{precio:MLA21651412:k}}:** el [Whirlpool WNQ80AS](https://meli.la/32yAB2w), 8 kg de carga frontal con inverter y 14 programas.`,
         `**Alrededor de {{precio:MLA22827012:k}}:** el [Samsung Inverter de 7 kg](https://meli.la/1QSnScX), el menos profundo de los tres que la declaran.`,
         `**Alrededor de {{precio:MLA20798476:k}}:** el [Samsung Serie 4](https://meli.la/18yegmj), el del centrifugado más rápido de los tres que lo declaran.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, el **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)**: es el más elegido de la comparativa por lejos, el más barato de los cinco y el de mejor eficiencia energética declarada. Compralo sabiendo que son **6 kg y 600 rpm**, o sea que es para una o dos personas. Si son familia, el **[Whirlpool de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)** por sus 14 programas, asumiendo que hace ruido al arrancar. Si querés la ropa lo más seca posible al sacarla, el **[Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** con 1.400 rpm. Si el lavadero es angosto, el **[Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012)** con 55 cm de profundidad. Y si necesitás 10 kg sí o sí, el **[Whirlpool de carga superior](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732)**, sabiendo que declara eficiencia D y que mide 1,05 m de alto.` },
+      { type: "verdict", content: `Para la mayoría, el **[Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146)**: es el más elegido de la comparativa por lejos, el más barato de los cinco y el de mejor eficiencia energética declarada. Compralo sabiendo que son **6 kg y 600 rpm**, o sea que es para una o dos personas. Si son familia, el **[Whirlpool de 8 kg](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412)** por sus 14 programas, asumiendo que hace ruido al arrancar. Si querés la ropa lo más seca posible al sacarla, el **[Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476)** con 1.400 rpm. Si el lavadero es angosto, el **[Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012)** con 55 cm de profundidad. Si necesitás 10 kg sí o sí, al 2026-12-17 no hay una opción de carga superior con stock real a precio similar (ver nota en el ranking).` },
       { type: "p", content: `Si podés esperar unas semanas, conviene revisar [Black Friday 2026 en Argentina: cómo saber si el descuento es real](/guias/hogar/black-friday-cybermonday-argentina) antes de comprar, para confirmar con el historial real si el precio bajó de verdad.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
@@ -34193,9 +34315,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     faq: [
       { question: `¿Cuál es el mejor lavarropas automático en Argentina?`, answer: `Por respaldo de compradores, el [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146): tiene {{reviews:MLA6348146}} opiniones con {{rating:MLA6348146}} de promedio, casi seis veces el segundo de esta comparativa. Además es el más barato de los cinco y declara la mejor eficiencia energética de las cuatro que la publican, A+. Su límite es la capacidad: 6 kg, pensado para una o dos personas.` },
       { question: `¿Cuántos kilos de lavarropas necesito?`, answer: `Depende de cuánta gente sos, no del presupuesto. Para una o dos personas, 6 kg alcanzan de sobra. Para una familia tipo, 7 u 8 kg. Los 10 kg tienen sentido si lavás acolchados, cortinas o ropa de cama seguido. En esta comparativa el rango va de 6 a 10 kg, y comprar de más significa pagar más luz y agua en cada lavado que no llenás.` },
-      { question: `¿Qué diferencia hay entre carga frontal y carga superior?`, answer: `De los cinco de esta guía, cuatro son de carga frontal y solo el [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) es de carga superior. La frontal permite meter el equipo abajo de una mesada y suele centrifugar más fuerte. La superior es más cómoda para cargar sin agacharse y en este caso ofrece más capacidad, 10 kg, pero mide 1,05 m de alto y se abre por arriba, así que necesita espacio libre encima.` },
+      { question: `¿Qué diferencia hay entre carga frontal y carga superior?`, answer: `De los cinco de esta guía, cuatro son de carga frontal y solo el [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) (hoy sin stock) es de carga superior. La frontal permite meter el equipo abajo de una mesada y suele centrifugar más fuerte. La superior es más cómoda para cargar sin agacharse y en este caso ofrecía más capacidad, 10 kg, pero medía 1,05 m de alto y se abría por arriba, así que necesitaba espacio libre encima.` },
       { question: `¿Para qué sirven las revoluciones de centrifugado?`, answer: `Definen cuán mojada sale la ropa al terminar el lavado, y por lo tanto cuánto tarda en secarse. Entre los tres modelos de esta guía que declaran el dato hay de 600 a 1.400 rpm, más del doble. Un comprador del [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476), el de 1.400 rpm, dice que las prendas salen prácticamente secas. Si vivís en departamento sin balcón o en zona húmeda, ese número pesa más que un par de programas extra.` },
-      { question: `¿La eficiencia energética hace mucha diferencia?`, answer: `Sí, y es el dato que menos se mira. En esta comparativa hay de A+ a D entre los cuatro modelos que la declaran. Un lavarropas se usa una o dos veces por semana durante años, así que esa diferencia no se paga al comprarlo sino en cada factura. El [Drean](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) declara A+, la [Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012) y la [Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) declaran A, y el [Whirlpool de 10 kg](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) declara D.` },
+      { question: `¿La eficiencia energética hace mucha diferencia?`, answer: `Sí, y es el dato que menos se mira. Entre los que siguen con stock en esta comparativa hay de A a A+. Un lavarropas se usa una o dos veces por semana durante años, así que esa diferencia no se paga al comprarlo sino en cada factura. El [Drean](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) declara A+, y la [Samsung de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012) y la [Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) declaran A. (El [Whirlpool de 10 kg](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732), hoy sin stock, declaraba D.)` },
       { question: `¿Qué diferencia hay entre un lavarropas automático y uno semiautomático?`, answer: `El automático hace todo el ciclo solo: carga el agua, lava, enjuaga, centrifuga y desagota, y lo controlás con un programa. El semiautomático te obliga a intervenir, normalmente a pasar la ropa de la cuba de lavado a la de centrifugado y a manejar la carga de agua a mano. Los cinco modelos de esta guía son automáticos. Si tu lavarropas es semiautomático y no centrifuga, la salida no es cambiarlo necesariamente: un [secarropas](/guias/hogar/secarropas) aparte resuelve justamente esa parte.` },
       { question: `¿Conviene un lavarropas con inverter?`, answer: `El motor inverter regula las revoluciones en vez de arrancar y frenar de golpe, y eso se traduce en menos ruido, menos vibración y menos consumo a lo largo de los años. De esta guía, el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) y el [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) lo declaran explícitamente en su ficha, y el [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) declara que no lo trae. Si el equipo va a estar cerca de un dormitorio o en un departamento chico, es de las cosas que más se notan en el uso diario.` },
       { question: `¿Por qué las medidas de la ficha no coinciden con el equipo?`, answer: `Porque en varias publicaciones MercadoLibre carga la medida del embalaje y no la del producto. Pasa en esta misma comparativa: la ficha del [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) declara 67,5 cm de ancho, pero un comprador aclara que el lavarropas mide 60 cm. Si estás midiendo un hueco justo, conviene buscar la medida real en las reseñas o en la web del fabricante antes de descartar un modelo.` },
@@ -34221,77 +34343,67 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     seoTitle: `Lavarropas Automático: Precio en Argentina | Guía 2026`,
     metaDescription: `Cuánto cuesta un lavarropas automático en Argentina: desde el Drean de 6 kg hasta el Samsung Serie 4, con precios reales de MercadoLibre.`,
     ogTitle: `Lavarropas automático: precio en Argentina`,
-    ogDescription: `Los 5 precios reales de MercadoLibre. El segundo más barato carga más kilos que uno de los más caros.`,
+    ogDescription: `Los precios reales de MercadoLibre, de menor a mayor.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp`,
     h1: `Lavarropas automático: precio en Argentina [2026]`,
-    directAnswer: `El lavarropas más barato de esta comparativa es el [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) (6 kg), a {{precio:MLA6348146}}. El más caro es el [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) (7 kg), a {{precio:MLA20798476}}. Pero el segundo más barato, el [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) de 10 kg, cuesta {{preciodif:MLA21651412:MLA36014732}} menos que el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) de 8 kg: menos plata por más capacidad.`,
+    directAnswer: `El lavarropas más barato de esta comparativa es el [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) (6 kg), a {{precio:MLA6348146}}. El más caro es el [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) (7 kg), a {{precio:MLA20798476}}. El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) de 10 kg, que solía ser el segundo más barato, está sin stock al 2026-12-17.`,
     publishedDate: "2026-12-16",
-    updatedDate: "2026-12-16",
-    sitemapLastmod: "2026-12-16",
+    updatedDate: "2026-12-17",
+    sitemapLastmod: "2026-12-17",
     hasDisclosure: true,
     readingTime: 6,
-    standfirst: `Los precios reales de 5 lavarropas automáticos populares en Argentina, de menor a mayor, con un dato para mirar antes de pagar de más: la capacidad no sube en línea recta con el precio.`,
+    standfirst: `Los precios reales de lavarropas automáticos populares en Argentina, de menor a mayor.`,
     quickPicks: [
       { productMlaId: "MLA6348146", label: "El precio más bajo", labelColor: "blue", tagline: "Drean Next 6.06 Eco: 6 kg, el más elegido de la comparativa" },
-      { productMlaId: "MLA36014732", label: "Más kilos por menos", labelColor: "green", tagline: "Whirlpool WWI16CS: 10 kg de carga superior, más barato que uno de 8 kg" },
-      { productMlaId: "MLA21651412", label: "Menos kilos por más", labelColor: "amber", tagline: "Whirlpool WNQ80AS: 8 kg con inverter, más caro que el de 10 kg" },
+      { productMlaId: "MLA21651412", label: "Más kilos por más", labelColor: "amber", tagline: "Whirlpool WNQ80AS: 8 kg con inverter, la mayor capacidad de la comparativa" },
       { productMlaId: "MLA20798476", label: "El precio más alto", labelColor: "purple", tagline: "Samsung Serie 4: 7 kg, el tope de la comparativa" },
     ],
     intro: [
-      `Si ya sabés qué lavarropas automático querés y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de 5 modelos populares en Argentina, ordenados de menor a mayor.`,
-      `El dato que conviene mirar antes de pagar de más: subir de precio no siempre significa más capacidad. El segundo lavarropas más barato de esta comparativa carga 10 kg, más que uno de los dos más caros, que carga solo 8.`,
+      `Si ya sabés qué lavarropas automático querés y lo que te falta es el número, acá tenés los precios reales de MercadoLibre de los modelos populares en Argentina, ordenados de menor a mayor.`,
+      `Nota: el Whirlpool WWI16CS de carga superior, que solía aparecer en esta comparativa, está sin stock al 2026-12-17. Lo sacamos de la tabla de precios activa; lo dejamos documentado más abajo por si repone.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_646938-MLA99938827243_112025-O.webp", alt: `Lavarropas automático Drean Next 6.06 Eco`, imageSize: "hero" },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** 5 lavarropas automáticos populares en Argentina en MercadoLibre, ordenados de menor a mayor precio. Las calificaciones son de compradores reales. Los precios se revisan contra MercadoLibre tres veces por semana.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta comparativa:** lavarropas automáticos populares en Argentina en MercadoLibre, ordenados de menor a mayor precio. Las calificaciones son de compradores reales. Los precios se revisan contra MercadoLibre tres veces por semana.` },
 
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Carga`, `Centrifugado`], rows: [
         [`[Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5)`, `{{precio:MLA6348146}}`, `6 kg`, `Frontal`, `600 rpm`],
-        [`[Whirlpool WWI16CS](https://meli.la/2hEwYVN)`, `{{precio:MLA36014732}}`, `10 kg`, `Superior`, `740 rpm`],
         [`[Samsung Inverter 7 kg](https://meli.la/1QSnScX)`, `{{precio:MLA22827012}}`, `7 kg`, `Frontal`, `No declara`],
         [`[Whirlpool WNQ80AS](https://meli.la/32yAB2w)`, `{{precio:MLA21651412}}`, `8 kg`, `Frontal`, `No declara`],
         [`[Samsung Serie 4](https://meli.la/18yegmj)`, `{{precio:MLA20798476}}`, `7 kg`, `Frontal`, `1.400 rpm`],
       ] },
 
-      { type: "callout", calloutVariant: "warning", content: `El Whirlpool WWI16CS, el segundo más barato de la comparativa a {{precio:MLA36014732}}, carga 10 kg: más que el Whirlpool WNQ80AS, que cuesta {{preciodif:MLA21651412:MLA36014732}} más y carga solo 8 kg. La capacidad no sube en línea recta con el precio: acá depende más del tipo de carga (superior o frontal) y de extras como el inverter.` },
+      { type: "callout", calloutVariant: "warning", content: `El Whirlpool WWI16CS, de carga superior y 10 kg, salía de esta misma franja de precio pero está sin stock al 2026-12-17. Buscamos otro vendedor del mismo modelo y no hay uno viable: lo sacamos de la comparativa activa hasta que repongan.` },
 
       { type: "h2", title: `Precio de cada lavarropas automático`, id: "precios" },
 
       { type: "h3", title: `Drean Next 6.06 Eco — el precio más bajo` },
       { type: "product-card", productMlaId: "MLA6348146", label: "El precio más bajo", labelColor: "blue", ranking: 1, description: `6 kg, el más barato y el más elegido de la comparativa. {{rating:MLA6348146}} estrellas en {{reviews:MLA6348146}} calificaciones.` },
-      { type: "p", content: `El [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) es el más barato de los cinco, a {{precio:MLA6348146}}. Es también el de mayor respaldo de opiniones de la comparativa: {{reviews:MLA6348146}} calificaciones. A cambio, es el de menor capacidad (6 kg) y menor centrifugado declarado (600 rpm; dos de los cinco no declaran el dato), pensado para una o dos personas.` },
-
-      { type: "h3", title: `Whirlpool WWI16CS — más kilos por menos` },
-      { type: "product-card", productMlaId: "MLA36014732", label: "Más kilos por menos", labelColor: "green", ranking: 2, description: `10 kg de carga superior, la mayor capacidad de la comparativa, y no el más caro. {{rating:MLA36014732}} estrellas en {{reviews:MLA36014732}} calificaciones.` },
-      { type: "p", content: `El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) suma {{preciodif:MLA36014732:MLA6348146}} al precio del Drean, a alrededor de {{precio:MLA36014732:k}}. A cambio da un salto grande de capacidad: de 6 a 10 kg, de carga frontal a superior. La contra real: declara eficiencia D, la más baja de la comparativa entre los que la publican.` },
+      { type: "p", content: `El [Drean Next 6.06 Eco](/producto/lavarropas-automatico-drean-next-6-06-eco-carga-frontal-6-kg-600-rpm-mla6348146) es el más barato de los cuatro, a {{precio:MLA6348146}}. Es también el de mayor respaldo de opiniones de la comparativa: {{reviews:MLA6348146}} calificaciones. A cambio, es el de menor capacidad (6 kg) y menor centrifugado declarado (600 rpm; dos de los cuatro no declaran el dato), pensado para una o dos personas.` },
 
       { type: "h3", title: `Samsung Inverter 7 kg — el del medio` },
-      { type: "product-card", productMlaId: "MLA22827012", label: "7 kg, carga frontal", labelColor: "slate", ranking: 3, description: `7 kg, carga frontal, 55 cm de profundidad. {{rating:MLA22827012}} estrellas en {{reviews:MLA22827012}} calificaciones.` },
-      { type: "p", content: `El [Samsung Inverter de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012) suma {{preciodif:MLA22827012:MLA36014732}} al precio del Whirlpool WWI16CS, a alrededor de {{precio:MLA22827012:k}}. Pese a costar más, declara 3 kg menos de capacidad que el Whirlpool de 10 kg. Es el menos profundo de los que declaran el dato en esta comparativa.` },
+      { type: "product-card", productMlaId: "MLA22827012", label: "7 kg, carga frontal", labelColor: "slate", ranking: 2, description: `7 kg, carga frontal, 55 cm de profundidad. {{rating:MLA22827012}} estrellas en {{reviews:MLA22827012}} calificaciones.` },
+      { type: "p", content: `El [Samsung Inverter de 7 kg](/producto/lavarropas-automatico-samsung-inverter-7-kg-carga-frontal-6-programas-mla22827012) suma {{preciodif:MLA22827012:MLA6348146}} al precio del Drean, a alrededor de {{precio:MLA22827012:k}}. Es el menos profundo de los que declaran el dato en esta comparativa, con 55 cm.` },
 
-      { type: "h3", title: `Whirlpool WNQ80AS — menos kilos por más` },
-      { type: "product-card", productMlaId: "MLA21651412", label: "Menos kilos por más", labelColor: "amber", ranking: 4, description: `8 kg con inverter y 14 programas, más caro que el de 10 kg de esta comparativa. {{rating:MLA21651412}} estrellas en {{reviews:MLA21651412}} calificaciones.` },
-      { type: "p", content: `El [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma {{preciodif:MLA21651412:MLA22827012}} al precio del Samsung de 7 kg, a alrededor de {{precio:MLA21651412:k}}. Pese a ser el segundo más caro de la comparativa, carga menos kilos (8) que el Whirlpool WWI16CS, que cuesta {{preciodif:MLA21651412:MLA36014732}} menos. Lo que suma a cambio es motor inverter y 14 programas de lavado.` },
+      { type: "h3", title: `Whirlpool WNQ80AS — más kilos por más` },
+      { type: "product-card", productMlaId: "MLA21651412", label: "Más kilos por más", labelColor: "amber", ranking: 3, description: `8 kg con inverter y 14 programas, la mayor capacidad de esta comparativa. {{rating:MLA21651412}} estrellas en {{reviews:MLA21651412}} calificaciones.` },
+      { type: "p", content: `El [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma {{preciodif:MLA21651412:MLA22827012}} al precio del Samsung de 7 kg, a alrededor de {{precio:MLA21651412:k}}. A cambio da la mayor capacidad de la comparativa (8 kg) y 14 programas de lavado, contra los 6 del Samsung Inverter.` },
 
       { type: "h3", title: `Samsung Serie 4 — el precio más alto` },
-      { type: "product-card", productMlaId: "MLA20798476", label: "El precio más alto", labelColor: "purple", ranking: 5, description: `7 kg con centrifugado de 1.400 rpm, el tope de la comparativa. {{rating:MLA20798476}} estrellas en {{reviews:MLA20798476}} calificaciones.` },
-      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) suma {{preciodif:MLA20798476:MLA21651412}} al precio del Whirlpool WNQ80AS, a alrededor de {{precio:MLA20798476:k}}: el más caro de los cinco. Con 7 kg, menos que varios de esta comparativa, pero con el centrifugado declarado más rápido (1.400 rpm; dos de los cinco no declaran el dato), más del doble que el Drean.` },
+      { type: "product-card", productMlaId: "MLA20798476", label: "El precio más alto", labelColor: "purple", ranking: 4, description: `7 kg con centrifugado de 1.400 rpm, el tope de la comparativa. {{rating:MLA20798476}} estrellas en {{reviews:MLA20798476}} calificaciones.` },
+      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476) suma {{preciodif:MLA20798476:MLA21651412}} al precio del Whirlpool WNQ80AS, a alrededor de {{precio:MLA20798476:k}}: el más caro de los cuatro. Con 7 kg, menos capacidad que el Whirlpool, pero con el centrifugado declarado más rápido (1.400 rpm; dos de los cuatro no declaran el dato), más del doble que el Drean.` },
 
       { type: "h2", title: `Cuándo vale la pena gastar más`, id: "cuando-gastar-mas" },
-      { type: "h3", title: `Si solo buscás capacidad al menor precio` },
-      { type: "p", content: `El [Whirlpool WWI16CS](/producto/lavarropas-automatico-whirlpool-wwi16cs-carga-superior-10-kg-740-rpm-mla36014732) tiene la mayor capacidad de la comparativa a un precio menor que tres de los otros cuatro. La contra: declara la eficiencia energética más baja del grupo entre los que la publican.` },
       { type: "h3", title: `Si priorizás centrifugado rápido e inverter` },
-      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476), el tope de la comparativa, centrifuga a 1.400 rpm, la más rápida declarada de las cinco; el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma motor inverter y más programas, al precio de cargar menos kilos que el Whirlpool de 10.` },
+      { type: "p", content: `El [Samsung Serie 4](/producto/lavarropas-automatico-samsung-serie-4-ww70aa46bx-7-kg-1-400-rpm-eco-bubble-mla20798476), el tope de la comparativa, centrifuga a 1.400 rpm, la más rápida declarada de las cuatro; el [Whirlpool WNQ80AS](/producto/lavarropas-automatico-whirlpool-wnq80as-inverter-carga-frontal-8-kg-14-programas-mla21651412) suma motor inverter, más programas y la mayor capacidad del grupo.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "preguntas-frecuentes" },
     ],
     faq: [
       { question: `¿Cuál es el lavarropas automático más barato de esta comparativa?`, answer: `El [Drean Next 6.06 Eco](https://meli.la/2Tv6Nx5), de 6 kg, a {{precio:MLA6348146}}.` },
       { question: `¿Cuál es el lavarropas automático más caro de esta comparativa?`, answer: `El [Samsung Serie 4](https://meli.la/18yegmj), de 7 kg con 1.400 rpm, a {{precio:MLA20798476}}.` },
-      { question: `¿Pagar más siempre significa más capacidad?`, answer: `No. El [Whirlpool WWI16CS](https://meli.la/2hEwYVN), de 10 kg, cuesta {{preciodif:MLA21651412:MLA36014732}} menos que el [Whirlpool WNQ80AS](https://meli.la/32yAB2w), que carga solo 8 kg. El precio depende también del tipo de carga, el centrifugado y el inverter, no solo de los kilos.` },
-      { question: `¿Vale la pena pagar más por carga frontal en vez de superior?`, answer: `Depende de lo que busques: la frontal entra bajo mesada y suele centrifugar más fuerte; la superior es más cómoda para cargar sin agacharse. De esta comparativa, el único de carga superior ([Whirlpool WWI16CS](https://meli.la/2hEwYVN)) es además el de mayor capacidad y uno de los más baratos.` },
-      { question: `¿Por qué el Whirlpool WNQ80AS cuesta más que uno con más capacidad?`, answer: `Porque el precio no depende solo de los kilos: suma motor inverter y 14 programas de lavado, extras que el Whirlpool WWI16CS de 10 kg no declara. Ojo: algunos compradores de este modelo reportan ruido fuerte al arrancar, así que el inverter no elimina ese reclamo.` },
+      { question: `¿Por qué el Whirlpool WNQ80AS cuesta más que el Samsung Inverter de 7 kg?`, answer: `Porque tiene más capacidad (8 kg contra 7) y más del doble de programas de lavado (14 contra 6). El más caro de los cuatro sigue siendo el Samsung Serie 4, por su centrifugado de 1.400 rpm. Ojo: algunos compradores del WNQ80AS reportan ruido fuerte al arrancar pese al inverter.` },
       { question: `¿Cuánto hay que pagar de más para pasar del lavarropas más barato al más caro?`, answer: `{{preciodif:MLA20798476:MLA6348146}} más: del Drean de 6 kg ({{precio:MLA6348146}}) al Samsung Serie 4 de 7 kg con 1.400 rpm ({{precio:MLA20798476}}).` },
     ],
     internalLinks: [
@@ -34314,10 +34426,10 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     seoTitle: `Marcas de Heladeras en Argentina: Cuál Comprar y Cuál Evitar`,
     metaDescription: `Comparamos las marcas de heladeras no frost que sí hay en Argentina, con precio real hoy y las contras de cada modelo según sus compradores. Elegí en 2 minutos.`,
     ogTitle: `Heladera no frost: cuál comprar en Argentina`,
-    ogDescription: `6 heladeras no frost comparadas por eficiencia energética declarada, litros, inverter y respaldo real de compradores. La segunda más barata declara la peor eficiencia.`,
+    ogDescription: `6 heladeras no frost comparadas por eficiencia energética declarada, litros, inverter y respaldo real de compradores. Dos de ellas quedaron casi al mismo precio pese a tener capacidades distintas.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_711183-MLA108555507037_032026-O.webp`,
     h1: `Heladera no frost: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene la **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** (alrededor de {{precio:MLA17005892:k}}): declara **eficiencia A+, la mejor de esta comparativa**, trae inverter y tiene más de 1.100 opiniones. En una heladera, que funciona las 24 horas durante más de una década, esa letra pesa más que cualquier otra ficha. Si son familia grande, la **[Philco Side by Side](/producto/heladera-no-frost-philco-phsb450-side-by-side-428-litros-freezer-de-167-l-mla48359050)** de 428 litros, la más elegida del grupo. Si el presupuesto manda, la **[Philco de 174 litros](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074)**. Y ojo con la **[Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853)**: es barata para su capacidad pero declara **eficiencia C**, la más baja de las seis.`,
+    directAnswer: `Para la mayoría conviene la **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** (alrededor de {{precio:MLA17005892:k}}): declara **eficiencia A+, la mejor de esta comparativa**, trae inverter y tiene más de 1.100 opiniones. En una heladera, que funciona las 24 horas durante más de una década, esa letra pesa más que cualquier otra ficha. Si son familia grande, la **[Philco Side by Side](/producto/heladera-no-frost-philco-phsb450-side-by-side-428-litros-freezer-de-167-l-mla48359050)** de 428 litros, la más elegida del grupo. Si el presupuesto manda, la **[Philco de 174 litros](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074)**. Y ojo con la **[Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853)**: tiene buena nota, pero hoy cuesta casi lo mismo que la de 386 litros con eficiencia A, que rinde más por casi la misma plata.`,
     publishedDate: "2026-08-20",
     updatedDate: "2026-11-09",
     sitemapLastmod: "2026-11-09",
@@ -34332,14 +34444,14 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     intro: [
       `Elegir una **heladera no frost** parece una decisión de litros y termina siendo una de consumo. La capacidad se lee en el título; la **eficiencia energética** está abajo en la ficha, y es el único dato de esta compra que vas a seguir pagando todos los meses durante diez o quince años.`,
-      `Comparamos 6 heladeras no frost reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **la eficiencia va de A+ a C y no sigue al precio**. La segunda más barata del grupo es la que peor consume.`,
+      `Comparamos 6 heladeras no frost reales de MercadoLibre Argentina y verificamos, una por una, qué declara su ficha técnica. Apareció algo que conviene saber antes de mirar precios: **la eficiencia va de A+ a B entre las que la declaran, y no sigue al precio**. Y hay un caso puntual donde dos modelos de capacidades distintas quedaron casi al mismo precio.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_711183-MLA108555507037_032026-O.webp", alt: `Heladera no frost de dos puertas con freezer superior vista de frente`, imageSize: "hero" },
 
       { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: la **[Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** declara **eficiencia A+, la mejor de las seis**, trae inverter y es la única que declara traer alarma de puerta abierta. Con más de 1.100 opiniones tiene el segundo respaldo más grande del grupo. La contra que aparece en una de sus opiniones: **es bajita y hay que agacharse**, y los estantes no están bien espaciados.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "La letra de eficiencia no sigue al precio", content: `Este es el dato que ordena la comparativa. La **[Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** declara **A+**, cuatro modelos declaran **A** o **B**, y la **[Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853)** declara **C**, la más baja de las seis, siendo la segunda más barata del grupo. Una heladera es el único electrodoméstico que funciona **las 24 horas de todos los días del año**, durante diez o quince años. Esa diferencia no se paga al comprarla: se paga en cada factura. Si igual elegís la de 340 litros por capacidad y precio, compralá sabiendo esto.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "La letra de eficiencia no sigue al precio", content: `Este es el dato que ordena la comparativa. La **[Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892)** declara **A+**, cuatro modelos declaran **A** o **B**, y la **[Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853)** no declara eficiencia en su publicación actual. Una heladera es el único electrodoméstico que funciona **las 24 horas de todos los días del año**, durante diez o quince años: esa diferencia no se paga al comprarla, se paga en cada factura. Si no te declaran la letra, pedíla antes de comprar.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos del listado real de heladeras no frost nuevas de MercadoLibre Argentina, no de resultados de buscador, y verificamos cada publicación en vivo el 2026-08-17: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos especialmente cinco campos que deciden la compra: **eficiencia energética declarada**, **capacidad total**, **tecnología inverter**, **respaldo de opiniones** y **medidas reales**. Cuando un dato no está en la ficha lo decimos en vez de estimarlo: la altura la publican tres de las seis y el volumen del freezer también tres. Los precios se verifican automáticamente contra MercadoLibre.` },
 
@@ -34356,11 +34468,11 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Comparativa rápida: las 6 frente a frente`, id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Precio", "Litros", "Eficiencia", "Inverter", "Opiniones"], rows: [
         ["[Philco PHNT198X2](https://meli.la/2R1738T)", "{{precio:MLA47665074}}", "174 L", "B", "No", "{{reviews:MLA47665074}}"],
-        ["[Whirlpool WRM40MB](https://meli.la/2ijPHv1)", "{{precio:MLA68575853}}", "340 L", "C", "No", "{{reviews:MLA68575853}}"],
+        ["[Whirlpool WRM40MB](https://meli.la/2Rb1MaK)", "{{precio:MLA68575853}}", "340 L", "No declara", "No", "{{reviews:MLA68575853}}"],
         ["[Whirlpool WRM42HB](https://meli.la/1NXpac9)", "{{precio:MLA41683196}}", "386 L", "A", "Sí", "{{reviews:MLA41683196}}"],
         ["[Gafa HGNW333P](https://meli.la/1n2BC28)", "{{precio:MLA49755116}}", "354 L", "A", "Sí", "{{reviews:MLA49755116}}"],
         ["[Samsung RT29K577J](https://meli.la/2DYmMZj)", "{{precio:MLA17005892}}", "299 L", "A+", "Sí", "{{reviews:MLA17005892}}"],
-        ["[Philco PHSB450](https://meli.la/1rwwfkN)", "{{precio:MLA48359050}}", "428 L", "A", "No", "{{reviews:MLA48359050}}"],
+        ["[Philco PHSB450](https://meli.la/2Gark3T)", "{{precio:MLA48359050}}", "428 L", "A", "No", "{{reviews:MLA48359050}}"],
       ] },
       { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre. Abajo está el detalle de las seis, ordenadas por lo que resuelve cada una: qué hace bien cada una y dónde se queda corta.` },
 
@@ -34380,7 +34492,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `3. Whirlpool WRM42HB` },
       { type: "product-card", productMlaId: "MLA41683196", label: "El equilibrio", labelColor: "blue", ranking: 3, description: "386 litros con eficiencia A e inverter, y una de las dos mejores notas de la comparativa: {{rating:MLA41683196}} sobre más de 400 opiniones." },
-      { type: "p", content: `La comparación con su hermana de 340 litros explica media guía: por unos **{{preciodif:MLA68575853:MLA41683196}} más** pasás de 340 a **386 litros**, de eficiencia **C a A**, y sumás **inverter**. Comparte **la mejor nota de esta comparativa, {{rating:MLA41683196}}**, sobre {{reviews:MLA41683196}} opiniones. Una opinión resume bien el efecto del inverter: dice que no se da cuenta de si está prendida.` },
+      { type: "p", content: `La comparación con su hermana de 340 litros explica media guía: hoy cuestan casi lo mismo ({{preciodif:MLA68575853:MLA41683196}} de diferencia), pero esta suma **46 litros más**, **eficiencia A declarada** e **inverter**. Comparte **la mejor nota de esta comparativa, {{rating:MLA41683196}}**, sobre {{reviews:MLA41683196}} opiniones. Una opinión resume bien el efecto del inverter: dice que no se da cuenta de si está prendida.` },
       { type: "p", content: `La contra a mirar antes de comprarla es de espacio: con **1,83 m es la más alta de las tres que declaran altura**, así que conviene medir el hueco y lo que haya arriba. Sus estantes de freezer son de plástico y no trae alarma de puerta abierta.` },
 
       { type: "h3", title: `4. Gafa HGNW333P` },
@@ -34389,9 +34501,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo honesto es el respaldo: con **{{reviews:MLA49755116}} opiniones** es de las que menos historial acumulan acá, así que su {{rating:MLA49755116}} pesa menos que el mismo número sobre mil opiniones. Y su ficha no publica medidas ni peso, así que si el espacio es justo vas a tener que pedirlos.` },
 
       { type: "h3", title: `5. Whirlpool WRM40MB` },
-      { type: "product-card", productMlaId: "MLA68575853", label: "Litros baratos", labelColor: "slate", ranking: 5, description: "340 litros a un precio bajo para esa capacidad, pero declara eficiencia C: la más baja de esta comparativa." },
-      { type: "p", content: `Su argumento es simple y real: **340 litros por menos plata que la Samsung de 299, que es más chica**. Un comprador dice que enfría muy bien; otro cuenta que le pareció barata para ser Whirlpool. Si lo único que necesitás son litros y el presupuesto aprieta, ahí está.` },
-      { type: "p", content: `Pero hay dos cosas que juegan en contra y conviene decirlas fuerte. Declara **eficiencia energética C, la más baja de las seis**, en el aparato que más horas funciona de toda la casa. Y con **{{reviews:MLA68575853}} opiniones** es la que menos historial tiene de esta comparativa, con {{rating:MLA68575853}}, la nota más baja del grupo. Tampoco trae inverter.` },
+      { type: "product-card", productMlaId: "MLA68575853", label: "Buena nota, pero no la más barata", labelColor: "slate", ranking: 5, description: "340 litros con {{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones, pero hoy casi al mismo precio que la Whirlpool de 386 litros con eficiencia A." },
+      { type: "p", content: `Tiene **{{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones**, una de las mejores notas de esta comparativa. El problema es el precio: hoy cuesta **prácticamente lo mismo que su hermana de 386 litros** (la Whirlpool WRM42HB, arriba), que suma eficiencia A declarada e inverter por casi la misma plata.` },
+      { type: "p", content: `Si el presupuesto te alcanza para esta, probablemente te alcanza para la de 386 litros, que rinde más. Elegís esta solo si ya la tenés en mente por tamaño, color u otro motivo puntual, no por precio. No trae inverter y la publicación no declara eficiencia energética.` },
 
       { type: "h3", title: `6. Philco PHNT198X2` },
       { type: "product-card", productMlaId: "MLA47665074", label: "La más barata", labelColor: "slate", ranking: 6, description: "174 litros en 1,34 m de alto: la más barata y la más compacta de esta comparativa, con más de 500 opiniones." },
@@ -34412,9 +34524,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Cuánto cuesta una heladera no frost en Argentina`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA47665074:k}}:** la [Philco de 174 litros](https://meli.la/2R1738T), la más barata y la más compacta de la comparativa.`,
-        `**Entre {{precio:MLA68575853:k}} y {{precio:MLA41683196:k}}:** las dos Whirlpool, la [de 340 litros](https://meli.la/2ijPHv1) y la [de 386](https://meli.la/1NXpac9), donde por unos {{preciodif:MLA68575853:MLA41683196}} pasás de eficiencia C a A.`,
+        `**Casi empatadas, {{preciodif:MLA68575853:MLA41683196}} de diferencia:** las dos Whirlpool, la [de 340 litros](https://meli.la/2Rb1MaK) y la [de 386](https://meli.la/1NXpac9), donde por esa diferencia mínima sumás 46 litros más, eficiencia A declarada e inverter.`,
         `**Alrededor de {{precio:MLA49755116:k}} a {{precio:MLA17005892:k}}:** la [Gafa](https://meli.la/1n2BC28) con puertas reversibles y la [Samsung](https://meli.la/2DYmMZj) con eficiencia A+.`,
-        `**Arriba de {{precio:MLA48359050:k}}:** la [Philco Side by Side](https://meli.la/1rwwfkN), la más elegida y la de mayor capacidad.`,
+        `**Arriba de {{precio:MLA48359050:k}}:** la [Philco Side by Side](https://meli.la/2Gark3T), la más elegida y la de mayor capacidad.`,
       ] },
 
       { type: "verdict", content: `Para la mayoría, la **Samsung RT29K577J**: declara la mejor eficiencia de la comparativa, trae inverter y tiene más de 1.100 opiniones detrás. Compralá sabiendo que **es bajita** y que sus estantes no están bien espaciados. Si son familia grande, la **Philco Side by Side** de 428 litros, que es la más elegida del grupo, asumiendo que no trae inverter. Si querés equilibrio entre litros y consumo, la **Whirlpool WRM42HB**, midiendo antes porque es la más alta de las que publican altura. Si necesitás elegir hacia qué lado abre, la **Gafa**. Y si el presupuesto manda, la **Philco de 174 litros**, sabiendo que es chica y que declara eficiencia B.` },
@@ -34426,7 +34538,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { question: `¿Cuál es la mejor heladera no frost en Argentina?`, answer: `Depende de qué priorices. Por eficiencia, la [Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892): declara A+, la mejor de esta comparativa, con inverter y más de 1.100 opiniones. Por respaldo de compradores, la [Philco Side by Side](/producto/heladera-no-frost-philco-phsb450-side-by-side-428-litros-freezer-de-167-l-mla48359050), con {{reviews:MLA48359050}} opiniones, que además es la de mayor capacidad con 428 litros. Las dos comparten que son de las más caras del grupo.` },
       { question: `¿Qué significa que una heladera sea no frost?`, answer: `Que no acumula escarcha y no hay que descongelarla a mano. Un ventilador hace circular el aire frío de forma pareja, lo que además mantiene una temperatura más uniforme en todo el gabinete. La alternativa es el sistema cíclico, más simple y barato, pero que exige descongelado manual cada tanto. Las seis heladeras de esta guía son no frost.` },
       { question: `¿Conviene una heladera con inverter?`, answer: `El compresor inverter regula su velocidad según cuánto frío hace falta, en vez de arrancar y frenar de golpe. Eso se traduce en menos ruido, menos vibración y menos consumo a lo largo de los años. De las seis de esta guía, la [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196), la [Gafa](/producto/heladera-no-frost-gafa-hgnw333p-354-litros-inverter-puertas-reversibles-mla49755116) y la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) lo declaran, y las otras tres declaran que no lo traen. Ojo con asumir que viene con el precio: la más cara de la comparativa no lo tiene.` },
-      { question: `¿Cuánta diferencia hace la eficiencia energética en una heladera?`, answer: `Más que en cualquier otro electrodoméstico, porque es el único que funciona las 24 horas de todos los días del año durante diez o quince años. En esta comparativa las letras van de A+ a C. Y no siguen al precio: la [Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853), que es la segunda más barata, declara C, la más baja de las seis, mientras la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) declara A+.` },
+      { question: `¿Cuánta diferencia hace la eficiencia energética en una heladera?`, answer: `Más que en cualquier otro electrodoméstico, porque es el único que funciona las 24 horas de todos los días del año durante diez o quince años. En esta comparativa las letras declaradas van de A+ a B. Y no siguen al precio: la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) declara A+ y no es la más cara, mientras la [Whirlpool de 340 litros](/producto/heladera-no-frost-whirlpool-wrm40mb-340-litros-freezer-superior-mla68575853) no declara eficiencia en su publicación actual.` },
       { question: `¿Cuántos litros de heladera necesito?`, answer: `Se elige por cuántos son en casa, no por presupuesto. Hasta 200 litros alcanza para una o dos personas: la [Philco de 174](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074) entra en ese caso. De 300 a 380 para una familia tipo. De 400 para arriba si son muchos o si hacés la compra del mes de una sola vez, y ahí entra la [Philco Side by Side de 428](/producto/heladera-no-frost-philco-phsb450-side-by-side-428-litros-freezer-de-167-l-mla48359050). En esta comparativa el rango va de 174 a 428 litros.` },
       { question: `¿Qué altura conviene mirar antes de comprar?`, answer: `Las dos, la del hueco y la de la heladera. Entre las tres modelos de esta guía que publican altura hay 50 centímetros de diferencia, de 1,34 a 1,83 m. Y hay algo que ninguna ficha anticipa y que sale de las reseñas: una heladera baja obliga a agacharse todos los días para llegar a los estantes de abajo, algo que aparece en una opinión de la [Philco de 174](/producto/heladera-no-frost-philco-phnt198x2-174-litros-freezer-superior-eficiencia-b-mla47665074) y en otra de la [Samsung](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892).` },
     ],
@@ -37413,77 +37525,65 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Cochecito de bebé: cuál comprar en Argentina [2026]`,
     seoTitle: `Cochecito de Bebé: Cuál Comprar en Argentina [2026]`,
-    metaDescription: `Comparamos 4 cochecitos de bebé: paragüitas, travel system y 3 en 1. El más elegido no sirve para recién nacidos, y casi nadie lo aclara.`,
+    metaDescription: `Comparamos cochecitos de bebé: paragüitas y 3 en 1. El más elegido no sirve para recién nacidos, y casi nadie lo aclara.`,
     ogTitle: `Cochecito de bebé: cuál comprar en Argentina`,
-    ogDescription: `4 cochecitos comparados por tipo (paragüitas, travel system o 3 en 1), edad recomendada y respaldo de reseñas. Uno tiene una pieza de plástico que se mueve un poco.`,
+    ogDescription: `Cochecitos comparados por tipo (paragüitas o 3 en 1), edad recomendada y respaldo de reseñas. El más elegido no sirve para recién nacidos.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_674204-MLA99533933926_122025-O.webp`,
     h1: `Cochecito de bebé: cuál comprar en Argentina y qué mirar antes [2026]`,
-    directAnswer: `Para la mayoría conviene el **[Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932)** (alrededor de {{precio:MLA14984932:k}}): liviano y el más elegido por lejos, aunque **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, el **[Mega Baby Travel System](/producto/cochecito-mega-baby-travel-system-con-huevito-0-a-36-meses-mla57256006)**, que incluye huevito a buen precio. Si buscás un 3 en 1 completo con ruedas grandes, el **[Cosco Muum](/producto/cochecito-cosco-travel-system-muum-3-en-1-con-huevito-y-moises-mla66213768)**. Y si querés el paquete de accesorios más completo, el **[Gadnic Mawe Traful](/producto/cochecito-gadnic-mawe-traful-3-en-1-con-huevito-moises-y-accesorios-mla66789390)**.`,
+    directAnswer: `Para la mayoría conviene el **[Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932)** (alrededor de {{precio:MLA14984932:k}}): liviano y el más elegido por lejos, aunque **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, hoy la única opción de esta comparativa con stock es el **[Gadnic Mawe Traful](/producto/cochecito-gadnic-mawe-traful-3-en-1-con-huevito-moises-y-accesorios-mla66789390)**, un 3 en 1 completo con huevito, moisés y el paquete de accesorios más completo. Los dos travel system de precio intermedio que teníamos fichados (Mega Baby, Cosco Muum) están sin stock al 2026-12-17.`,
     publishedDate: "2026-09-09",
     updatedDate: "2026-12-09",
     sitemapLastmod: "2026-12-09",
     hasDisclosure: true,
     readingTime: 9,
-    standfirst: `Un cochecito de bebé va de {{precio:MLA14984932:k}} a {{precio:MLA66213768:k}}. Comparamos 4 modelos reales de MercadoLibre Argentina por **tipo (paragüitas, travel system o 3 en 1), edad recomendada y respaldo de reseñas**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Bebés](/categoria/bebes).`,
+    standfirst: `Un cochecito de bebé va de {{precio:MLA14984932:k}} a {{precio:MLA66789390:k}}. Comparamos modelos reales de MercadoLibre Argentina por **tipo (paragüitas o 3 en 1), edad recomendada y respaldo de reseñas**, con contras sacadas de reseñas verdaderas, dentro de nuestro silo de [Bebés](/categoria/bebes).`,
     quickPicks: [
       { productMlaId: "MLA14984932", label: "El más elegido", labelColor: "green", tagline: "Cartan STL150: liviano (6,6 kg), pero no sirve para recién nacidos" },
-      { productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", tagline: "Mega Baby: travel system con huevito, empata con el Gadnic Mawe como el mejor calificado" },
-      { productMlaId: "MLA66213768", label: "El 3 en 1 premium", labelColor: "purple", tagline: "Cosco Muum: ruedas grandes, moisés y huevito" },
-      { productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", tagline: "Gadnic Mawe: el paquete de accesorios más completo de esta comparativa" },
+      { productMlaId: "MLA66789390", label: "El 3 en 1 más completo", labelColor: "amber", tagline: "Gadnic Mawe: el paquete de accesorios más completo de esta comparativa" },
     ],
     intro: [
       `Elegir un **cochecito de bebé** parece una decisión de marca y termina siendo una de edad. "Cochecito", "travel system" y "3 en 1" no son sinónimos: cada uno sirve para una etapa distinta, y confundirlos es la forma más común de comprar algo que no le sirve a tu bebé en el momento que lo necesitás.`,
-      `Comparamos 4 cochecitos reales de MercadoLibre Argentina y verificamos, uno por uno, qué declara su ficha técnica sobre tipo, edad recomendada, peso y reseñas de compradores. Apareció algo que conviene saber antes de comprar: **el cochecito más elegido de esta comparativa no sirve para recién nacidos**, y es fácil no darse cuenta mirando solo el precio y las fotos.`,
+      `Comparamos cochecitos reales de MercadoLibre Argentina y verificamos, uno por uno, qué declara su ficha técnica sobre tipo, edad recomendada, peso y reseñas de compradores. Apareció algo que conviene saber antes de comprar: **el cochecito más elegido de esta comparativa no sirve para recién nacidos**, y es fácil no darse cuenta mirando solo el precio y las fotos.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_674204-MLA99533933926_122025-O.webp", alt: `Cochecito de bebé paragüitas plegable con capota reclinable`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: el **[Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932)** es el más elegido de los cuatro, con **{{reviews:MLA14984932}} opiniones**, muy por encima del resto. Es liviano (6,6 kg) y barato. La contra a saber antes de comprar: **no incluye huevito y está recomendado desde los 6 meses**, no sirve para recién nacidos.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Si no querés leer toda la comparativa: el **[Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932)** es el más elegido, con **{{reviews:MLA14984932}} opiniones**, muy por encima del resto. Es liviano (6,6 kg) y barato. La contra a saber antes de comprar: **no incluye huevito y está recomendado desde los 6 meses**, no sirve para recién nacidos.` },
 
-      { type: "callout", calloutVariant: "warning", calloutTitle: "\"Cochecito\", \"travel system\" y \"3 en 1\" no son lo mismo", content: `De los cuatro cochecitos de esta comparativa, uno es un **paragüitas simple** (Cartan, sin huevito, desde los 6 meses), uno es un **travel system con huevito** (Mega Baby, sirve desde el nacimiento) y dos son **3 en 1 completos** (Cosco y Gadnic, con huevito y moisés independiente). Antes de mirar precio, confirmá qué necesitás: si tu bebé todavía no nació, necesitás travel system o 3 en 1, no un paragüitas simple.` },
+      { type: "callout", calloutVariant: "warning", calloutTitle: "\"Cochecito\", \"travel system\" y \"3 en 1\" no son lo mismo", content: `El Cartan de esta comparativa es un **paragüitas simple** (sin huevito, desde los 6 meses); el Gadnic es un **3 en 1 completo** (con huevito y moisés independiente). Antes de mirar precio, confirmá qué necesitás: si tu bebé todavía no nació, necesitás travel system o 3 en 1, no un paragüitas simple.` },
+
+      { type: "callout", calloutVariant: "note", calloutTitle: "Sin stock: Mega Baby Travel System y Cosco Muum", content: `Los dos travel system de precio intermedio que teníamos fichados están sin stock al 2026-12-17. El **Mega Baby** perdió además el modelo: el nombre "Icon" sigue vivo en el catálogo, pero ahora es otra configuración (sin huevito, con moisés y asiento reversible) a 70% más precio. El **Cosco Muum** parece directamente discontinuado. Hoy, para un recién nacido, la única opción con stock de esta comparativa es el Gadnic 3 en 1. [Ver ficha del Mega Baby](/producto/cochecito-mega-baby-travel-system-con-huevito-0-a-36-meses-mla57256006) o [del Cosco](/producto/cochecito-cosco-travel-system-muum-3-en-1-con-huevito-y-moises-mla66213768) para más detalles.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** partimos del rubro de cochecitos de bebé de MercadoLibre Argentina y verificamos cada publicación en vivo el 2026-09-09: precio, stock, ficha técnica campo por campo y reseñas de compradores. Miramos especialmente cuatro campos que deciden la compra: **tipo de cochecito (paragüitas, travel system o 3 en 1)**, **edad recomendada**, **si incluye huevito o moisés**, y **peso del cochecito**. Los precios se verifican automáticamente contra MercadoLibre.` },
 
       { type: "h2", title: `Los cuatro datos que deciden la compra`, id: "que-mirar" },
-      { type: "p", content: `**Tipo de cochecito.** Paragüitas (simple, liviano, sin huevito), travel system (con huevito, sirve desde el nacimiento) o 3 en 1 (suma moisés independiente). En esta comparativa hay un paragüitas, un travel system y dos 3 en 1.` },
-      { type: "p", content: `**Edad recomendada.** El dato que más confusión genera. De los cuatro de esta comparativa, dos (Mega Baby y Cosco) declaran en su ficha "0 a 36 meses"; el Cartan (el más elegido) recién desde los 6 meses; y el Gadnic incluye huevito pero su ficha no declara un rango de edad explícito.` },
+      { type: "p", content: `**Tipo de cochecito.** Paragüitas (simple, liviano, sin huevito), travel system (con huevito, sirve desde el nacimiento) o 3 en 1 (suma moisés independiente). En esta comparativa, con stock, hay un paragüitas y un 3 en 1.` },
+      { type: "p", content: `**Edad recomendada.** El dato que más confusión genera. El Cartan (el más elegido) recién sirve desde los 6 meses; el Gadnic incluye huevito pero su ficha no declara un rango de edad explícito.` },
       { type: "p", content: `**Huevito y moisés.** El huevito es la butaca portátil que se puede sacar del auto sin despertar al bebé. El moisés es una cuna independiente para que duerma acostado. Un travel system trae huevito; un 3 en 1 suma también el moisés.` },
-      { type: "p", content: `**Peso del cochecito.** Va de 6,6 kg a 15,2 kg entre los que declaran el dato. Más liviano es más fácil de cargar y guardar en el auto, pero suele venir con menos funciones.` },
+      { type: "p", content: `**Peso del cochecito.** El Cartan (6,6 kg) es el más liviano entre los que declaran el dato. Más liviano es más fácil de cargar y guardar en el auto, pero suele venir con menos funciones.` },
 
-      { type: "h2", title: `Comparativa rápida: los 4 frente a frente`, id: "tabla-comparativa" },
+      { type: "h2", title: `Comparativa rápida: con stock hoy`, id: "tabla-comparativa" },
       { type: "table", headers: ["Modelo", "Tipo", "Edad recomendada", "Peso", "Ideal para"], rows: [
         ["[Cartan STL150](https://meli.la/2xs7FXW)", "Paragüitas", "6 a 36 meses", "6,6 kg", "El más elegido: liviano y barato, pero no para recién nacidos"],
-        ["[Mega Baby](https://meli.la/2NrM7zL)", "Travel system", "0 a 36 meses", "No declarado", "Recién nacidos, con huevito a buen precio"],
-        ["[Cosco Muum](https://meli.la/2NTPiEt)", "3 en 1", "0 a 36 meses", "15,2 kg", "3 en 1 completo, ruedas grandes"],
         ["[Gadnic Mawe](https://meli.la/1Jo7ufS)", "3 en 1", "No declarado", "No declarado", "El paquete de accesorios más completo"],
+        ["[Mega Baby Travel System](/producto/cochecito-mega-baby-travel-system-con-huevito-0-a-36-meses-mla57256006)", "Sin stock", "0 a 36 meses", "No declarado", "Sin stock al 2026-12-17"],
+        ["[Cosco Muum](/producto/cochecito-cosco-travel-system-muum-3-en-1-con-huevito-y-moises-mla66213768)", "Sin stock", "0 a 36 meses", "15,2 kg", "Sin stock al 2026-12-17"],
       ] },
-      { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre. Abajo está el detalle de los cuatro, en el mismo orden: qué hace bien cada uno y dónde se queda corto.` },
+      { type: "p", content: `El nombre de cada modelo lleva directo a su publicación en MercadoLibre (o a su ficha, si está sin stock). Abajo está el detalle de los dos que siguen disponibles.` },
 
       { type: "h2", title: `El ranking`, id: "ranking" },
 
       { type: "h3", title: `1. Cartan STL150` },
-      { type: "product-card", productMlaId: "MLA14984932", label: "El más elegido", labelColor: "green", ranking: 1, description: "Paragüitas liviano (6,6 kg), reclinable. El más elegido de los cuatro, con {{reviews:MLA14984932}} opiniones. No incluye huevito." },
+      { type: "product-card", productMlaId: "MLA14984932", label: "El más elegido", labelColor: "green", ranking: 1, description: "Paragüitas liviano (6,6 kg), reclinable. El más elegido, con {{reviews:MLA14984932}} opiniones. No incluye huevito." },
       { type: "p", content: `Es el cochecito **con más respaldo de esta comparativa por lejos**: {{reviews:MLA14984932}} opiniones con {{rating:MLA14984932}} de promedio. Es liviano (6,6 kg), reclinable y trae protección en las ruedas para que el bebé no se enrede los pies.` },
       { type: "pull-quote", content: `"Es una hermosura! lo que esperaba. Este es el tercer carrito que le compro [...] pero este es excelente, liviano y cómodo para mi bebé."`, attribution: `Compradora del Cartan STL150, calificación 5/5` },
       { type: "p", content: `La aclaración que hay que hacer sí o sí: **no incluye huevito y su ficha lo recomienda desde los 6 meses**, no sirve para trasladar a un recién nacido dormido desde el auto.` },
 
-      { type: "h3", title: `2. Mega Baby Travel System` },
-      { type: "product-card", productMlaId: "MLA57256006", label: "Para recién nacidos", labelColor: "blue", ranking: 2, description: "Travel system con huevito, de 0 a 36 meses. Empatado con el Gadnic Mawe como el mejor calificado de los cuatro, {{rating:MLA57256006}}." },
-      { type: "p", content: `A diferencia del Cartan, este **sí incluye huevito** y sirve desde el nacimiento hasta los 36 meses. Con {{rating:MLA57256006}} empata como la mejor calificación de esta comparativa (junto con el Gadnic Mawe), y cuesta bastante menos que las opciones 3 en 1.` },
-      { type: "pull-quote", content: `"Me encantó! Seré madre primeriza, y este coche es lo más cómodo y delicado que pude encontrar. Liviano y fácil de armar."`, attribution: `Compradora del Mega Baby Travel System, calificación 5/5` },
-      { type: "p", content: `La contra real: **no es 3 en 1**, así que no trae moisés independiente. Si necesitás que el bebé duerma en una cuna separada del huevito, el Cosco o el Gadnic de esta comparativa cumplen mejor esa función.` },
-
-      { type: "h3", title: `3. Cosco Travel System Muum` },
-      { type: "product-card", productMlaId: "MLA66213768", label: "El 3 en 1 premium", labelColor: "purple", ranking: 3, description: "3 en 1 con huevito y moisés, ruedas grandes de goma maciza. {{reviews:MLA66213768}} opiniones." },
-      { type: "p", content: `Es un **3 en 1 completo**: cochecito, huevito y moisés, con **ruedas grandes de goma maciza** pensadas para calles irregulares y 5 posiciones de reclinado, las más entre las fichas de esta comparativa que declaran ese dato (Gadnic no lo especifica).` },
-      { type: "pull-quote", content: `"La versión argentina de este coche con ruedas gigantes y de goma maciza para nuestras veredas rotas es espectacular! el bebé va en una nube de algodón."`, attribution: `Comprador del Cosco Muum, calificación 5/5` },
-      { type: "p", content: `La contra real, según otro comprador: **"el punto más importante, que es donde se monta el huevo o la cama para el bebé, es de plástico y siempre queda con un ligero movimiento"**. Es una observación puntual, no generalizada en el resto de las reseñas, pero vale saberla antes de comprar.` },
-
-      { type: "h3", title: `4. Gadnic Mawe Traful` },
-      { type: "product-card", productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", ranking: 4, description: "3 en 1 con huevito, moisés y el paquete de accesorios más completo. Uno de los más caros de esta comparativa." },
+      { type: "h3", title: `2. Gadnic Mawe Traful` },
+      { type: "product-card", productMlaId: "MLA66789390", label: "El que más trae", labelColor: "amber", ranking: 2, description: "3 en 1 con huevito, moisés y el paquete de accesorios más completo. Hoy, la única opción con stock de esta comparativa que sirve desde el nacimiento." },
       { type: "p", content: `Es el que **más accesorios trae de fábrica**: cubrepiés, mosquitero, portavasos y moisés desmontable, además del huevito, sistema de suspensión y mango regulable en altura.` },
       { type: "pull-quote", content: `"Espectacular. Aún mejor de lo que se ve. Práctico. Viene con un bolso de bebé, el mosquitero y el cobertor para la lluvia, también un cambiador para viaje."`, attribution: `Compradora del Gadnic Mawe Traful, calificación 5/5` },
-      { type: "p", content: `Es también **uno de los más caros de esta comparativa**, junto con el Cosco Muum, y su ficha no declara varios datos técnicos (peso propio, posiciones de reclinado, medidas) que las otras tres sí incluyen. Conviene confirmarlos con el vendedor si son importantes para vos.` },
+      { type: "p", content: `Es también **el más caro de esta comparativa**, y su ficha no declara varios datos técnicos (peso propio, posiciones de reclinado, medidas). Los dos travel system de precio intermedio que teníamos fichados (Mega Baby, Cosco Muum) están sin stock al 2026-12-17, así que hoy es la única opción con huevito disponible de esta guía. Conviene confirmar los datos faltantes con el vendedor.` },
 
       { type: "h2", title: `Cómo elegir tu cochecito de bebé`, id: "como-elegir" },
       { type: "h3", title: `1. Definí primero la edad de tu bebé, no el precio` },
@@ -37491,26 +37591,25 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h3", title: `2. Huevito, moisés o los dos` },
       { type: "p", content: `El huevito alcanza para trasladar al bebé sin despertarlo. El moisés suma una cuna independiente pensada para acostarlo. Ninguna de las fichas de esta comparativa aclara si su moisés está certificado para sueño prolongado: para eso, seguí siempre las indicaciones oficiales de sueño seguro (boca arriba, superficie firme, bajo supervisión) y confirmá con el fabricante antes de dejar al bebé dormir ahí sin vigilancia.` },
       { type: "h3", title: `3. Peso del cochecito vs funciones` },
-      { type: "p", content: `Más liviano es más fácil de cargar al auto o subir escaleras, pero suele traer menos funciones. En esta comparativa el Cartan (6,6 kg) es el más liviano entre los que declaran el dato (Mega Baby y Gadnic no lo especifican) y el más simple; el Cosco (15,2 kg) es un 3 en 1 completo y el más pesado de los que declaran su peso, aunque el Gadnic es el que trae más accesorios de fábrica.` },
+      { type: "p", content: `Más liviano es más fácil de cargar al auto o subir escaleras, pero suele traer menos funciones. En esta comparativa el Cartan (6,6 kg) es el más liviano entre los que declaran el dato (el Gadnic no lo especifica) y el más simple; el Gadnic es el 3 en 1 completo que trae más accesorios de fábrica.` },
 
       { type: "h2", title: `Cuánto cuesta un cochecito de bebé en Argentina`, id: "precios" },
       { type: "list", items: [
         `**Alrededor de {{precio:MLA14984932:k}}:** el [Cartan STL150](https://meli.la/2xs7FXW), el más barato, para bebés de 6 meses en adelante.`,
-        `**Alrededor de {{precio:MLA57256006:k}}:** el [Mega Baby Travel System](https://meli.la/2NrM7zL), con huevito, la mejor opción para recién nacidos por precio.`,
-        `**Entre {{precio:MLA66213768:k}} y {{precio:MLA66789390:k}}:** los 3 en 1 [Cosco Muum](https://meli.la/2NTPiEt) y [Gadnic Mawe](https://meli.la/1Jo7ufS), con huevito y moisés incluidos, en un rango de precio parecido entre sí.`,
+        `**Alrededor de {{precio:MLA66789390:k}}:** el 3 en 1 [Gadnic Mawe](https://meli.la/1Jo7ufS), con huevito y moisés incluidos, el más completo de la comparativa y hoy la única opción con stock que sirve desde el nacimiento.`,
       ] },
 
-      { type: "verdict", content: `Para la mayoría, el **Cartan STL150**: liviano, barato y el más elegido por lejos, sabiendo que **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, el **Mega Baby Travel System**, con huevito y empatado con el Gadnic Mawe como la mejor calificación de esta comparativa, a un precio bastante menor que las opciones 3 en 1. Si buscás un 3 en 1 completo con ruedas grandes para calles irregulares, el **Cosco Muum**, con la salvedad de que la pieza del huevito es de plástico y puede moverse un poco. Y si querés el paquete de accesorios más completo de una sola vez, el **Gadnic Mawe Traful**, uno de los más caros del grupo.` },
+      { type: "verdict", content: `Para la mayoría, el **Cartan STL150**: liviano, barato y el más elegido por lejos, sabiendo que **no sirve para recién nacidos** (recomendado desde los 6 meses). Si tu bebé recién nació, hoy la única opción con stock de esta comparativa es el **Gadnic Mawe Traful**, un 3 en 1 completo con huevito, moisés y el paquete de accesorios más completo. Los dos travel system de precio intermedio que teníamos fichados (Mega Baby, Cosco Muum) están sin stock al 2026-12-17.` },
 
       { type: "h2", title: `Preguntas frecuentes`, id: "faq" },
     ],
     faq: [
       { question: `¿Cuál es el mejor cochecito de bebé en Argentina?`, answer: `Por respaldo de compradores, el [Cartan STL150](/producto/cochecito-cartan-stl150-paraguitas-liviano-6-6-kg-reclinable-mla14984932): tiene {{reviews:MLA14984932}} opiniones, muy por encima del resto de esta comparativa. Es liviano (6,6 kg) y barato, con la salvedad de que no incluye huevito y está recomendado desde los 6 meses, no para recién nacidos.` },
-      { question: `¿Qué diferencia hay entre travel system y 3 en 1?`, answer: `Un travel system incluye cochecito más huevito (la butaca portátil que sale del auto sin despertar al bebé). Un 3 en 1 suma además un moisés independiente, una cuna para que el bebé duerma acostado. En esta comparativa, el Mega Baby es travel system, y el Cosco y el Gadnic son 3 en 1.` },
-      { question: `¿Qué cochecito conviene para un recién nacido?`, answer: `Necesitás uno que incluya huevito o moisés, no un paragüitas simple. El [Mega Baby Travel System](/producto/cochecito-mega-baby-travel-system-con-huevito-0-a-36-meses-mla57256006) de esta guía es la opción más económica que sirve desde el nacimiento.` },
-      { question: `¿Todos los cochecitos sirven desde el nacimiento?`, answer: `No. El Cartan STL150 (el más elegido) está recomendado recién desde los 6 meses porque no incluye huevito. El Mega Baby y el Cosco declaran en su ficha "0 a 36 meses". El Gadnic incluye huevito (pensado para recién nacidos) pero su ficha no declara un rango de edad explícito, así que conviene confirmarlo con el vendedor antes de comprar si tu bebé es recién nacido.` },
-      { question: `¿Cuánto pesa un cochecito de bebé?`, answer: `Entre los que declaran el dato en esta comparativa, va de 6,6 kg (Cartan, paragüitas) a 15,2 kg (Cosco, 3 en 1 con ruedas grandes). Más liviano es más fácil de cargar, pero suele traer menos funciones.` },
-      { question: `¿Vale la pena pagar más por un 3 en 1?`, answer: `Depende de si necesitás que el bebé duerma en una cuna independiente además del huevito. El moisés del 3 en 1 (Cosco o Gadnic de esta guía) suma esa opción, pero ninguna ficha de esta comparativa certifica su moisés para sueño prolongado sin supervisión: seguí siempre las indicaciones oficiales de sueño seguro y confirmá ese punto con el fabricante.` },
+      { question: `¿Qué diferencia hay entre travel system y 3 en 1?`, answer: `Un travel system incluye cochecito más huevito (la butaca portátil que sale del auto sin despertar al bebé). Un 3 en 1 suma además un moisés independiente, una cuna para que el bebé duerma acostado. En esta comparativa, el Gadnic es 3 en 1; los dos travel system que teníamos fichados (Mega Baby, Cosco Muum) están sin stock al 2026-12-17.` },
+      { question: `¿Qué cochecito conviene para un recién nacido?`, answer: `Necesitás uno que incluya huevito o moisés, no un paragüitas simple. Hoy, de esta comparativa, la única opción con stock que sirve desde el nacimiento es el [Gadnic Mawe Traful](/producto/cochecito-gadnic-mawe-traful-3-en-1-con-huevito-moises-y-accesorios-mla66789390), un 3 en 1 completo. Los dos travel system de precio más accesible que teníamos fichados están sin stock al 2026-12-17.` },
+      { question: `¿Todos los cochecitos sirven desde el nacimiento?`, answer: `No. El Cartan STL150 (el más elegido) está recomendado recién desde los 6 meses porque no incluye huevito. El Gadnic incluye huevito (pensado para recién nacidos) pero su ficha no declara un rango de edad explícito, así que conviene confirmarlo con el vendedor antes de comprar si tu bebé es recién nacido.` },
+      { question: `¿Cuánto pesa un cochecito de bebé?`, answer: `Entre los que declaran el dato en esta comparativa, el Cartan (paragüitas) es el más liviano con 6,6 kg. Más liviano es más fácil de cargar, pero suele traer menos funciones.` },
+      { question: `¿Vale la pena pagar más por un 3 en 1?`, answer: `Depende de si necesitás que el bebé duerma en una cuna independiente además del huevito. El moisés del 3 en 1 (Gadnic de esta guía) suma esa opción, pero ninguna ficha de esta comparativa certifica su moisés para sueño prolongado sin supervisión: seguí siempre las indicaciones oficiales de sueño seguro y confirmá ese punto con el fabricante.` },
     ],
     internalLinks: [
       { label: "Corralito para bebé: cuál comprar", href: "/guias/bebes/corralito-para-bebe" },
@@ -38829,35 +38928,34 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `¿Es buena la marca Peabody? Análisis con datos reales [2026]`,
     seoTitle: `¿Es Buena la Marca Peabody? Opiniones y Datos Reales [2026]`,
-    metaDescription: `Analizamos 13 productos Peabody vigentes en Mercado Libre Argentina: rating, cantidad de opiniones y en qué categoría conviene y en cuál no.`,
+    metaDescription: `Analizamos 12 productos Peabody vigentes en Mercado Libre Argentina: rating, cantidad de opiniones y en qué categoría conviene y en cuál no.`,
     ogTitle: `¿Es buena la marca Peabody? Lo que dicen los números`,
     ogDescription: `La licuadora de mano Peabody PE-LMA327B tiene {{reviews:MLA13112158}} opiniones a {{rating:MLA13112158}} estrellas. Analizamos freidoras, pavas, cafeteras y ventiladores de la marca, con el punto flojo incluido.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_994881-MLA99490288888_112025-F.jpg`,
-    h1: `¿Es buena la marca Peabody? Lo que dicen 13 productos con datos reales`,
-    directAnswer: `Sí, en general: Peabody es una marca nacional de electro de cocina y hogar, con garantía oficial reclamable en Argentina, y una de las líneas más grandes de nuestro catálogo entre marcas propias (13 productos vigentes, más uno sin stock). Su licuadora de mano **[PE-LMA327B](https://meli.la/2JgxVog)** tiene **{{reviews:MLA13112158}} opiniones a {{rating:MLA13112158}} estrellas**, la base de calificaciones más grande de toda la marca en nuestro catálogo, y sus freidoras de aire sostienen rating de 4.8 o más en casi toda la línea. No es pareja en todo: su única cafetera totalmente automática, la PE-CE5023IX, tiene muy pocas opiniones para un precio de {{precio:MLA53370426}}, y su service está más concentrado en AMBA que en el interior del país. Te mostramos los números, categoría por categoría.`,
+    h1: `¿Es buena la marca Peabody? Lo que dicen 12 productos con datos reales`,
+    directAnswer: `Sí, en general: Peabody es una marca nacional de electro de cocina y hogar, con garantía oficial reclamable en Argentina, y una de las líneas más grandes de nuestro catálogo entre marcas propias (12 productos vigentes, más dos sin stock). Su licuadora de mano **[PE-LMA327B](https://meli.la/2JgxVog)** tiene **{{reviews:MLA13112158}} opiniones a {{rating:MLA13112158}} estrellas**, la base de calificaciones más grande de toda la marca en nuestro catálogo, y sus freidoras de aire sostienen rating de 4.8 o más en casi toda la línea. No es pareja en todo: su única cafetera totalmente automática, la PE-CE5023IX, tiene muy pocas opiniones para un precio de {{precio:MLA53370426}}, y su service está más concentrado en AMBA que en el interior del país. Te mostramos los números, categoría por categoría.`,
     publishedDate: "2026-09-25",
     updatedDate: "2026-10-31",
     hasDisclosure: true,
     readingTime: 8,
-    standfirst: `Peabody se metió fuerte en electro de cocina argentino: freidoras de aire, pavas eléctricas, cafeteras con molinillo integrado, ventiladores y pequeños electrodomésticos. Con un catálogo tan amplio, la pregunta lógica es si el nivel se sostiene en todos los rubros. Analizamos los 13 productos Peabody vigentes en nuestro catálogo (más uno sin stock) con su rating y cantidad real de opiniones en MercadoLibre, categoría por categoría, incluido el producto donde conviene mirar dos veces.`,
+    standfirst: `Peabody se metió fuerte en electro de cocina argentino: freidoras de aire, pavas eléctricas, cafeteras con molinillo integrado, ventiladores y pequeños electrodomésticos. Con un catálogo tan amplio, la pregunta lógica es si el nivel se sostiene en todos los rubros. Analizamos los 12 productos Peabody vigentes en nuestro catálogo (más dos sin stock) con su rating y cantidad real de opiniones en MercadoLibre, categoría por categoría, incluido el producto donde conviene mirar dos veces.`,
     quickPicks: [
       { productMlaId: "MLA13112158", label: "La más probada de la marca", labelColor: "green", tagline: `Licuadora de mano PE-LMA327B: {{reviews:MLA13112158}} opiniones a {{rating:MLA13112158}} estrellas, la base más grande de todo el catálogo Peabody` },
       { productMlaId: "MLA41829394", label: "Mejor en freidoras de aire", labelColor: "blue", tagline: "Freidora PE-AFD720N 7.2L con visor 360°, la elegida en nuestra guía dedicada de freidoras Peabody" },
       { productMlaId: "MLA15276005", label: "Mejor en pavas eléctricas", labelColor: "purple", tagline: `Pava vintage PE-KV8215R: {{reviews:MLA15276005}} opiniones, la pava Peabody más probada` },
-      { productMlaId: "MLA45342519", label: "Mejor en ventiladores", labelColor: "slate", tagline: "Ventilador de techo retráctil PE-VTRDC410B: el mejor calificado de la marca en nuestro catálogo" },
     ],
     intro: [
       `"Peabody es buena marca" y "Peabody opiniones" son búsquedas que vienen creciendo en Argentina, sobre todo porque la marca se metió fuerte en electro de cocina: freidoras de aire, pavas eléctricas, cafeteras con molinillo integrado, ventiladores y hasta pequeños electrodomésticos. Con un catálogo tan amplio, la pregunta lógica es si el nivel se sostiene en todos los rubros o solo en algunos.`,
-      `La respuesta corta, después de mirar los 13 productos Peabody que tenemos vigentes en el catálogo (más uno que quedó sin stock): **es una marca nacional consistente en su núcleo de cocina, con algún matiz según el producto y dónde vivís**. Su licuadora de mano suma {{reviews:MLA13112158}} calificaciones, la base más grande de toda la marca en nuestro catálogo, y sus freidoras de aire sostienen rating de 4.8 o más en casi toda la línea. Pero el service de Peabody está más concentrado en AMBA que en el interior, y su producto más caro (una cafetera totalmente automática de {{precio:MLA53370426}}) todavía tiene muy pocas opiniones para el precio que pide. Te mostramos dónde rinde y dónde conviene mirar dos veces.`,
+      `La respuesta corta, después de mirar los 12 productos Peabody que tenemos vigentes en el catálogo (más dos que quedaron sin stock): **es una marca nacional consistente en su núcleo de cocina, con algún matiz según el producto y dónde vivís**. Su licuadora de mano suma {{reviews:MLA13112158}} calificaciones, la base más grande de toda la marca en nuestro catálogo, y sus freidoras de aire sostienen rating de 4.8 o más en casi toda la línea. Pero el service de Peabody está más concentrado en AMBA que en el interior, y su producto más caro (una cafetera totalmente automática de {{precio:MLA53370426}}) todavía tiene muy pocas opiniones para el precio que pide. Te mostramos dónde rinde y dónde conviene mirar dos veces.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_994881-MLA99490288888_112025-F.jpg", alt: `Licuadora de mano Peabody PE-LMA327B, el producto Peabody con más opiniones de todo el catálogo`, imageSize: "hero" },
 
       { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Sí, en general: Peabody es una marca nacional de electro de cocina y hogar, con garantía oficial reclamable en Argentina. Su **[licuadora de mano PE-LMA327B](https://meli.la/2JgxVog)** tiene {{reviews:MLA13112158}} opiniones a {{rating:MLA13112158}} estrellas, la base más grande de toda la marca en nuestro catálogo, y sus freidoras de aire sostienen rating de 4.8 o más en casi toda la línea. El matiz honesto: el service está más concentrado en AMBA que en el interior, y su cafetera totalmente automática ({{precio:MLA53370426}}) todavía tiene muy pocas opiniones para el precio. Conviene mirar el producto puntual, no solo el nombre de la marca.` },
 
-      { type: "p", content: `**Los Peabody que más recomendamos hoy:** en pequeños electrodomésticos, la **[licuadora de mano PE-LMA327B](https://meli.la/2JgxVog)** (alrededor de {{precio:MLA13112158:k}}), la más probada de toda la marca. En freidoras de aire, la **[PE-AFD720N de 7.2L con visor 360°](https://meli.la/1tZqZqD)** (alrededor de {{precio:MLA41829394:k}}) para uso familiar, o la **[PE-AFD650N de 6.5L](https://meli.la/2zaHWZ2)** (alrededor de {{precio:MLA44703897:k}}) si son dos o tres en casa. En pavas eléctricas, la **[vintage PE-KV8215R](https://meli.la/1h5c9zR)** (alrededor de {{precio:MLA15276005:k}}), la más probada de la línea. En cafeteras, la **[PE-CE5010N con molinillo integrado](https://meli.la/2uKu8pv)** (alrededor de {{precio:MLA47077888:k}}). Y en ventiladores, el **[retráctil de techo PE-VTRDC410B](https://meli.la/27YN6Zf)** (alrededor de {{precio:MLA45342519:k}}).` },
+      { type: "p", content: `**Los Peabody que más recomendamos hoy:** en pequeños electrodomésticos, la **[licuadora de mano PE-LMA327B](https://meli.la/2JgxVog)** (alrededor de {{precio:MLA13112158:k}}), la más probada de toda la marca. En freidoras de aire, la **[PE-AFD720N de 7.2L con visor 360°](https://meli.la/1tZqZqD)** (alrededor de {{precio:MLA41829394:k}}) para uso familiar, o la **[PE-AFD650N de 6.5L](https://meli.la/2zaHWZ2)** (alrededor de {{precio:MLA44703897:k}}) si son dos o tres en casa. En pavas eléctricas, la **[vintage PE-KV8215R](https://meli.la/1h5c9zR)** (alrededor de {{precio:MLA15276005:k}}), la más probada de la línea. En cafeteras, la **[PE-CE5010N con molinillo integrado](https://meli.la/2uKu8pv)** (alrededor de {{precio:MLA47077888:k}}). En ventiladores, el [ventilador de pie PE-VP1860N](https://meli.la/2P1uH4q): el retráctil de techo PE-VTRDC410B quedó sin stock al 2026-12-17.` },
 
-      { type: "trust-block", trustVariant: "methodology", content: `**Cómo evaluamos:** relevamos los 13 productos Peabody con stock activo hoy en nuestro catálogo (más uno sin stock que no incluimos en las recomendaciones, la freidora doble piso de 10 litros), en 5 categorías: pequeños electrodomésticos, freidoras de aire, pavas eléctricas, cafeteras y ventiladores. El ventilador de techo retráctil PE-VTRDC425B, que listábamos en versiones anteriores de esta guía, quedó discontinuado y lo reemplazamos por su sucesor real, el PE-VTRDC410B: ese reemplazo ya es uno de los 13 productos activos citados arriba, no un segundo caso sin stock. Para cada uno tomamos el rating y la cantidad real de calificaciones de MercadoLibre, sin promediar categorías que no compiten entre sí. Los datos de marca (garantía, alcance del service) salen de nuestras propias guías ya publicadas y verificadas contra reseñas reales, nunca inventados. Los precios se revisan periódicamente contra MercadoLibre.` },
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo evaluamos:** relevamos los 12 productos Peabody con stock activo hoy en nuestro catálogo (más dos sin stock que no incluimos en las recomendaciones: la freidora doble piso de 10 litros y el ventilador de techo retráctil PE-VTRDC410B), en 5 categorías: pequeños electrodomésticos, freidoras de aire, pavas eléctricas, cafeteras y ventiladores. El PE-VTRDC410B había reemplazado al PE-VTRDC425B (discontinuado), pero también se quedó sin stock al 2026-12-17. Para cada uno tomamos el rating y la cantidad real de calificaciones de MercadoLibre, sin promediar categorías que no compiten entre sí. Los datos de marca (garantía, alcance del service) salen de nuestras propias guías ya publicadas y verificadas contra reseñas reales, nunca inventados. Los precios se revisan periódicamente contra MercadoLibre.` },
 
       { type: "h2", title: `¿Qué tipo de marca es Peabody?`, id: "la-marca" },
       { type: "p", content: `Peabody es una marca nacional de electro de cocina y hogar, con garantía oficial reclamable en Argentina (el plazo exacto varía según el producto y el vendedor: confirmalo en la ficha antes de comprar). Tiene presencia consolidada en freidoras de aire y pavas eléctricas, dos de las categorías más competidas del electro argentino, donde compite de igual a igual con marcas como Atma, Philips y Oster.` },
@@ -38867,7 +38965,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `Pequeños electrodomésticos: el punto más fuerte de la marca` },
       { type: "product-card", productMlaId: "MLA13112158", label: "La más probada de la marca", labelColor: "green", ranking: 1, description: `Licuadora de mano (mixer) de 800W con varilla y cuchilla de acero inoxidable, batidor, vaso medidor y picadora. {{rating:MLA13112158}} estrellas en {{reviews:MLA13112158}} calificaciones, la base de opiniones más grande de toda la marca en nuestro catálogo.` },
-      { type: "p", content: `Acá es donde Peabody más se destaca en volumen de opiniones. La **[PE-LMA327B](https://meli.la/2JgxVog)** acumula {{reviews:MLA13112158}} calificaciones reales, más que cualquier otro producto Peabody que tenemos fichado. Es de mano, no de vaso: sirve mejor para sopas, purés y cremas que para licuados con líquido, pero para esa tarea es de lo más probado que existe en el sitio. También tenemos fichada la [batidora de mesa PE-BM110P](https://meli.la/2DSmttc), planetaria con bowl de acero de 4 litros y 3 accesorios intercambiables: {{reviews:MLA45462816}} calificaciones a {{rating:MLA45462816}} estrellas.` },
+      { type: "p", content: `Acá es donde Peabody más se destaca en volumen de opiniones. La **[PE-LMA327B](https://meli.la/2JgxVog)** acumula {{reviews:MLA13112158}} calificaciones reales, más que cualquier otro producto Peabody que tenemos fichado. Es de mano, no de vaso: sirve mejor para sopas, purés y cremas que para licuados con líquido, pero para esa tarea es de lo más probado que existe en el sitio. También tenemos fichada la [batidora de mesa PE-BM110P](https://meli.la/1r9ytD6), planetaria con bowl de acero de 4 litros y 3 accesorios intercambiables: {{reviews:MLA45462816}} calificaciones a {{rating:MLA45462816}} estrellas.` },
 
       { type: "h3", title: `Freidoras de aire: la línea más completa de la marca` },
       { type: "product-card", productMlaId: "MLA41829394", label: "Mejor en freidoras de aire", labelColor: "blue", ranking: 2, description: `7.2 litros, visor 360° y 11 programas. {{rating:MLA41829394}} estrellas en {{reviews:MLA41829394}} calificaciones. La elección de nuestra guía dedicada de freidoras Peabody.` },
@@ -38881,9 +38979,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "product-card", productMlaId: "MLA47077888", label: "El molinillo integrado más accesible", labelColor: "amber", ranking: 4, description: `Molinillo cónico de muelas, bomba italiana de 19 bares y portafiltro de 58mm. {{rating:MLA47077888}} estrellas en {{reviews:MLA47077888}} calificaciones.` },
       { type: "p", content: `La **[PE-CE5010N](https://meli.la/2uKu8pv)** es la cafetera con molinillo integrado más accesible de todo nuestro catálogo, con bomba italiana de 19 bares y portafiltro de 58mm, la medida de las máquinas de cafetería. Tiene {{reviews:MLA47077888}} calificaciones a {{rating:MLA47077888}} estrellas: buen respaldo, aunque menor que sus freidoras y pavas. La marca también tiene una cafetera totalmente automática, la PE-CE5023IX, que desarrollamos en la sección siguiente porque merece una mirada más cuidadosa.` },
 
-      { type: "h3", title: `Ventiladores: el retráctil de techo supera al de pie` },
-      { type: "product-card", productMlaId: "MLA45342519", label: "Mejor en ventiladores", labelColor: "slate", ranking: 5, description: `Retráctil de techo, motor DC, 6 velocidades, luz LED. {{rating:MLA45342519}} estrellas en {{reviews:MLA45342519}} calificaciones, el ventilador Peabody mejor calificado y con más respaldo de nuestro catálogo.` },
-      { type: "p", content: `El **[ventilador de techo retráctil PE-VTRDC410B](https://meli.la/27YN6Zf)** es el mejor calificado de la marca en nuestro catálogo: {{reviews:MLA45342519}} calificaciones a {{rating:MLA45342519}} estrellas, por encima del [ventilador de pie PE-VP1860N](https://meli.la/2P1uH4q) ({{reviews:MLA41606856}} calificaciones a {{rating:MLA41606856}} estrellas). Reemplazó a la línea 425 (incluido el PE-VTRDC425B), que quedó discontinuada en MercadoLibre sin ningún vendedor activo. La contra real: la ficha promociona un dimmer de luz que, según más de una reseña, no existe en la práctica (la luz es de intensidad fija).` },
+      { type: "h3", title: `Ventiladores: el retráctil de techo se quedó sin stock` },
+      { type: "callout", calloutVariant: "warning", content: `El **[ventilador de techo retráctil PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519)** era el ventilador mejor calificado de la marca en nuestro catálogo ({{reviews:MLA45342519}} calificaciones a {{rating:MLA45342519}} estrellas, por encima del [ventilador de pie PE-VP1860N](https://meli.la/2P1uH4q)), pero quedó sin stock al 2026-12-17: había reemplazado a la línea 425 (incluido el PE-VTRDC425B, discontinuada), pero también se agotó. En ventiladores, hoy solo queda con stock el [PE-VP1860N](https://meli.la/2P1uH4q).` },
 
       { type: "h2", title: `Dónde tener cuidado con Peabody`, id: "donde-cuidado" },
       { type: "p", content: `Ser honestos con lo bueno implica serlo también con lo flojo. La **[PE-CE5023IX](https://meli.la/1n158eE)**, la única cafetera totalmente automática de Peabody en nuestro catálogo, cuesta {{precio:MLA53370426}} y todavía tiene solo **{{reviews:MLA53370426}} calificaciones**, una base chica para una compra de casi $1.000.000. En nuestro análisis dedicado ya documentamos dos avisos serios que aparecen entre esas pocas reseñas: la crítica más detallada dice que el molinillo integrado "no alcanza a moler tan fino como para el expreso perfecto", justo la función por la que se paga esta máquina, y otro comprador reporta que tuvo que sumar una térmica dedicada y cableado exclusivo por el consumo eléctrico. Si tu instalación es justa, es un costo extra a considerar antes de comprar.` },
@@ -38892,13 +38989,13 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "h2", title: `Tabla comparativa: los productos Peabody que recomendamos`, id: "tabla-comparativa" },
       { type: "table", headers: [`Producto`, `Categoría`, `Precio`, `Rating`, `Opiniones`], rows: [
         [`[Licuadora de mano PE-LMA327B](https://meli.la/2JgxVog)`, `Pequeños electro`, `{{precio:MLA13112158}}`, `{{rating:MLA13112158}}`, `{{reviews:MLA13112158}}`],
-        [`[Batidora PE-BM110P](https://meli.la/2DSmttc)`, `Pequeños electro`, `{{precio:MLA45462816}}`, `{{rating:MLA45462816}}`, `{{reviews:MLA45462816}}`],
+        [`[Batidora PE-BM110P](https://meli.la/1r9ytD6)`, `Pequeños electro`, `{{precio:MLA45462816}}`, `{{rating:MLA45462816}}`, `{{reviews:MLA45462816}}`],
         [`[Freidora PE-AFD720N](https://meli.la/1tZqZqD)`, `Cocina`, `{{precio:MLA41829394}}`, `{{rating:MLA41829394}}`, `{{reviews:MLA41829394}}`],
         [`[Freidora Grill PE-AFG01IX](https://meli.la/1afZm1r)`, `Cocina`, `{{precio:MLA23318618}}`, `{{rating:MLA23318618}}`, `{{reviews:MLA23318618}}`],
         [`[Pava vintage PE-KV8215R](https://meli.la/1h5c9zR)`, `Cocina`, `{{precio:MLA15276005}}`, `{{rating:MLA15276005}}`, `{{reviews:MLA15276005}}`],
         [`[Pava digital PE-DK2200N](https://meli.la/2cyQgD2)`, `Cocina`, `{{precio:MLA47275624}}`, `{{rating:MLA47275624}}`, `{{reviews:MLA47275624}}`],
         [`[Cafetera PE-CE5010N](https://meli.la/2uKu8pv)`, `Cocina`, `{{precio:MLA47077888}}`, `{{rating:MLA47077888}}`, `{{reviews:MLA47077888}}`],
-        [`[Ventilador retráctil PE-VTRDC410B](https://meli.la/27YN6Zf)`, `Climatización`, `{{precio:MLA45342519}}`, `{{rating:MLA45342519}}`, `{{reviews:MLA45342519}}`],
+        [`[Ventilador retráctil PE-VTRDC410B](/producto/ventilador-de-techo-peabody-pe-vtrdc410b-42-motor-dc-con-luz-led-6-velocidades-mla45342519)`, `Climatización`, `Sin stock`, `{{rating:MLA45342519}}`, `{{reviews:MLA45342519}}`],
       ] },
 
       { type: "h2", title: `Cómo elegir dentro del catálogo Peabody`, id: "como-elegir" },
@@ -40043,37 +40140,38 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     pillar: true,
     title: `Compresor de aire: cuál comprar en Argentina [2026]`,
     seoTitle: `Compresor de Aire: Cuál Comprar en Argentina | 2026`,
-    metaDescription: `Comparamos 4 compresores de aire de tanque para taller: el más vendido, el de mayor capacidad y el de más reseñas, con precios reales de MercadoLibre.`,
+    metaDescription: `Comparamos 3 compresores de aire de tanque para taller: el más vendido, el de mayor capacidad y el de más reseñas, con precios reales de MercadoLibre.`,
     ogTitle: `Compresor de aire: cuál comprar en Argentina`,
-    ogDescription: `Del Pektra más vendido al Lüsqtoff de 50 litros: 4 compresores de aire de taller comparados por capacidad, potencia y precio real de MercadoLibre.`,
+    ogDescription: `Del Pektra más vendido al Lüsqtoff de 50 litros: compresores de aire de taller comparados por capacidad, potencia y precio real de MercadoLibre.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_670057-MLA119618554583_102026-O.webp`,
     h1: `Compresor de aire: cuál comprar en Argentina y cuál conviene [2026]`,
-    directAnswer: `Para la mayoría conviene el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)** (alrededor de {{precio:MLA3200433722:k}}): el más vendido de esta comparativa, 8° en Compresores de MercadoLibre, con {{reviews:MLA3200433722}} calificaciones. Si priorizás el respaldo de una marca internacional, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)**, con la base de reseñas más grande de los cuatro ({{reviews:MLA21818637}}). Si necesitás más autonomía para trabajos largos, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, de 50 litros (el doble que los demás). Y si buscás no comprar accesorios aparte, el **[Green Park 24L](/producto/compresor-de-aire-24-litros-2-5-hp-greenpark-accesorios-mla75732137)**, que incluye pistola de pintar y kit de accesorios.`,
+    directAnswer: `Para la mayoría conviene el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)** (alrededor de {{precio:MLA3200433722:k}}): el más vendido de esta comparativa, 8° en Compresores de MercadoLibre, con {{reviews:MLA3200433722}} calificaciones. Si priorizás el respaldo de una marca internacional, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)**, con la base de reseñas más grande de los tres ({{reviews:MLA21818637}}). Si necesitás más autonomía para trabajos largos, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, de 50 litros (el doble que los demás). El Green Park 24L con accesorios incluidos que recomendábamos para el que no quería comprar nada aparte está sin stock al 2026-12-17, y Green Park hoy no vende ningún modelo de 24 litros.`,
     publishedDate: "2026-10-22",
-    updatedDate: "2026-10-22",
+    updatedDate: "2026-12-17",
     hasDisclosure: true,
     readingTime: 7,
-    standfirst: `Un compresor de aire de tanque va de {{precio:MLA3200433722:k}} (24 litros) a {{precio:MLA49861247:k}} (50 litros). Comparamos 4 compresores reales de MercadoLibre Argentina por capacidad, potencia y respaldo de reseñas, con las contras reales que dejaron compradores verificados.`,
+    standfirst: `Un compresor de aire de tanque va de {{precio:MLA3200433722:k}} (24 litros) a {{precio:MLA49861247:k}} (50 litros). Comparamos compresores reales de MercadoLibre Argentina por capacidad, potencia y respaldo de reseñas, con las contras reales que dejaron compradores verificados.`,
     quickPicks: [
       { productMlaId: "MLA3200433722", label: "El más vendido", labelColor: "green", tagline: "Pektra PKT24L: 8° en Compresores, {{reviews:MLA3200433722}} calificaciones" },
       { productMlaId: "MLA21818637", label: "Marca reconocida", labelColor: "blue", tagline: "Stanley 24L: la base de reseñas más grande, {{reviews:MLA21818637}}" },
       { productMlaId: "MLA49861247", label: "Mayor capacidad", labelColor: "purple", tagline: "Lüsqtoff LC-2550BK: 50 litros, el doble que los demás" },
-      { productMlaId: "MLA75732137", label: "Con accesorios incluidos", labelColor: "amber", tagline: "Green Park 24L: trae pistola de pintar y kit completo" },
     ],
     intro: [
-      `Un compresor de aire de tanque sirve para mucho más que inflar neumáticos: pintar con pistola, soplar y limpiar, clavar con clavadora neumática, o alimentar herramientas de aire en un taller chico. A diferencia de un inflador portátil de 12V (pensado solo para el auto), estos cuatro tienen motor eléctrico, tanque de 24 a 50 litros y se enchufan a 220V.`,
+      `Un compresor de aire de tanque sirve para mucho más que inflar neumáticos: pintar con pistola, soplar y limpiar, clavar con clavadora neumática, o alimentar herramientas de aire en un taller chico. A diferencia de un inflador portátil de 12V (pensado solo para el auto), estos tienen motor eléctrico, tanque de 24 a 50 litros y se enchufan a 220V.`,
       `En esta guía comparamos los compresores de aire más vendidos de Argentina por capacidad del tanque, potencia y respaldo real de reseñas, con las contras que dejaron compradores verificados: desde mangueras de mala calidad hasta accesorios que no vienen incluidos.`,
     ],
     sections: [
       { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_670057-MLA119618554583_102026-O.webp", alt: `Compresor de aire Pektra PKT24L de 24 litros, el más vendido de Argentina`, imageSize: "hero" },
 
-      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)**: el más vendido y el más barato. Si priorizás una marca reconocida, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)**. Si necesitás más autonomía, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, de 50 litros. Y si no querés comprar accesorios aparte, el **[Green Park 24L](/producto/compresor-de-aire-24-litros-2-5-hp-greenpark-accesorios-mla75732137)**.` },
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `Para la mayoría conviene el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)**: el más vendido y el más barato. Si priorizás una marca reconocida, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)**. Si necesitás más autonomía, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, de 50 litros.` },
+
+      { type: "callout", calloutVariant: "warning", calloutTitle: "Sin stock: Green Park 24L con accesorios", content: `El Green Park 24L que incluía pistola de pintar y kit de accesorios está [sin stock al 2026-12-17](/producto/compresor-de-aire-24-litros-2-5-hp-greenpark-accesorios-mla75732137). Buscamos otro vendedor del mismo modelo exacto y no encontramos: revisamos el catálogo completo de la marca Green Park en MercadoLibre y hoy solo tienen compresores de 100 y 180 litros, nada en 24 litros. Si priorizás tener accesorios incluidos, hoy ninguno de los tres de esta comparativa lo garantiza en su publicación: revisá la ficha antes de comprar.` },
 
       { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** miramos los compresores de aire de tanque con más ventas y opiniones reales en MercadoLibre Argentina. Los ordenamos por lo que define la compra: **capacidad del tanque**, **potencia** y **respaldo real de reseñas**, citando contras reales de compradores verificados, no solo lo que promociona la publicación. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre varias veces por semana.` },
 
       { type: "h2", title: `Qué mirar antes de comprar un compresor de aire`, id: "que-mirar" },
-      { type: "p", content: `Lo primero: la capacidad del tanque, en litros. Tres de esta comparativa tienen 24 litros (Pektra, Stanley, Green Park); el Lüsqtoff LC-2550BK tiene 50, el doble. Más litros significa menos veces que el motor tiene que volver a arrancar para reponer presión, algo que importa si vas a usar herramientas neumáticas de forma continua (clavadora, pistola de pintar) y no solo para inflar algo puntual.` },
-      { type: "p", content: `Segundo, qué trae incluido. El Green Park 24L viene con pistola de pintar y un kit de accesorios, mientras que el Lüsqtoff LC-2550BK, según una reseña real, no trae pistola de gravedad. Si vas a pintar, confirmá qué accesorios necesitás comprar aparte antes de decidir solo por precio.` },
+      { type: "p", content: `Lo primero: la capacidad del tanque, en litros. Pektra y Stanley tienen 24 litros; el Lüsqtoff LC-2550BK tiene 50, el doble. Más litros significa menos veces que el motor tiene que volver a arrancar para reponer presión, algo que importa si vas a usar herramientas neumáticas de forma continua (clavadora, pistola de pintar) y no solo para inflar algo puntual.` },
+      { type: "p", content: `Segundo, qué trae incluido. El Lüsqtoff LC-2550BK, según una reseña real, no trae pistola de gravedad. Si vas a pintar, confirmá qué accesorios necesitás comprar aparte antes de decidir solo por precio.` },
 
       { type: "h2", title: `Los mejores compresores de aire 2026`, id: "ranking" },
 
@@ -40095,18 +40193,12 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Lo honesto: una reseña real de 5 estrellas reporta que el producto llegó manchado con aceite por un rebalse en el envío (se solucionó limpiándolo) y que no trae pistola de gravedad incluida.` },
       { type: "pull-quote", content: `"Lo tengo hace un año lo uso todos los dias miy bueno."`, attribution: `Opinión verificada en MercadoLibre` },
 
-      { type: "h3", title: `4. Green Park 24L, con accesorios incluidos` },
-      { type: "product-card", productMlaId: "MLA75732137", label: "Con accesorios incluidos", labelColor: "amber", ranking: 4, description: `24 litros, 8 bar, 206 L/min de admisión. Viene con pistola de pintar y kit de accesorios. {{reviews:MLA75732137}} calificaciones a {{rating:MLA75732137}} estrellas.` },
-      { type: "p", content: `Es el único de esta comparativa que incluye un kit de accesorios (pistola de pintar y conexiones) en la caja, a alrededor de {{precio:MLA75732137:k}}. Según el resumen de opiniones de compradores reales, funciona de manera impecable para pintar e inflar.` },
-      { type: "p", content: `Lo honesto: tiene {{rating:MLA75732137}} estrellas, pero sobre una base chica de apenas {{reviews:MLA75732137}} calificaciones, la más chica de los cuatro (menos gente que lo haya probado que en el resto de esta comparativa). Además, la publicación lo anuncia como "2.5 HP" en el título, pero su propia descripción técnica declara "Potencia 2 Hp"; tomamos el dato de la descripción, no del título.` },
-      { type: "pull-quote", content: `"Perfecto. Lo que quería."`, attribution: `Opinión verificada en MercadoLibre` },
-
       { type: "h2", title: `Tabla comparativa: capacidad, potencia y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Tanque`, `Potencia`, `Precio`, `Calificaciones`], rows: [
         [`[Pektra PKT24L](https://meli.la/2a6Dosf)`, `24 L`, `2 HP`, `{{precio:MLA3200433722}}`, `{{rating:MLA3200433722}} ★ ({{reviews:MLA3200433722}})`],
         [`[Stanley 24L](https://meli.la/2zBwkco)`, `24 L`, `2 HP`, `{{precio:MLA21818637}}`, `{{rating:MLA21818637}} ★ ({{reviews:MLA21818637}})`],
         [`[Lüsqtoff LC-2550BK](https://meli.la/2NEvgqq)`, `50 L`, `2.5 HP`, `{{precio:MLA49861247}}`, `{{rating:MLA49861247}} ★ ({{reviews:MLA49861247}})`],
-        [`[Green Park 24L](https://meli.la/22vAU2b)`, `24 L`, `2 HP`, `{{precio:MLA75732137}}`, `{{rating:MLA75732137}} ★ ({{reviews:MLA75732137}})`],
+        [`[Green Park 24L](/producto/compresor-de-aire-24-litros-2-5-hp-greenpark-accesorios-mla75732137)`, `24 L`, `2 HP`, `Sin stock`, `Sin stock al 2026-12-17`],
       ] },
 
       { type: "h2", title: `Cuál compresor de aire elegir según tu caso`, id: "cual-elegir" },
@@ -40114,21 +40206,19 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `No sabés cuál elegir, querés la compra segura: el Pektra PKT24L ({{precio:MLA3200433722:k}}). El más vendido y el más barato.`,
         `Priorizás una marca internacional reconocida: el Stanley 24L ({{precio:MLA21818637:k}}). La base de reseñas más grande, aunque conviene presupuestar una manguera aparte.`,
         `Necesitás más autonomía para trabajos largos: el Lüsqtoff LC-2550BK ({{precio:MLA49861247:k}}). 50 litros, el doble que los demás.`,
-        `No querés comprar accesorios aparte: el Green Park 24L ({{precio:MLA75732137:k}}). Trae pistola de pintar y kit incluido, con la salvedad de la base de reseñas más chica.`,
       ] },
 
       { type: "h2", title: `Veredicto: cuál comprar`, id: "veredicto" },
-      { type: "verdict", content: `Para la mayoría, el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)** es la compra más segura: el más vendido de esta comparativa (8° en Compresores de MercadoLibre) y el más barato, con la salvedad de que no trae regulador de presión. Si priorizás una marca internacional reconocida, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)** tiene la base de reseñas más grande, aunque conviene presupuestar una manguera aparte. Si necesitás más autonomía para trabajos prolongados, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, con 50 litros de tanque, el doble que los demás. Y si no querés comprar accesorios aparte, el **[Green Park 24L](/producto/compresor-de-aire-24-litros-2-5-hp-greenpark-accesorios-mla75732137)** trae pistola de pintar y kit incluido, aunque con la base de reseñas más chica de los cuatro.` },
+      { type: "verdict", content: `Para la mayoría, el **[Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722)** es la compra más segura: el más vendido de esta comparativa (8° en Compresores de MercadoLibre) y el más barato, con la salvedad de que no trae regulador de presión. Si priorizás una marca internacional reconocida, el **[Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637)** tiene la base de reseñas más grande, aunque conviene presupuestar una manguera aparte. Si necesitás más autonomía para trabajos prolongados, el **[Lüsqtoff LC-2550BK](/producto/compresor-de-aire-lusqtoff-lc-2550bk-50-litros-monofasico-mla49861247)**, con 50 litros de tanque, el doble que los demás. El Green Park 24L con accesorios incluidos está sin stock al 2026-12-17, sin reemplazo del mismo modelo.` },
       { type: "h2", title: "Preguntas frecuentes", id: "faq" },
     ],
     faq: [
       { question: `¿Cuál es el mejor compresor de aire en Argentina?`, answer: `El más vendido es el [Pektra PKT24L](/producto/compresor-de-aire-24-litros-2-hp-electrico-pektra-portatil-mla3200433722). Si preferís una marca internacional con más respaldo de reseñas, el [Stanley 24L](/producto/compresor-de-aire-stanley-24-litros-2-hp-116psi-8-bar-mla21818637).` },
       { question: `¿Qué tamaño de tanque conviene para uso doméstico?`, answer: `24 litros alcanza para la mayoría de los usos domésticos (inflar, pintar superficies chicas, clavadora ocasional). Si vas a usar herramientas neumáticas de forma más continua, 50 litros (como el Lüsqtoff LC-2550BK) da más autonomía entre arranques del motor.` },
-      { question: `¿Un compresor de aire sirve para inflar neumáticos de auto?`, answer: `Sí, los cuatro de esta comparativa sirven para eso, pero son más grandes y pesados que un inflador portátil de 12V pensado específicamente para el auto. Si solo necesitás inflar ruedas ocasionalmente, puede convenirte más un inflador portátil; si además vas a pintar o usar herramientas neumáticas en un taller, un compresor de tanque rinde más.` },
-      { question: `¿Hace falta comprar accesorios aparte?`, answer: `Depende del modelo. El Green Park 24L de esta guía incluye pistola de pintar y kit de accesorios. Los otros tres no lo garantizan en su ficha, y una reseña real del Lüsqtoff confirma que no trae pistola de gravedad. Conviene revisar qué incluye cada publicación antes de comprar si pensás pintar.` },
+      { question: `¿Un compresor de aire sirve para inflar neumáticos de auto?`, answer: `Sí, los de esta comparativa sirven para eso, pero son más grandes y pesados que un inflador portátil de 12V pensado específicamente para el auto. Si solo necesitás inflar ruedas ocasionalmente, puede convenirte más un inflador portátil; si además vas a pintar o usar herramientas neumáticas en un taller, un compresor de tanque rinde más.` },
+      { question: `¿Hace falta comprar accesorios aparte?`, answer: `Ninguno de los tres de esta comparativa garantiza accesorios incluidos en su ficha, y una reseña real del Lüsqtoff confirma que no trae pistola de gravedad. El Green Park 24L que sí incluía pistola de pintar y kit de accesorios está sin stock al 2026-12-17. Conviene revisar qué incluye cada publicación antes de comprar si pensás pintar.` },
       { question: `¿Qué diferencia hay entre 2 HP y 2.5 HP?`, answer: `Más HP (caballos de fuerza) generalmente significa más potencia de motor, lo que puede traducirse en más caudal de aire o una recuperación de presión más rápida. De esta comparativa, el Lüsqtoff LC-2550BK (2.5 HP) y el Stanley (2 HP, pero con el mayor caudal, 222 L/min) muestran que la potencia nominal no siempre predice el caudal real; conviene mirar el dato de litros por minuto (L/min) además del HP.` },
-      { question: `¿Qué mantenimiento necesita un compresor de aire?`, answer: `Lo básico: purgar el tanque después de cada uso para sacar la humedad acumulada (evita que se oxide por dentro), revisar que no haya pérdidas de aire en las conexiones, y si el modelo es lubricado, chequear el nivel de aceite. Los cuatro de esta comparativa son del tipo estándar, sin ningún requisito de mantenimiento especial declarado en sus fichas.` },
-      { question: `¿Por qué uno de los cuatro tiene muchas menos reseñas que los demás?`, answer: `El Green Park 24L tiene la base más chica ({{reviews:MLA75732137}} calificaciones) frente a las {{reviews:MLA21818637}} del Stanley. No necesariamente significa peor calidad (tiene {{rating:MLA75732137}} estrellas), pero sí menos gente que lo haya probado y menos margen para detectar fallas poco frecuentes.` },
+      { question: `¿Qué mantenimiento necesita un compresor de aire?`, answer: `Lo básico: purgar el tanque después de cada uso para sacar la humedad acumulada (evita que se oxide por dentro), revisar que no haya pérdidas de aire en las conexiones, y si el modelo es lubricado, chequear el nivel de aceite. Los de esta comparativa son del tipo estándar, sin ningún requisito de mantenimiento especial declarado en sus fichas.` },
     ],
     internalLinks: [
       { label: "Inflador de aire para auto: cuál comprar", href: "/guias/hogar-jardin/inflador-para-auto" },

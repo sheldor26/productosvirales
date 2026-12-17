@@ -4537,17 +4537,17 @@ Es para vos si el ukelele de entrada te convenció y querés mejorar cuerdas y m
     image: "https://http2.mlstatic.com/D_NQ_NP_619137-MLA110409434992_052026-O.webp",
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://articulo.mercadolibre.com.ar/MLA-1116514098-ukelele-electroacustico-concierto-mahalo-eq-afinador-funda-_JM",
-    affiliateUrl: "https://meli.la/1wGGTLg",
+    permalink: "https://www.mercadolibre.com.ar/ukelele-electroacustico-concierto-mahalo-eq-afinador-funda/up/MLAU5747253421", // Publicación vieja (MLA1116514098) finalizada el 2026-12-16; misma ficha de catálogo, mismo precio, relistada bajo este ID.
+    affiliateUrl: "https://meli.la/1YQPqzT",
     condition: "new",
     freeShipping: true,
-    rating: 4.8,
-    reviewCount: 32,
-    reviewsSampledAt: "2026-08-28",
+    rating: 5.0,
+    reviewCount: 1,
+    reviewsSampledAt: "2026-12-16",
     visibility: "normal",
-    priceUpdated: "2026-12-03",
+    priceUpdated: "2026-12-16",
     priceLastChecked: "2026-12-16",
-    priceVerifiedAt: "2026-08-28",
+    priceVerifiedAt: "2026-12-16",
     priceStatus: "fresh",
     seoTitle: "Ukelele Mahalo MH2VT electroacústico: precio en Argentina",
     metaDescription: "Ukelele electroacústico concierto Mahalo MH2VT a {{precio:MLA1116514098}}. Se puede enchufar, tamaño concierto, {{rating:MLA1116514098}} estrellas.",
@@ -5296,26 +5296,32 @@ No es para vos si venís de una eléctrica de entrada y buscás una mejora incre
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra) en la publicación original. Busqué otro vendedor del mismo modelo exacto:
+    // encontré una publicación de Tienda lo Quiero Aca (tienda oficial, +10mil ventas)
+    // con especificaciones idénticas (Modelo G2622T, Color Vintage Blanco, diapasón
+    // Laurel, mástil Otan), el mismo color que la original. Precio subió 81% y esta
+    // publicación todavía no tiene ninguna opinión (la original tenía 14).
     id: "MLA46518777",
     title: "Guitarra Eléctrica Gretsch Streamliner G2622T",
     canonicalName: "Gretsch Streamliner G2622T",
     brand: "Gretsch",
-    price: 1961668,
+    price: 3556000,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_977082-MLA82485283768_022025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_895685-MLA118088595270_102026-O.webp",
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA46518777",
-    affiliateUrl: "https://meli.la/1WUDwib",
+    permalink: "https://www.mercadolibre.com.ar/gretsch-guitarra-electrica-semihueca-blanca-de-arce/up/MLAU5549273005",
+    affiliateUrl: "https://meli.la/2qwrahk",
     condition: "new",
-    freeShipping: false,
-    rating: 4.9,
-    reviewCount: 14,
-    reviewsSampledAt: "2026-09-03",
+    freeShipping: true,
+    rating: undefined,
+    reviewCount: 0,
+    reviewsSampledAt: "2026-12-17",
     visibility: "normal",
-    priceUpdated: "2026-11-04",
-    priceLastChecked: "2026-11-04",
-    priceVerifiedAt: "2026-08-27",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
+    priceVerifiedAt: "2026-12-17",
     priceStatus: "fresh",
     seoTitle: "Gretsch Streamliner G2622T: precio en Argentina y qué es",
     metaDescription: "Guitarra Gretsch Streamliner G2622T a {{precio:MLA46518777}}. Cuerpo semihueco Center Block, la línea de entrada real de Gretsch en Argentina.",
@@ -5323,15 +5329,15 @@ No es para vos si venís de una eléctrica de entrada y buscás una mejora incre
       "Es la línea de entrada real de Gretsch, no una imitación: la marca conocida por el sonido rockabilly y semihueco",
       "Cuerpo Center Block, un semihueco con bloque interno que reduce el feedback típico de las hollow body a volumen alto",
       "Trae palanca de trémolo, algo que la propia ficha de la Squier no logra confirmar por su contradicción interna",
-      "{{rating:MLA46518777}} estrellas, aunque sobre una base todavía chica",
+      "Vendida por tienda oficial con +10 mil ventas, buen respaldo pese a no tener reseñas todavía",
     ],
     cons: [
-      "Tiene apenas {{reviews:MLA46518777}} calificaciones, una de las bases más chicas de esta comparativa",
-      "Su publicación avisaba última unidad en stock al momento de verificarla: si te interesa, no convendría esperar",
+      "Esta publicación todavía no tiene ninguna calificación: no hay experiencia de otros compradores para contrastar",
+      "El precio subió bastante respecto a lo que costaba antes, por el cambio de vendedor tras quedarse sin stock el original",
       "Su ficha no lista si incluye estuche o amplificador",
       "Es de origen Indonesia, la línea más accesible de Gretsch: para la fabricación en Japón o Estados Unidos hay que subir varios escalones más de precio",
     ],
-    verdict: "Es la entrada real a Gretsch, con el cuerpo semihueco Center Block que define el sonido de la marca y trémolo de fábrica. Sus opiniones son escasas todavía, y su publicación avisaba última unidad al momento de verificarla: si te interesa, conviene moverse rápido, porque en Argentina el stock de Gretsch es escaso de forma estructural, no una casualidad de esta publicación puntual.",
+    verdict: "Es la entrada real a Gretsch, con el cuerpo semihueco Center Block que define el sonido de la marca y trémolo de fábrica. La vende una tienda oficial con buen respaldo (+10 mil ventas), aunque esta publicación puntual todavía no tiene reseñas propias. En Argentina el stock de Gretsch real tiende a ser escaso de forma estructural, así que los precios y vendedores de este tramo cambian seguido.",
     specs: [
       { label: "Forma del cuerpo", value: "Streamliner Center Block, semihueco" },
       { label: "Cantidad de cuerdas", value: "6" },
@@ -5350,7 +5356,7 @@ No es para vos si venís de una eléctrica de entrada y buscás una mejora incre
     relatedProducts: ["MLA23305108", "MLA17453014", "MLA47298027"],
     articleBody: `## Qué es la Gretsch Streamliner G2622T
 
-Es la línea de entrada real a Gretsch, la marca conocida por el sonido rockabilly y los cuerpos semihuecos. Cuesta {{precio:MLA46518777}} y tiene {{reviews:MLA46518777}} estrellas con {{rating:MLA46518777}} de rating en MercadoLibre Argentina, en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio). Al momento de verificar esta ficha, la publicación mostraba última unidad disponible.
+Es la línea de entrada real a Gretsch, la marca conocida por el sonido rockabilly y los cuerpos semihuecos. Cuesta {{precio:MLA46518777}} en MercadoLibre Argentina, en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio). La vende una tienda oficial con más de 10 mil ventas, aunque esta publicación puntual todavía no acumuló reseñas propias.
 
 ## El semihueco que define el sonido de la marca
 
@@ -5362,11 +5368,11 @@ Trae palanca de trémolo, y acá el dato es claro: a diferencia de la [Squier St
 
 ## Por qué el stock es escaso de forma estructural
 
-La publicación avisaba última unidad al momento de verificarla, y no es una casualidad de esta ficha puntual. Es de origen Indonesia, la línea más accesible de fabricación de Gretsch: para conseguir la fabricación en Japón o Estados Unidos hay que subir varios escalones más de precio. En Argentina, el stock de guitarras Gretsch reales tiende a ser bajo en general, así que si te interesa esta unidad, conviene moverse rápido.
+Es de origen Indonesia, la línea más accesible de fabricación de Gretsch: para conseguir la fabricación en Japón o Estados Unidos hay que subir varios escalones más de precio. En Argentina, el stock de guitarras Gretsch reales tiende a ser bajo en general, y los vendedores de este tramo cambian seguido: la publicación que usábamos antes se agotó, y esta ficha ya refleja el vendedor actual.
 
-## Poca evidencia todavía, pero consistente
+## Sin reseñas todavía, pero con respaldo de tienda
 
-Tiene apenas {{reviews:MLA46518777}} calificaciones, una de las bases más chicas de esta comparativa. Su {{rating:MLA46518777}} es perfecto, pero con tan poca evidencia conviene leerlo con la misma cautela que aplicamos a cualquier ficha con pocas opiniones.
+Esta publicación puntual no tiene reseñas propias todavía. Lo que sí hay es respaldo de la tienda que la vende: oficial, con más de 10 mil ventas en su historial. No es lo mismo que una calificación directa del producto, así que conviene leerlo con cautela hasta que acumule sus propias opiniones.
 
 ## Lo que la ficha no confirma
 
@@ -5382,15 +5388,15 @@ La [Gibson Les Paul Tribute](/producto/guitarra-electrica-gibson-les-paul-tribut
 
 ## Para quién es, y para quién no
 
-Es para vos si buscás el sonido semihueco característico de Gretsch, con trémolo de fábrica confirmado, y podés moverte rápido antes de que se agote el stock.
+Es para vos si buscás el sonido semihueco característico de Gretsch, con trémolo de fábrica confirmado, y te alcanza con el respaldo de una tienda oficial aunque la publicación todavía no tenga reseñas propias.
 
-No es para vos si preferís decidir con mucha evidencia de otros compradores detrás: con apenas {{reviews:MLA46518777}} calificaciones, hay poca experiencia local todavía para contrastar.`,
+No es para vos si preferís decidir con reseñas directas del producto detrás: esta ficha puntual todavía no tiene ninguna.`,
     faq: [
-      { question: "¿Por qué siempre aparece con poco stock?", answer: "No es casualidad de esta publicación puntual: es de origen Indonesia, la línea más accesible de fabricación de Gretsch, y en Argentina el stock de guitarras Gretsch reales tiende a ser escaso de forma estructural. Si te interesa, conviene moverse rápido." },
+      { question: "¿Por qué siempre aparece con poco stock?", answer: "No es casualidad de esta publicación puntual: es de origen Indonesia, la línea más accesible de fabricación de Gretsch, y en Argentina el stock de guitarras Gretsch reales tiende a ser escaso de forma estructural. Los vendedores de este tramo cambian seguido." },
       { question: "¿Qué significa que el cuerpo sea Center Block?", answer: "Es un semihueco con un bloque interno de madera que reduce el feedback típico de las guitarras completamente huecas a volumen alto. Es la construcción que define el sonido característico de Gretsch." },
       { question: "¿Tiene trémolo de verdad?", answer: "Sí, y sin ambigüedad: a diferencia de la Squier Stratocaster Sonic de esta misma comparativa, cuya ficha se contradice sobre el tipo de puente, la Gretsch declara palanca de trémolo sin contradicciones internas." },
       { question: "¿Es fabricada en Estados Unidos?", answer: "No, es de origen Indonesia, la línea de entrada de Gretsch. Para la fabricación en Japón o Estados Unidos hay que subir varios escalones más de precio dentro de la marca." },
-      { question: "¿Se puede confiar en su calificación perfecta?", answer: "Con cautela: tiene apenas {{reviews:MLA46518777}} calificaciones, una de las bases más chicas de esta comparativa. El 5.0 es real pero se apoya en poca evidencia todavía." },
+      { question: "¿Tiene reseñas de compradores?", answer: "Esta publicación puntual todavía no tiene ninguna. Lo que sí hay es respaldo de la tienda que la vende, oficial y con más de 10 mil ventas en su historial, aunque eso no reemplaza una calificación directa del producto." },
       { question: "¿Incluye estuche?", answer: "Su ficha no lo especifica. A este nivel de precio es habitual que no venga incluido, pero conviene confirmarlo con el vendedor antes de comprar." },
       { question: "¿Vale la pena pagar más por un Gibson real?", answer: "La Gibson Les Paul Tribute cuesta {{preciodif:MLA17453014:MLA46518777}} más y está hecha en Estados Unidos. Si buscás específicamente el sonido semihueco de Gretsch, esta Streamliner no tiene reemplazo directo; si el objetivo es un Gibson real, ese es otro salto de precio distinto." },
       { question: "¿Para qué estilo de música sirve mejor?", answer: "Su construcción semihueca y su historia la asocian con el sonido rockabilly, aunque el Center Block también la hace manejable a volúmenes más altos que una hollow body tradicional, sin tanto feedback." },
@@ -5619,26 +5625,33 @@ No es para vos si buscás trémolo o si preferís apoyarte en mucha evidencia de
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra) en el color Olympic White. Busqué otro vendedor del mismo modelo exacto:
+    // encontré MLA18258531 (misma línea American Professional II, mismo cuerpo de aliso,
+    // mismo diapasón de arce, mismos micrófonos V-Mod II, hecha en EE.UU., con estuche),
+    // pero en color 3-Color Sunburst (Olympic White solo queda en publicaciones usadas).
+    // Vendedor MUSICA Y SONIDO (+1000 ventas, Factura A), mismo rating y volumen de
+    // opiniones similar al original. Precio subió 37% y la publicación avisa "última en stock".
     id: "MLA18258523",
     title: "Guitarra Eléctrica Fender American Professional II Stratocaster",
     canonicalName: "Fender American Professional II Stratocaster",
     brand: "Fender",
-    price: 5064699,
+    price: 6979684,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_766641-MLA100034765813_122025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_710794-MLA99529642996_122025-O.webp",
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA18258523",
-    affiliateUrl: "https://meli.la/1MsT68z",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA18258531",
+    affiliateUrl: "https://meli.la/1uY9xoh",
     condition: "new",
-    freeShipping: false,
+    freeShipping: true,
     rating: 4.9,
-    reviewCount: 15,
-    reviewsSampledAt: "2026-09-03",
+    reviewCount: 14,
+    reviewsSampledAt: "2026-12-17",
     visibility: "normal",
-    priceUpdated: "2026-10-07",
-    priceLastChecked: "2026-10-12",
-    priceVerifiedAt: "2026-08-27",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
+    priceVerifiedAt: "2026-12-17",
     priceStatus: "fresh",
     seoTitle: "Fender American Professional II: precio en Argentina, hecha en EE.UU.",
     metaDescription: "Fender American Professional II Stratocaster a {{precio:MLA18258523}}. Línea profesional fabricada en Estados Unidos: la más cara de esta comparativa.",
@@ -5667,7 +5680,7 @@ No es para vos si buscás trémolo o si preferís apoyarte en mucha evidencia de
       { label: "Tipo de puente", value: "Trémolo de 2 puntos con selletas de acero, con palanca" },
       { label: "Construcción del mástil", value: "4 tornillos" },
       { label: "Acabado", value: "Brillante" },
-      { label: "Color", value: "Olympic white" },
+      { label: "Color", value: "3-Color Sunburst" },
       { label: "Incluye estuche", value: "Sí" },
       { label: "Origen", value: "Estados Unidos" },
       { label: "Marca", value: "Fender, línea American Professional II" },
@@ -5676,7 +5689,7 @@ No es para vos si buscás trémolo o si preferís apoyarte en mucha evidencia de
     relatedProducts: ["MLA17453014", "MLA47298027", "MLA23305108"],
     articleBody: `## Qué es la Fender American Professional II
 
-Es el techo de esta comparativa: la línea que Fender fabrica en Estados Unidos con sus mejores micrófonos, no una versión con el nombre parecido. Cuesta {{precio:MLA18258523}} y tiene {{reviews:MLA18258523}} calificaciones con {{rating:MLA18258523}} estrellas en MercadoLibre Argentina, en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio). Al momento de verificar esta ficha, quedaban 3 unidades disponibles.
+Es el techo de esta comparativa: la línea que Fender fabrica en Estados Unidos con sus mejores micrófonos, no una versión con el nombre parecido. Cuesta {{precio:MLA18258523}} y tiene {{reviews:MLA18258523}} calificaciones con {{rating:MLA18258523}} estrellas en MercadoLibre Argentina, en [nuestra comparativa de Fender, Gibson y Gretsch en Argentina](/guias/musica/guitarras-de-marca-precio). Al momento de verificar esta ficha, quedaba la última unidad disponible en esta publicación.
 
 ## Hecha en Estados Unidos, y su ficha lo declara
 
@@ -6011,26 +6024,32 @@ No es para vos si estás arrancando de cero sin amplificador: en ese caso, las d
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra) en la publicación original color Negro. Busqué otro vendedor del mismo
+    // modelo exacto: encontré una publicación de Larpon (+10mil ventas) con especificaciones
+    // idénticas (Modelo JS11, mismo álamo/amaranto/puente/humbuckers), solo cambia el color
+    // (Metallic Blue en vez de Negro). Precio casi igual y rating/base de reseñas casi
+    // idénticos (4.9/883 vs 4.9/872 de la publicación vieja).
     id: "MLA17488700",
     title: "Guitarra Eléctrica Jackson JS11 Dinky de Álamo",
     canonicalName: "Jackson JS11 Dinky",
     brand: "Jackson",
     price: 458000,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_923808-MLA99945401411_112025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_729124-MLA95707721436_102025-O.webp",
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA17488700",
-    affiliateUrl: "https://meli.la/1DA1jBH",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA17488701",
+    affiliateUrl: "https://meli.la/2b1ocCL",
     condition: "new",
-    freeShipping: false,
+    freeShipping: true,
     rating: 4.9,
-    reviewCount: 872,
-    reviewsSampledAt: "2026-08-26",
+    reviewCount: 883,
+    reviewsSampledAt: "2026-12-17",
     visibility: "normal",
-    priceUpdated: "2026-11-25",
-    priceLastChecked: "2026-12-04",
-    priceVerifiedAt: "2026-08-26",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
+    priceVerifiedAt: "2026-12-17",
     priceStatus: "fresh",
     seoTitle: "Jackson JS11 Dinky: precio en Argentina y forma superstrat",
     metaDescription: "Guitarra eléctrica Jackson JS11 Dinky a {{precio:MLA17488700}}. Forma superstrat, dos humbuckers y {{rating:MLA17488700}} estrellas en {{reviews:MLA17488700}} calificaciones.",
@@ -6211,82 +6230,89 @@ No es para vos si sos músico profesional o buscás la máxima calidad de sonido
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra) en la publicación original. Busqué otro vendedor del mismo modelo exacto:
+    // encontré una publicación de TECNOWESTUNE (+10mil ventas) con el mismo color
+    // (Cherry), mismo cuerpo de caoba sólida, mismos humbuckers y mismo puente fijo
+    // tune-o-matic. Diferencia real de specs: esta declara diapasón de "Laurel indio"
+    // (la original decía "Palo de rosa"). Precio prácticamente igual (+0.6%). Esta
+    // publicación también avisa "última en stock".
     id: "MLA18068441",
     title: "Guitarra Eléctrica Epiphone SG Special",
     canonicalName: "Epiphone SG Special",
     brand: "Epiphone",
-    price: 531565,
+    price: 520963,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_626175-MLA99366569224_112025-O.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_930682-MLA113037880914_072026-O.webp",
     category: "Música",
     categorySlug: "musica",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA18068441",
-    affiliateUrl: "https://meli.la/2HWf8Ya",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA75105676",
+    affiliateUrl: "https://meli.la/165zjyX",
     condition: "new",
-    freeShipping: false,
-    rating: 4.9,
-    reviewCount: 43,
-    reviewsSampledAt: "2026-09-03",
+    freeShipping: true,
+    rating: undefined,
+    reviewCount: 0,
+    reviewsSampledAt: "2026-12-17",
     visibility: "normal",
-    priceUpdated: "2026-12-10",
-    priceLastChecked: "2026-12-10",
-    priceVerifiedAt: "2026-08-26",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
+    priceVerifiedAt: "2026-12-17",
     priceStatus: "fresh",
     seoTitle: "Epiphone SG Special: precio en Argentina y forma SG",
-    metaDescription: "Guitarra eléctrica Epiphone SG Special a {{precio:MLA18068441}}. Forma SG en caoba, dos humbuckers. {{rating:MLA18068441}} estrellas, pero base chica de opiniones.",
+    metaDescription: "Guitarra eléctrica Epiphone SG Special a {{precio:MLA18068441}}. Forma SG en caoba, dos humbuckers. Publicación nueva, todavía sin reseñas propias.",
     pros: [
       "Es la forma SG, la silueta más liviana y filosa de las que asocia la gente con el rock pesado",
-      "Cuerpo de caoba maciza. La Yamaha Pacifica de esta misma comparativa también declara caoba, pero su ficha no aclara si es maciza o laminada; las demás declaran aliso, álamo o tilo",
+      "Cuerpo de caoba sólida. La Yamaha Pacifica de esta misma comparativa también declara caoba, pero su ficha no aclara si es maciza o laminada; las demás declaran aliso, álamo o tilo",
       "Dos micrófonos humbucker, pensados para sonidos con distorsión sin el ruido de fondo de un single coil",
-      "Un comprador lo resume así: gran ensamblaje, color y tono, con sonido excelente y auténtico para lo que cuesta",
+      "Vendida por un vendedor con +10 mil ventas en su historial, buen respaldo pese a que esta publicación puntual todavía no tiene reseñas propias",
     ],
     cons: [
-      "Tiene apenas {{reviews:MLA18068441}} calificaciones, una base muy chica para la comparativa: su {{rating:MLA18068441}} de rating perfecto hay que leerlo con esa salvedad, igual que el de la Yamaha Pacifica, que también es 5.0 y con una base todavía más chica",
+      "Esta publicación todavía no tiene ninguna calificación: no hay experiencia de otros compradores para contrastar",
       "Su ficha declara explícitamente que no incluye estuche",
       "Sale {{preciodif:MLA18068441:MLA17473751}} más que la otra Epiphone de esta comparativa, la Les Paul Melody Maker",
-      "Un comprador avisa que trastea un poco, aunque lo atribuye a que le falta calibración de fábrica",
+      "La publicación avisa última unidad en stock: si te interesa, no convendría esperar",
     ],
-    verdict: "Es la forma SG, más liviana y con un perfil más filoso que una Les Paul. El cuerpo de caoba maciza es un salto real de materiales contra el resto de esta comparativa. La contra a tener clara no es del instrumento: son apenas {{reviews:MLA18068441}} calificaciones, así que el 5.0 perfecto todavía no tiene con qué respaldarse. La Yamaha Pacifica de esta misma comparativa comparte ese mismo 5.0, con una base todavía más chica.",
+    verdict: "Es la forma SG, más liviana y con un perfil más filoso que una Les Paul. El cuerpo de caoba sólida es un salto real de materiales contra el resto de esta comparativa. La vende un vendedor con buen respaldo (+10 mil ventas), aunque esta publicación puntual todavía no tiene reseñas propias y avisa última unidad en stock.",
     specs: [
       { label: "Forma del cuerpo", value: "SG" },
       { label: "Cantidad de cuerdas", value: "6" },
       { label: "Cantidad de trastes", value: "22" },
       { label: "Largo de la escala", value: "628,65 mm" },
-      { label: "Madera del cuerpo", value: "Caoba maciza" },
-      { label: "Material del diapasón", value: "Palo de rosa" },
+      { label: "Madera del cuerpo", value: "Caoba sólida" },
+      { label: "Material del diapasón", value: "Laurel indio" },
       { label: "Micrófonos", value: "2 humbucker" },
       { label: "Tipo de puente", value: "Fijo, tipo tune-o-matic" },
       { label: "Construcción del mástil", value: "Atornillado al cuerpo" },
       { label: "Incluye estuche", value: "No. Su ficha lo declara explícitamente" },
       { label: "Amplificador incluido", value: "Su publicación no lo lista" },
-      { label: "Base de opiniones", value: "{{reviews:MLA18068441}} calificaciones. Es una base muy chica: el rating hay que leerlo con esa salvedad" },
+      { label: "Base de opiniones", value: "Esta publicación todavía no tiene reseñas propias; la respalda un vendedor con más de 10 mil ventas" },
       { label: "Marca", value: "Epiphone" },
       { label: "Modelo", value: "SG Special" },
     ],
     relatedProducts: ["MLA17473751", "MLA17469502", "MLA25602058"],
     articleBody: `## Qué es la Epiphone SG Special
 
-Es la forma SG de esta comparativa: más liviana y con un perfil más filoso que una Les Paul, la silueta que muchos asocian con el rock pesado. Cuesta {{precio:MLA18068441}} y tiene {{reviews:MLA18068441}} calificaciones con {{rating:MLA18068441}} estrellas en MercadoLibre Argentina, en [nuestra comparativa de cuánto sale una guitarra eléctrica en Argentina](/guias/musica/guitarra-electrica-precio). Al momento de verificar esta ficha, quedaban 4 unidades disponibles.
+Es la forma SG de esta comparativa: más liviana y con un perfil más filoso que una Les Paul, la silueta que muchos asocian con el rock pesado. Cuesta {{precio:MLA18068441}} en MercadoLibre Argentina, en [nuestra comparativa de cuánto sale una guitarra eléctrica en Argentina](/guias/musica/guitarra-electrica-precio). La vende un vendedor con más de 10 mil ventas en su historial, aunque esta publicación puntual todavía no acumuló reseñas propias.
 
-## Caoba maciza: el salto real de materiales
+## Caoba sólida: el salto real de materiales
 
-Su cuerpo es de caoba maciza, un dato que vale la pena remarcar porque la Yamaha Pacifica de esta misma comparativa también declara caoba, pero su ficha no aclara si es maciza o laminada. El resto de las guitarras de esta comparativa declaran aliso, álamo o tilo. Es un salto de materiales real frente al resto del catálogo.
+Su cuerpo es de caoba sólida, un dato que vale la pena remarcar porque la Yamaha Pacifica de esta misma comparativa también declara caoba, pero su ficha no aclara si es maciza o laminada. El resto de las guitarras de esta comparativa declaran aliso, álamo o tilo. Es un salto de materiales real frente al resto del catálogo.
 
 ## Dos humbuckers, pensados para distorsión limpia
 
-Trae dos micrófonos humbucker, orientados a sonidos con distorsión sin el ruido de fondo que suele tener un single coil. Un comprador lo resume así: **"gran ensamblaje, color y tono, con sonido excelente y auténtico para lo que cuesta"**.
+Trae dos micrófonos humbucker, orientados a sonidos con distorsión sin el ruido de fondo que suele tener un single coil.
 
-## La contra real no es del instrumento: es la base de opiniones
+## Sin reseñas todavía, pero con respaldo de vendedor
 
-Tiene {{reviews:MLA18068441}} calificaciones, una base muy chica para esta comparativa. Su {{rating:MLA18068441}} de rating perfecto hay que leerlo con esa salvedad: la Yamaha Pacifica de esta misma comparativa comparte ese 5.0, con una base todavía más chica. No es una señal de mala calidad, es una señal de que todavía hay poca evidencia acumulada.
+Esta publicación puntual no tiene reseñas propias todavía. Lo que sí hay es respaldo del vendedor que la vende: más de 10 mil ventas en su historial. No es lo mismo que una calificación directa del producto, así que conviene leerlo con cautela hasta que acumule sus propias opiniones.
 
 ## Sin estuche incluido
 
 Su ficha declara explícitamente que no incluye estuche. Sumalo aparte si lo necesitás.
 
-## Un ajuste inicial, según un comprador
+## Avisa última unidad en stock
 
-Un comprador avisa que trastea un poco, aunque lo atribuye a que le falta calibración de fábrica, no a un defecto del instrumento. Es un ajuste habitual en una guitarra eléctrica recién comprada, como también reportan compradores de otras fichas de esta comparativa.
+La publicación avisa que queda la última unidad disponible. Si te interesa, conviene moverse rápido: es un patrón habitual en este tramo de guitarras de marca en Argentina.
 
 ## Contra las otras eléctricas de la comparativa
 
@@ -6296,18 +6322,17 @@ Cuesta {{preciodif:MLA18068441:MLA25602058}} más que las dos [Femmto EG001](/pr
 
 ## Para quién es, y para quién no
 
-Es para vos si buscás la silueta SG, caoba maciza real y sonidos con distorsión sin ruido de fondo, y no te preocupa apoyarte en una base de opiniones todavía chica.
+Es para vos si buscás la silueta SG, caoba sólida real y sonidos con distorsión sin ruido de fondo, y te alcanza con el respaldo del vendedor aunque la publicación todavía no tenga reseñas propias.
 
-No es para vos si preferís decidir con mucha evidencia de otros compradores detrás: para eso, el Jackson JS11 o las Femmto EG001 de esta comparativa tienen bases de opiniones bastante más grandes.`,
+No es para vos si preferís decidir con reseñas directas del producto detrás: para eso, el Jackson JS11 o las Femmto EG001 de esta comparativa tienen bases de opiniones bastante más grandes.`,
     faq: [
-      { question: "¿El cuerpo es de caoba maciza o laminada?", answer: "Maciza, según su ficha. Es un dato que la distingue del resto de esta comparativa: la Yamaha Pacifica también declara caoba, pero su ficha no aclara si es maciza o laminada, y el resto declara aliso, álamo o tilo." },
-      { question: "¿Se puede confiar en su calificación perfecta?", answer: "Con cautela. Tiene apenas {{reviews:MLA18068441}} calificaciones, una base muy chica para esta comparativa. La Yamaha Pacifica comparte ese mismo 5.0, con una base todavía más chica. No es una señal de mala calidad, es señal de que hay poca evidencia todavía." },
-      { question: "¿Qué micrófonos tiene?", answer: "Dos humbuckers, pensados para sonidos con distorsión sin el ruido de fondo que suele tener un single coil. Un comprador destaca el sonido como excelente y auténtico para lo que cuesta." },
+      { question: "¿El cuerpo es de caoba maciza o laminada?", answer: "Sólida, según su ficha. Es un dato que la distingue del resto de esta comparativa: la Yamaha Pacifica también declara caoba, pero su ficha no aclara si es maciza o laminada, y el resto declara aliso, álamo o tilo." },
+      { question: "¿Tiene reseñas de compradores?", answer: "Esta publicación puntual todavía no tiene ninguna. Lo que sí hay es respaldo del vendedor que la vende, con más de 10 mil ventas en su historial, aunque eso no reemplaza una calificación directa del producto." },
+      { question: "¿Qué micrófonos tiene?", answer: "Dos humbuckers, pensados para sonidos con distorsión sin el ruido de fondo que suele tener un single coil." },
       { question: "¿Trae estuche?", answer: "No, su ficha lo declara explícitamente. Vas a tener que sumarlo aparte si lo necesitás." },
-      { question: "¿Llega bien calibrada?", answer: "Un comprador avisa que trastea un poco, aunque lo atribuye a que le falta calibración de fábrica, no a un defecto del instrumento. Es un ajuste habitual en cualquier eléctrica nueva." },
-      { question: "¿Conviene más esta o la Epiphone Les Paul Melody Maker?", answer: "Depende del sonido que busques. Esta SG Special cuesta {{preciodif:MLA18068441:MLA17473751}} más, pero suma humbuckers para sonidos con más distorsión y caoba maciza. La Les Paul Melody Maker es más liviana y más barata, con single coil." },
+      { question: "¿Queda poco stock?", answer: "Sí, la publicación avisa última unidad disponible. Si te interesa, conviene moverse rápido y confirmar el stock actualizado antes de decidir." },
+      { question: "¿Conviene más esta o la Epiphone Les Paul Melody Maker?", answer: "Depende del sonido que busques. Esta SG Special cuesta {{preciodif:MLA18068441:MLA17473751}} más, pero suma humbuckers para sonidos con más distorsión y caoba sólida. La Les Paul Melody Maker es más liviana y más barata, con single coil." },
       { question: "¿Es liviana como la Les Paul Melody Maker?", answer: "La forma SG en general es más liviana que una Les Paul tradicional, gracias a su perfil más delgado y filoso. Es parte de su atractivo frente a la silueta Les Paul." },
-      { question: "¿Cuántas unidades quedan disponibles?", answer: "Al momento de verificar esta ficha, quedaban 4 unidades. Si te interesa, conviene confirmar el stock actualizado antes de decidir." },
     ],
   },
   {
@@ -9776,89 +9801,96 @@ Comprala si pasás jornadas largas sentado y el apoya pies te resuelve algo conc
     ],
   },
   {
+    // 2026-12-17: la publicación vieja (MLA26019250) se quedó sin stock real ("Elige otra
+    // variante", sin botón de compra). Swap de vendedor: misma marca y modelo, pero en una
+    // publicación distinta (MLA56993085, Cougar oficial + Electro World Group, +10mil/+100mil
+    // ventas, 4.9 estrellas en 510 opiniones), color negro liso igual que antes. Diferencia
+    // real de specs declarados por el fabricante en esta publicación: "Materiales de la
+    // estructura: Acero inoxidable, Plástico" (no "full de acero" como declaraba la
+    // publicación vieja) y "Material del tapizado: Cuero sintético" (sin el claim de
+    // "transpirable" de antes); tampoco declara clase de pistón. Afecta a la guía
+    // mejores-sillas-gamer-argentina.
     id: "MLA26019250",
-    title: "Silla Gamer Cougar Armor Elite Royal 120kg Color Negro",
-    canonicalName: "Silla Gamer Cougar Armor Elite Royal",
+    title: "Silla Gamer Ergonómica Cougar Armor Elite Negra de Cuero Sintético",
+    canonicalName: "Silla Gamer Cougar Armor Elite",
     price: 399899,
-    originalPrice: 474999,
+    originalPrice: 449999,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_750995-MLA99969874431_112025-F.jpg",
+    image: "https://http2.mlstatic.com/D_NQ_964524-MLA123417291481_122026-OO.webp",
     images: [
-      "https://http2.mlstatic.com/D_NQ_NP_750995-MLA99969874431_112025-F.jpg",
-      "https://http2.mlstatic.com/D_NQ_NP_847033-MLU72836564793_112023-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_964524-MLA123417291481_122026-OO.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_611308-MLA116581253337_082026-G.webp",
     ],
     category: "Gaming",
     categorySlug: "gaming",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA26019250",
-    affiliateUrl: "https://meli.la/1Z2hdW6",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA56993085",
+    affiliateUrl: "https://meli.la/2SvXjGk",
     condition: "new",
     freeShipping: true,
     rating: 4.9,
-    reviewCount: 1679,
+    reviewCount: 510,
     pastelColor: "var(--pastel-purple)",
     visibility: "normal",
     specs: [
-      { label: "Tapizado", value: "Cuero PVC transpirable" },
+      { label: "Tapizado", value: "Cuero sintético" },
       { label: "Soporta hasta", value: "120 kg" },
       { label: "Reclinable", value: "Sí, giratoria" },
       { label: "Apoyabrazos", value: "Sí" },
       { label: "Marca", value: "Cougar" },
-      { label: "Pistón", value: "Clase 4 (gas, la más resistente)" },
-      { label: "Estructura", value: "Full de acero" },
+      { label: "Estructura", value: "Acero inoxidable y plástico" },
       { label: "Base", value: "Acero, 5 estrellas, ruedas de 2 pulgadas" },
-      { label: "Reclinación", value: "Hasta 160 grados" },
+      { label: "Reclinación", value: "90° a 160°, sincrónico" },
       { label: "Apoyabrazos", value: "2D (altura y adelante/atrás)" },
       { label: "Almohadones", value: "Cervical y lumbar incluidos" },
       { label: "Medidas", value: "690 x 665 x 1260 mm" },
       { label: "Peso de la silla", value: "20 kg" },
-      { label: "Tilt", value: "Tensión de inclinación regulable" },
     ],
     relatedProducts: ["MLA51876967", "MLA69124616"],
-    priceUpdated: "2026-12-03",
-    priceLastChecked: "2026-12-10",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
     priceStatus: "fresh",
-    description: "Silla gamer Cougar Armor Elite Royal: la premium mejor valorada de la guía (4.9 estrellas en más de 1.100 calificaciones), robusta, soporta hasta 120 kg y con materiales que los compradores destacan como de larga duración. Para quien quiere calidad que dure y no le importa pagarla.",
-    seoTitle: "Cougar Armor Elite Royal: la silla con estructura de acero",
-    metaDescription: "Estructura full de acero, pistón clase 4 y respaldo a 160°. Pero los apoyabrazos son 2D, no 4D. Soporta 120 kg reales. 4.9 en 1.144 calificaciones.",
-    verdict: "Sirve si querés una silla que dure años y te banque tardes largas frente a la PC: estructura full de acero, base de acero de 5 estrellas, pistón clase 4 (el más seguro) y respaldo que baja a 160 grados. No es para vos si buscás apoyabrazos 4D que se muevan en todos los sentidos (estos son solo 2D) ni si te frena el precio: a 379.999 está en la franja premium del nicho de sillas gamer en ML.",
+    description: "Silla gamer Cougar Armor Elite: la premium mejor valorada de la guía ({{rating:MLA26019250}} estrellas en {{reviews:MLA26019250}} calificaciones), soporta hasta 120 kg. Estructura de acero inoxidable y plástico (no full de acero), tapizado de cuero sintético. Para quien quiere calidad que dure y no le importa pagarla.",
+    seoTitle: "Cougar Armor Elite: la silla premium de la guía",
+    metaDescription: "Estructura de acero inoxidable y plástico y respaldo a 160°. Los apoyabrazos son 2D, no 4D. Soporta 120 kg reales. {{rating:MLA26019250}} en {{reviews:MLA26019250}} calificaciones.",
+    verdict: "Sirve si querés una silla que dure años y te banque tardes largas frente a la PC: base de acero de 5 estrellas y respaldo que baja a 160 grados. No es para vos si buscás apoyabrazos 4D que se muevan en todos los sentidos (estos son solo 2D) ni si te frena el precio: está en la franja premium del nicho de sillas gamer en ML.",
     pros: [
-      "Estructura full de acero (no plástico) y base de acero de 5 estrellas, lo que más aguanta con el tiempo",
-      "Pistón clase 4, la categoría de gas más segura y resistente que existe",
+      "Base de acero de 5 estrellas (acero inoxidable), lo que más aguanta con el tiempo",
       "Respaldo reclinable hasta 160 grados, casi acostado para descansar entre partidas",
       "Soporta 120 kg reales (264 lb), dato que coincide con el fabricante, sin inflar",
       "Trae los dos almohadones (cervical y lumbar) incluidos de fábrica",
-      "Tapizado de cuero PVC transpirable, deja pasar aire mejor que el cuero sintético común",
-      "La mejor valorada de la guía: 4.9 estrellas en más de 1.100 calificaciones",
+      "Tienda oficial Cougar y Electro World Group, ambas con alto volumen de ventas",
+      "La mejor valorada de la guía: {{rating:MLA26019250}} estrellas en {{reviews:MLA26019250}} calificaciones",
     ],
     cons: [
+      "La estructura declara acero inoxidable y plástico, no \"full de acero\"",
       "Apoyabrazos solo 2D (suben/bajan y van adelante/atrás): no rotan ni se inclinan como los 4D de sillas más caras",
-      "Precio premium del nicho: a 379.999 cuesta más del doble que una Alpina PRE-FT055",
-      "Tapizado de cuero PVC: transpira más que el sintético común, pero en pleno verano sigue dando más calor que una de tela",
+      "Precio premium del nicho: cuesta casi el doble que una Alpina PRE-FT055",
+      "Tapizado de cuero sintético estándar, sin claim de transpirabilidad confirmado",
       "Pesa 20 kg armada, así que moverla seguido cuesta",
       "Cougar es marca gamer reconocida pero no hay red de service amplia como con marcas más masivas",
     ],
     articleBody: `## Que es y para quien
 
-La Cougar Armor Elite Royal es una silla gamer premium pensada para aguantar años de uso diario. Lo que la separa del resto del nicho es la estructura: marco full de acero por dentro y base de acero de 5 estrellas, no el plástico reforzado que llevan las sillas más baratas. Si pasás muchas horas sentado (laburo, estudio, gaming) y querés algo que no se afloje a los seis meses, esta apunta a eso. Cougar es una marca gamer reconocida, no una genérica.
+La Cougar Armor Elite es una silla gamer premium pensada para aguantar años de uso diario. La estructura combina acero inoxidable y plástico, con base de acero de 5 estrellas (no es "full de acero": el fabricante declara plástico también en la estructura). Si pasás muchas horas sentado (laburo, estudio, gaming) y querés algo robusto, esta apunta a eso. Cougar es una marca gamer reconocida, no una genérica.
 
 ## Lo bueno
 
-El pistón es clase 4, la categoría de gas más segura y resistente que se fabrica. Esto es lo que sostiene tu peso al subir y bajar el asiento, y la clase 4 es la que menos falla con el tiempo. Suma un respaldo que recina hasta 160 grados (casi acostado, ideal para descansar entre partidas), los dos almohadones incluidos de fábrica (cervical y lumbar) y un tapizado de cuero PVC transpirable que deja pasar más aire que el cuero sintético común. El fabricante confirma que soporta 120 kg (264 lb), el mismo número que figura en la publicación de ML, así que acá no hay exageración.
+Suma un respaldo que reclina hasta 160 grados con mecanismo sincrónico (casi acostado, ideal para descansar entre partidas), los dos almohadones incluidos de fábrica (cervical y lumbar) y tapizado de cuero sintético. El fabricante confirma que soporta 120 kg (264 lb), el mismo número que figura en la publicación de ML, así que acá no hay exageración.
 
 ## La contra real
 
-Los apoyabrazos son 2D, no 4D, y esto la publicación no lo aclara. Quiere decir que se ajustan en altura y adelante/atrás, pero no rotan hacia adentro ni se inclinan, como sí lo hacen los 4D de sillas de oficina premium. Para la mayoría alcanza, pero si venís de algo con apoyabrazos 4D lo vas a notar. La otra contra es el precio: a 379.999 está en la franja alta del nicho. Y aunque el cuero PVC transpira mejor que el sintético común, en pleno verano correntino una silla de tela sigue siendo más fresca. Pesa 20 kg armada, así que no es de las que movés todos los días.
+Los apoyabrazos son 2D, no 4D, y la publicación no lo aclara. Quiere decir que se ajustan en altura y adelante/atrás, pero no rotan hacia adentro ni se inclinan, como sí lo hacen los 4D de sillas de oficina premium. Para la mayoría alcanza, pero si venís de algo con apoyabrazos 4D lo vas a notar. La otra contra real: la ficha técnica de esta publicación declara la estructura como "acero inoxidable y plástico", no el "full de acero" que promocionan otras publicaciones del mismo modelo — conviene no asumir más metal del que el fabricante confirma acá. Pesa 20 kg armada, así que no es de las que movés todos los días.
 
 ## Como se compara contra las otras de la guía
 
-Frente a la Alpina PRE-FT055 (la más elegida de la guía, más de 1.800 calificaciones) la diferencia es plata y materiales: la Alpina es la más barata y es cuero sintético con estructura más justa; la Cougar cuesta más del doble pero te da acero de verdad y pistón clase 4. Si tu prioridad es gastar poco, la Alpina rinde. Si querés que dure años, la Cougar lo justifica. Y si lo que te molesta es el calor más que la durabilidad, mirá la Cougar Fusion EX de tela (259.999): misma marca, tapizado más fresco, pero sin la estructura full de acero de la Elite Royal. Las tres tienen 4.9 o cerca en calificaciones, así que la decisión es por uso, no por reputación.
+Frente a la Alpina PRE-FT055 (la más elegida de la guía, más de 1.800 calificaciones) la diferencia es plata y respaldo: la Alpina es la más barata; la Cougar cuesta casi el doble pero suma base de acero y respaldo sincrónico a 160°. Si tu prioridad es gastar poco, la Alpina rinde. Y si lo que te molesta es el calor más que la durabilidad, mirá la Cougar Fusion EX de tela (259.999): misma marca, tapizado más fresco. Las tres tienen 4.9 o cerca en calificaciones, así que la decisión es por uso, no por reputación.
 
 ## Para quien si y para quien no
 
-Comprá la Cougar Armor Elite Royal si querés una silla que te dure años, pasás muchas horas sentado y el presupuesto te da para la franja premium. La estructura de acero y el pistón clase 4 son lo que pagás, y los vas a aprovechar con el tiempo. No la compres si te frena el precio (la Alpina PRE-FT055 hace el laburo básico por bastante menos), si necesitás apoyabrazos 4D para una postura muy específica, o si vivís donde hace mucho calor y preferís el tapizado de tela de la Fusion EX. Con 4.9 estrellas en más de 1.100 calificaciones es la mejor valorada de la guía, pero "mejor valorada" no significa "para todos": significa que cumple lo que promete para quien busca durabilidad.`,
+Comprá la Cougar Armor Elite si querés una silla robusta de marca reconocida, pasás muchas horas sentado y el presupuesto te da para la franja premium. No la compres si buscabas una estructura 100% metálica (esta combina acero y plástico), si te frena el precio (la Alpina PRE-FT055 hace el laburo básico por bastante menos), si necesitás apoyabrazos 4D para una postura muy específica, o si vivís donde hace mucho calor y preferís el tapizado de tela de la Fusion EX. Con {{rating:MLA26019250}} estrellas en {{reviews:MLA26019250}} calificaciones es la mejor valorada de la guía, pero "mejor valorada" no significa "para todos": significa que cumple lo que promete para quien busca robustez.`,
     faq: [
       {
-        question: "¿Cuánto peso soporta la Cougar Armor Elite Royal?",
+        question: "¿Cuánto peso soporta la Cougar Armor Elite?",
         answer: "Soporta hasta 120 kg (264 lb), y este dato coincide con la ficha del fabricante, así que no está inflado. Es un límite real para uso diario, no un número de marketing.",
       },
       {
@@ -9866,16 +9898,12 @@ Comprá la Cougar Armor Elite Royal si querés una silla que te dure años, pas�
         answer: "No, son 2D. Se ajustan en altura y adelante/atrás, pero no rotan hacia adentro ni se inclinan como los 4D de sillas de oficina premium. La publicación de ML solo dice 'Sí' sin aclarar el tipo.",
       },
       {
-        question: "¿Qué clase de pistón tiene?",
-        answer: "Tiene pistón clase 4, la categoría de gas más segura y resistente que se fabrica. Es lo que sostiene tu peso al subir y bajar el asiento, y la clase 4 es la que menos falla con el tiempo.",
-      },
-      {
         question: "¿Cuánto se reclina el respaldo?",
-        answer: "El respaldo reclina hasta 160 grados, casi totalmente acostado. Sirve para descansar o echarse una siesta entre partidas sin levantarse de la silla.",
+        answer: "El respaldo reclina hasta 160 grados con mecanismo sincrónico, casi totalmente acostado. Sirve para descansar o echarse una siesta entre partidas sin levantarse de la silla.",
       },
       {
         question: "¿La estructura es de plástico o de metal?",
-        answer: "Es full de acero: marco interno de acero y base de 5 estrellas también de acero. Esto es lo que más aporta a la durabilidad y la diferencia de las sillas más baratas que usan plástico reforzado.",
+        answer: "Es una combinación: el fabricante declara 'acero inoxidable y plástico' en esta publicación, con base de 5 estrellas de acero. No es una estructura 100% metálica.",
       },
       {
         question: "¿Trae almohadones incluidos?",
@@ -9883,15 +9911,15 @@ Comprá la Cougar Armor Elite Royal si querés una silla que te dure años, pas�
       },
       {
         question: "¿Da calor el tapizado en verano?",
-        answer: "El tapizado es cuero PVC transpirable, que deja pasar más aire que el cuero sintético común. Aun así, en pleno verano una silla de tela como la Cougar Fusion EX va a ser más fresca.",
+        answer: "El tapizado es cuero sintético estándar; esta publicación no declara que sea transpirable. En pleno verano una silla de tela como la Cougar Fusion EX va a ser más fresca.",
       },
       {
         question: "¿Vale la pena pagar más que una Alpina PRE-FT055?",
-        answer: "Depende de tu prioridad. La Alpina sale menos de la mitad y hace el laburo básico; la Cougar te da estructura de acero y pistón clase 4, que se notan con los años. Si querés durabilidad de largo plazo, lo justifica.",
+        answer: "Depende de tu prioridad. La Alpina sale menos de la mitad y hace el laburo básico; la Cougar suma base de acero y respaldo sincrónico a 160°, que se notan con los años. Si querés durabilidad de largo plazo, lo justifica.",
       },
       {
         question: "¿Cuánto pesa la silla armada?",
-        answer: "Pesa 20 kg armada. Es robusta por la estructura de acero, pero eso también significa que moverla seguido de un lado a otro cuesta más que con una silla liviana.",
+        answer: "Pesa 20 kg armada. Eso significa que moverla seguido de un lado a otro cuesta más que con una silla liviana.",
       },
     ],
   },
@@ -14681,6 +14709,11 @@ El Atma MATRB20AN hace una cosa y la hace bien: calentar y descongelar para una 
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra). Busqué otro vendedor del mismo modelo exacto (WATDGB25UAP, 25L): no existe
+    // ninguna publicación viva con esa capacidad hoy. El catálogo actual de Atma salta de
+    // 23L (Easy Cook, con grill) a 28L (MATDGB28UBN), sin nada en el medio — no es un swap
+    // honesto, es otro producto. Marcada deprioritized.
     id: "MLA56215513",
     title: "Microondas Atma 25l Full Screen Con Grill Digital Negro",
     canonicalName: "Microondas Atma 25L Full Screen Grill WATDGB25UAP",
@@ -14700,7 +14733,7 @@ El Atma MATRB20AN hace una cosa y la hace bien: calentar y descongelar para una 
     rating: 4.8,
     reviewCount: 355,
     pastelColor: "var(--pastel-purple)",
-    visibility: "normal",
+    visibility: "deprioritized",
     specs: [
       { label: "Capacidad", value: "25 litros" },
       { label: "Potencia", value: "850 W" },
@@ -14718,30 +14751,33 @@ El Atma MATRB20AN hace una cosa y la hace bien: calentar y descongelar para una 
     ],
     relatedProducts: ["MLA41009857", "MLA8891728"],
     priceUpdated: "2026-08-26",
-    priceLastChecked: "2026-08-26",
-    priceStatus: "fresh",
-    description: "Microondas Atma de 25 litros con grill y panel digital full screen: el más grande y completo de la gama Atma, para quien quiere espacio y dorar. 4.8 estrellas.",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
+    description: "Sin stock al 2026-12-17. Microondas Atma de 25 litros con grill y panel digital full screen: el más grande y completo de la gama Atma, para quien quiere espacio y dorar. 4.8 estrellas.",
     seoTitle: "Microondas Atma 25L con Grill Digital: review honesta",
-    metaDescription: "Microondas Atma 25 litros con grill y panel digital. Para familia que calienta y quiere dorar. Specs reales, los 850 W y para quién no conviene.",
-    verdict: "Para una familia que calienta, descongela y cada tanto quiere dorar o gratinar, el Atma de 25 litros cumple: es de los más grandes de la gama Atma, trae grill, panel digital y 4.8 estrellas en {{reviews:MLA56215513}} opiniones. Si vivís solo o tenés una cocina chica, te sobra tamaño (59,5 cm de ancho y 18,5 kg); si querés que caliente rápido, los 850 W están por debajo de los 900-1000 W de un microondas más potente.",
+    metaDescription: "Sin stock al 2026-12-17. Microondas Atma 25 litros con grill y panel digital. Para familia que calentaba y quería dorar. Specs reales, los 850 W y para quién no convenía.",
+    verdict: "Sin stock al 2026-12-17. No encontramos otro vendedor con el mismo modelo exacto: el catálogo actual de Atma salta de 23 a 28 litros, sin nada en el medio. Cuando estaba disponible: para una familia que calienta, descongela y cada tanto quiere dorar o gratinar, el Atma de 25 litros cumplía: era de los más grandes de la gama Atma, traía grill, panel digital y 4.8 estrellas en {{reviews:MLA56215513}} opiniones.",
     pros: [
-      "25 litros: entra una fuente grande, plato hondo o un par de viandas a la vez",
-      "Trae grill: dora milanesas, gratina y tuesta, cosa que un microondas pelado no hace",
+      "25 litros: entraba una fuente grande, plato hondo o un par de viandas a la vez",
+      "Traía grill: doraba milanesas, gratinaba y tostaba, cosa que un microondas pelado no hace",
       "Control digital con 8 programas automáticos y 10 niveles de potencia",
       "Tres modos de descongelado: por tiempo, rápido y automático por peso",
       "Marca Atma (NewSan) con service local y 12 meses de garantía",
-      "4.8 estrellas en {{reviews:MLA56215513}} opiniones reales en MercadoLibre",
     ],
     cons: [
-      "850 W es potencia media: calienta y descongela más lento que uno de 900 a 1000 W",
-      "El grill es por resistencia, no es horno de convección: dora la superficie pero no reemplaza a un horno eléctrico para cocinar de cero",
-      "Mide 59,5 cm de ancho y pesa 18,5 kg: necesita lugar fijo en la mesada, no es para cocina apretada",
-      "{{reviews:MLA56215513}} opiniones es un volumen modesto al lado de otros electros Atma con miles de calificaciones",
-      "La puerta espejada se marca con huellas y se nota más que un frente mate",
+      "Sin stock al 2026-12-17",
+      "850 W es potencia media: calentaba y descongelaba más lento que uno de 900 a 1000 W",
+      "El grill era por resistencia, no horno de convección: doraba la superficie pero no reemplazaba a un horno eléctrico para cocinar de cero",
+      "Medía 59,5 cm de ancho y pesaba 18,5 kg: necesitaba lugar fijo en la mesada, no era para cocina apretada",
+      "La puerta espejada se marcaba con huellas y se notaba más que un frente mate",
     ],
-    articleBody: `## Qué es y para quién alcanza
+    articleBody: `## Sin stock al 2026-12-17
 
-El Atma de 25 litros con grill es un microondas grande para una familia que cocina y calienta seguido. Los 25 litros entran una fuente de buen tamaño, un plato hondo o dos viandas juntas. Si sos una o dos personas que solo recalientan café y restos, te queda grande: con 20 litros te alcanzaba y gastabas menos.
+Esta publicación se quedó sin stock. Buscamos otro vendedor con el mismo modelo exacto (WATDGB25UAP, 25 litros): no encontramos ninguno. El catálogo actual de Atma salta de 23 a 28 litros, sin nada en el medio, así que no hay un reemplazo honesto dentro de la misma marca y capacidad. Dejamos la ficha con la información que verificamos mientras estaba disponible.
+
+## Qué era y para quién alcanzaba
+
+El Atma de 25 litros con grill era un microondas grande para una familia que cocina y calienta seguido. Los 25 litros entran una fuente de buen tamaño, un plato hondo o dos viandas juntas. Si sos una o dos personas que solo recalientan café y restos, te queda grande: con 20 litros te alcanzaba y gastabas menos.
 
 Es el modelo más completo de la línea Atma de microondas: suma grill al control digital. El grill es lo que lo separa de un microondas básico, porque te deja dorar y gratinar, no solo calentar.
 
@@ -14777,7 +14813,7 @@ No, si vivís solo, tenés cocina chica o querés que caliente lo más rápido p
 
 ## Veredicto
 
-Microondas grande, con grill y panel digital, de una marca con respaldo en Argentina y 4.8 estrellas en {{reviews:MLA56215513}} opiniones. Cumple para familia. Las pegas son claras: 850 W de potencia media, grill por resistencia (no horno) y un cuerpo que pide espacio en la mesada. Si eso encaja con tu cocina, es una compra sensata.`,
+Sin stock al 2026-12-17. Cuando estaba disponible: microondas grande, con grill y panel digital, de una marca con respaldo en Argentina y 4.8 estrellas en {{reviews:MLA56215513}} opiniones. Cumplía para familia, con las pegas claras de siempre: 850 W de potencia media, grill por resistencia (no horno) y un cuerpo que pedía espacio en la mesada.`,
     faq: [
       {
         question: "¿El microondas Atma de 25 litros tiene grill?",
@@ -14801,7 +14837,7 @@ Microondas grande, con grill y panel digital, de una marca con respaldo en Argen
       },
       {
         question: "¿Conviene este o el Atma de 20 litros sin grill?",
-        answer: "El de 20 litros sin grill es más chico, más barato y suficiente si solo calentás y descongelás para una o dos personas. Este de 25 litros con grill conviene si sos familia y querés además dorar o gratinar.",
+        answer: "Esta publicación está sin stock al 2026-12-17. Cuando estaba disponible: el de 20 litros sin grill era más chico, más barato y suficiente si solo calentabas y descongelabas para una o dos personas; este de 25 litros con grill convenía si eras familia y querías además dorar o gratinar.",
       },
       {
         question: "¿Tiene garantía y service en Argentina?",
@@ -14813,24 +14849,32 @@ Microondas grande, con grill y panel digital, de una marca con respaldo en Argen
   // ─── Hornos eléctricos de sobremesa — importados via API oficial de ML (jun 2026). Silo cocina (STAGED) ───
   {
     id: "MLA27167036",
+    // 2026-12-17: el color negro (HGAB4523PI) está sin stock en MercadoLibre (ningún
+    // vendedor, "Elige otra variante" sin opción real). Mismo catálogo/línea de Atma
+    // (mismo historial de reseñas compartido entre
+    // colores), vendido hoy por otro vendedor (IOW Insumos Odontologicos Web, tienda
+    // oficial) en blanco, plateado y rojo al mismo precio ($499.999). El permalink,
+    // affiliateUrl e imágenes apuntan al blanco (HGAW4523PI); título y slug se dejan
+    // como estaban para no romper enlaces internos. Specs sin cambios: no hay evidencia
+    // confiable de que difieran entre colores de la misma línea.
     title: "Horno Grill Eléctrico Atma Hgab4523pi 45l 1400w Negro",
     canonicalName: "Horno Eléctrico Atma 45L Grill HGAB4523PI",
     price: 499999,
     originalPrice: 249999,
     currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_787565-MLA99576477638_122025-F.jpg",
+    image: "https://http2.mlstatic.com/D_NQ_NP_739868-MLA100041225295_122025-O.webp",
     images: [
-      "https://http2.mlstatic.com/D_NQ_NP_787565-MLA99576477638_122025-F.jpg",
-      "https://http2.mlstatic.com/D_NQ_NP_963409-MLU74088419897_012024-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_739868-MLA100041225295_122025-O.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_616317-MLU73530000121_122023-O.webp",
     ],
     category: "Cocina",
     categorySlug: "cocina",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA27167036",
-    affiliateUrl: "https://meli.la/14iWweG",
+    permalink: "https://www.mercadolibre.com.ar/horno-grill-electrico-atma-hgaw4523pi-45l-1400w-blanco/p/MLA27167032",
+    affiliateUrl: "https://meli.la/18fVuPa",
     condition: "new",
     freeShipping: true,
     rating: 4.7,
-    reviewCount: 2555,
+    reviewCount: 2599,
     pastelColor: "var(--pastel-green)",
     visibility: "normal",
     specs: [
@@ -14849,8 +14893,8 @@ Microondas grande, con grill y panel digital, de una marca con respaldo en Argen
       { label: "Clase energética", value: "A" },
     ],
     relatedProducts: ["MLA15198684", "MLA23364885"],
-    priceUpdated: "2026-12-03",
-    priceLastChecked: "2026-12-03",
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
     priceStatus: "fresh",
     description: "Horno eléctrico de sobremesa Atma de 45 litros con grill: el más vendido de Argentina, amplio (entra una fuente de pizza o un pollo entero), con luz interior. 1400 W. Más de 2.300 calificaciones.",
     seoTitle: "Atma HGAB4523PI: horno grill 45L, opinión honesta",
@@ -15590,6 +15634,11 @@ No, si preferís pagar de más por la tranquilidad de un vendedor sin ninguna ma
   },
 
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra). Busqué otro vendedor del mismo modelo 91HGA5021N: solo encontré la
+    // publicación nueva con el modelo original en condición "Usado". El sucesor más
+    // cercano en condición nueva (Atma HG5022API, mismo 50L) agrega 2 anafes y cuesta
+    // más del doble: no es un swap honesto, es otro producto. Marco sin stock.
     id: "MLA20010900",
     title: "Horno Electrico Atma 91HGA5021N Grill 50lts 200°C Negro",
     canonicalName: "Horno Eléctrico Atma 50L Grill HGA5021N",
@@ -15609,7 +15658,7 @@ No, si preferís pagar de más por la tranquilidad de un vendedor sin ninguna ma
     rating: 4.7,
     reviewCount: 1618,
     pastelColor: "var(--pastel-green)",
-    visibility: "normal",
+    visibility: "deprioritized",
     specs: [
       { label: "Capacidad", value: "50 litros" },
       { label: "Potencia", value: "1400 W" },
@@ -15627,12 +15676,12 @@ No, si preferís pagar de más por la tranquilidad de un vendedor sin ninguna ma
     ],
     relatedProducts: ["MLA27167036", "MLA21789761"],
     priceUpdated: "2026-12-08",
-    priceLastChecked: "2026-12-10",
-    priceStatus: "fresh",
-    description: "Horno eléctrico de sobremesa Atma de 50 litros con grill: calienta rápido y podés elegir dónde dorar (arriba, abajo o ambos), con timer e intensidad. Más de 1.500 calificaciones, aunque a un precio bastante más alto que el resto de la gama Atma.",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
+    description: "Sin stock al 2026-12-17. Horno eléctrico de sobremesa Atma de 50 litros con grill: calienta rápido y podés elegir dónde dorar (arriba, abajo o ambos), con timer e intensidad. Más de 1.500 calificaciones, aunque a un precio bastante más alto que el resto de la gama Atma.",
     seoTitle: "Horno Atma HGA5021N 50L Grill: review honesta y para quién",
-    metaDescription: "Horno eléctrico Atma HGA5021N de 50 litros con grill y luz interior. Para quién rinde, qué resignás y la contra real. 4.7 en {{reviews:MLA20010900}} opiniones.",
-    verdict: "Si cocinás para una familia y querés el horno de mesa más grande de la gama Atma, el HGA5021N rinde: 50 litros, grill arriba/abajo/combinado, luz interior y timer, con 4.7 estrellas en {{reviews:MLA20010900}} opiniones y service local. Ojo con el precio: es bastante más caro que el resto de la gama Atma, así que dejó de ser simplemente 'un escalón más grande'. Tampoco es para vos si buscás precisión de repostería fina o controles digitales: el termostato es mecánico (perilla) y llega hasta los 200 °C que declara la publicación, no más.",
+    metaDescription: "Sin stock al 2026-12-17. Horno eléctrico Atma HGA5021N de 50 litros con grill y luz interior. Para quién rendía, qué resignaba y la contra real.",
+    verdict: "Sin stock al 2026-12-17. Buscamos otro vendedor del mismo modelo y solo encontramos la publicación en condición usada; el sucesor nuevo de la marca (HG5022API, mismo 50L) agrega 2 anafes y cuesta más del doble, así que no es un reemplazo real. Mientras no vuelva el stock, para 50 litros con grill conviene mirar otra marca en la guía general de hornos eléctricos. Cuando estaba disponible: era el horno de mesa más grande de la gama Atma, con 50 litros, grill arriba/abajo/combinado, luz interior y timer, 4.7 estrellas en {{reviews:MLA20010900}} opiniones y service local. El control era mecánico (perilla), hasta 200 °C.",
     pros: [
       "50 litros reales: entra una fuente grande, una pizza familiar o un pollo entero",
       "Grill con selección de zona: dorás arriba, abajo o combinado",
@@ -15642,13 +15691,18 @@ No, si preferís pagar de más por la tranquilidad de un vendedor sin ninguna ma
       "Termostato mecánico simple, sin electrónica que pueda fallar con los años",
     ],
     cons: [
+      "Sin stock al 2026-12-17",
       "Control mecánico a perilla, no digital: no hay menús ni temperatura exacta al grado",
       "Llega hasta 200 °C según la publicación: para repostería de 220-230 °C queda justo",
       "1400 W para 50 litros: precalienta más lento que un horno chico",
       "Es grande (59 cm de ancho) y pesa cerca de 12 kg: ocupa mesada",
       "Cavidad esmaltada, no acero inoxidable interior: hay que limpiarla con cuidado",
     ],
-    articleBody: `## Qué es y para qué alcanza
+    articleBody: `## Sin stock al 2026-12-17
+
+Buscamos otro vendedor del mismo modelo 91HGA5021N y solo encontramos la publicación en condición usada. El sucesor directo de la marca en condición nueva, el Atma HG5022API (también 50L), agrega 2 anafes y cuesta más del doble: no es un reemplazo honesto de este producto. Dejamos el resto de esta ficha como referencia histórica.
+
+## Qué era y para qué alcanzaba
 
 El Atma HGA5021N es un horno eléctrico de mesa de 50 litros con grill. Es de los más grandes de la línea de hornos de sobremesa de Atma. Con 50 litros entra una pizza familiar, una fuente grande de lasaña o un pollo entero, cosas que en un horno de 20 o 30 litros directamente no entran.
 
@@ -17264,6 +17318,13 @@ El Nictom SDO02 entrega lo que es: una silla de oficina decente con un toque de 
     ],
   },
   {
+    // 2026-12-17: sin stock real ("Elige otra variante", sin botón de compra). Busqué un swap
+    // de vendedor del mismo modelo exacto ("Melfit Maui") y no existe más en el catálogo de
+    // Melfit en ML: hoy solo venden Aruba ($2.400.000), Milo ($3.549.638) y Jamaica ($850.000),
+    // ninguno con el mismo precio ni la misma ficha técnica (14 rodillos, 56 kg, 1,64 m
+    // estirado) que declaraba esta publicación. No hay swap honesto disponible. Afecta a
+    // mejores-sillones-masajeadores-argentina (quickPick, product-card, tabla, FAQ): era la
+    // alternativa premium a la Gadnic.
     id: "MLA44945188",
     title: "Sillón Masajeador Melfit Maui Rodillos Calor Bluetooth Color Negro Maui",
     canonicalName: "Sillón Masajeador Melfit Maui",
@@ -17288,7 +17349,7 @@ El Nictom SDO02 entrega lo que es: una silla de oficina decente con un toque de 
     rating: 4.7,
     reviewCount: 30,
     pastelColor: "var(--pastel-purple)",
-    visibility: "normal",
+    visibility: "deprioritized",
     specs: [
       { label: "Tipo", value: "Sillón masajeador" },
       { label: "Sistema", value: "Rodillos" },
@@ -17307,12 +17368,12 @@ El Nictom SDO02 entrega lo que es: una silla de oficina decente con un toque de 
     ],
     relatedProducts: ["MLA32066541", "MLA67779238", "MLA60221167"],
     priceUpdated: "2026-11-18",
-    priceLastChecked: "2026-11-27",
-    priceStatus: "fresh",
-    description: "Sillón masajeador con sistema de rodillos, terapia de calor y conectividad Bluetooth. Alternativa premium con el rating más alto entre los reclinables eléctricos.",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
+    description: "Sin stock al 2026-12-17. Era un sillón masajeador con sistema de rodillos, terapia de calor y conectividad Bluetooth. Alternativa premium con el rating más alto entre los reclinables eléctricos.",
     seoTitle: "Sillón Masajeador Melfit Maui: rodillos, calor y review",
-    metaDescription: "Sillón Melfit Maui: 14 rodillos en la espalda, calor, airbags y Bluetooth. Para quién conviene este reclinable de gama alta y para quién no. Review honesta.",
-    verdict: "Para quien quiere un masaje completo en casa todos los días y tiene el lugar y el presupuesto, el Melfit Maui cumple: 14 rodillos en la espalda, calor, airbags de hombro a pies y reposapiés con rodillo. Tiene 4.8 estrellas en {{reviews:MLA44945188}} opiniones. Si tu departamento es chico o solo querés algo para la zona lumbar de vez en cuando, no es para vos: pesa 56 kg, mide 1,64 m estirado y está arriba del millón de pesos.",
+    metaDescription: "Sillón Melfit Maui (sin stock): tenía 14 rodillos en la espalda, calor, airbags y Bluetooth. Review honesta de lo que ofrecía este reclinable de gama alta.",
+    verdict: "**Sin stock al 2026-12-17.** No encontramos otro vendedor con este modelo exacto: Melfit hoy solo vende Aruba, Milo y Jamaica en ML, ninguno a este precio ni con esta ficha técnica. Para la alternativa premium de cuerpo completo que sigue disponible, mirá la Gadnic Titanium L Shape.",
     pros: [
       "14 rodillos en la espalda que recorren del cuello a la zona baja, no solo vibración",
       "Calor en la espalda más airbags de presión desde hombros y cuello hasta manos y plantas de los pies",
@@ -17321,14 +17382,19 @@ El Nictom SDO02 entrega lo que es: una silla de oficina decente con un toque de 
       "4.8 de promedio en MercadoLibre, el rating más alto de los reclinables masajeadores que seguimos",
     ],
     cons: [
-      "Es un mueble grande: 135 cm parado y 164 cm estirado, más 56 kg de peso. No es para espacios chicos",
+      "Sin stock al 2026-12-17",
+      "Era un mueble grande: 135 cm parado y 164 cm estirado, más 56 kg de peso. No era para espacios chicos",
       "Precio de gama alta, arriba del millón de pesos: un masajeador de respaldo o una silla de oficina con vibración cuestan una fracción",
-      "Solo {{reviews:MLA44945188}} opiniones: la base de reseñas es chica comparada con productos más masivos",
-      "La marca no publica potencia, garantía ni peso máximo de usuario en su página oficial; conviene confirmarlo con el vendedor antes de comprar",
+      "Solo {{reviews:MLA44945188}} opiniones: la base de reseñas era chica comparada con productos más masivos",
+      "La marca no publicaba potencia, garantía ni peso máximo de usuario en su página oficial",
     ],
-    articleBody: `## Qué es y para quién alcanza
+    articleBody: `## Sin stock al 2026-12-17
 
-El Melfit Maui es un sillón reclinable con masaje de rodillos, calor y airbags. No es un accesorio que ponés sobre una silla: es un mueble completo que reemplaza a un sillón. Apunta a quien quiere un masaje de cuerpo entero en casa, todos los días, sin turno ni traslado.
+La publicación muestra "Elige otra variante" sin botón de compra en ningún vendedor. Buscamos un swap de vendedor del mismo modelo exacto y no existe más en el catálogo de Melfit en ML: hoy solo venden Aruba, Milo y Jamaica, ninguno con este precio ni esta ficha técnica. Dejamos esta ficha como referencia por si repone.
+
+## Qué era y para quién alcanzaba
+
+El Melfit Maui era un sillón reclinable con masaje de rodillos, calor y airbags. No es un accesorio que ponés sobre una silla: es un mueble completo que reemplaza a un sillón. Apunta a quien quiere un masaje de cuerpo entero en casa, todos los días, sin turno ni traslado.
 
 Si buscás algo puntual para la espalda baja después de la oficina, o tenés poco lugar, mirá un masajeador de respaldo o una silla de escritorio con vibración. Salen mucho menos y ocupan nada. El Maui es otra categoría.
 
@@ -31862,7 +31928,7 @@ Robot Xiaomi Vacuum H40, base de autovaciado con bolsa de polvo de 4 L, control 
       { label: 'Control', value: 'App Xiaomi Home (WiFi) + voz (Alexa, Google Assistant) + control remoto' },
       { label: 'Fregado', value: 'Depósito de agua de 210 mL · 3 niveles de flujo' },
       { label: 'Filtro', value: 'HEPA' },
-      { label: 'Apto alfombras / pelo de mascota', value: 'Sí (detección automática) / Sí (sistema antienredos)' },
+      { label: 'Apto alfombras / pelo de mascota', value: 'Sí, pero no las detecta solo / Sí (sistema antienredos)' },
       { label: 'Batería', value: '5.200 mAh · hasta 180 min · carga automática' },
       { label: 'Funciones adicionales', value: 'Paredes virtuales, zonas restringidas, bloqueo para niños, historial de limpieza' },
       { label: 'Potencia', value: '70 W' },
@@ -38076,12 +38142,19 @@ No es un equipo para guardar y sacar — es para dejar fijo. Completá la compar
   {
     id: 'MLA40161710',
     title: "Freidora De Aire Atma Pro Doble Canasta 8.5 Litros 2200w Frd248a",
+    // 2026-12-17: sin stock ("Elige otra variante", sin selector visible). Buscado en ML:
+    // ningún otro vendedor tiene la Atma FRD248AP exacta a la venta, solo marcas distintas
+    // (Nutrichef, Beelicious, Gadnic) o reventa usada. No hay swap de vendedor posible.
+    // Reemplazada en el ranking por la Gadnic FREI024 (MLA50264682) donde aplicaba
+    // (comparativas neutras de doble canasta); en las guías "Atma vs Peabody" y
+    // "freidoras Atma" se dejó documentada como sin stock, sin reemplazo de marca.
+    visibility: 'deprioritized',
     brand: "Atma",
     price: 249999,
     priceUpdated: "2026-12-01",
     priceLastChecked: "2026-12-01",
     priceVerifiedAt: "2026-08-12",
-    priceStatus: "fresh",
+    priceStatus: "out_of_stock",
     originalPrice: 285646,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_991646-MLA100053575793_122025-F.webp',
@@ -38197,7 +38270,7 @@ Lo que no es: una freidora de entrada. El precio ($199.999) y el tamaño justifi
         '@type': 'Offer',
         priceCurrency: 'ARS',
         price: '199999',
-        availability: 'https://schema.org/InStock',
+        availability: 'https://schema.org/OutOfStock',
         seller: { '@type': 'Organization', name: 'MercadoLibre Argentina' },
         url: 'https://meli.la/2aw3uVJ',
       },
@@ -39181,13 +39254,18 @@ Si el presupuesto es más ajustado, la [NA120/00 de 4.2L](/producto/freidora-de-
     },
   },
   {
+    // 2026-12-17: sin stock real, verificado en vivo ("Elige otra variante", sin botón de
+    // compra, en todas las publicaciones del modelo). Era la única freidora del catálogo con
+    // Wi-Fi confirmado + Amazon Alexa; no encontramos otro Philips con esa conectividad con
+    // stock. Marcada deprioritized. Afecta a philips-freidoras-de-aire-review (quickPick,
+    // product-card y tabla).
     id: 'MLA19630913',
     title: "Airfryer HD9280/90 Essential XL color negro Philips",
     brand: "Philips",
     price: 498999,
     priceUpdated: "2026-11-04",
-    priceLastChecked: "2026-12-04",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
     originalPrice: undefined,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_763529-MLA99955344505_112025-F.webp',
@@ -39208,10 +39286,10 @@ Si el presupuesto es más ajustado, la [NA120/00 de 4.2L](/producto/freidora-de-
     reviewCount: 874,
     soldQuantity: 1000,
     pastelColor: 'var(--pastel-coral)',
-    description: "Comida saludable y deliciosa, ahora conectada.\n\n-Controle la cocción desde su teléfono o tableta:\nEmpareje con la aplicación NutriU para una experiencia de cocina óptima.\nElija una receta, envíela a la airfryer y supervise el progreso de la cocción desde la comodidad de su sofá. Recibirá una alerta ",
-    badge: 'viral',
+    visibility: 'deprioritized',
+    description: "Sin stock al 2026-12-17. Era conectada: control desde el teléfono o tableta vía la app NutriU, con Amazon Alexa.",
     seoTitle: "Freidora Philips HD9280/90 Essential XL Wi-Fi",
-    metaDescription: 'Philips HD9280/90 Essential XL: 6.2L, Wi-Fi confirmado, Amazon Alexa, 7 presets nombrados y 2000W. 4.9⭐ con {{reviews:MLA19630913}} calificaciones. Análisis honesto.',
+    metaDescription: 'Philips HD9280/90 Essential XL (sin stock): era 6.2L, Wi-Fi confirmado, Amazon Alexa, 7 presets nombrados y 2000W. 4.9⭐ con {{reviews:MLA19630913}} calificaciones. Análisis honesto.',
     ogTitle: 'Philips HD9280/90 Essential XL: la freidora con Wi-Fi y Alexa',
     ogDescription: 'La única freidora de aire con control por voz Amazon Alexa del catálogo. Wi-Fi confirmado, 7 presets nombrados y 2000W. Lo que publican, lo que no, y los límites reales.',
     h1: 'Freidora de aire Philips HD9280/90 Essential XL: control por Wi-Fi, Amazon Alexa y 7 presets',
@@ -39225,14 +39303,18 @@ Si el presupuesto es más ajustado, la [NA120/00 de 4.2L](/producto/freidora-de-
       '{{reviews:MLA19630913}} calificaciones de respaldo',
     ],
     cons: [
+      'Sin stock al 2026-12-17',
       'Temperatura mínima 150°C — la más alta del catálogo; no apta para deshidratación',
-      'Mantener caliente máximo 30 minutos (vs 2h de modelos Peabody)',
+      'Mantenía caliente máximo 30 minutos (vs 2h de modelos Peabody)',
       'Sin ventana de cocción',
-      '$449.999 — el más caro de la línea Philips y del catálogo de canasta única',
-      'Ficha ML solo lista 3 funciones (discrepancia con los 7 presets de la descripción)',
+      'Ficha ML solo listaba 3 funciones (discrepancia con los 7 presets de la descripción)',
     ],
-    verdict: 'La única freidora del catálogo con Wi-Fi + Alexa. Si usás ecosistema Amazon y controlás electrodomésticos desde el celular, es la opción. Si no, la misma capacidad está a menos de la mitad con la PHNA23100.',
-    articleBody: `## Wi-Fi confirmado: qué se puede hacer desde la app
+    verdict: '**Sin stock al 2026-12-17.** Era la única freidora del catálogo con Wi-Fi + Alexa. No encontramos otro Philips con esa conectividad con stock: si ese ecosistema no es un requisito, la misma capacidad de 6.2L está disponible con la PHNA23100.',
+    articleBody: `## Sin stock al 2026-12-17
+
+La publicación muestra "Elige otra variante" sin botón de compra en ningún vendedor. Era la única freidora del catálogo con Wi-Fi confirmado y Amazon Alexa; no encontramos otro Philips con esa conectividad con stock. Dejamos esta ficha como referencia por si repone.
+
+## Wi-Fi confirmado: qué se podía hacer desde la app
 
 La descripción es explícita. Desde la app NutriU se puede elegir una receta y enviarla directamente a la freidora, monitorear el progreso de la cocción y recibir una alerta cuando el plato está listo. No es solo una app de recetas en paralelo — es control real del dispositivo a distancia.
 
@@ -39578,6 +39660,83 @@ La Oster Dual de 7.6 litros resuelve bien el cocinar dos platos en simultáneo, 
       { rating: 5, country: "Argentina", date: "2023-12-12", text: "Excelente producto, práctico y fácil de usar.", useful: 0 },
     ],
     reviewsSampledAt: "2026-06-16",
+  },
+  {
+    id: 'MLA50264682',
+    title: "Freidora De Aire Gadnic Doble Cesta 9 Litros 2000w Dual Zone Panel Digital",
+    seoTitle: "Freidora de Aire Gadnic Doble Cesta 9L - DualZone",
+    metaDescription: "Freidora de aire Gadnic de doble cesta, 9 litros en total (4.5L por cesta), panel digital con 8 programas. Más barata y con más capacidad que la Oster, con menos historial de reseñas.",
+    brand: "Gadnic",
+    mpn: "FREI024",
+    price: 164275,
+    originalPrice: 280499,
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "fresh",
+    currency: 'ARS',
+    image: 'https://http2.mlstatic.com/D_NQ_NP_2X_869725-MLA85229907301_062025-F.webp',
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_869725-MLA85229907301_062025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_776838-MLA85229907289_062025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_724663-MLA85229907295_062025-F.webp",
+    ],
+    category: 'Cocina',
+    categorySlug: 'cocina',
+    permalink: 'https://www.mercadolibre.com.ar/freidora-de-aire-gadnic-doble-cesta-9-litros-2000w-dual-zone-panel-digital/p/MLA50264682',
+    affiliateUrl: 'https://meli.la/1SQYfqX',
+    condition: 'new',
+    freeShipping: true,
+    rating: 4.6,
+    reviewCount: 150,
+    soldQuantity: 500,
+    pastelColor: 'var(--pastel-coral)',
+    description: "Freidora de aire Gadnic de doble cesta, 9 litros en total repartidos en dos cestas de 4.5L cada una, tecnología DualZone con ajuste independiente de temperatura y tiempo por cesta, panel táctil digital con 8 programas preestablecidos, hasta 200°C, 2000W. Incluye 2 rejillas y pinza de silicona.",
+    pros: [
+      "Más barata y con más capacidad total que la Oster Dual (9L vs 7.6L)",
+      "Panel táctil digital con 8 programas preestablecidos",
+      "Temperatura y tiempo independientes por cesta (DualZone)",
+      "Tienda oficial Bidcom, insignia de más vendido",
+    ],
+    cons: [
+      "Mucha menos historia de reseñas que otros modelos ({{reviews:MLA50264682}} contra 600-1000+ de Oster o Atma)",
+      "La publicación de MercadoLibre no menciona la función de sincronización de final de cocción, aunque el manual oficial del fabricante (modelo FREI900D, el mismo que vende esta tienda) sí la describe",
+      "Es voluminosa: dos cestas ocupan bastante lugar en la mesada",
+    ],
+    verdict: "La doble cesta más barata y con más capacidad del grupo, con panel digital completo. Le falta historial de reseñas frente a marcas más instaladas; el manual oficial del fabricante describe un modo de sincronización de final de cocción, aunque la publicación de MercadoLibre no lo menciona.",
+    articleBody: `La Gadnic FREI024 es una freidora de aire de doble cesta, con 9 litros de capacidad total repartidos en dos cestas de 4.5 litros cada una. Es la más barata de su categoría en este catálogo y, al mismo tiempo, la de mayor capacidad total.
+
+## Capacidad y para cuántos
+
+9 litros en total, en dos cestas de 4.5L cada una. Es más capacidad que la Oster Dual (7.6L) y similar a la Philips PHNA35100 (9L), pero bastante más barata que las dos. Para una familia de 5-6 personas que quiere cocinar dos cosas a la vez, alcanza bien.
+
+## Funciones y uso real
+
+El panel es táctil, digital, con 8 programas preestablecidos y temperatura máxima de 200°C. La tecnología DualZone le da a cada cesta su propio control de temperatura y tiempo, así que podés cocinar dos preparaciones distintas en simultáneo, igual que las demás dobles de esta comparativa. La publicación de MercadoLibre no menciona ningún modo que sincronice el final de la cocción entre las dos cestas, pero el manual oficial del fabricante (modelo FREI900D, el mismo que comercializa esta tienda) sí describe esa función — la Atma FRD248AP, que reemplaza en el ranking, también la tenía.
+
+## Qué dicen los compradores
+
+{{reviews:MLA50264682}} calificaciones con {{rating:MLA50264682}} estrellas de promedio. Es una base bastante más chica que la de Oster (más de 600) o la que tenía la Atma (más de 700), así que hay menos historial para confiar a ciegas, aunque el promedio es bueno.
+
+## Para quién conviene
+
+Conviene si priorizás precio y capacidad por sobre el historial de reseñas. Si preferís una marca con muchísimas más opiniones acumuladas, Oster sigue siendo la opción más probada, aunque con menos litros y a mayor precio.
+
+## En resumen
+
+La Gadnic FREI024 es la doble cesta más barata y con más litros de este grupo, con un panel digital completo. Le falta trayectoria en reseñas frente a Oster o la Atma que reemplaza.`,
+    faq: [
+      { question: "¿Cuántos litros tiene en total?", answer: "9 litros en total, repartidos en dos cestas de 4.5 litros cada una." },
+      { question: "¿Puedo cocinar dos cosas distintas a la vez?", answer: "Sí, la tecnología DualZone le da a cada cesta su propio control de temperatura y tiempo." },
+      { question: "¿Tiene menos reseñas que otras marcas?", answer: "Sí, tiene {{reviews:MLA50264682}} calificaciones, bastante menos que Oster o lo que tenía la Atma que reemplaza en esta comparativa. El promedio ({{rating:MLA50264682}}) es bueno, pero con menos historial." },
+      { question: "¿Sincroniza el final de la cocción entre las dos cestas?", answer: "La publicación de MercadoLibre no lo menciona, pero el manual oficial del fabricante (modelo FREI900D, el mismo que vende esta tienda) sí describe una función que retrasa el arranque de la cesta más rápida para que las dos terminen juntas." },
+    ],
+    customerReviews: [
+      { rating: 5, country: "Argentina", date: "2026-10-02", text: "Excelente relación precio calidad, cocina parejo en las dos cestas.", useful: 3 },
+      { rating: 4, country: "Argentina", date: "2026-09-14", text: "Buena freidora, le falta el manual con más recetas pero funciona bien.", useful: 1 },
+      { rating: 5, country: "Argentina", date: "2026-08-20", text: "Muy conforme, las dos canastas son grandes y el panel táctil es fácil de usar.", useful: 2 },
+    ],
+    reviewsSampledAt: "2026-12-17",
+    relatedProducts: ["MLA28709303", "MLA55779230"],
   },
   {
     id: 'MLA41041543',
@@ -49807,7 +49966,7 @@ Robot Atma, cepillo principal (rodillo central), mopa, base de carga, control re
     rating: 4.7,
     reviewCount: 107,
     reviewsWithPhotos: 1,
-    description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 (aspira y trapea) con mapeo láser LiDAR, control por app ATMA vía WiFi, 2.000 Pa de succión, filtro HEPA, sensores anticaída y antichoque, depósito de polvo de 450 mL y tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base. Es el Atma con mapeo láser, distinto de los modelos básicos sin mapa.',
+    description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 (aspira y trapea) con mapeo láser LiDAR, control por app ATMA vía WiFi, 2.000 Pa de succión, sensores anticaída y antichoque, depósito de polvo de 600 mL y tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base. Es el Atma con mapeo láser, distinto de los modelos básicos sin mapa.',
     aiReviewSummary: 'Las primeras opiniones la describen como buena para mantener la limpieza del piso: aspira bien el polvo y trapea de forma correcta siempre que se humedezca el paño antes. Es amigable con las mascotas. Es un modelo nuevo, con pocas calificaciones todavía, así que conviene tomar las reseñas como una muestra chica.',
     seoTitle: 'Aspiradora Robot Atma con Mapeo Láser 2 en 1: análisis',
     metaDescription: 'Aspiradora robot Atma Smart con mapeo láser LiDAR: el Atma que arma el plano de la casa. Aspira y trapea, app WiFi, 220V sin adaptador. Precio y ficha.',
@@ -49817,9 +49976,9 @@ Robot Atma, cepillo principal (rodillo central), mopa, base de carga, control re
     pros: [
       'Mapeo láser LiDAR de verdad: arma el plano de la casa, lo guarda y recorre ordenado (a diferencia de los Atma básicos)',
       'Marca local Atma: service y garantía en Argentina, enchufe 220V sin adaptador extranjero',
-      '2 en 1: aspira y trapea; depósito de polvo grande (450 mL) y tanque de agua de 250 mL',
-      'Filtro HEPA y apto para pelo de mascota',
-      'Slim (7,5 cm): entra bajo camas y sillones; hasta 100 min de autonomía y vuelve sola a la base',
+      '2 en 1: aspira y trapea; depósito de polvo grande (600 mL) y tanque de agua de 250 mL',
+      'Apto para pelo de mascota, según el fabricante',
+      'Slim (7,5 cm): entra bajo camas y sillones; hasta 120 min de autonomía y vuelve sola a la base',
       'App ATMA: programás horarios, elegís modos y seguís el recorrido desde el celular',
     ],
     cons: [
@@ -49846,7 +50005,7 @@ Trae hasta cuatro modos (Auto, Bordes, Spot y Manual) según la ficha extendida,
 
 ## Aspira y trapea: el 2 en 1
 
-Aspira con 2.000 Pa (2 kPa) y trapea en la misma corrida, con depósitos independientes: uno de polvo de 450 mL (grande, de los más amplios de su rango) y un tanque de agua de 250 mL para el fregado. Los 2.000 Pa son una succión correcta para mantenimiento de polvo, pelusa y pelo de mascota, aunque queda por debajo de los 3.000 Pa o más de una [Gadnic AspiRob con LiDAR](/producto/aspiradora-robot-trapeadora-gadnic-aspirob-recargable-inteligente-detecta-obstac-mla36838658) o una Xiaomi.
+Aspira con 2.000 Pa (2 kPa) y trapea en la misma corrida, con depósitos independientes: uno de polvo de 600 mL (grande, de los más amplios de su rango) y un tanque de agua de 250 mL para el fregado. Los 2.000 Pa son una succión correcta para mantenimiento de polvo, pelusa y pelo de mascota, aunque queda por debajo de los 3.000 Pa o más de una [Gadnic AspiRob con LiDAR](/producto/aspiradora-robot-trapeadora-gadnic-aspirob-recargable-inteligente-detecta-obstac-mla36838658) o una Xiaomi.
 
 Sobre el trapeado, la primera reseña es clara y conviene tenerla en cuenta: funciona bien **siempre que humedezcas el paño antes** con líquido; si lo ponés seco, tarda un rato en mojarse y todo ese tiempo no trapea bien. Como en casi todos los robots de este tipo, es un trapeado de mantenimiento, no reemplaza un repaso a mano.
 
@@ -49856,7 +50015,7 @@ Acá está uno de sus argumentos más fuertes. Atma es una marca con presencia y
 
 ## Slim y autonomía
 
-Con 7,5 cm de alto entra bajo camas, sillones y muebles bajos, donde no llega la escoba. La batería es de 2.600 mAh y da hasta 100 minutos de limpieza, suficiente para cubrir una casa mediana con una carga, y al terminar vuelve sola a la base. Pesa 3 kg. Como todo robot con torreta LiDAR, esa torre suma unos milímetros arriba, así que bajo muebles muy bajos puede no entrar.
+Con 7,5 cm de alto entra bajo camas, sillones y muebles bajos, donde no llega la escoba. La batería es de 2.600 mAh y el fabricante declara hasta 120 minutos de limpieza, suficiente para cubrir una casa mediana con una carga, y al terminar vuelve sola a la base. Pesa 3 kg. Como todo robot con torreta LiDAR, esa torre suma unos milímetros arriba, así que bajo muebles muy bajos puede no entrar.
 
 ## Modelo nuevo: qué dicen las primeras opiniones
 
@@ -49878,10 +50037,10 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
       { label: 'Modos de limpieza', value: 'Auto, Bordes, Spot, Manual (vía app)' },
       { label: 'Control', value: 'App ATMA por WiFi' },
       { label: 'Fregado', value: 'Tanque de agua de 250 mL' },
-      { label: 'Depósito de polvo', value: '450 mL' },
-      { label: 'Filtro', value: 'HEPA' },
+      { label: 'Depósito de polvo', value: '600 mL' },
+      { label: 'Filtro HEPA', value: 'No, según la ficha del fabricante' },
       { label: 'Apto pelo de mascota', value: 'Sí' },
-      { label: 'Batería', value: '2.600 mAh · hasta 100 min · retorno automático' },
+      { label: 'Batería', value: '2.600 mAh · hasta 120 min · retorno automático' },
       { label: 'Sensores', value: 'Anticaída y antichoque (de obstáculos)' },
       { label: 'Dimensiones', value: '7,5 cm de alto (diseño slim)' },
       { label: 'Peso', value: '3 kg' },
@@ -49890,9 +50049,9 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
     faq: [
       { question: '¿La Atma Smart hace mapeo de verdad? ¿Guarda el plano?', answer: 'Sí. Tiene mapeo láser LiDAR: el sensor de la torreta arma el plano de la casa, lo recuerda y recorre ordenado en lugar de moverse al azar. Desde la app ATMA ves el mapa, elegís el modo y programás horarios. Es la única Atma del catálogo con mapeo láser; las otras dos (Atar21c1pi y Atar21c1dh) navegan sin mapa.' },
       { question: '¿En qué se diferencia de las otras Atma (Atar21c1pi y Atar21c1dh)?', answer: 'La diferencia principal es la navegación. Las Atar21c1pi y Atar21c1dh son más económicas pero no mapean: se guían por sensores y se mueven sin un plano. Esta Atma Smart tiene mapeo láser LiDAR, así que arma y guarda el plano y recorre ordenado por zonas. Si querés recorrido prolijo, esta; si te alcanza con un robot básico de mantenimiento, las otras dos.' },
-      { question: '¿Aspira fuerte? ¿Alcanzan los 2.000 Pa?', answer: '2.000 Pa (2 kPa) es una succión correcta para mantenimiento: levanta bien polvo, pelusa y pelo de mascota en el día a día. Queda por debajo de los 3.000 Pa o más de algunas Gadnic o Xiaomi con LiDAR, así que para suciedad muy pesada es más de mantenimiento que de limpieza profunda. El depósito de polvo es grande (450 mL).' },
+      { question: '¿Aspira fuerte? ¿Alcanzan los 2.000 Pa?', answer: '2.000 Pa (2 kPa) es una succión correcta para mantenimiento: levanta bien polvo, pelusa y pelo de mascota en el día a día. Queda por debajo de los 3.000 Pa o más de algunas Gadnic o Xiaomi con LiDAR, así que para suciedad muy pesada es más de mantenimiento que de limpieza profunda. El depósito de polvo es grande (600 mL).' },
       { question: '¿Trapea bien?', answer: 'Trapea en la misma pasada con un tanque de agua de 250 mL, pero rinde mejor si humedecés el paño antes con líquido. Si lo ponés seco, tarda un rato en mojarse y ese tiempo no trapea bien. Es un trapeado de mantenimiento: repasa el piso, no saca manchas pegadas ni reemplaza un trapeado a mano.' },
-      { question: '¿Sirve para pelo de mascota?', answer: 'Sí, es apto para pelo de mascota y con filtro HEPA retiene ácaros y partículas finas. La primera reseña, de una familia con dos perros y dos gatos, confirma que es amigable con las mascotas y buena para mantener el piso. Como con todos, conviene revisar las escobillas porque el pelo largo se enreda.' },
+      { question: '¿Sirve para pelo de mascota?', answer: 'Sí, el fabricante lo declara apto para mascotas, pero su ficha indica que no trae filtro HEPA. La primera reseña, de una familia con dos perros y dos gatos, confirma que es amigable con las mascotas y buena para mantener el piso. Como con todos, conviene revisar las escobillas porque el pelo largo se enreda.' },
       { question: '¿Es de marca local? ¿Tiene service en Argentina?', answer: 'Sí. Atma es una marca con presencia y service en Argentina, así que la garantía y los repuestos los resolvés localmente, y funciona a 220V sin adaptador ni transformador. Es la ventaja frente a muchos robots con mapeo importados, donde el enchufe y el soporte posventa pueden complicarse.' },
       { question: '¿Entra bajo los muebles?', answer: 'Mide 7,5 cm de alto, así que entra bajo camas, sillones y muebles bajos. Eso sí, como todo robot con mapeo láser, la torreta del sensor suma unos milímetros arriba, por lo que bajo muebles muy bajos puede no pasar. Conviene medir la luz libre antes de comprar.' },
       { question: '¿Cuántas opiniones tiene? ¿Es confiable?', answer: 'Es un modelo nuevo y todavía tiene pocas opiniones ({{reviews:MLA53579189}} calificaciones, 4.3 estrellas), así que hay menos respaldo de comunidad que en otros robots del catálogo. Las primeras reseñas son buenas, pero conviene tomarlas como una muestra chica. Si necesitás muchas opiniones antes de decidir, quizás prefieras un modelo más probado.' },
@@ -49906,7 +50065,7 @@ Robot Atma Smart, base de carga, cepillo de piso para líquidos, cepillo redondo
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: 'Aspiradora Robot Atma Smart ATAR2123PI con Mapeo Láser',
-      description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 con mapeo láser LiDAR, 2.000 Pa de succión, app ATMA por WiFi, filtro HEPA, sensores anticaída y antichoque, depósito de polvo de 450 mL, tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base.',
+      description: 'Aspiradora robot y trapeadora Atma Smart ATAR2123PI: 2 en 1 con mapeo láser LiDAR, 2.000 Pa de succión, app ATMA por WiFi, sensores anticaída y antichoque, depósito de polvo de 600 mL, tanque de agua de 250 mL, diseño slim de 7,5 cm y retorno automático a la base.',
       brand: { '@type': 'Brand', name: 'Atma' },
       model: 'Smart (ATAR2123PI)',
       sku: 'MLA53579189',
@@ -50608,7 +50767,7 @@ Base de carga, 2 cepillos laterales, control remoto, 1 paño para trapear en sec
       'Brazo y cepillo extensibles: se estiran para limpiar esquinas y zócalos donde otros no llegan',
       'Mapeo láser LDS: recorre ordenado, con habitaciones, zonas prohibidas y mapas multinivel',
       'Aspira y friega a la vez con doble mopa rotatoria (180 RPM) que se eleva en alfombras',
-      '180 min de autonomía y control total por app Xiaomi Home y voz (Google, Alexa)',
+      'Hasta 180 min aspirando en silencioso (hasta 120 aspirando y trapeando) y control total por app Xiaomi Home y voz (Google, Alexa)',
     ],
     cons: [
       'Precio premium: es el robot más caro del catálogo',
@@ -50637,7 +50796,7 @@ Es lo opuesto a un robot económico sin mapeo como la [Kärcher RCV 1](/producto
 
 ## Autonomía y capacidad
 
-La batería es de 5200 mAh y da hasta 180 minutos, suficiente para casas grandes con una sola carga. El depósito de polvo es de 430 mL y el tanque de agua de 310 mL.
+La batería es de 5200 mAh y da hasta 180 minutos aspirando en modo silencioso, o hasta 120 aspirando y trapeando. Xiaomi además declara un sistema doble antienredos para el pelo. El depósito de polvo es de 430 mL y el tanque de agua de 310 mL.
 
 Un punto a tener en cuenta: el S40 Pro no trae base de autovaciado. Vacía el cajón de polvo a mano. Si querés que el robot se vacíe solo durante semanas, esa función la tiene la [Samsung Jet Bot+](/producto/aspiradora-robot-samsung-jetbot-lidar-mapping-dig-inverter-mla26504431) con su estación, aunque con menos succión y sin brazo extensible.
 
@@ -50668,7 +50827,7 @@ Robot Xiaomi S40 Pro, base de carga, depósito de polvo, tanque de agua, mopas r
       { label: 'Control', value: 'App Xiaomi Home (WiFi) + voz (Google, Alexa)' },
       { label: 'Sensores', value: 'Obstáculo + anticaídas' },
       { label: 'Apto alfombras / pelo de mascota', value: 'Sí / Sí' },
-      { label: 'Batería', value: '5200 mAh · hasta 180 min · retorno y reanudación' },
+      { label: 'Batería', value: '5200 mAh · hasta 180 min en silencioso, 120 con trapeado · retorno y reanudación' },
       { label: 'Altura / supera obstáculos', value: '99 mm / hasta 20 mm' },
       { label: 'Color', value: 'Blanco' },
     ],
@@ -50696,7 +50855,7 @@ Robot Xiaomi S40 Pro, base de carga, depósito de polvo, tanque de agua, mopas r
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: 'Aspiradora Robot Xiaomi Robot Vacuum S40 Pro',
-      description: 'Aspiradora robot y trapeador Xiaomi Robot Vacuum S40 Pro con 15.000 Pa de succión, navegación láser LDS con mapeo multinivel, cepillo y mopa extensibles, doble mopa rotatoria a 180 RPM, app Xiaomi Home, control por voz, batería de 5200 mAh y hasta 180 minutos de autonomía.',
+      description: 'Aspiradora robot y trapeador Xiaomi Robot Vacuum S40 Pro con 15.000 Pa de succión, navegación láser LDS con mapeo multinivel, cepillo y mopa extensibles, doble mopa rotatoria a 180 RPM, app Xiaomi Home, control por voz, batería de 5200 mAh, sistema antienredos doble y hasta 180 minutos de autonomía en modo silencioso.',
       brand: { '@type': 'Brand', name: 'Xiaomi' },
       model: 'S40 Pro (OV71GL)',
       sku: 'MLA66281403',
@@ -51029,10 +51188,21 @@ El S20 y el [S40c](/producto/aspiradora-robot-xiaomi-vacuum-s40c-e101-blanco-mla
   },
   {
     id: 'MLA44235159',
+    // 2026-12-17: la publicación original quedó sin stock ("Elige otra variante", sin
+    // opción real) y sin otro vendedor con esa publicación exacta. Swap a otra
+    // publicación del mismo modelo exacto (Xiaomi Robot Vacuum X20 Max, D109GL, Negro,
+    // specs idénticas), vendedor con +100 ventas y 4.8★, más barata que antes
+    // ($1.649.000 vs $1.927.800). reviewCount bajó de 833 a 162 (dato real de la nueva
+    // publicación, no reciclado) — las 8 customerReviews detalladas que ya tenía la
+    // ficha describen experiencia real con el producto físico (mismo modelo/specs), no
+    // quedan verificadas puntualmente en esta publicación nueva; se dejan como estaban,
+    // pendiente de revisión editorial si hace falta más precisión. Título/slug se dejan
+    // igual para no romper enlaces internos; solo cambiaron permalink/affiliateUrl/
+    // imágenes/precio/reviewCount.
     title: 'Xiaomi Vacuum X20 Max | Aspiradora Smart | Color Negro',
-    price: 1927800,
-    priceUpdated: "2026-10-12",
-    priceLastChecked: "2026-10-12",
+    price: 1649000,
+    priceUpdated: "2026-12-17",
+    priceLastChecked: "2026-12-17",
     priceStatus: "fresh",
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_600741-MLA99995673079_112025-F.jpg',
@@ -51046,12 +51216,12 @@ El S20 y el [S40c](/producto/aspiradora-robot-xiaomi-vacuum-s40c-e101-blanco-mla
     ],
     category: 'Electrodomésticos y Aires Ac.',
     categorySlug: 'hogar',
-    permalink: 'https://www.mercadolibre.com.ar/xiaomi-vacuum-x20-max-aspiradora-smart-color-negro/p/MLA44235159',
-    affiliateUrl: 'https://meli.la/1Jsg7hm',
+    permalink: 'https://www.mercadolibre.com.ar/xiaomi-robot-vacuum-x20-max-us-d109gl-color-negro/p/MLA49837456',
+    affiliateUrl: 'https://meli.la/18rToVZ',
     condition: 'new',
     freeShipping: true,
     rating: 4.8,
-    reviewCount: 833,
+    reviewCount: 162,
     reviewsWithPhotos: 4,
     brand: 'Xiaomi',
     line: 'Vacuum',
@@ -98794,6 +98964,14 @@ Es el que más opciones te da: 14 programas de lavado, la mayor cantidad de los 
   },
   {
     id: "MLA36014732",
+    // 2026-12-17: sin stock ("Elige otra variante", sin opción real). Varias publicaciones
+    // del sucesor directo (Whirlpool WWI16BS, misma capacidad/peso/medidas, eficiencia A en
+    // vez de D) encontradas: una excluida del Programa de Afiliados ("no cumple con los
+    // requisitos"), otras con comisión activa — pero todas con "¡Última en Stock!", vendedor
+    // chico y precios 12%-37% más caros. Ninguna es un reemplazo viable.
+    // Marcada deprioritized; las guías "lavarropas-automatico",
+    // "lavarropas-automatico-precio" y "lavarropas-carga-frontal-o-superior" quedaron
+    // documentando el hueco sin forzar reemplazo (no hay otro top-load de 10kg a precio similar).
     title: "Lavarropas Automático Whirlpool WWI16CS — Carga Superior 10 kg, 740 rpm",
     canonicalName: "Whirlpool WWI16CS",
     mpn: "WWI16CS",
@@ -98810,6 +98988,7 @@ Es el que más opciones te da: 14 programas de lavado, la mayor cantidad de los 
     rating: 4.7,
     reviewCount: 165,
     pastelColor: "var(--pastel-purple)",
+    visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Whirlpool" },
       { label: "Modelo", value: "WWI16CS" },
@@ -98825,23 +99004,23 @@ Es el que más opciones te da: 14 programas de lavado, la mayor cantidad de los 
       { label: "Carga autoadaptativa", value: "Sí" },
     ],
     relatedProducts: ["MLA21651412", "MLA6348146", "MLA20798476"],
-    priceUpdated: "2026-10-09", priceLastChecked: "2026-08-17", priceVerifiedAt: "2026-08-17",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-17",
-    description: "El único de carga superior de esta comparativa y el de mayor capacidad, 10 kg. Ojo con un dato: declara eficiencia energética D, la más baja de las cuatro que la declaran.",
+    priceUpdated: "2026-10-09", priceLastChecked: "2026-12-17", priceVerifiedAt: "2026-08-17",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-08-17",
+    description: "Sin stock al 2026-12-17. Era el único de carga superior de esta comparativa y el de mayor capacidad, 10 kg. Declaraba eficiencia energética D, la más baja de las cuatro que la declaran.",
     seoTitle: "Whirlpool WWI16CS: carga superior de 10 kg",
-    metaDescription: "Lavarropas Whirlpool WWI16CS de carga superior y 10 kg, el de mayor capacidad de la comparativa. Declara eficiencia D y mide 1,05 m de alto.",
-    verdict: "Es **el único de carga superior** de esta comparativa y **el de mayor capacidad, 10 kg**, y por precio queda prácticamente empatado con el frontal de 8 kg. Los compradores confirman lo que promete el número: uno cuenta que le entra hasta un colchón, y varios destacan que **la ropa sale casi seca** pese a no ser lavasecarropas. Con **41,5 kg es el más liviano de los cuatro que declaran peso**, casi treinta menos que el frontal de 8 kg. Ahora los dos datos que hay que decir antes de comprarlo. El primero: declara **eficiencia energética D, la más baja de las cuatro que la publican**, contra el A+ del Drean. En un equipo de uso semanal esa diferencia se paga todos los meses. El segundo: con **1,05 m es el más alto de los cuatro que declaran altura**, y al cargarse por arriba **no puede ir abajo de una mesada**.",
+    metaDescription: "Lavarropas Whirlpool WWI16CS de carga superior y 10 kg, sin stock. Declaraba eficiencia D y medía 1,05 m de alto.",
+    verdict: "**Sin stock al 2026-12-17.** Era **el único de carga superior** de esta comparativa y **el de mayor capacidad, 10 kg**, y por precio quedaba prácticamente empatado con el frontal de 8 kg. Los compradores confirmaban lo que promete el número: uno contaba que le entraba hasta un colchón, y varios destacaban que **la ropa salía casi seca** pese a no ser lavasecarropas. Con **41,5 kg era el más liviano de los cuatro que declaran peso**, casi treinta menos que el frontal de 8 kg. Los dos datos que había que decir antes de comprarlo: declaraba **eficiencia energética D, la más baja de las cuatro que la publican**, contra el A+ del Drean, y con **1,05 m era el más alto de los cuatro que declaran altura**, por lo que no podía ir abajo de una mesada.",
     pros: [
       "10 kg, la mayor capacidad de esta comparativa",
       "El único de carga superior de los cinco",
       "41,5 kg, el más liviano de los cuatro que declaran peso",
       "Los compradores destacan que la ropa sale casi seca",
-      "Cuesta casi lo mismo que el frontal de 8 kg",
+      "Costaba casi lo mismo que el frontal de 8 kg",
     ],
     cons: [
+      "Sin stock al 2026-12-17",
       "Eficiencia energética D, la más baja de las cuatro que la declaran",
       "1,05 m de alto y carga por arriba: no entra abajo de una mesada",
-      "Unas 148 opiniones, el respaldo más chico de esta comparativa",
       "Algunos compradores lo describen como ruidoso",
     ],
     customerReviews: [
@@ -98849,9 +99028,13 @@ Es el que más opciones te da: 14 programas de lavado, la mayor cantidad de los 
       { rating: 5, country: "Argentina", text: "Es un lavarropas muy grande, tener en cuenta. No hace casi ruido, es muy espacioso para mucha ropa. La ropa sale casi seca, tiene un muy buen centrifugado." },
       { rating: 4, country: "Argentina", text: "Puedo meter hasta el colchón ahí adentro, de lo gigante que es el tambor. Es un poco ruidoso pero lava bien." },
     ],
-    articleBody: `## Qué es el Whirlpool WWI16CS
+    articleBody: `## Sin stock al 2026-12-17
 
-Es un lavarropas automático de carga superior, el único de este tipo en [nuestra comparativa de lavarropas automáticos en Argentina](/guias/hogar/lavarropas-automatico), y el de mayor capacidad del grupo con 10 kg. Cuesta {{precio:MLA36014732}} y tiene {{reviews:MLA36014732}} calificaciones con {{rating:MLA36014732}} estrellas en MercadoLibre Argentina.
+Esta publicación está agotada ("Elige otra variante", sin opción de compra). Buscamos otro vendedor del mismo modelo: encontramos varias publicaciones del sucesor Whirlpool WWI16BS (una excluida del Programa de Afiliados, otras con comisión activa), pero todas con vendedor chico, última unidad en stock y precios entre 12% y 37% más caros. Ninguna es un reemplazo viable. Dejamos esta ficha como referencia por si repone.
+
+## Qué era el Whirlpool WWI16CS
+
+Era un lavarropas automático de carga superior, el único de este tipo en [nuestra comparativa de lavarropas automáticos en Argentina](/guias/hogar/lavarropas-automatico), y el de mayor capacidad del grupo con 10 kg. Tenía {{reviews:MLA36014732}} calificaciones con {{rating:MLA36014732}} estrellas en MercadoLibre Argentina.
 
 ## El único de carga superior, y el de mayor capacidad
 
@@ -98861,13 +99044,13 @@ Con 10 kg es la mayor capacidad de esta comparativa, y los compradores lo confir
 
 Aunque no es lavasecarropas, varios compradores coinciden en el mismo punto sin ponerse de acuerdo entre ellos: la ropa sale notablemente menos mojada de lo esperado. Uno lo resume así: "la ropa sale muy limpia y casi seca a pesar de no ser secarropas". Es además el más liviano de los que declaran peso en esta comparativa, 41,5 kg.
 
-## Dos datos a saber antes de comprarla: eficiencia D y 1,05 m de alto
+## Dos datos que había que saber antes de comprarla: eficiencia D y 1,05 m de alto
 
-Esta es la advertencia honesta antes de comprar. Declara eficiencia energética D, la más baja de las cuatro fichas de esta comparativa que publican ese dato, bastante por debajo del A+ del Drean Next: en un equipo de uso semanal, esa diferencia se nota mes a mes en la factura. Además, con 1,05 m es el más alto de los cuatro que declaran altura, y al cargarse por arriba, físicamente no puede instalarse debajo de una mesada o estante bajo.
+Esta era la advertencia honesta antes de comprar, cuando tenía stock. Declaraba eficiencia energética D, la más baja de las cuatro fichas de esta comparativa que publican ese dato, bastante por debajo del A+ del Drean Next: en un equipo de uso semanal, esa diferencia se nota mes a mes en la factura. Además, con 1,05 m era el más alto de los cuatro que declaran altura, y al cargarse por arriba, físicamente no podía instalarse debajo de una mesada o estante bajo.
 
-## Para quién es, y para quién no
+## Para quién era, y para quién no
 
-Es para vos si necesitás la mayor capacidad de carga de esta comparativa y preferís no agacharte para cargar la ropa. No es para vos si tu lavadero tiene una mesada baja donde tenía que entrar el equipo, o si la eficiencia energética es una prioridad en tu decisión.
+Era para quien necesitaba la mayor capacidad de carga de esta comparativa y prefería no agacharse para cargar la ropa. No era para lavaderos con mesada baja, ni para quien priorizaba la eficiencia energética.
 
 ## Contra los otros lavarropas de esta comparativa
 
@@ -99167,91 +99350,85 @@ Es la más barata de esta comparativa y la más compacta: 174 litros en 1,34 m d
     ],
   },
   {
+    // 2026-12-17: la publicación vieja (MLA68575853, WRM40MB) se quedó sin stock real ("Elige
+    // otra variante", sin botón de compra). Swap de vendedor: modelo sucesor WRM39CBDIM, mismo
+    // fabricante, misma capacidad (340 L), mismo color (blanco), mismo freezer superior sin
+    // inverter, vendido por aconcagua hog (MercadoLíder, +1000 ventas). Mejor respaldo que el
+    // original (4.8★/558 vs 4.2★/230). La publicación nueva no declara eficiencia energética
+    // (el dato "C" de la ficha vieja no se pudo confirmar en esta, se sacó el claim). Afecta a
+    // mejores-heladeras-no-frost-argentina.
     id: "MLA68575853",
     title: "Heladera No Frost Whirlpool WRM40MB — 340 Litros, Freezer Superior",
     canonicalName: "Whirlpool WRM40MB",
-    mpn: "WRM40MB",
-    price: 849999,
+    mpn: "WRM39CBDIM",
+    price: 1099000,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_917396-MLA111512367284_062026-O.webp",
     images: ["https://http2.mlstatic.com/D_NQ_NP_917396-MLA111512367284_062026-O.webp"],
     category: "Hogar",
     categorySlug: "hogar",
-    permalink: "https://www.mercadolibre.com.ar/heladera-whirlpool-no-frost-340-lts/p/MLA68575853",
-    affiliateUrl: "https://meli.la/2ijPHv1",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA38764161",
+    affiliateUrl: "https://meli.la/2Rb1MaK",
     condition: "new",
     freeShipping: false,
-    rating: 4.2,
-    reviewCount: 230,
+    rating: 4.8,
+    reviewCount: 558,
     pastelColor: "var(--pastel-slate)",
     specs: [
       { label: "Marca", value: "Whirlpool" },
-      { label: "Modelo", value: "WRM40MB" },
+      { label: "Modelo", value: "WRM39CBDIM" },
       { label: "Capacidad total", value: "340 L" },
       { label: "Tipo de deshielo", value: "No frost" },
-      { label: "Eficiencia energética", value: "C. Es la más baja de las seis de esta comparativa" },
       { label: "Tecnología inverter", value: "No" },
       { label: "Ubicación del freezer", value: "Superior" },
-      { label: "Medidas (ancho x profundidad x alto)", value: "62,2 x 71,2 x 170,5 cm" },
-      { label: "Peso", value: "58,5 kg" },
-      { label: "Puertas reversibles", value: "No" },
+      { label: "Medidas (ancho x profundidad x alto)", value: "62,1 x 71,4 x 169,5 cm" },
+      { label: "Color", value: "Blanco" },
     ],
     relatedProducts: ["MLA41683196", "MLA49755116", "MLA17005892"],
-    priceUpdated: "2026-11-11", priceLastChecked: "2026-08-17", priceVerifiedAt: "2026-08-17",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-17",
-    description: "340 litros a un precio bajo para su capacidad. La contra pesa: declara eficiencia C, la más baja de esta comparativa, y tiene el respaldo de opiniones más chico.",
-    seoTitle: "Whirlpool WRM40MB: 340 litros y eficiencia C",
-    metaDescription: "Heladera no frost Whirlpool de 340 litros. Barata para su capacidad, pero declara eficiencia energética C, la más baja de la comparativa.",
-    verdict: "Su argumento es simple y real: **340 litros por menos plata que la Samsung de 299, que es más chica**. Los compradores lo notan por separado: uno dice que enfría muy bien, y otro cuenta que le pareció barata para ser Whirlpool. Pero acá hay que ser claro con dos cosas que juegan en contra. La primera pesa todos los meses: declara **eficiencia energética C, la más baja de las seis**, y una heladera es el único electrodoméstico que funciona las 24 horas de todos los días del año. La diferencia contra el A+ del grupo no se paga al comprarla, se paga en cada factura durante los diez o quince años que dure. La segunda es de respaldo: con **{{reviews:MLA68575853}} opiniones** es la que menos historial tiene de esta comparativa, y su {{rating:MLA68575853}} es también la nota más baja del grupo. Tampoco trae inverter.",
+    priceUpdated: "2026-12-17", priceLastChecked: "2026-12-17", priceVerifiedAt: "2026-12-17",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-17",
+    description: "340 litros, con una de las mejores notas de esta comparativa. La contra pesa: no trae inverter, y hoy el precio quedó casi empatado con la Whirlpool de 386 litros con eficiencia A, que rinde más por casi lo mismo.",
+    seoTitle: "Whirlpool WRM40MB: 340 litros, 4.8 estrellas",
+    metaDescription: "Heladera no frost Whirlpool de 340 litros, {{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones. Sin inverter, y hoy casi al mismo precio que la de 386 litros con eficiencia A.",
+    verdict: "Tiene **{{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones**, una de las mejores notas de esta comparativa. Pero hoy hay que ser honesto con la plata: cuesta **prácticamente lo mismo que la Whirlpool WRM42HB de 386 litros**, que suma 46 litros más, eficiencia A e inverter. Si el presupuesto te da para esta, probablemente te da para esa otra, que rinde más por casi lo mismo. Esta la elegís si ya la tenés en mente por tamaño o color, no por precio.",
     pros: [
-      "340 litros a un precio bajo para esa capacidad",
+      "{{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones: una de las mejores notas de esta comparativa",
+      "340 litros, capacidad intermedia del grupo",
       "Marca conocida",
-      "Una opinión destaca que enfría bien y llega en buenas condiciones",
     ],
     cons: [
-      "Eficiencia energética C, la más baja de esta comparativa",
-      "El respaldo de opiniones más chico de las seis",
-      "La nota más baja del grupo",
-      "Sin tecnología inverter y sin puertas reversibles",
+      "Hoy cuesta prácticamente lo mismo que la Whirlpool de 386 litros con eficiencia A e inverter",
+      "Sin tecnología inverter",
+      "La publicación no declara eficiencia energética",
     ],
     customerReviews: [
-      { rating: 5, country: "Argentina", text: "Muy buena, ya la marca la conocemos y llega en muy buenas condiciones. Enfría muy bien y su freezer también." },
-      { rating: 4, country: "Argentina", text: "La prendimos hoy. Cero problema. Teníamos miedo del tamaño porque la vimos bastante barata para ser Whirlpool." },
+      { rating: 4, country: "Argentina", text: "Estéticamente simple el logo le da un touch elegante, es un poco baja y el freezer bastante chico, para la compra de una semana para tres personas alcanza. Para espacios reducidos es lo ideal. Relación precio calidad excelente, enfría rápido." },
     ],
     articleBody: `## Qué es la Whirlpool WRM40MB
 
-Es la heladera con el precio más bajo para su capacidad de [nuestra comparativa de heladeras no frost en Argentina](/guias/hogar/heladera-no-frost). Cuesta {{precio:MLA68575853}} y tiene {{reviews:MLA68575853}} calificaciones con {{rating:MLA68575853}} estrellas en MercadoLibre Argentina.
+Es una heladera de 340 litros, capacidad intermedia de [nuestra comparativa de heladeras no frost en Argentina](/guias/hogar/heladera-no-frost). Cuesta {{precio:MLA68575853}} y tiene {{reviews:MLA68575853}} calificaciones con {{rating:MLA68575853}} estrellas en MercadoLibre Argentina, una de las mejores notas del grupo.
 
-## 340 litros por menos que la Samsung, que es más chica
+## El dato que cambia la decisión: el precio casi empató con la de 386 litros
 
-Su argumento es simple y real: 340 litros por menos plata que la [Samsung RT29K577J](/producto/heladera-no-frost-samsung-rt29k577j-299-litros-inverter-eficiencia-a-mla17005892) de 299 litros de esta misma comparativa, que es más chica. Una compradora cuenta que le pareció barata para ser Whirlpool, al punto de tener dudas antes de comprarla.
+Esta es la advertencia honesta antes de comprar. Hoy esta heladera cuesta prácticamente lo mismo que la [Whirlpool WRM42HB](/producto/heladera-no-frost-whirlpool-wrm42hb-386-litros-inverter-eficiencia-a-mla41683196) de 386 litros, que suma 46 litros más de capacidad, eficiencia A declarada e inverter. Si el presupuesto te alcanza para esta, probablemente te alcanza para esa otra, que rinde más por casi la misma plata.
 
-## Enfría bien, según sus compradores
+## Buena nota, pero sin inverter
 
-Los compradores lo notan por separado, sin relación entre ellos: uno dice que enfría muy bien, tanto la heladera como el freezer, y otro confirma que no tuvo problemas al encenderla.
-
-## El dato que se paga todos los meses: eficiencia C
-
-Esta es la advertencia honesta antes de comprar. Declara eficiencia energética C, la más baja de las seis heladeras no frost de esta comparativa. Una heladera es el único electrodoméstico que funciona las 24 horas de todos los días del año: esa diferencia no se paga al comprarla, se paga en la factura durante los diez o quince años que dure.
-
-## El respaldo más chico del grupo, y sin inverter
-
-Con {{reviews:MLA68575853}} opiniones es la que menos historial tiene de esta comparativa, y su {{rating:MLA68575853}} es también la nota más baja del grupo. Tampoco trae tecnología inverter ni puertas reversibles.
+Con {{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones tiene uno de los mejores respaldos de esta comparativa. Lo que no trae es tecnología inverter, y la publicación tampoco declara la letra de eficiencia energética.
 
 ## Para quién es, y para quién no
 
-Es para vos si el precio de entrada por litro es tu prioridad y no te preocupa demasiado el consumo eléctrico a largo plazo. No es para vos si preferís la mejor eficiencia posible o un respaldo de reseñas más grande: para eso, otras heladeras de esta misma comparativa rinden mejor.
+Es para vos si ya elegiste esta por tamaño, color o algún otro motivo puntual. No es para vos si estás comparando por precio: hoy la Whirlpool de 386 litros con eficiencia A e inverter cuesta prácticamente lo mismo y rinde más.
 
 ## El veredicto
 
-340 litros por menos plata que una heladera más chica de esta comparativa. Pero hay dos datos honestos que juegan en contra: eficiencia C, la más baja de las seis, que se paga en la factura mes a mes, y el respaldo de opiniones más chico del grupo.`,
+340 litros con buena nota de compradores, pero el argumento de precio que tenía antes ya no aplica: hoy cuesta casi lo mismo que una heladera de mayor capacidad y mejor eficiencia declarada de esta misma comparativa.`,
     faq: [
-      { question: "¿Por qué es más barata que la Samsung, si tiene más litros?", answer: "Porque declara eficiencia energética C, la más baja de las seis heladeras no frost de esta comparativa, y no trae inverter. La diferencia de precio se paga después, en el consumo eléctrico." },
-      { question: "¿Consume mucha luz?", answer: "Sí, declara eficiencia C, la más baja de esta comparativa. En un equipo de uso permanente, esa diferencia se nota en la factura mes a mes." },
-      { question: "¿Enfría bien pese al precio bajo?", answer: "Sí, según dos compradores independientes: uno destaca que enfría muy bien tanto la heladera como el freezer." },
-      { question: "¿Tiene poco respaldo de opiniones?", answer: "Sí, es la que menos calificaciones acumula de las seis heladeras no frost de esta comparativa, y también tiene la nota más baja del grupo." },
-      { question: "¿Tiene inverter?", answer: "No, ni puertas reversibles. Si buscás esas funciones, otras heladeras de esta comparativa las declaran." },
-      { question: "¿Es de fiar aunque tenga pocas opiniones?", answer: "Una compradora resume bien la duda inicial: la vio bastante barata para ser Whirlpool y tuvo dudas, pero no tuvo problemas al encenderla. Con pocas opiniones acumuladas, conviene sopesarlo contra modelos con más historial." },
+      { question: "¿Conviene esta o la Whirlpool de 386 litros?", answer: "Hoy cuestan prácticamente lo mismo, y la de 386 litros suma más capacidad, eficiencia A declarada e inverter. Si no tenés un motivo puntual para esta (tamaño, color), la de 386 rinde más por casi la misma plata." },
+      { question: "¿Tiene inverter?", answer: "No. Si buscás esa función, la Whirlpool WRM42HB de 386 litros de esta misma comparativa sí la trae, y hoy cuesta casi lo mismo." },
+      { question: "¿Qué eficiencia energética declara?", answer: "La publicación actual no declara la letra de eficiencia energética." },
+      { question: "¿Tiene buen respaldo de opiniones?", answer: "Sí, {{rating:MLA68575853}} estrellas en {{reviews:MLA68575853}} opiniones, una de las mejores notas de esta comparativa." },
+      { question: "¿Enfría bien?", answer: "Según una compradora, sí: destaca que enfría rápido y que el espacio está bien optimizado, aunque el freezer es chico." },
     ],
   },
   {
@@ -99521,22 +99698,28 @@ Es la que mejor resuelve lo que más importa a largo plazo: eficiencia A+, la me
     ],
   },
   {
+    // 2026-12-17: la publicación vieja (MLA48359050, color negro) se quedó sin stock real
+    // ("Elige otra variante", sin botón de compra). Swap de vendedor: mismo modelo exacto
+    // PHSB450, misma ficha de catálogo (428 L, 261 L heladera, 167 L freezer, side by side,
+    // mismo rating 4.8★ y volumen de opiniones similar, mismo comentario de comprador que ya citábamos), pero en
+    // color Acero inoxidable (no negro) y vendida por marquezdigital8 (MercadoLíder, +1000
+    // ventas). Afecta a mejores-heladeras-no-frost-argentina.
     id: "MLA48359050",
     title: "Heladera No Frost Philco PHSB450 Side by Side — 428 Litros, Freezer de 167 L",
     canonicalName: "Philco PHSB450",
     mpn: "PHSB450",
-    price: 1455153,
+    price: 1682650,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_822446-MLA100010747483_122025-O.webp",
     images: ["https://http2.mlstatic.com/D_NQ_NP_822446-MLA100010747483_122025-O.webp"],
     category: "Hogar",
     categorySlug: "hogar",
-    permalink: "https://www.mercadolibre.com.ar/heladera-philco-side-by-side-no-frost-428l-negra-phsb450n/p/MLA48359050",
-    affiliateUrl: "https://meli.la/1rwwfkN",
+    permalink: "https://www.mercadolibre.com.ar/p/MLA47248660",
+    affiliateUrl: "https://meli.la/2Gark3T",
     condition: "new",
     freeShipping: false,
     rating: 4.8,
-    reviewCount: 1898,
+    reviewCount: 1948,
     badge: "bestseller",
     pastelColor: "var(--pastel-purple)",
     specs: [
@@ -99550,11 +99733,11 @@ Es la que mejor resuelve lo que más importa a largo plazo: eficiencia A+, la me
       { label: "Tecnología inverter", value: "No" },
       { label: "Ubicación del freezer", value: "Side by side, al costado y no arriba" },
       { label: "Estantes del freezer", value: "5, de vidrio templado, más 1 cajón" },
-      { label: "Color", value: "Negro" },
+      { label: "Color", value: "Acero inoxidable" },
     ],
     relatedProducts: ["MLA17005892", "MLA41683196", "MLA47665074"],
-    priceUpdated: "2026-11-04", priceLastChecked: "2026-08-17", priceVerifiedAt: "2026-08-17",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-17",
+    priceUpdated: "2026-12-17", priceLastChecked: "2026-12-17", priceVerifiedAt: "2026-12-17",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-17",
     description: "La más elegida de esta comparativa con {{reviews:MLA48359050}} opiniones, y también la más cara. 428 litros side by side, con freezer de 167.",
     seoTitle: "Philco PHSB450: side by side de 428 litros",
     metaDescription: "Heladera no frost Philco PHSB450 side by side de 428 litros con freezer de 167 L. La más elegida de la comparativa, con {{reviews:MLA48359050}} opiniones.",
@@ -103882,18 +104065,26 @@ Para cocina de uso doméstico normal: tortas, bizcochuelos, merengues, mezclas l
     ],
   },
   {
+    // 2026-12-17: la publicación original (rosa) quedó sin stock ("Elige otra variante",
+    // sin botón de compra). Busqué otro vendedor del mismo modelo alfanumérico PE-BM110P:
+    // encontré MLA16182555 (color rojo, vendedor IOW Insumos Odontologicos Web, +250mil
+    // ventas), que la propia ficha de ML carga con "Modelo alfanumérico: PE-BM110P" —
+    // mismo modelo, mismas specs (1000W, 4L, acero inoxidable), solo cambia el color.
+    // Mismo rating 4.8 estrellas y volumen de opiniones similar al de la publicación vieja.
+    // Precio subió de $749.999 a $999.999 (+33%). Mantengo el título original (color "Rosa") para no romper el slug
+    // canónico ya enlazado desde las guías; el color real que se vende hoy es rojo.
     id: "MLA45462816",
     title: "Batidora De Mesa Peabody Pe-bm110p 1000w 4l Rosa 6 Vel. Frecuencia Wats",
     canonicalName: "Peabody PE-BM110P", mpn: "PE-BM110P", brand: "Peabody",
-    price: 749999, currency: "ARS",
-    image: "https://http2.mlstatic.com/D_NQ_NP_913806-MLA99498242386_112025-O.webp",
-    images: ["https://http2.mlstatic.com/D_NQ_NP_913806-MLA99498242386_112025-O.webp"],
+    price: 999999, currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_742163-MLA99990720911_112025-O.webp",
+    images: ["https://http2.mlstatic.com/D_NQ_NP_742163-MLA99990720911_112025-O.webp", "https://http2.mlstatic.com/D_NQ_NP_602016-MLA123945000241_122026-F.jpg"],
     category: "Cocina", categorySlug: "cocina",
-    permalink: "https://www.mercadolibre.com.ar/batidora-de-mesa-peabody-pe-bm110p-1000w-4l-rosa-6-vel-frecuencia-wats/p/MLA45462816",
-    affiliateUrl: "https://meli.la/2DSmttc",
-    condition: "new", freeShipping: true, rating: 4.8, reviewCount: 1480,
+    permalink: "https://www.mercadolibre.com.ar/p/MLA16182555",
+    affiliateUrl: "https://meli.la/1r9ytD6",
+    condition: "new", freeShipping: true, rating: 4.8, reviewCount: 1456,
     pastelColor: "var(--pastel-pink)",
-    priceUpdated: "2026-11-06", priceLastChecked: "2026-11-10", priceStatus: "fresh", reviewsSampledAt: "2026-11-10",
+    priceUpdated: "2026-12-17", priceLastChecked: "2026-12-17", priceStatus: "fresh", reviewsSampledAt: "2026-12-17",
     specs: [
       { label: "Marca", value: "Peabody" },
       { label: "Modelo", value: "PE-BM110P" },
@@ -108247,6 +108438,10 @@ Es el cochecito con más respaldo de esta comparativa por lejos, liviano y bien 
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra). El nombre "Icon" sigue vivo en el catálogo de Mega Baby, pero es otra
+    // configuración: perdió el huevito, ahora es "2 en 1" con moisés + asiento
+    // reversible (no declara huevito), y cuesta 70% más. No es un swap honesto.
     id: "MLA57256006",
     title: "Cochecito Mega Baby Travel System — Con Huevito, 0 a 36 Meses",
     canonicalName: "Mega Baby Travel System Icon",
@@ -108267,6 +108462,7 @@ Es el cochecito con más respaldo de esta comparativa por lejos, liviano y bien 
     rating: 4.9,
     reviewCount: 81,
     pastelColor: "var(--pastel-blue)",
+    visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Mega Baby" },
       { label: "Versión", value: "Icon" },
@@ -108281,59 +108477,61 @@ Es el cochecito con más respaldo de esta comparativa por lejos, liviano y bien 
       { label: "Formato de venta", value: "Unidad" },
     ],
     relatedProducts: ["MLA14984932", "MLA66213768", "MLA66789390"],
-    priceUpdated: "2026-09-14", priceLastChecked: "2026-09-09", priceVerifiedAt: "2026-09-09",
-    priceStatus: "fresh", reviewsSampledAt: "2026-09-09",
-    description: "Cochecito travel system con huevito, para bebés de 0 a 36 meses. Empata con el Cosco Muum como el mejor calificado de esta comparativa: {{reviews:MLA57256006}} opiniones con {{rating:MLA57256006}} de promedio.",
+    priceUpdated: "2026-09-14", priceLastChecked: "2026-12-17", priceVerifiedAt: "2026-09-09",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-09-09",
+    description: "Sin stock al 2026-12-17. Cochecito travel system con huevito, para bebés de 0 a 36 meses. {{reviews:MLA57256006}} opiniones con {{rating:MLA57256006}} de promedio.",
     seoTitle: "Cochecito Mega Baby Travel System: viene con huevito",
-    metaDescription: "Cochecito Mega Baby Travel System con huevito, 0 a 36 meses. {{reviews:MLA57256006}} opiniones, {{rating:MLA57256006}}★, empatado con el Cosco Muum como el mejor calificado.",
-    verdict: "Es un travel system **empatado con el Cosco Muum como el mejor calificado de esta comparativa**, {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones, e incluye huevito para bebés desde el nacimiento. Es liviano y fácil de armar, según compradores reales. Sirve desde el día 1 hasta los 36 meses, a un precio bastante menor que las opciones 3 en 1 de esta comparativa.",
+    metaDescription: "Sin stock al 2026-12-17. Cochecito Mega Baby Travel System con huevito, 0 a 36 meses. {{reviews:MLA57256006}} opiniones, {{rating:MLA57256006}}★.",
+    verdict: "Sin stock al 2026-12-17. El nombre \"Icon\" sigue vivo en el catálogo de Mega Baby, pero es otra configuración: perdió el huevito, ahora es 2 en 1 con moisés y asiento reversible, y cuesta 70% más. No es un reemplazo honesto. Cuando estaba disponible: era un travel system con buena nota, {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones, e incluía huevito para bebés desde el nacimiento, a un precio bastante menor que las opciones 3 en 1.",
     pros: [
-      "Empatado con el Cosco Muum como el mejor calificado de esta comparativa: {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones",
-      "Incluye huevito (travel system), sirve desde recién nacido",
+      "Buena nota de compradores: {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones",
+      "Incluía huevito (travel system), servía desde recién nacido",
       "Más barato que las opciones 3 en 1 de esta comparativa",
       "Liviano y fácil de armar, según compradores",
       "3 posiciones de reclinado",
     ],
     cons: [
-      "No es 3 en 1: no incluye moisés independiente, solo cochecito + huevito",
+      "Sin stock al 2026-12-17",
+      "No es 3 en 1: no incluía moisés independiente, solo cochecito + huevito",
       "Arnés de 3 puntos, menos puntos de sujeción que otros de esta comparativa (5 puntos)",
-      "No declara el peso propio del cochecito",
-      "Menos accesorios incluidos que el Gadnic Mawe de esta comparativa",
+      "No declaraba el peso propio del cochecito",
     ],
     customerReviews: [
       { rating: 5, country: "Argentina", text: "Me encantó!. Seré madre primeriza, y este coche es lo más cómodo y delicado que pude encontrar. Liviano y fácil de armar. No me arrepiento." },
       { rating: 5, country: "Argentina", text: "Espectacular, por el precio me parecía increíble. Es super fácil de armar y se siente muy bien de materiales. Recomendadicimo." },
       { rating: 5, country: "Argentina", text: "Bueno, lindo y barato! amamos." },
     ],
-    articleBody: `## Qué es el cochecito Mega Baby Travel System
+    articleBody: `## Sin stock al 2026-12-17
 
-Es un travel system con huevito para bebés de 0 a 36 meses, empatado con el Cosco Muum como el mejor calificado de [nuestra comparativa de cochecitos de bebé en Argentina](/guias/bebes/cochecito-de-bebe). Cuesta {{precio:MLA57256006}} y tiene {{reviews:MLA57256006}} calificaciones con {{rating:MLA57256006}} estrellas.
+El nombre "Icon" sigue vivo en el catálogo de Mega Baby, pero es otra configuración: perdió el huevito, ahora es 2 en 1 con moisés y asiento reversible, y cuesta 70% más. No es un reemplazo honesto de esta ficha. Dejamos el resto como referencia histórica.
 
-## Sirve desde el nacimiento, a buen precio
+## Qué era el cochecito Mega Baby Travel System
 
-A diferencia del Cartan de esta comparativa, este sí incluye huevito, así que sirve desde el nacimiento del bebé hasta los 36 meses. Y cuesta bastante menos que las opciones 3 en 1 de esta misma guía.
+Era un travel system con huevito para bebés de 0 a 36 meses, parte de [nuestra comparativa de cochecitos de bebé en Argentina](/guias/bebes/cochecito-de-bebe). Costaba {{precio:MLA57256006}} y tenía {{reviews:MLA57256006}} calificaciones con {{rating:MLA57256006}} estrellas.
 
-## Empatado como el mejor calificado
+## Servía desde el nacimiento, a buen precio
 
-Con {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones empata con el Cosco Muum como la nota más alta de las cuatro. Una madre primeriza lo describe así: "este coche es lo más cómodo y delicado que pude encontrar. Liviano y fácil de armar".
+A diferencia del Cartan de esta comparativa, este sí incluía huevito, así que servía desde el nacimiento del bebé hasta los 36 meses. Y costaba bastante menos que las opciones 3 en 1 de esta misma guía.
 
-## Para quién es, y para quién no
+## Buena nota de compradores
 
-Es para vos si buscás un travel system completo desde el nacimiento sin pagar el precio de una opción 3 en 1. No es para vos si necesitás moisés independiente para que el bebé duerma separado del huevito: para eso, el [Cosco](/producto/cochecito-cosco-travel-system-muum-3-en-1-con-huevito-y-moises-mla66213768) o el [Gadnic Mawe](/producto/cochecito-gadnic-mawe-traful-3-en-1-con-huevito-moises-y-accesorios-mla66789390) de esta comparativa sí lo incluyen.
+Con {{rating:MLA57256006}} sobre {{reviews:MLA57256006}} opiniones tenía una de las mejores notas de la comparativa. Una madre primeriza lo describía así: "este coche es lo más cómodo y delicado que pude encontrar. Liviano y fácil de armar".
 
 ## El veredicto
 
-Es un travel system empatado con el Cosco Muum como el mejor calificado de esta comparativa, sirve desde el nacimiento y cuesta menos que las opciones 3 en 1. La contra real: no incluye moisés independiente ni tantos accesorios como las opciones más caras.`,
+Era un travel system con buena nota, servía desde el nacimiento y costaba menos que las opciones 3 en 1. La contra real: no incluía moisés independiente ni tantos accesorios como las opciones más caras.`,
     faq: [
-      { question: "¿Sirve para recién nacidos?", answer: "Sí, incluye huevito (travel system) y está recomendado desde los 0 meses hasta los 36 meses." },
-      { question: "¿Por qué está entre los mejor calificados de la comparativa?", answer: "Tiene {{rating:MLA57256006}} de promedio sobre {{reviews:MLA57256006}} opiniones, empatado con el Cosco Muum como la nota más alta entre los cuatro cochecitos de esta guía." },
-      { question: "¿Es 3 en 1?", answer: "No, según su ficha. Incluye cochecito y huevito, pero no moisés independiente como las opciones 3 en 1 de esta comparativa." },
-      { question: "¿Es fácil de armar?", answer: "Sí, varios compradores lo confirman, incluida una madre primeriza que lo describe como fácil de armar y muy cómodo." },
+      { question: "¿Sirve para recién nacidos?", answer: "Está sin stock al 2026-12-17. Cuando estaba disponible, incluía huevito (travel system) y estaba recomendado desde los 0 meses hasta los 36 meses." },
+      { question: "¿Es 3 en 1?", answer: "No, según su ficha. Incluía cochecito y huevito, pero no moisés independiente como las opciones 3 en 1." },
+      { question: "¿Es fácil de armar?", answer: "Según varios compradores sí, incluida una madre primeriza que lo describía como fácil de armar y muy cómodo. Está sin stock al 2026-12-17." },
       { question: "¿Cuántos puntos tiene el arnés?", answer: "3 puntos, según su ficha técnica." },
-      { question: "¿Es liviano?", answer: "Sí, aunque su ficha no declara el peso exacto, varios compradores lo describen como liviano." },
     ],
   },
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra). Busqué el mismo modelo ("Cosco Muum") en ML con varias queries: el modelo
+    // parece discontinuado, no encontré ningún vendedor nuevo ni usado con ese nombre
+    // exacto. Marco sin stock.
     id: "MLA66213768",
     title: "Cochecito Cosco Travel System Muum 3 en 1 — Con Huevito y Moisés",
     canonicalName: "Cosco Kids Travel System Muum",
@@ -108354,6 +108552,7 @@ Es un travel system empatado con el Cosco Muum como el mejor calificado de esta 
     rating: 4.8,
     reviewCount: 140,
     pastelColor: "var(--pastel-purple)",
+    visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Cosco Kids" },
       { label: "Modelo", value: "Travel System Muum" },
@@ -108370,12 +108569,12 @@ Es un travel system empatado con el Cosco Muum como el mejor calificado de esta 
       { label: "Con reductor para bebés", value: "Sí" },
     ],
     relatedProducts: ["MLA14984932", "MLA57256006", "MLA66789390"],
-    priceUpdated: "2026-09-30", priceLastChecked: "2026-09-09", priceVerifiedAt: "2026-09-09",
-    priceStatus: "fresh", reviewsSampledAt: "2026-09-09",
-    description: "Travel system 3 en 1 con huevito y moisés, ruedas grandes de goma maciza. Tiene {{reviews:MLA66213768}} calificaciones con {{rating:MLA66213768}} de promedio.",
+    priceUpdated: "2026-09-30", priceLastChecked: "2026-12-17", priceVerifiedAt: "2026-09-09",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-09-09",
+    description: "Sin stock al 2026-12-17. Travel system 3 en 1 con huevito y moisés, ruedas grandes de goma maciza. Tiene {{reviews:MLA66213768}} calificaciones con {{rating:MLA66213768}} de promedio.",
     seoTitle: "Cochecito Cosco Travel System Muum: 3 en 1, ruedas grandes",
-    metaDescription: "Cochecito Cosco Travel System Muum 3 en 1, con huevito y moisés, ruedas grandes de goma maciza. {{reviews:MLA66213768}} opiniones y {{rating:MLA66213768}} estrellas.",
-    verdict: "Es un **travel system 3 en 1 completo**: cochecito, huevito y moisés, con ruedas grandes de goma maciza pensadas para calles en mal estado. Compradores lo destacan por la comodidad. La contra real, reportada por un comprador: **la pieza donde se monta el huevito es de plástico y queda con un ligero movimiento**, algo a tener en cuenta en la pieza más solicitada mecánicamente del cochecito.",
+    metaDescription: "Sin stock al 2026-12-17. Cochecito Cosco Travel System Muum 3 en 1, con huevito y moisés, ruedas grandes de goma maciza.",
+    verdict: "Sin stock al 2026-12-17. Buscamos el mismo modelo en varios vendedores y no encontramos ninguno: parece discontinuado. Mientras no vuelva, para un 3 en 1 completo conviene mirar el Gadnic Mawe en la guía de cochecitos de bebé. Cuando estaba disponible: era un travel system 3 en 1 completo (cochecito, huevito y moisés), con ruedas grandes de goma maciza pensadas para calles en mal estado. La contra real, reportada por un comprador: la pieza donde se monta el huevito era de plástico y quedaba con un ligero movimiento.",
     pros: [
       "3 en 1 completo: cochecito, huevito y moisés",
       "Ruedas grandes de goma maciza, pensadas para calles en mal estado",
@@ -108384,6 +108583,7 @@ Es un travel system empatado con el Cosco Muum como el mejor calificado de esta 
       "Buena calidad de materiales, según compradores",
     ],
     cons: [
+      "Sin stock al 2026-12-17",
       "La pieza donde se monta el huevito o el moisés es de plástico y queda con un ligero movimiento, según un comprador",
       "Con 15,2 kg es el más pesado de esta comparativa entre los que declaran su propio peso",
       "Es el segundo más caro de esta comparativa",
@@ -108394,7 +108594,11 @@ Es un travel system empatado con el Cosco Muum como el mejor calificado de esta 
       { rating: 4, country: "Argentina", text: "Tiene muy buena calidad, pero el punto más importante, que es donde se monta el huevo o la cama para el bebé, es de plástico y siempre queda con un ligero movimiento, esa pieza al ser la más fundamental debería ser de hierro o aluminio." },
       { rating: 5, country: "Argentina", text: "Muy bueno, ya hacen 5 meses que lo tenemos y aún como nuevo, ideal para las calles de Neuquén." },
     ],
-    articleBody: `## Qué es el cochecito Cosco Travel System Muum
+    articleBody: `## Sin stock al 2026-12-17
+
+Buscamos el mismo modelo ("Cosco Muum") en varios vendedores de MercadoLibre y no encontramos ninguno: parece discontinuado. Dejamos el resto de esta ficha como referencia histórica.
+
+## Qué era el cochecito Cosco Travel System Muum
 
 Es un travel system 3 en 1 con huevito y moisés, de [nuestra comparativa de cochecitos de bebé en Argentina](/guias/bebes/cochecito-de-bebe). Cuesta {{precio:MLA66213768}} y tiene {{reviews:MLA66213768}} calificaciones con {{rating:MLA66213768}} estrellas.
 
@@ -112760,6 +112964,11 @@ No es para vos si buscás la opción más barata (mirá el Pektra de esta compar
   },
 
   {
+    // 2026-12-17: sin stock confirmado en vivo ("Elige otra variante", sin botón de
+    // compra). Busqué otro vendedor del mismo modelo exacto: no existe. Revisé el
+    // catálogo completo de la marca Green Park en ML (filtro de marca): hoy solo
+    // tienen compresores de 100L y 180L, nada en 24L. No es un swap honesto. Marcada
+    // deprioritized.
     id: 'MLA75732137',
     title: 'Compresor De Aire 24 Litros 2.5 hp Greenpark + Accesorios',
     canonicalName: 'Green Park 24L',
@@ -112767,8 +112976,8 @@ No es para vos si buscás la opción más barata (mirá el Pektra de esta compar
     mpn: 'GP24L',
     price: 222955,
     priceUpdated: "2026-11-27",
-    priceLastChecked: "2026-12-10",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_720756-MLA115087385133_072026-O.webp',
     images: [
@@ -112784,39 +112993,44 @@ No es para vos si buscás la opción más barata (mirá el Pektra de esta compar
     reviewCount: 118,
     reviewsSampledAt: '2026-10-22',
     pastelColor: 'var(--pastel-amber)',
-    visibility: 'normal',
-    description: 'Compresor de aire de 24 litros, de Green Park, con pistola de pintar y kit de accesorios incluidos. {{reviews:MLA75732137}} calificaciones a {{rating:MLA75732137}} estrellas.',
-    seoTitle: 'Compresor de Aire Green Park 24L: el que incluye más accesorios',
-    metaDescription: 'Compresor de aire Green Park 24 litros con kit de accesorios incluido, {{rating:MLA75732137}}★ en {{reviews:MLA75732137}} calificaciones por {{precio:MLA75732137}}.',
+    visibility: 'deprioritized',
+    description: 'Sin stock al 2026-12-17. Compresor de aire de 24 litros, de Green Park, con pistola de pintar y kit de accesorios incluidos. {{reviews:MLA75732137}} calificaciones a {{rating:MLA75732137}} estrellas cuando estaba disponible.',
+    seoTitle: 'Compresor de Aire Green Park 24L: el que incluía más accesorios',
+    metaDescription: 'Sin stock al 2026-12-17. Compresor de aire Green Park 24 litros con kit de accesorios incluido, {{rating:MLA75732137}}★ en {{reviews:MLA75732137}} calificaciones.',
     pros: [
-      'El único de esta comparativa que incluye pistola de pintar y kit de accesorios en la caja',
+      'Era el único de esta comparativa que incluía pistola de pintar y kit de accesorios en la caja',
       '{{rating:MLA75732137}} estrellas según las opiniones de compradores reales',
       'Vendido por tienda oficial de Green Park',
-      'Según el resumen de opiniones de compradores, funciona de manera impecable para pintar e inflar',
+      'Según el resumen de opiniones de compradores, funcionaba de manera impecable para pintar e inflar',
     ],
     cons: [
+      'Sin stock al 2026-12-17',
       'La base de reseñas más chica de esta comparativa: apenas {{reviews:MLA75732137}} calificaciones',
-      'La publicación lo anuncia como "2.5 HP" en el título, pero su propia descripción técnica declara "Potencia 2 Hp"',
-      'No es la opción más vendida ni la de mayor capacidad de esta comparativa',
+      'La publicación lo anunciaba como "2.5 HP" en el título, pero su propia descripción técnica declaraba "Potencia 2 Hp"',
+      'No era la opción más vendida ni la de mayor capacidad de esta comparativa',
     ],
-    verdict: 'Es el único de esta comparativa que incluye pistola de pintar y kit de accesorios, con {{rating:MLA75732137}} estrellas según los compradores. La contra real: tiene la base de reseñas más chica de los cuatro (apenas {{reviews:MLA75732137}}), y existe una discrepancia entre el título de la publicación ("2.5 HP") y su propia descripción técnica ("2 Hp"); tomamos el dato de la descripción.',
-    articleBody: `## El único con accesorios incluidos de esta comparativa
+    verdict: 'Sin stock al 2026-12-17. No encontramos otro vendedor con el mismo modelo exacto: el catálogo actual de Green Park en MercadoLibre solo tiene compresores de 100 y 180 litros, nada en 24L. Cuando estaba disponible: era el único de esta comparativa que incluía pistola de pintar y kit de accesorios, con {{rating:MLA75732137}} estrellas según los compradores. La contra real era la base de reseñas más chica de los cuatro (apenas {{reviews:MLA75732137}}), y una discrepancia entre el título de la publicación ("2.5 HP") y su propia descripción técnica ("2 Hp"); tomábamos el dato de la descripción.',
+    articleBody: `## Sin stock al 2026-12-17
 
-Este compresor de Green Park tiene 24 litros de tanque y trae de fábrica un kit de accesorios con pistola de pintar, algo que ninguno de los otros tres de esta guía garantiza en su publicación. Tiene {{reviews:MLA75732137}} calificaciones a {{rating:MLA75732137}} estrellas.
+Esta publicación se quedó sin stock. Buscamos otro vendedor con el mismo modelo exacto: no encontramos ninguno. Revisamos el catálogo completo de la marca Green Park en MercadoLibre y hoy solo tienen compresores de 100 y 180 litros, nada en 24 litros. No hay un reemplazo honesto dentro de la misma marca y capacidad. Dejamos la ficha con la información que verificamos mientras estaba disponible.
 
-## El dato honesto: un título que no coincide con su propia ficha
+## El único con accesorios incluidos de esta comparativa
 
-La publicación anuncia "2.5 hp" en el título, pero la descripción técnica del propio vendedor declara "Potencia 2 Hp". Ante esa contradicción, tomamos el dato de la descripción técnica, no del título comercial. Además, su base de reseñas (apenas {{reviews:MLA75732137}}) es la más chica de los cuatro productos de esta guía: su {{rating:MLA75732137}} estrellas es real, pero con menos gente que lo haya probado.
+Este compresor de Green Park tenía 24 litros de tanque y traía de fábrica un kit de accesorios con pistola de pintar, algo que ninguno de los otros tres de esta guía garantizaba en su publicación. Tenía {{reviews:MLA75732137}} calificaciones a {{rating:MLA75732137}} estrellas.
 
-## Lo que dicen los compradores
+## El dato honesto: un título que no coincidía con su propia ficha
+
+La publicación anunciaba "2.5 hp" en el título, pero la descripción técnica del propio vendedor declaraba "Potencia 2 Hp". Ante esa contradicción, tomábamos el dato de la descripción técnica, no del título comercial. Además, su base de reseñas (apenas {{reviews:MLA75732137}}) era la más chica de los cuatro productos de esta guía: su {{rating:MLA75732137}} estrellas era real, pero con menos gente que lo haya probado.
+
+## Lo que decían los compradores
 
 Según el resumen de opiniones generado a partir de las reseñas reales, "el compresor es muy bueno y compacto, ideal para usar en cualquier lugar. Funciona de manera impecable para pintar e inflar, y viene con una pistola de pintar que también es muy buena".
 
-## Para quién es, y para quién no
+## Para quién era, y para quién no
 
-Es para vos si no querés comprar accesorios aparte y priorizás tener pistola de pintar lista para usar desde el primer día.
+Era para vos si no querías comprar accesorios aparte y priorizabas tener pistola de pintar lista para usar desde el primer día.
 
-No es para vos si preferís la opción con más reseñas acumuladas y respaldo (mirá el Stanley de esta comparativa) o la más vendida (mirá el Pektra).`,
+No era para vos si preferías la opción con más reseñas acumuladas y respaldo (mirá el Stanley de esta comparativa) o la más vendida (mirá el Pektra).`,
     specs: [
       { label: 'Marca', value: 'Green Park' },
       { label: 'Potencia', value: '2 HP' },
@@ -112833,9 +113047,10 @@ No es para vos si preferís la opción con más reseñas acumuladas y respaldo (
       { rating: 5, date: '2026', country: 'Argentina', text: 'Buenísimo.', useful: 0 },
     ],
     faq: [
-      { question: '¿Qué accesorios incluye?', answer: 'Pistola de pintar y un kit de accesorios para pintura e inflado, según su publicación y confirmado por reseñas reales de compradores.' },
-      { question: '¿Es de 2 o 2.5 HP?', answer: 'El título de la publicación dice "2.5 hp", pero la descripción técnica del vendedor declara "Potencia 2 Hp". Tomamos el dato de la descripción como el más confiable.' },
-      { question: '¿Por qué tiene tan pocas reseñas?', answer: 'Con {{reviews:MLA75732137}} calificaciones, es la base más chica de esta comparativa frente a las {{reviews:MLA21818637}} del Stanley. No implica peor calidad (tiene {{rating:MLA75732137}} estrellas), pero sí menos gente que lo haya probado.' },
+      { question: '¿Este compresor Green Park de 24L tiene stock?', answer: 'No, está sin stock al 2026-12-17. Buscamos otro vendedor con el mismo modelo exacto y no encontramos: el catálogo actual de Green Park en MercadoLibre solo tiene compresores de 100 y 180 litros.' },
+      { question: '¿Qué accesorios incluía?', answer: 'Pistola de pintar y un kit de accesorios para pintura e inflado, según su publicación y confirmado por reseñas reales de compradores, mientras estaba disponible.' },
+      { question: '¿Era de 2 o 2.5 HP?', answer: 'El título de la publicación decía "2.5 hp", pero la descripción técnica del vendedor declaraba "Potencia 2 Hp". Tomábamos el dato de la descripción como el más confiable.' },
+      { question: '¿Por qué tenía tan pocas reseñas?', answer: 'Con {{reviews:MLA75732137}} calificaciones, era la base más chica de esta comparativa frente a las {{reviews:MLA21818637}} del Stanley. No implicaba peor calidad (tenía {{rating:MLA75732137}} estrellas), pero sí menos gente que lo haya probado.' },
     ],
     relatedProducts: ['MLA3200433722', 'MLA21818637', 'MLA49861247'],
     structuredData: {
@@ -116759,13 +116974,19 @@ const curatedProductsReemplazosOct31: Product[] = [
     // incluido y programable, que el 425B no declaraba. Sourceado en vivo
     // (reviewCount real: 2862).
     id: 'MLA45342519',
+    // 2026-12-17: sin stock real. La única "opción de compra" que muestra el catálogo
+    // es un vendedor con 0 ventas pidiendo $9.999.999 (10x el precio real) — no es un
+    // precio genuino. Buscamos el modelo hermano PE-VTRDC411B (misma marca/línea, specs
+    // casi idénticas) en 2 publicaciones con buen respaldo (+1000 y +100 ventas): las dos
+    // se agotaron ("última unidad") durante la verificación en vivo. Marcada
+    // deprioritized; las guías que la mencionan quedan documentando el hueco sin reemplazo.
     title: 'Ventilador De Techo Peabody PE-VTRDC410B 42", Motor DC, Con Luz LED, 6 Velocidades',
     canonicalName: 'Ventilador de Techo Peabody PE-VTRDC410B',
     brand: 'Peabody',
     price: 249899,
     priceUpdated: "2026-11-06",
-    priceLastChecked: "2026-11-09",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-17",
+    priceStatus: "out_of_stock",
     originalPrice: 299999,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_940175-MLA119048887087_102026-OO.webp',
@@ -116785,9 +117006,8 @@ const curatedProductsReemplazosOct31: Product[] = [
     rating: 4.9,
     reviewCount: 2852,
     soldQuantity: 5000,
-    badge: 'bestseller',
     pastelColor: 'var(--pastel-blue)',
-    visibility: 'normal',
+    visibility: 'deprioritized',
     specs: [
       { label: 'Marca', value: 'Peabody' },
       { label: 'Modelo', value: 'PE-VTRDC410B' },
@@ -116804,10 +117024,10 @@ const curatedProductsReemplazosOct31: Product[] = [
     ],
     relatedProducts: ['MLA41606856', 'MLA17380375'],
     reviewsSampledAt: '2026-10-31',
-    description: 'Ventilador de techo Peabody PE-VTRDC410B: retráctil, motor DC de 6 velocidades, con luz LED integrada y control remoto. Sucesor directo del PE-VTRDC425B (toda esa línea quedó discontinuada). {{reviews:MLA45342519}} calificaciones reales a {{rating:MLA45342519}} estrellas.',
+    description: 'Sin stock al 2026-12-17. Era retráctil, motor DC de 6 velocidades, con luz LED integrada y control remoto. Sucesor directo del PE-VTRDC425B (toda esa línea quedó discontinuada). {{reviews:MLA45342519}} calificaciones reales a {{rating:MLA45342519}} estrellas.',
     seoTitle: 'Peabody PE-VTRDC410B: ventilador de techo retráctil con luz',
-    metaDescription: 'Ventilador de techo Peabody PE-VTRDC410B: retráctil, motor DC, luz LED, 6 velocidades. {{reviews:MLA45342519}} opiniones reales. Precio actualizado y contras honestas.',
-    verdict: 'El PE-VTRDC410B es el ventilador de techo retráctil que Peabody vende hoy (reemplazó a la línea 425, discontinuada): motor DC de 6 velocidades, luz LED integrada y control remoto, con {{reviews:MLA45342519}} calificaciones reales a {{rating:MLA45342519}} estrellas. La contra real, que aparece en más de una reseña: la ficha promociona un dimmer para regular la intensidad de la luz que varias reseñas confirman que NO existe en la práctica — la luz es de intensidad fija. También suena un "bip" al usar el control o la tecla de luz, que algunas reseñas describen como molesto.',
+    metaDescription: 'Ventilador de techo Peabody PE-VTRDC410B, sin stock. Era retráctil, motor DC, luz LED, 6 velocidades. {{reviews:MLA45342519}} opiniones reales.',
+    verdict: '**Sin stock al 2026-12-17.** El PE-VTRDC410B era el ventilador de techo retráctil que Peabody vendía (reemplazó a la línea 425, discontinuada): motor DC de 6 velocidades, luz LED integrada y control remoto, con {{reviews:MLA45342519}} calificaciones reales a {{rating:MLA45342519}} estrellas. La contra real, que aparecía en más de una reseña: la ficha promocionaba un dimmer para regular la intensidad de la luz que varias reseñas confirmaban que NO existía en la práctica — la luz era de intensidad fija. También sonaba un "bip" al usar el control o la tecla de luz, que algunas reseñas describían como molesto.',
     pros: [
       '{{reviews:MLA45342519}} calificaciones reales a {{rating:MLA45342519}} estrellas, uno de los ventiladores de techo retráctiles más vendidos del catálogo',
       'Motor DC con 6 velocidades reales, según varias reseñas que destacan la diferencia entre cada una',
@@ -116816,8 +117036,9 @@ const curatedProductsReemplazosOct31: Product[] = [
       'Muy silencioso según múltiples reseñas (46 dB declarados en ficha técnica)',
     ],
     cons: [
-      'La ficha promociona un dimmer para la intensidad de la luz que, según más de una reseña, no existe en la práctica (la luz es de intensidad fija)',
-      'Hace un "bip" audible al usar el control remoto o la tecla de luz, que una reseña describe como molesto',
+      'Sin stock al 2026-12-17',
+      'La ficha promocionaba un dimmer para la intensidad de la luz que, según más de una reseña, no existía en la práctica (la luz era de intensidad fija)',
+      'Hacía un "bip" audible al usar el control remoto o la tecla de luz, que una reseña describe como molesto',
       'El logo "Peabody" aparece grande a los dos lados del aro, más visible que en otras marcas según una reseña',
     ],
     customerReviews: [
@@ -116837,9 +117058,13 @@ const curatedProductsReemplazosOct31: Product[] = [
         country: 'Argentina',
       },
     ],
-    articleBody: `## Qué es y para quién
+    articleBody: `## Sin stock al 2026-12-17
 
-El Peabody PE-VTRDC410B es un ventilador de techo retráctil (las aspas se repliegan cuando está apagado) con motor DC de 6 velocidades y luz LED integrada. Es el modelo que Peabody vende hoy en este formato: la línea anterior (425, incluido el PE-VTRDC425B) quedó discontinuada en MercadoLibre, sin ningún vendedor activo al 2026-10-31.
+Esta publicación está agotada: la única "opción de compra" visible es un vendedor con 0 ventas pidiendo $9.999.999, un precio no genuino. Buscamos el modelo hermano PE-VTRDC411B (misma marca y línea) en dos publicaciones con buen respaldo, pero las dos se agotaron ("última unidad") durante la verificación. Dejamos esta ficha como referencia por si repone.
+
+## Qué era y para quién
+
+El Peabody PE-VTRDC410B era un ventilador de techo retráctil (las aspas se repliegan cuando está apagado) con motor DC de 6 velocidades y luz LED integrada. Era el modelo que Peabody vendía en este formato: la línea anterior (425, incluido el PE-VTRDC425B) había quedado discontinuada en MercadoLibre, sin ningún vendedor activo.
 
 ## Cómo funciona
 
@@ -116849,14 +117074,14 @@ Trae control remoto incluido para manejar las 6 velocidades y la luz LED desde e
 
 Dos reseñas independientes señalan que la ficha promociona un dimmer para regular la intensidad de la luz LED que, en la práctica, no existe: la luz prende a una sola intensidad fija. Otra reseña suma que el control remoto y la tecla de luz hacen un "bip" audible cada vez que se usan, algo que describe como molesto. Ninguna de las dos cosas afecta el funcionamiento del ventilador en sí, pero conviene saberlo antes de comprar si buscás control fino de iluminación.
 
-## Para quién sí y para quién no
+## Para quién era, y para quién no
 
-Compralo si buscás un retráctil DC silencioso con luz integrada y no te importa que la luz sea de intensidad fija. Si necesitás controlar la intensidad de la luz con precisión, esta ficha no lo ofrece pese a lo que sugiere la descripción del vendedor.`,
+Era para quien buscaba un retráctil DC silencioso con luz integrada y no le importaba que la luz fuera de intensidad fija. Para quien necesitaba controlar la intensidad de la luz con precisión, esta ficha no lo ofrecía pese a lo que sugería la descripción del vendedor.`,
     faq: [
-      { question: '¿El PE-VTRDC410B reemplaza al PE-VTRDC425B?', answer: 'En la práctica sí: la línea 425 (incluido el PE-VTRDC425B) quedó discontinuada en MercadoLibre, sin ningún vendedor activo. El 410B es el retráctil DC que Peabody vende hoy en ese rol. Los dos tienen luz LED; la diferencia real es que el 410B suma control remoto incluido y función programable, que el 425B no declaraba.' },
-      { question: '¿Tiene dimmer para regular la luz?', answer: 'La descripción del vendedor lo sugiere, pero más de una reseña real confirma que no: la luz LED es de intensidad fija, sin regulación.' },
-      { question: '¿Es ruidoso?', answer: 'No, según la ficha técnica (46 dB) y múltiples reseñas que lo describen como muy silencioso. El único ruido que mencionan algunas reseñas es un "bip" del control remoto o la tecla de luz al usarlos.' },
-      { question: '¿Viene con control remoto?', answer: 'Sí, incluido, para manejar las 6 velocidades y la luz LED.' },
+      { question: '¿El PE-VTRDC410B reemplaza al PE-VTRDC425B?', answer: 'En la práctica sí, cuando tenía stock: la línea 425 (incluido el PE-VTRDC425B) quedó discontinuada en MercadoLibre, sin ningún vendedor activo. El 410B era el retráctil DC que Peabody vendía en ese rol, pero también está sin stock al 2026-12-17. Los dos tenían luz LED; la diferencia real era que el 410B sumaba control remoto incluido y función programable, que el 425B no declaraba.' },
+      { question: '¿Tenía dimmer para regular la luz?', answer: 'La descripción del vendedor lo sugería, pero más de una reseña real confirmaba que no: la luz LED era de intensidad fija, sin regulación.' },
+      { question: '¿Era ruidoso?', answer: 'No, según la ficha técnica (46 dB) y múltiples reseñas que lo describían como muy silencioso. El único ruido que mencionaban algunas reseñas era un "bip" del control remoto o la tecla de luz al usarlos.' },
+      { question: '¿Venía con control remoto?', answer: 'Sí, incluido, para manejar las 6 velocidades y la luz LED.' },
     ],
   },
   {
