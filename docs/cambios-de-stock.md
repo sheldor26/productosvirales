@@ -7,6 +7,12 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-18
+
+- 🟢 VOLVIO EL STOCK — **MLAU188760199** Amoladora De Banco Daf 1 Hp X 220v. Industria Argentina
+  - ML: https://www.mercadolibre.com.ar/amoladora-de-banco-daf-1-hp-x-220v-industria-argentina/up/MLAU188760199
+  - Sitio: https://productosvirales.com.ar/producto/MLAU188760199
+
 ## 2026-12-16
 
 - 🟢 VOLVIO EL STOCK — **MLA23318618** Freidora De Aire Peabody Con Grill 6 Litros 1600 Watts Pe-afg01ix Color Plateado
