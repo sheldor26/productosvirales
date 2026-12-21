@@ -6,6 +6,89 @@
 > convertir en guía o ficha. Entradas nuevas arriba.
 
 
+## 2026-12-21
+
+### Perfumes árabes (12 posts únicos de 12 recibidos)
+
+- Mit Diana10 spart ihr bei @kiphyfragrances, da bestelle ich IMMER meine arabischen Düfte🩷 Lattafa khamrah ist mit Abstand der BESTE Duft de
+  - 106.000 likes · 5.916 shares · 31.700 guardados · 984 comentarios
+  - https://www.tiktok.com/@diana.kbn/video/7464941702508219670
+- Los ÚNICOS 5 perfumes árabes que valen la pena (para mi) #perfume #parfum #fragtok #perfumesarabes #fragancias
+  - 85.100 likes · 4.880 shares · 41.200 guardados · 447 comentarios
+  - https://www.tiktok.com/@pedritoacorrea/video/7709320139799317781
+- My top 6😍 @Lattafa Perfumes #affordableperfume #affordablefragrances #arabtiktok #arabianperfume #lattafaperfume
+  - 69.200 likes · 6.849 shares · 40.600 guardados · 464 comentarios
+  - https://www.tiktok.com/@bydazzlinchristine/video/7584611619443887373
+- Dime cuál es tu perfume árabe favorito 🥰 #perfumes #perfumesarabes #lattafa #arabperfumes #perfumetiktok
+  - 37.200 likes · 1.104 shares · 10.900 guardados · 187 comentarios
+  - https://www.tiktok.com/@_yaaarely_/video/7613158719362288918
+- ❄️ BEST ARAB FRAGRANCES FOR WINTER 🔥 Winter is the perfect time for warm, sweet and powerful fragrances. Vanilla, spices, amber, woods and 
+  - 34.300 likes · 1.955 shares · 8.855 guardados · 705 comentarios
+  - https://www.tiktok.com/@zpch_perfumes/video/7682871228511604000
+- Luxury you can smell #arabianparfum #parfumerie #fyp #fragancelover #lattafaperfumes
+  - 21.600 likes · 1.765 shares · 9.908 guardados · 177 comentarios
+  - https://www.tiktok.com/@iamrosee._/video/7655028312560930080
+- Si quieres oler a … prueba con …🫧🤩✨ #perfumesotiginales #lataffa #perfumesarabes #dupe #pacorabanne
+  - 10.000 likes · 3.555 shares · 6.785 guardados · 66 comentarios
+  - https://www.tiktok.com/@habibi_perfumescl/video/7574117574930074898
+- Los 5 Mejores Perfumes Árabes Del Mundo ​#ReseñaDePerfumes ​#FraganciasArabes ​#PerfumesArabes #MejoresPerfumes #Perfumes
+  - 10.200 likes · 3.791 shares · 3.539 guardados · 144 comentarios
+  - https://www.tiktok.com/@el.aroma.de.pedro/video/7719652180474498335
+
+### Freidora de aire (15 posts únicos de 15 recibidos)
+
+- ¿Tienes una air fryer y sientes que siempre terminas preparando lo mismo? 👀 Hay muchas formas de aprovecharla mejor, pero acertar con el ti
+  - 116.400 likes · 34.100 shares · 113.300 guardados · 265 comentarios
+  - https://www.tiktok.com/@airfryerbml/video/7680180120522345748
+- ✨¿Sabías que tu freidora de aire puede hacer mucho más que papitas? 🍟🔥 Aprende recetas fáciles, rápidas y deliciosas que te van a ahorrar 
+  - 120.800 likes · 38.600 shares · 37.100 guardados · 593 comentarios
+  - https://www.tiktok.com/@recetaconairfrayer/video/7548246170192317702
+- Juicy Chicken Breast | Air Fryer 😍 Incredibly tender and juicy chicken breast with pesto, tomatoes and melted mozzarella! A delicious high-
+  - 105.400 likes · 19.700 shares · 50.900 guardados · 319 comentarios
+  - https://www.tiktok.com/@everydayhealthybites/video/7718824584660798742
+- ✨Día 05 del recetario de adviento ✨👇🏼 🥪 IDEA de CENA en 15 minutos en AIRFRYER 📝 Ingredientes 🔸4 rebanadas gruesas de pan de molde 🔸4 
+  - 89.900 likes · 22.200 shares · 39.600 guardados · 189 comentarios
+  - https://www.tiktok.com/@latoneira/video/7580421075192843542
+- No uses tu freidora de aire sin antes saber esto 📍Visítanos en Managua, colonia 10 de junio, de la cruz blanca 3 C. al norte 1/2 C. arriba 
+  - 18.900 likes · 7.277 shares · 8.172 guardados · 151 comentarios
+  - https://www.tiktok.com/@idropnic/video/7669888919181413653
+- Papas a la francesa en freidora de aire 🍟🥔✨ doraditas, crujientes por fuera y suavecitas por dentro 🤤 con mucho menos grasa que las tradi
+  - 16.800 likes · 2.232 shares · 9.247 guardados · 43 comentarios
+  - https://www.tiktok.com/@_nutribynat/video/7631053824400133393
+- ​¿Tus papas fritas salen blandas o tus nuggets parecen de goma? 🍟❌ El secreto no es la marca, es el TIEMPO y la TEMPERATURA. ​Guardá esta G
+  - 11.400 likes · 2.356 shares · 9.538 guardados · 38 comentarios
+  - https://www.tiktok.com/@recetasairfryer.digital/video/7635384168653933832
+- Idea de cena saludable en freidora de aire ❤️ #recetasaludables #airfryerrecipe #nutricionista #healthyfood #cenasaludable
+  - 6.184 likes · 2.024 shares · 6.629 guardados · 16 comentarios
+  - https://www.tiktok.com/@jonealcuaz/video/7594870391060090115
+
+### Aspiradora robot (15 posts únicos de 15 recibidos)
+
+- They climb stairs now... 😳 @Dreame UK The Dreame X60 Pro Ultra Complete is certainly not your normal robot... 🤖 check it out through the l
+  - 119.600 likes · 45.900 shares · 28.400 guardados · 824 comentarios
+  - https://www.tiktok.com/@thejunglebadger/video/7668762108334525718
+- Costco has the Roborock Vacuum + Mop and it’s on sale right now for $120 off until 5/3! 👀 @RoborockUS @Costco Wholesale It vacuums AND mops
+  - 3.322 likes · 2.476 shares · 1.610 guardados · 31 comentarios
+  - https://www.tiktok.com/@costco.savvy/video/7629494075657440525
+- Who cleans better robot vacuums that mop combo units with mop roller or spinning mop pads Eufy e25 Ecovacs x9 or Mova p10pro Roborock Saros 
+  - 4.381 likes · 1.146 shares · 1.979 guardados · 137 comentarios
+  - https://www.tiktok.com/@justadadvideos/video/7533702381398215966
+- Legit life changing! #tiktokshopblackfriday #featuredshopcreatorchallenge #EBHVShortVideoBFCMChallenge #booktok #robotvacuum
+  - 3.889 likes · 1.099 shares · 1.643 guardados · 71 comentarios
+  - https://www.tiktok.com/@kaylavashti/video/7711063057388096782
+- Robot Aspirador Inteligente 3 en 1 con Navegación Inteligente, Aspiradora y Mopa Combinadas, Bajo Nivel de Ruido, Ideal para Dueños de Masco
+  - 3.680 likes · 1.305 shares · 984 guardados · 22 comentarios
+  - https://www.tiktok.com/@czsx8592b72/video/7699782739901336840
+- Let the Dreame D30 Ultra CE handle the mess. ✨@DreameUS Smart cleaning, less effort, cleaner floors. 🙌 🛍️ Save an extra 5% on Amazon with 
+  - 1.368 likes · 1.261 shares · 459 guardados · 29 comentarios
+  - https://www.tiktok.com/@kate_cleanhome/video/7654663395135851789
+- Comment "Clean" if you need this! 🔗✨ #cleaning #housecleaning #robotcleaner #cleaninghacks
+  - 2.236 likes · 739 shares · 533 guardados · 71 comentarios
+  - https://www.tiktok.com/@holymistchrist/video/7706292550444895509
+- My new eufy E25 robot vacuum 🤩 literally changed my life
+  - 576 likes · 940 shares · 280 guardados · 17 comentarios
+  - https://www.tiktok.com/@ankereufyclean/video/7662803155989581087
+
 ## 2026-12-08
 
 ### Perfumes árabes (15 posts únicos de 15 recibidos)
