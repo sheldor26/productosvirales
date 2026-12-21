@@ -82317,6 +82317,12 @@ Comprá esta cocinita si priorizás los efectos (luz, sonido, vapor) por sobre e
     },
   },
   {
+    // Sin stock real verificado a mano el 2026-12-20 (pedido de la clienta Viviana Flores
+    // por mail): "Este producto no está disponible. Elige otra variante.", sin selector de
+    // variantes visible ni botón de compra. Busqué otro vendedor con el mismo modelo exacto
+    // (heladera + lavarropas + pizarra mágica, 95cm) y no apareció ninguno; lo más parecido
+    // (Imback CB+H+L) es otra marca y otro producto, no un reemplazo honesto. Marcada
+    // deprioritized. Ver docs/productos-sin-stock.md.
     id: "MLA66012182",
     title: "Cocinita De Madera Mega Baby Multifunción Pizarra Mágica Luz Unico",
     canonicalName: "Cocinita de Madera Mega Baby Multifunción",
@@ -82337,7 +82343,7 @@ Comprá esta cocinita si priorizás los efectos (luz, sonido, vapor) por sobre e
     soldQuantity: 100,
     badge: "bestseller",
     pastelColor: "var(--pastel-purple)",
-    visibility: "normal",
+    visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Mega Baby" },
       { label: "Color", value: "Único (blanco)" },
@@ -82351,28 +82357,33 @@ Comprá esta cocinita si priorizás los efectos (luz, sonido, vapor) por sobre e
     ],
     relatedProducts: ["MLAU3331707022", "MLA28571760", "MLA62600376", "MLA56487348"],
     priceUpdated: "2026-11-27",
-    priceLastChecked: "2026-12-01",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-20",
+    priceStatus: "out_of_stock",
     reviewsSampledAt: "2026-10-24",
-    description: "Cocinita de madera Mega Baby multifunción, con heladera, lavarropas y pizarra mágica, luz y sonido. 3.ª más vendida de su categoría en MercadoLibre Argentina, con {{rating:MLA66012182}} estrellas.",
+    description: "Sin stock al 2026-12-20. Era la cocinita de madera Mega Baby multifunción, con heladera, lavarropas y pizarra mágica, luz y sonido, 3.ª más vendida de su categoría en MercadoLibre Argentina, con {{rating:MLA66012182}} estrellas.",
     seoTitle: "Cocinita Mega Baby Multifunción: la Premium en Argentina",
-    metaDescription: "Cocinita de madera Mega Baby con heladera, lavarropas y pizarra mágica, luz y sonido. 3.ª más vendida en Argentina, {{rating:MLA66012182}} estrellas.",
-    verdict: "Sirve si buscás la cocina de juguete más completa de esta comparativa: de madera, con heladera con dispenser, lavarropas con puertas abatibles, hornallas con luz y una pizarra mágica integrada para dibujar. {{rating:MLA66012182}} estrellas, aunque con una base de reseñas chica ({{reviews:MLA66012182}}), lo decimos de frente. Un dato de honestidad importante: varias reseñas reales confirman que el tamaño armado es más grande que el declarado por el vendedor (cerca de 1 metro de ancho por 1,10 de alto, contra los 95 × 70cm que figuran en la ficha), y el armado lleva alrededor de 2 horas. Es, por lejos, la más cara de esta comparativa. No es para vos si buscás algo compacto o económico: para eso, cualquiera de las otras cuatro de esta guía.",
+    metaDescription: "Sin stock al 2026-12-20. Cocinita de madera Mega Baby con heladera, lavarropas y pizarra mágica, luz y sonido, {{rating:MLA66012182}} estrellas.",
+    verdict: "Sin stock al 2026-12-20. Buscamos otro vendedor con el mismo modelo exacto (heladera, lavarropas y pizarra mágica en un solo mueble, de madera, 95 × 70cm) y no encontramos ninguno: no hay un reemplazo honesto todavía. Cuando estaba disponible era la cocina de juguete más completa de esta comparativa, con {{rating:MLA66012182}} estrellas (base chica: {{reviews:MLA66012182}}) y un dato de honestidad importante: varias reseñas reales confirmaban que el tamaño armado era más grande que el declarado por el vendedor (cerca de 1 metro de ancho por 1,10 de alto, contra los 95 × 70cm que figuraban en la ficha), con un armado de alrededor de 2 horas. Si buscás algo compacto o económico con stock real, mirá cualquiera de las otras cuatro de esta guía.",
     pros: [
-      "La más completa de esta comparativa: heladera con dispenser, lavarropas con puertas abatibles, hornallas con luz y pizarra mágica integrada",
+      "Era la más completa de esta comparativa: heladera con dispenser, lavarropas con puertas abatibles, hornallas con luz y pizarra mágica integrada",
       "{{rating:MLA66012182}} estrellas, la calificación más alta de esta comparativa (base chica: {{reviews:MLA66012182}} opiniones)",
-      "Es de madera, no de plástico",
+      "Era de madera, no de plástico",
       "\"Excelente! es preciosa, completa y de buena calidad\", según una reseña real",
     ],
     cons: [
-      "Es, por lejos, la más cara de esta comparativa",
-      "El tamaño armado real es mayor al declarado por el vendedor, según reseñas reales (cerca de 1m de ancho × 1,10m de alto, contra 95 × 70cm en la ficha)",
-      "El armado lleva alrededor de 2 horas, según reseñas reales",
+      "Sin stock al 2026-12-20: no encontramos otro vendedor con el mismo modelo",
+      "Era, por lejos, la más cara de esta comparativa",
+      "El tamaño armado real era mayor al declarado por el vendedor, según reseñas reales (cerca de 1m de ancho × 1,10m de alto, contra 95 × 70cm en la ficha)",
+      "El armado llevaba alrededor de 2 horas, según reseñas reales",
       "Base de reseñas la más chica de esta comparativa ({{reviews:MLA66012182}} calificaciones)",
     ],
-    articleBody: `## Qué es y para quién
+    articleBody: `## Sin stock al 2026-12-20
 
-La cocinita Mega Baby es la opción premium de esta comparativa: de madera de 8mm de espesor, con heladera con dispenser funcional, lavarropas con puertas abatibles, hornallas con luz y una pizarra mágica integrada que permite dibujar y borrar repetidamente. Es 3.ª más vendida de toda la categoría Cocinas de Juguete en MercadoLibre Argentina, con {{rating:MLA66012182}} estrellas.
+Esta cocinita dejó de estar disponible en MercadoLibre: la publicación muestra "Este producto no está disponible. Elige otra variante", sin botón de compra. Buscamos otro vendedor con el mismo modelo exacto (madera, heladera, lavarropas y pizarra mágica en un solo mueble, 95 × 70cm) y no encontramos ninguno con stock real; lo más parecido que hay hoy en MercadoLibre es de otra marca y no combina las mismas funciones, así que no es un reemplazo honesto. Dejamos el resto de esta ficha con la información tal como estaba cuando sí tenía stock, para quien quiera conocer el producto.
+
+## Qué era y para quién alcanzaba
+
+La cocinita Mega Baby era la opción premium de esta comparativa: de madera de 8mm de espesor, con heladera con dispenser funcional, lavarropas con puertas abatibles, hornallas con luz y una pizarra mágica integrada que permitía dibujar y borrar repetidamente. Llegó a ser 3.ª más vendida de toda la categoría Cocinas de Juguete en MercadoLibre Argentina, con {{rating:MLA66012182}} estrellas.
 
 ## El tamaño, aclarado con honestidad
 
@@ -82382,29 +82393,33 @@ La ficha del vendedor declara 95 cm de alto por 70 cm de ancho, pero varias rese
 
 "Excelente! es preciosa, completa y de buena calidad. Cuesta un poco armarla porque lleva tiempo pero es tan hermosa que vale la pena la paciencia del armado" resume el tono general. Otra reseña, de 4 estrellas, aporta el dato del tamaño: "Está muy completa y con la guía, se arma unas 2 hs!! el tamaño que no lo informan es de 1 mts x 1,10 alto, le tuve que armar un suplemento y elevarla unos 18 cm, así quedó bien."
 
-## Cómo se compara con las otras cocinas de esta guía
+## Cómo se comparaba con las otras cocinas de esta guía
 
-Frente a la [Petit Gourmet](/producto/juego-de-cocinitas-infantiles-de-juguete-petit-gourmet-color-multicolor-mla28571760) (la más económica) o la [Cebra](/producto/mini-cocinita-infantil-con-luz-sonido-30-accesorios-multicolor-mla62600376) (la más chica), la Mega Baby es, por lejos, la más cara y la más completa: ninguna otra de esta comparativa tiene heladera, lavarropas y pizarra mágica en un solo mueble.
+Frente a la [Petit Gourmet](/producto/juego-de-cocinitas-infantiles-de-juguete-petit-gourmet-color-multicolor-mla28571760) (la más económica) o la [Cebra](/producto/mini-cocinita-infantil-con-luz-sonido-30-accesorios-multicolor-mla62600376) (la más chica), la Mega Baby era, por lejos, la más cara y la más completa: ninguna otra de esta comparativa tiene heladera, lavarropas y pizarra mágica en un solo mueble.
 
 ## Para quién sí y para quién no
 
-Comprá esta cocinita si buscás la opción más completa y tenés el espacio y el presupuesto para una cocina de juguete grande. No es para vos si buscás algo compacto o económico: para eso, la [Petit Gourmet](/producto/juego-de-cocinitas-infantiles-de-juguete-petit-gourmet-color-multicolor-mla28571760) de esta misma guía.`,
+Si llega a reponerse stock, era para quien buscaba la opción más completa y tenía el espacio y el presupuesto para una cocina de juguete grande. Hoy, sin stock, mirá la [Petit Gourmet](/producto/juego-de-cocinitas-infantiles-de-juguete-petit-gourmet-color-multicolor-mla28571760) si buscás algo compacto o económico de esta misma guía.`,
     faq: [
       {
-        question: "¿El tamaño real coincide con el declarado en la ficha?",
-        answer: "No del todo. El vendedor declara 95 × 70cm, pero varias reseñas reales de compradores reportan un tamaño armado mayor, cerca de 1 metro de ancho por 1,10 de alto. Conviene medir el espacio pensando en ese tamaño, no solo en el declarado.",
+        question: "¿Tiene stock esta cocinita?",
+        answer: "No. Al 2026-12-20 la publicación de MercadoLibre muestra \"Este producto no está disponible. Elige otra variante\", sin botón de compra. Buscamos otro vendedor con el mismo modelo exacto y no encontramos ninguno con stock real.",
       },
       {
-        question: "¿Cuánto tarda en armarse?",
+        question: "¿El tamaño real coincidía con el declarado en la ficha?",
+        answer: "No del todo. El vendedor declaraba 95 × 70cm, pero varias reseñas reales de compradores reportaban un tamaño armado mayor, cerca de 1 metro de ancho por 1,10 de alto.",
+      },
+      {
+        question: "¿Cuánto tardaba en armarse?",
         answer: "Alrededor de 2 horas, según reseñas reales de compradores que siguieron la guía incluida.",
       },
       {
-        question: "¿Qué funciones tiene?",
+        question: "¿Qué funciones tenía?",
         answer: "Heladera con dispenser funcional, lavarropas con puertas abatibles, hornallas con luz y una pizarra mágica integrada para dibujar y borrar.",
       },
       {
-        question: "¿Por qué es tan cara comparada con las otras de esta guía?",
-        answer: "Es la más completa y de mayor tamaño: combina varias funciones (heladera, lavarropas, hornallas, pizarra) que ninguna otra cocina de esta comparativa tiene juntas, y es de madera en vez de plástico.",
+        question: "¿Por qué era tan cara comparada con las otras de esta guía?",
+        answer: "Era la más completa y de mayor tamaño: combinaba varias funciones (heladera, lavarropas, hornallas, pizarra) que ninguna otra cocina de esta comparativa tiene juntas, y era de madera en vez de plástico.",
       },
     ],
     customerReviews: [
@@ -82416,14 +82431,14 @@ Comprá esta cocinita si buscás la opción más completa y tenés el espacio y 
       "@type": "Product",
       name: "Cocinita de Madera Mega Baby Multifunción",
       image: ["https://http2.mlstatic.com/D_NQ_NP_602213-MLA117089193965_092026-O.webp"],
-      description: "Cocinita de madera Mega Baby con heladera, lavarropas, hornallas y pizarra mágica, luz y sonido.",
+      description: "Sin stock al 2026-12-20. Era una cocinita de madera Mega Baby con heladera, lavarropas, hornallas y pizarra mágica, luz y sonido.",
       brand: { "@type": "Brand", name: "Mega Baby" },
       offers: {
         "@type": "Offer",
         url: "https://www.mercadolibre.com.ar/p/MLA66012182",
         priceCurrency: "ARS",
         price: "200816",
-        availability: "https://schema.org/InStock",
+        availability: "https://schema.org/OutOfStock",
       },
       aggregateRating: {
         "@type": "AggregateRating",
