@@ -7,6 +7,15 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-21
+
+- 🟢 VOLVIO EL STOCK — **MLA57256006** Cochecito Mega Baby Travel System — Con Huevito, 0 a 36 Meses
+  - ML: https://www.mercadolibre.com.ar/cochecito-cuna-bebe-mega-baby-travel-system-liviano-color-negro-chasis-negro/p/MLA57256006
+  - Sitio: https://productosvirales.com.ar/producto/MLA57256006
+- 🟢 VOLVIO EL STOCK — **MLA2367196420** Chopera A Hielo 1 Canilla Cerveza Serpentina Conservadora Color Azul
+  - ML: https://www.mercadolibre.com.ar/chopera-a-hielo-1-canilla-cerveza-serpentina-20-conservadora/up/MLAU5716143280
+  - Sitio: https://productosvirales.com.ar/producto/MLA2367196420
+
 ## 2026-12-18
 
 - 🟢 VOLVIO EL STOCK — **MLAU188760199** Amoladora De Banco Daf 1 Hp X 220v. Industria Argentina
