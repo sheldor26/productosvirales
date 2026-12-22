@@ -5,6 +5,59 @@
 > toca el catálogo. Entradas nuevas arriba.
 
 
+## 2026-12-22
+
+### Freidora de aire (ML) [ml] (15 productos)
+
+- Freidora De Aire Philips Airfryer 1000 Na130-00 6.2l Negra Color Negro — $182.999
+  - https://www.mercadolibre.com.ar/freidora-de-aire-philips-airfryer-1000-na130-00-62l-negra-color-negro/p/MLA54352366#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=10&type=product&tracking_id=5bb05405-c652-4465-8974-460e5691daea&overlay_label_capability=not_apply&wid=MLA1972790069&sid=search
+- | +5000 vendidos — $327.999
+- Horno Freidora De Aire Philips Ai551/07 12l Airoven Negro — $419.999
+- OFERTA IMPERDIBLE — $291.599
+- ![Freidora eléctrica AFON-12L-BG Horno Mondial negro de 12 litros](https://http2.mlstatic.com/D_Q_NP_2X_629513-MLA99946514763_112025-E.webp) — $189.999
+- ![Molde Silicona Para Freidora De Aire Y Horno](https://http2.mlstatic.com/D_Q_NP_2X_720962-CBT119060832753_102026-E.webp) — $19.620
+- China Internacional China Enviado por FULL — $284.989
+- ![Freidora de Aire Grill y Ahumador Cecotec 6500 2200w 6,5L](https://http2.mlstatic.com/D_Q_NP_2X_830643-MLA113725227095_062026-E.webp) — $177.369
+- ![Freidora de aire AF7145B 4.2L 1300w Gris Daewoo](https://http2.mlstatic.com/D_Q_NP_2X_775788-MLA99999916267_112025-E.webp) — $109.999
+- ![Freidora de aire Oster digital 10 L con ventana](https://http2.mlstatic.com/D_Q_NP_2X_933388-MLA117361157186_102026-E.webp) — $233.250
+- ![Molde Silicona Cuadrado Para Freidora De Aire](https://http2.mlstatic.com/D_Q_NP_2X_749601-CBT123929450309_122026-E.webp) — $16.272
+- USA Internacional USA Enviado por FULL — $259.999
+- ![Horno Freidora De Aire Doble Zona 28l 1800w Led Ditron Plateado](https://http2.mlstatic.com/D_Q_NP_2X_924364-MLA106912477636_022026-E.webp) — $512.600
+- ![Freidora De Aire Yelmo Fr-7310 5l Pantalla Táctil 1400w Lila](https://http2.mlstatic.com/D_Q_NP_2X_647896-MLA114842748123_072026-E.webp) — $199.999
+- ![Horno Freidora De Aire Philips Ai551/07 12l Airoven](https://http2.mlstatic.com/D_Q_NP_2X_974111-MLA84848243933_052025-E.webp) — $524.999
+
+### Aspiradora robot (ML) [ml] (7 productos)
+
+- Aspiradora Mtl Vertical Y De Mano 2 En 1 Escoba Electrica Negro — $71.989
+- Aspiradora Robot Inteligente Mtl Automática Negro — $115.990
+- Aspiradora Robot Mtl Automática Recargable Limpieza Hogar Blanco — $81.989
+- Aspiradora Robot Mtl Automática Recargable Para Limpieza Negro — $92.990
+- ![Aspiradora Robot Gadnic 4 Modos Limpieza Control App](https://http2.mlstatic.com/D_Q_NP_2X_648840-MLA123830773219_122026-E.webp) — $372.949
+- ![Aspiradora Robot Xiaomi Vacuum H40 10000pa Autovaciado](https://http2.mlstatic.com/D_Q_NP_2X_806157-MLA111969585030_062026-E.webp) — $749.999
+- Disponible en 2 colores — $744.363
+
+### Amazon Kitchen & Dining bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Home & Kitchen bestsellers [amazon] (15 productos)
+
+- Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Friendly | Reusable Coffee Cup | Hot & Cold Triple-Wall Insulation — US$24.99
+- Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated — US$29.99
+- GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gifts for Women Mom Her — US$19.99
+- Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free Sheets, Oeko-Tex — US$24.99
+- HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe — US$26.99
+- upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas — US$6.29
+- Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black — US$44.99
+- Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Wrinkle Resistant, Full, Black, Solid — US$13.22
+- Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Onion & Food Cutter Dicer Spiralizer Dishwasher Safe Kitchen Gadgets & Essentials — US$29.99
+- Grab The Mic - Award Winning Karaoke Party Game for Bad Singers w Foam Mic | 120 Word Cards — US$17.97
+- Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof — US$14.97
+- Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjustable Wax Warmer,Christmas Decorations House Warming Gifts New Home — US$18.99
+- Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie. — US$24.99
+- Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack — US$19.78
+- Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gifts for Women Mom Her Girls, Cozy Fleece Soft Blanket, Off White, 50x60 in — US$19.99
+
 ## 2026-10-13
 
 ### Freidora de aire (ML) [ml] (15 productos)
