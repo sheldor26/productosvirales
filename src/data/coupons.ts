@@ -1,28 +1,28 @@
 import type { Coupon } from "@/lib/types";
 
-// Lunes 21/12: dos escalones, cupones navideños de afiliados (recta final de
-// Navidad). Se sacan NOELMELI50K y ESTRELLA25K, que vencieron el 19/12. El 20/12
-// no se cargó cupón.
-//   >= $500.000      -> SANTACLAUS50K ($50.000)
-//   >= $250.000      -> 25KARBOLITO ($25.000)
-//   menos de $250k   -> sin badge
+// Martes 22/12: dos escalones, cupones navideños. Se sacan SANTACLAUS50K y
+// 25KARBOLITO, que vencieron el 21/12. Hoy no hay cupón desde $250.000: la
+// mínima más baja es $500.000.
+//   >= $800.000      -> REGALONAV80K ($80.000)
+//   >= $500.000      -> NOCHEBUENA50K ($50.000)
+//   menos de $500k   -> sin badge
 // El mensaje no trae horario de vigencia: se asume desde ya (validFrom null)
 // hasta hoy 23:59.
 export const activeCoupons: Coupon[] = [
   {
-    code: "SANTACLAUS50K",
-    discountAmount: 50000,
-    minPurchase: 500000,
+    code: "REGALONAV80K",
+    discountAmount: 80000,
+    minPurchase: 800000,
     validFrom: null,
-    validUntil: "2026-12-21T23:59:00-03:00",
+    validUntil: "2026-12-22T23:59:00-03:00",
     active: true,
   },
   {
-    code: "25KARBOLITO",
-    discountAmount: 25000,
-    minPurchase: 250000,
+    code: "NOCHEBUENA50K",
+    discountAmount: 50000,
+    minPurchase: 500000,
     validFrom: null,
-    validUntil: "2026-12-21T23:59:00-03:00",
+    validUntil: "2026-12-22T23:59:00-03:00",
     active: true,
   },
 ];
