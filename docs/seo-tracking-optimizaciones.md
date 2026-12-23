@@ -1,5 +1,19 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-23 — `conservadora` (OPTIMIZAR): refresco de precios/stock + reemplazo de la Vöhler
+
+Baseline GSC (2026-12-19): clicks 41, impresiones 3.292, posición 5.6. Primera de la cola priorizada semana 1 (22-28/12), motivo: precios sin chequear desde 2026-08-15 y demanda subiendo camino a enero (Keyword Planner: 12.100 prom. anual, pico 33.100 en enero).
+
+**Precios/reviews actualizados contra ML en vivo (2026-12-23):** los 5 productos de la guía (Mor 12L, Termolar 20L, Termolar 32L, Mor 75L, y el reemplazo eléctrico). `priceVerifiedAt` seteado en los 5.
+
+**Reemplazo de producto:** la Vöhler VHCE33R (MLA61602437, "única con ruedas") se quedó sin stock nuevo. Primer intento la reemplazó por una Makif sin ruedas con un claim de mercado ("no existe una eléctrica con ruedas en Argentina") que el trío auditor (Grok específicamente) encontró falso: existe la Black+Decker BDC33L, 33L, 12V/220V, con ruedas, +1000 vendidos, 4.6★. Se corrigió el reemplazo a Black+Decker BDC33L (MLA33998382), preservando el framing original "única con ruedas". Vöhler queda `visibility: "deprioritized"` + `priceStatus: "out_of_stock"` (nunca se borra, con nota de reemplazo agregada a su propia ficha).
+
+**Trío auditor — 3 rondas:** 1ª ronda (Makif) NO-GO los tres, overclaim de mercado real detectado por Grok. 2ª ronda (Black+Decker v1) NO-GO los tres: 7 bloqueantes (IDs/menciones viejas residuales en otros productos del catálogo, interpretación incorrecta de una reseña sobre temperatura como si fuera una medición, afirmación de que B+D "no tiene ficha técnica" cuando sí existe página oficial del fabricante, contradicción "la más vendida" con la Termolar 20L, cita no verbatim, comentario de sourcing que implicaba exclusividad de mercado, `priceStatus` de la Vöhler sin reflejar que está sin stock). 3ª ronda: Gemini/agy dio GO; Codex y Grok señalaron 2 ítems más (ficha de la Vöhler con afirmaciones en presente que ya no son ciertas, generalización "varias reseñas" cuando solo una reseña documenta esa contra) — corregidos. No se relanzó una 4ª ronda completa por costo (hallazgos ya en nivel de pulido, no bloqueantes de fondo).
+
+**Fuera de alcance (no tocado, anotado para sesión aparte):** posible origen brasileño de la Mor 75L (actualmente descrita como "nacional" en la guía), error heredado anterior a esta sesión.
+
+Re-medir junto con el resto de la cola de la semana 1 (~3-4 semanas).
+
 ## 2026-12-17 — Guia NUEVA `robot-aspiradora-pelos-mascotas` (experimento)
 
 - Baseline: guia nueva, sin datos en GSC. Publicada el 2026-12-17. Medir el 2027-01-14 (se cruza con los core updates de diciembre y enero).

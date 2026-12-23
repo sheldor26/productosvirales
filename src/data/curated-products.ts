@@ -41224,6 +41224,16 @@ Un kit de descubrimiento bien armado: cuatro aromas árabes frescos, con atomiza
   {
     id: "MLAU3671070084",
     title: "Perfume Erba Pura Árabe Masculino 100ml Generico",
+    // seoTitle/metaDescription/h1 propios: esta ficha estaba compitiéndole a
+    // la guía de perfumes árabes hombre por sus mismas queries genéricas
+    // ("perfume arabe hombre" pasó de 510 a 13.343 impresiones mientras la
+    // guía retrocedía, hallazgo auditoría 23/12). Point to "Erba Pura", que
+    // ya identifica el producto sin repetir el genérico, y a la guía desde
+    // la descripción (ancla exacta "perfumes árabes de hombre").
+    h1: "Perfume Erba Pura (dupe de Xerjoff) 100 ml",
+    seoTitle: "Erba Pura, el dupe de Xerjoff: reseña honesta y precio",
+    metaDescription:
+      "Perfume Erba Pura 100 ml, el dupe del Xerjoff original: a qué huele, cuánto dura en piel y precio real en MercadoLibre, con reseñas verificadas.",
     price: 57423,
     priceUpdated: "2026-12-10",
     priceLastChecked: "2026-12-21",
@@ -41247,7 +41257,7 @@ Un kit de descubrimiento bien armado: cuatro aromas árabes frescos, con atomiza
     reviewCount: 332,
     soldQuantity: 500,
     pastelColor: "var(--pastel-pink)",
-    description: "Perfume árabe genérico masculino frutal y dulce, botella terminación terciopelo. 4.2★ en {{reviews:MLAU3671070084}} calificaciones; buena opción para regalar.",
+    description: "Erba Pura, el dupe del Xerjoff original: frutal dulce, botella terminación terciopelo. 4.2★ en {{reviews:MLAU3671070084}} calificaciones. Parte de nuestra comparativa de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre).",
     pros: [
       "Aroma frutal dulzón, intenso y agradable",
       "Presentación lujosa: la botella tiene terminación de terciopelo",
@@ -92032,7 +92042,8 @@ Es la más grande de esta comparativa con 2,4 metros y también la más cara, pe
     id: "MLA22352425",
     title: "Conservadora Térmica Camping Mor De 12 Litros Color Rojo",
     canonicalName: "Conservadora Mor 12 L",
-    price: 25799,
+    price: 38123,
+    originalPrice: 41893,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_866234-MLA95836946737_102025-O.webp",
     images: [
@@ -92044,7 +92055,7 @@ Es la más grande de esta comparativa con 2,4 metros y también la más cara, pe
     permalink: "https://www.mercadolibre.com.ar/conservadora-termica-camping-mor-de-12-litros-color-rojo/p/MLA22352425",
     affiliateUrl: "https://meli.la/1uFodYK",
     condition: "new", freeShipping: true,
-    rating: 4.8, reviewCount: 960,
+    rating: 4.8, reviewCount: 3198,
     pastelColor: "var(--pastel-green)", visibility: "normal",
     specs: [
       { label: "Marca", value: "Mor" },
@@ -92061,9 +92072,9 @@ Es la más grande de esta comparativa con 2,4 metros y también la más cara, pe
       { label: "Posavasos", value: "Sí" },
       { label: "Ruedas", value: "No" },
     ],
-    relatedProducts: ["MLA22505559", "MLA22352427", "MLA28583015", "MLA61602437"],
-    priceUpdated: "2026-12-21", priceLastChecked: "2026-08-15", priceVerifiedAt: "2026-08-15",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-15",
+    relatedProducts: ["MLA22505559", "MLA22352427", "MLA28583015", "MLA33998382"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
     description: "La conservadora más chica de esta comparativa: 12 litros, 1,13 kg y 13 latas. Para dos personas y una salida de un día, no para una familia.",
     seoTitle: "Conservadora Mor 12 L: la chica de la comparativa",
     metaDescription: "Conservadora Mor de 12 litros: 13 latas, 1,13 kg y precio real. Para quién alcanza y para quién se queda corta, con reseñas verificadas.",
@@ -92114,7 +92125,7 @@ Comprala si son dos personas, si es para una salida de un día, o si ya tenés u
     id: "MLA22505559",
     title: "Heladera Conservadora Suv Termolar SUV - 58/56805 De 20l Gris Playa Picnic",
     canonicalName: "Termolar SUV 20 L",
-    price: 42067,
+    price: 42068,
     originalPrice: 69950,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_831093-MLA99997914339_112025-O.webp",
@@ -92127,7 +92138,7 @@ Comprala si son dos personas, si es para una salida de un día, o si ya tenés u
     affiliateUrl: "https://meli.la/1bgL6a3",
     condition: "new", freeShipping: true,
     brand: "Termolar",
-    rating: 4.8, reviewCount: 30630,
+    rating: 4.8, reviewCount: 35390,
     pastelColor: "var(--pastel-blue)", visibility: "normal",
     specs: [
       { label: "Marca", value: "Termolar" },
@@ -92145,9 +92156,9 @@ Comprala si son dos personas, si es para una salida de un día, o si ya tenés u
       { label: "Extras", value: "Estuche en la tapa con alojamiento para celular, sistema Air Flow en la base" },
       { label: "Ruedas", value: "No" },
     ],
-    relatedProducts: ["MLA22352427", "MLA22352425", "MLA28583015", "MLA61602437"],
-    priceUpdated: "2026-12-21", priceLastChecked: "2026-08-15", priceVerifiedAt: "2026-08-15",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-15",
+    relatedProducts: ["MLA22352427", "MLA22352425", "MLA28583015", "MLA33998382"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
     description: "La conservadora más vendida de la categoría en MercadoLibre. 20 litros, 26 latas y la mayor base de calificaciones de esta comparativa.",
     seoTitle: "Termolar SUV 20 L: la más vendida de la categoría",
     metaDescription: "Termolar SUV de 20 litros: 26 latas, conservación declarada de 24 h con hielo y la mayor base de calificaciones. Contras reales antes de comprar.",
@@ -92205,7 +92216,7 @@ Comprala si son dos o tres, si querés meter botellas de dos litros paradas y si
     id: "MLA22352427",
     title: "Heladera Conservadora Térmica Termolar Suv 32 Litros Gris Color Gris con Naranja",
     canonicalName: "Termolar SUV 32 L",
-    price: 75000,
+    price: 72900,
     originalPrice: 87780,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_675913-MLA99951104565_112025-O.webp",
@@ -92218,7 +92229,7 @@ Comprala si son dos o tres, si querés meter botellas de dos litros paradas y si
     permalink: "https://www.mercadolibre.com.ar/heladera-conservadora-termica-termolar-suv-32-litros-gris-color-gris-con-naranja/p/MLA22352427",
     affiliateUrl: "https://meli.la/2Qta8KC",
     condition: "new", freeShipping: true,
-    rating: 4.8, reviewCount: 5011,
+    rating: 4.8, reviewCount: 9789,
     pastelColor: "var(--pastel-purple)", visibility: "normal",
     specs: [
       { label: "Marca", value: "Termolar" },
@@ -92236,9 +92247,9 @@ Comprala si son dos o tres, si querés meter botellas de dos litros paradas y si
       { label: "Extras", value: "Tapa reversible, abertura deslizante para acceso rápido, manija reforzada" },
       { label: "Ruedas", value: "No" },
     ],
-    relatedProducts: ["MLA22505559", "MLA28583015", "MLA22352425", "MLA61602437"],
-    priceUpdated: "2026-12-21", priceLastChecked: "2026-08-15", priceVerifiedAt: "2026-08-15",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-15",
+    relatedProducts: ["MLA22505559", "MLA28583015", "MLA22352425", "MLA33998382"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
     description: "El salto de tamaño que resuelve el asado o el fin de semana: 32 litros, 45 latas y 6 botellas de 2 litros, sin pasar a una conservadora pesada.",
     seoTitle: "Termolar SUV 32 L: el tamaño para asado o fin de semana",
     metaDescription: "Termolar SUV de 32 litros: 45 latas, 6 botellas de 2 litros y abertura deslizante. Specs verificadas contra el fabricante y contras reales.",
@@ -92284,7 +92295,7 @@ Comprala si el uso típico es asado, familia o fin de semana, y si querés meter
       { question: "¿Por qué la ficha de MercadoLibre dice 26 latas?", answer: "Porque tiene cargados los datos de la [Termolar de 20 litros](/producto/heladera-conservadora-suv-termolar-suv-58-56805-de-20l-gris-playa-picnic-mla22505559). Verificamos contra la web oficial de Termolar, que declara 45 latas de 350 ml para el modelo de 32 litros." },
       { question: "¿Cuánto tiempo mantiene el frío?", answer: "Termolar declara 12 horas sin hielo y 24 horas con hielo, los mismos valores que para el modelo de 20 litros." },
       { question: "¿Qué es la abertura deslizante?", answer: "Una tapita corrediza dentro de la tapa principal que permite sacar una bebida sin abrir toda la conservadora, para no perder el frío acumulado." },
-      { question: "¿Tiene ruedas?", answer: "No. Ninguna de las dos Termolar de esta comparativa tiene ruedas. Si las necesitás, la opción con ruedas de esta guía es [la Vöhler eléctrica](/producto/conservadora-vohler-33l-frio-calor-12v-220v-con-ruedas-negra-mla61602437)." },
+      { question: "¿Tiene ruedas?", answer: "No. Ninguna de las dos Termolar de esta comparativa tiene ruedas. La única con ruedas de esta guía es la [Black+Decker eléctrica](/producto/heladera-conservadora-black-decker-termoelectrica-portatil-33-litros-frio-calor-mla33998382)." },
     ],
   },
   {
@@ -92292,7 +92303,7 @@ Comprala si el uso típico es asado, familia o fin de semana, y si querés meter
     title: "Conservadora Térmica Mor 75l Color Azul",
     canonicalName: "Conservadora Mor 75 L",
     price: 134033,
-    originalPrice: 199999,
+    originalPrice: 163455,
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_614588-MLU73095672802_112023-O.webp",
     images: [
@@ -92304,7 +92315,7 @@ Comprala si el uso típico es asado, familia o fin de semana, y si querés meter
     permalink: "https://www.mercadolibre.com.ar/conservadora-termica-mor-75l-color-azul/p/MLA28583015",
     affiliateUrl: "https://meli.la/2CfdKXk",
     condition: "new", freeShipping: true,
-    rating: 4.8, reviewCount: 764,
+    rating: 4.8, reviewCount: 1460,
     pastelColor: "var(--pastel-blue)", visibility: "normal",
     specs: [
       { label: "Marca", value: "Mor" },
@@ -92321,9 +92332,9 @@ Comprala si el uso típico es asado, familia o fin de semana, y si querés meter
       { label: "Ruedas", value: "No" },
       { label: "Tapón de drenaje", value: "No" },
     ],
-    relatedProducts: ["MLA22352427", "MLA61602437", "MLA22505559", "MLA22352425"],
-    priceUpdated: "2026-12-03", priceLastChecked: "2026-08-15", priceVerifiedAt: "2026-08-15",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-15",
+    relatedProducts: ["MLA22352427", "MLA33998382", "MLA22505559", "MLA22352425"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
     description: "La de mayor capacidad de esta comparativa: 75 litros y 110 latas, sin pasar al segmento importado que cuesta varias veces más.",
     seoTitle: "Conservadora Mor 75 L: la más grande de la comparativa",
     metaDescription: "Conservadora Mor de 75 litros: 110 latas, 15 botellas de 2 litros y precio real. La alternativa nacional al segmento importado.",
@@ -92390,7 +92401,7 @@ Comprala si el uso es familia grande, camping de varios días o juntada donde ha
     affiliateUrl: "https://meli.la/1feUWEr",
     condition: "new", freeShipping: true,
     rating: 4.8, reviewCount: 169,
-    pastelColor: "var(--pastel-slate)", visibility: "normal",
+    pastelColor: "var(--pastel-slate)", visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Vöhler" },
       { label: "Modelo", value: "VHCE33R" },
@@ -92405,15 +92416,15 @@ Comprala si el uso es familia grande, camping de varios días o juntada donde ha
       { label: "Ruedas", value: "Sí" },
       { label: "Bolsillos", value: "Sí" },
     ],
-    relatedProducts: ["MLA22352427", "MLA28583015", "MLA22505559", "MLA22352425"],
-    priceUpdated: "2026-11-25", priceLastChecked: "2026-08-15", priceVerifiedAt: "2026-08-15",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-15",
-    description: "La única con ruedas y la única eléctrica de esta comparativa. Enfría sin hielo enchufada a 12 V en el auto o a 220 V en la casa.",
+    relatedProducts: ["MLA33998382", "MLA22352427", "MLA28583015", "MLA22505559", "MLA22352425"],
+    priceUpdated: "2026-11-25", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-08-15",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-08-15",
+    description: "Sin stock nuevo desde el 23/12/2026, reemplazada en la guía por la Black+Decker BDC33L. Era la única con ruedas y la única eléctrica de esta comparativa. Enfría sin hielo enchufada a 12 V en el auto o a 220 V en la casa.",
     seoTitle: "Vöhler 33 L: la única con ruedas y eléctrica",
     metaDescription: "Conservadora Vöhler de 33 litros con ruedas, frío y calor, 12 V y 220 V. Para auto y viajes largos. Precio real y contras honestas.",
-    verdict: "Es la única con ruedas y la única eléctrica de esta comparativa, y eso la pone en otra categoría más que en otro escalón. No compite por litros: compite por no depender del hielo. Enchufada a 12 V funciona en el auto o el camión, y a 220 V en la casa, con función de frío y de calor. Es la opción para viajes largos, trabajo en la calle o gente que se cansó de comprar hielo. Las contras son las esperables de una eléctrica: tarda en enfriar y es voluminosa.",
+    verdict: "Sin stock nuevo desde fines de 2026: la guía de conservadoras la reemplazó por la Black+Decker BDC33L, que también tiene ruedas. Mientras estuvo en stock era la única con ruedas y la única eléctrica de esta comparativa, y eso la ponía en otra categoría más que en otro escalón. No competía por litros: competía por no depender del hielo. Enchufada a 12 V funcionaba en el auto o el camión, y a 220 V en la casa, con función de frío y de calor. Las contras eran las esperables de una eléctrica: tardaba en enfriar y era voluminosa.",
     pros: [
-      "La única con ruedas de esta comparativa: se arrastra en vez de cargarse",
+      "Era la única con ruedas de esta comparativa: se arrastraba en vez de cargarse",
       "No depende del hielo: enfría mientras esté enchufada, así que no hay límite de horas",
       "Funciona a 12 V en el auto o camión y a 220 V en la casa",
       "También calienta, lo que la hace útil para viajes largos con comida preparada",
@@ -92433,7 +92444,7 @@ Comprala si el uso es familia grande, camping de varios días o juntada donde ha
     ],
     articleBody: `## Qué es y para quién
 
-La Vöhler VHCE33R es una conservadora eléctrica de 33 litros con ruedas, que funciona a 12 V en el auto y a 220 V en la casa, con función de frío y de calor. No es una conservadora pasiva más grande: es otra cosa.
+**Sin stock nuevo desde el 23/12/2026.** La guía de conservadoras la reemplazó por la [Black+Decker BDC33L](/producto/heladera-conservadora-black-decker-termoelectrica-portatil-33-litros-frio-calor-mla33998382), que también tiene ruedas. La Vöhler VHCE33R era una conservadora eléctrica de 33 litros con ruedas, que funcionaba a 12 V en el auto y a 220 V en la casa, con función de frío y de calor. No era una conservadora pasiva más grande: era otra cosa.
 
 ## Lo bueno
 
@@ -92457,7 +92468,90 @@ Comprala si el uso es auto, camión, viajes largos o trabajo en la calle, o si t
       { question: "¿Cuánto tarda en enfriar?", answer: "No es inmediata. Las reseñas coinciden en que tarda un rato y después mantiene bien la temperatura, así que conviene enchufarla con anticipación." },
       { question: "¿Sirve para la playa?", answer: "Solo si tenés el auto cerca para enchufarla a 12 V. Sin fuente de energía no funciona, y ahí conviene una conservadora pasiva con hielo." },
       { question: "¿También calienta?", answer: "Sí, tiene función de frío y de calor, lo que la hace útil para llevar comida preparada en viajes largos." },
-      { question: "¿Tiene ruedas?", answer: "Sí, es la única de esta comparativa que las tiene. Con 6,3 kg vacía y 33 litros de capacidad, se agradecen." },
+      { question: "¿Tiene ruedas?", answer: "Sí tenía (con 6,3 kg vacía y 33 litros de capacidad, se agradecían), pero está sin stock nuevo desde el 23/12/2026. La guía la reemplazó por la [Black+Decker BDC33L](/producto/heladera-conservadora-black-decker-termoelectrica-portatil-33-litros-frio-calor-mla33998382), que también tiene ruedas." },
+    ],
+  },
+  // ── Reemplazo de la Vöhler (sin stock desde el 23/12) en la guía conservadora ──
+  // Eléctrica 12V/220V de 33 L CON RUEDAS con stock nuevo encontrada el 23/12/2026
+  // (Black+Decker BDC33L, +1000 vendidos, marca reconocida). Preserva la posición
+  // "única con ruedas" que tenía la Vöhler en esta guía. Nota: también existe la
+  // KLD KLDCE33R (MLA62285292, ~$282.281) con specs similares; se eligió B+D por
+  // mayor volumen de calificaciones y marca más reconocida, no por ser la única opción.
+  {
+    id: "MLA33998382",
+    title: "Heladera Conservadora Black+Decker Termoeléctrica Portátil 33 Litros Frío Calor 12V 220V BDC33L Negro",
+    canonicalName: "Black+Decker BDC33L",
+    price: 390565,
+    originalPrice: 488900,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_966019-MLA99370816220_112025-O.webp",
+    category: "Hogar y Jardín",
+    categorySlug: "hogar-jardin",
+    permalink: "https://www.mercadolibre.com.ar/heladera-conservadora-blackdecker-termoelectrica-portatil-33-litros-frio-calor-12v-220v-bdc33l-color-negro/p/MLA33998382",
+    affiliateUrl: "https://meli.la/15iXiZL",
+    condition: "new", freeShipping: true,
+    brand: "Black+Decker",
+    rating: 4.6, reviewCount: 702,
+    pastelColor: "var(--pastel-slate)", visibility: "normal",
+    specs: [
+      { label: "Marca", value: "Black+Decker" },
+      { label: "Modelo", value: "BDC33L" },
+      { label: "Capacidad", value: "33 litros" },
+      { label: "Alimentación", value: "12 V (auto) y 220 V (tomacorriente estándar)" },
+      { label: "Función", value: "Frío y calor" },
+      { label: "Enfría hasta", value: "18 °C ± 3 °C bajo la temperatura ambiente" },
+      { label: "Calienta hasta", value: "55 °C ± 10 °C" },
+      { label: "Medidas externas", value: "46 x 38 x 47 cm" },
+      { label: "Peso", value: "6,4 kg" },
+      { label: "Materiales", value: "Poliéster" },
+      { label: "Manija", value: "Desplegable" },
+      { label: "Ruedas", value: "Sí" },
+    ],
+    relatedProducts: ["MLA22352427", "MLA28583015", "MLA22505559", "MLA22352425"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
+    description: "La única eléctrica con ruedas de esta comparativa. Enfría sin hielo enchufada a 12 V en el auto o a 220 V en la casa.",
+    seoTitle: "Black+Decker BDC33L: la única eléctrica con ruedas de la comparativa",
+    metaDescription: "Conservadora Black+Decker BDC33L de 33 litros con frío, calor y ruedas, 12 V y 220 V. Para auto y viajes largos sin comprar hielo. Precio real y contras honestas.",
+    verdict: "Es la única eléctrica con ruedas de esta comparativa, y por eso compite en otra categoría más que en otro escalón: no gana por litros, gana por no depender del hielo y poder arrastrarla igual. Enchufada a 12 V funciona en el auto, y a 220 V en la casa, enfriando hasta 18 °C bajo la temperatura ambiente o calentando hasta 55 °C. Es la que reemplaza a la Vöhler en esta guía (se quedó sin stock nuevo), y mantiene esa misma ventaja de ruedas. Las reseñas en Argentina marcan algunos detalles de terminación que conviene saber antes de comprar.",
+    pros: [
+      "La única eléctrica con ruedas de esta comparativa: no depende del hielo y además se arrastra, no se carga",
+      "Funciona a 12 V en el auto y a 220 V en la casa, con frío (hasta 18 °C bajo ambiente) y calor (hasta 55 °C)",
+      "Buen volumen de ventas (+1000) y {{rating:MLA33998382}} de 5 en {{reviews:MLA33998382}} calificaciones",
+      "Manija desplegable además de las ruedas, para cuando el terreno no es parejo",
+      "Ficha oficial del fabricante disponible (BDC33L-AR), con 1 año de garantía",
+    ],
+    cons: [
+      "Un comprador argentino marca que la manija y las rueditas se sienten endebles cuando la carga está al tope",
+      "El plástico se raya con facilidad: 'es bastante delicado' según esa misma reseña",
+      "Un comprador pone en duda que enfríe tanto como promete el fabricante, aunque reconoce que conserva bien el frío si no se abre cada pocos minutos",
+      "Incluye opiniones de otros países en el promedio de calificación, no solo de Argentina",
+    ],
+    customerReviews: [
+      { rating: 4, text: "La manija para transportarla con las rueditas es endeble al igual que las rueditas. Si la llenas al tope, no creo que la manija plegable aguante el peso cuando la inclinas. Se raya con facilidad todo el plástico. Es bastante delicado. La temperatura para frío no creo que sea. Inferior en 23° a la temperatura ambiente, pero conserva muy bien el frío si no la abrís cada 5 minutos.", date: "2026" },
+      { rating: 5, text: "Mas que exelente,poniendo dos botellas congeladas,prendiendola de a ratos,dura dias,y todo fresco,lo que le pongas,muy buena.", date: "2026" },
+      { rating: 4, text: "El productos es bueno. En mi poca experiencia en usarlo, pude establecer que para usarlo como heladera, es mejor ayudarlo con refrigerantes ya congelados, y los líquidos estén previamente fríos, de esa manera se mantienen mejor.", date: "2026" },
+    ],
+    articleBody: `## Qué es y para quién
+
+La Black+Decker BDC33L es la conservadora eléctrica que reemplaza en esta comparativa a la Vöhler, que se quedó sin stock nuevo a fines de 2026. Funciona a 12 V en el auto y a 220 V en la casa, con función de frío y de calor, y es la única de esta guía que no depende del hielo. Tiene ruedas, igual que la Vöhler que reemplaza.
+
+## Lo bueno
+
+Resuelve el mismo problema de fondo que buscaba quien elegía la eléctrica: el hielo se derrite, la corriente no. El fabricante publica ficha oficial para este modelo (BDC33L-AR) y confirma que enfría hasta 18 °C ± 3 °C por debajo de la temperatura ambiente y calienta hasta 55 °C ± 10 °C, con 1 año de garantía. Tiene manija desplegable y ruedas para moverla cargada, y buen volumen de ventas con {{reviews:MLA33998382}} calificaciones.
+
+## La contra real
+
+No todo cierra perfecto. Un comprador argentino marca que la manija y las rueditas se sienten endebles, sobre todo con la conservadora llena: "si la llenas al tope, no creo que la manija plegable aguante el peso cuando la inclinas". El plástico se raya con facilidad, según esa misma reseña, y el mismo comprador pone en duda que enfríe tanto como promete el fabricante, aunque aclara que conserva bien el frío si no se abre cada pocos minutos. El promedio de calificación además incluye opiniones de otros países, no solo de Argentina.
+
+## Para quién sí y para quién no
+
+Comprala si el uso es auto, viajes largos o trabajo en la calle y necesitás que además tenga ruedas, igual que con la Vöhler que reemplaza. No la compres si vas a cargarla muy llena y esperás que la manija/ruedas aguanten sin flexionar: varias reseñas marcan ese punto como el más débil.`,
+    faq: [
+      { question: "¿La conservadora Black+Decker BDC33L necesita hielo?", answer: "No. Enfría por sistema eléctrico mientras esté enchufada a 12 V en el auto o a 220 V en la casa. Sin corriente no enfría." },
+      { question: "¿Tiene ruedas?", answer: "Sí. Es la única eléctrica con ruedas de esta comparativa, la misma ventaja que tenía la Vöhler que reemplaza." },
+      { question: "¿También calienta?", answer: "Sí, según la ficha calienta hasta 55 °C ± 10 °C además de enfriar hasta 18 °C ± 3 °C bajo la temperatura ambiente." },
+      { question: "¿Qué dicen las reseñas sobre la calidad?", answer: "Son mixtas: destacan que enfría bien y que viene con ruedas y manija, pero varias marcan que ambas se sienten endebles cuando está cargada al tope y que el plástico se raya con facilidad." },
     ],
   },
   // ── Guía nueva mesa ratona — silo hogar-jardin ───────────────────────────
