@@ -845,6 +845,7 @@ export function GuideRenderer({ guide: rawGuide }: GuideRendererProps) {
                   alt={heroSection.alt || guide.h1}
                   fill
                   sizes="(max-width: 768px) 100vw, 1200px"
+                  preload
                   className="object-contain"
                 />
               </div>

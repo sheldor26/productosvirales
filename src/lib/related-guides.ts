@@ -14,6 +14,15 @@ import { getCategoryName } from "@/lib/category-labels";
 // la agrupación fina no devolvía nada, así que el bloque entero desaparecía y
 // la guía quedaba sin ninguna salida interna visible.
 
+// Hash determinístico simple (no criptográfico, solo para rotar enlaces).
+// Duplicado de src/data/guides.ts a propósito: evita un ciclo de imports
+// entre este archivo y ese (este ya importa de @/data/guides).
+function slugHash(s: string): number {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+
 export interface RelatedGuideLink {
   title: string;
   href: string;
@@ -75,10 +84,14 @@ export function nextStepLinksForGuide(guide: Guide, limit = 4): RelatedGuideLink
   // Red por silo: si la categoría no llegó a completar, se sigue con las guías
   // del mismo silo. Sin esto, una categoría de una sola guía devolvía [] y
   // RelatedGuides se rendereaba como null, dejando la guía sin salida.
+  // Mismo criterio que getRelatedGuides: rotación determinística por slug, no
+  // por fecha, para no concentrar los enlaces en las últimas publicadas.
   if (links.length < limit && guide.silo) {
     const delSilo = getPublishedGuides()
       .filter((g) => g.silo === guide.silo && !seen.has(g.slug))
-      .sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
+      .sort(
+        (a, b) => slugHash(guide.slug + a.slug) - slugHash(guide.slug + b.slug)
+      );
     for (const g of delSilo) {
       links.push(toLink(g, false));
       seen.add(g.slug);
