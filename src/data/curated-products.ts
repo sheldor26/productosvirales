@@ -67817,7 +67817,8 @@ Compralo si tenés iPhone con MagSafe y valorás cargar sin cables en el escrito
     id: "MLA40654567",
     title: "Cargador Xiaomi 10000mah 22.5w para celulares Android-iPhone",
     canonicalName: "Cargador Portátil Xiaomi 10.000 mAh 22,5 W",
-    price: 64499,
+    price: 59000,
+    priceVerifiedAt: "2026-12-23",
     currency: "ARS",
     image: "https://http2.mlstatic.com/D_NQ_NP_604358-MLA99985510449_112025-O.webp",
     images: [
@@ -67825,8 +67826,12 @@ Compralo si tenés iPhone con MagSafe y valorás cargar sin cables en el escrito
     ],
     category: "Tech",
     categorySlug: "tech",
-    permalink: "https://www.mercadolibre.com.ar/p/MLA40654567",
-    affiliateUrl: "https://meli.la/25Btfk1",
+    // Swap de vendedor 2026-12-23: meli.la/25Btfk1 ya no llevaba al producto (caia en las listas del perfil)
+    // y en el catalogo quedaban 2 unidades de un vendedor con 3 ventas. Mismo modelo P16ZM, vendedor
+    // Te Traigo de Miami (MercadoLider Platinum, +1000 ventas). rating/reviewCount siguen siendo los del catalogo.
+    // permalink viejo: "https://www.mercadolibre.com.ar/p/MLA40654567"
+    permalink: "https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-225w-lite-p16zm-10000mah-gris/up/MLAU6364767325",
+    affiliateUrl: "https://meli.la/1eLbzau",
     condition: "new",
     freeShipping: true,
     rating: 4.8,
@@ -67845,11 +67850,11 @@ Compralo si tenés iPhone con MagSafe y valorás cargar sin cables en el escrito
       { label: "Batería", value: "Ion de litio" },
       { label: "Protección contra sobrecarga", value: "Sí" },
       { label: "Compatible", value: "Android y iPhone" },
-      { label: "Color", value: "Blanco" },
+      { label: "Color", value: "Gris" },
     ],
     relatedProducts: ["MLA29504563", "MLA51985227", "MLA41677171"],
-    priceUpdated: "2026-12-16",
-    priceLastChecked: "2026-12-18",
+    priceUpdated: "2026-12-23",
+    priceLastChecked: "2026-12-23",
     priceStatus: "fresh",
     reviewsSampledAt: "2026-11-02",
     description: "Cargador portátil Xiaomi de 10.000 mAh con 22,5 W y 3 puertos: la puerta de entrada a los power banks de marca, a precio de genérico. Contra honesta de una reseña documentada: la capacidad útil real ronda los 5.500-6.500 mAh, como en todo power bank.",

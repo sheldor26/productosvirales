@@ -6842,7 +6842,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "h2", title: `Tabla comparativa: capacidad, velocidad y precio`, id: "tabla-comparativa" },
       { type: "table", headers: [`Modelo`, `Precio`, `Capacidad`, `Velocidad`, `Ideal para`], rows: [
         [`[Gadnic 25.000](https://meli.la/1SyyXcw)`, `{{precio:MLA28743686}}`, `25.000 mAh`, `USB 5 V (lenta)`, `Máxima capacidad, mínima plata`],
-        [`[Xiaomi 10.000](https://meli.la/25Btfk1)`, `{{precio:MLA40654567}}`, `10.000 mAh`, `22,5 W`, `El diario de bolsillo, mejor precio-marca`],
+        [`[Xiaomi 10.000](https://meli.la/1eLbzau)`, `{{precio:MLA40654567}}`, `10.000 mAh`, `22,5 W`, `El diario de bolsillo, mejor precio-marca`],
         [`[Mcdodo 20.000 display](https://meli.la/197mZCN)`, `{{precio:MLA29504563}}`, `20.000 mAh`, `22,5 W`, `Capacidad + display de porcentaje`],
         [`[Ugreen Magnético](https://meli.la/1AdEkV3)`, `{{precio:MLA41677171}}`, `10.000 mAh`, `20 W / MagSafe`, `iPhone sin cables`],
         [`[Energizer 27.000 65W](https://meli.la/32wksAD)`, `{{precio:MLA51985227}}`, `27.000 mAh`, `65 W`, `Notebook y viajes largos`],
@@ -6862,7 +6862,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
 
       { type: "h2", title: `Cuánto cuesta un cargador portátil en Argentina [noviembre 2026]`, id: "precios" },
       { type: "list", items: [
-        `**Alrededor de {{precio:MLA40654567:k}} a {{precio:MLA28743686:k}}:** la base: el [Xiaomi 10.000](https://meli.la/25Btfk1) (carga rápida de marca), el [Mcdodo 20.000 con display](https://meli.la/197mZCN) y el [Gadnic 25.000](https://meli.la/1SyyXcw) (capacidad bruta). La compra inteligente para la mayoría está acá.`,
+        `**Alrededor de {{precio:MLA40654567:k}} a {{precio:MLA28743686:k}}:** la base: el [Xiaomi 10.000](https://meli.la/1eLbzau) (carga rápida de marca), el [Mcdodo 20.000 con display](https://meli.la/197mZCN) y el [Gadnic 25.000](https://meli.la/1SyyXcw) (capacidad bruta). La compra inteligente para la mayoría está acá.`,
         `**Alrededor de {{precio:MLA41677171:k}}:** gama media, el [Ugreen magnético](https://meli.la/1AdEkV3) para iPhone con MagSafe.`,
         `**Alrededor de {{precio:MLA51985227:k}}:** el premium: [Energizer 27.000 mAh y 65 W](https://meli.la/32wksAD), el único que carga notebooks.`,
       ] },
@@ -6871,7 +6871,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "verdict", content: `Para la mayoría, el **Xiaomi de 10.000 mAh**: turbo de 22,5 W, bolsillo y marca al precio de un genérico. Si querés **capacidad máxima barata**, el **Gadnic de 25.000** (aceptando peso y carga lenta). Para **capacidad grande con turbo y display**, el **Mcdodo de 20.000**. Con **iPhone y MagSafe**, el **Ugreen magnético**. Y para **notebook o viajes largos**, el **Energizer de 27.000 mAh y 65 W**. El error a evitar: creer que 10.000 mAh son dos cargas de tu celular; la capacidad útil real es un 60-70% de la del envase.` },
     ],
     faq: [
-      { question: `¿Cuál es el mejor cargador portátil en Argentina?`, answer: `Para la mayoría, el [Xiaomi de 10.000 mAh](https://meli.la/25Btfk1): carga rápida de 22,5 W y marca global a precio de genérico. Por ventas, el [Gadnic de 25.000 mAh](https://meli.la/1SyyXcw); si querés capacidad grande con turbo y display, el [Mcdodo de 20.000](https://meli.la/197mZCN).` },
+      { question: `¿Cuál es el mejor cargador portátil en Argentina?`, answer: `Para la mayoría, el [Xiaomi de 10.000 mAh](https://meli.la/1eLbzau): carga rápida de 22,5 W y marca global a precio de genérico. Por ventas, el [Gadnic de 25.000 mAh](https://meli.la/1SyyXcw); si querés capacidad grande con turbo y display, el [Mcdodo de 20.000](https://meli.la/197mZCN).` },
       { question: `¿Cuántas cargas da un power bank de 10.000 mAh?`, answer: `Una carga completa de un celular moderno de 5.000 mAh, no dos: la capacidad útil real es un 60-70% de la declarada por la conversión de voltaje (una reseña documentada con datos del fabricante calcula unos 5.500 mAh útiles). Para 2 o 3 cargas, buscá 20.000 mAh.` },
       { question: `¿Qué significan los 22,5 W de un cargador portátil?`, answer: `La velocidad de carga. Con 22,5 W se activa la carga rápida de la mayoría de los celulares (el cartel de turbo charge); con salidas comunes de 5 V la carga es mucho más lenta. Para notebooks se necesitan 65 W, como los del [Energizer grande](https://meli.la/32wksAD).` },
       { question: `¿Se puede llevar un power bank en el avión?`, answer: `Sí, siempre en el equipaje de mano (nunca despachado). El límite habitual sin autorización es 100 Wh: todos los de esta guía quedan por debajo, incluso el Energizer de 27.000 mAh (unos 99,9 Wh). Verificá igual las reglas de tu aerolínea.` },
