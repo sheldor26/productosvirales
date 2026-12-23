@@ -8,6 +8,34 @@
 > Entradas nuevas arriba.
 
 
+## 2026-12-23
+
+- **navidad** — 100 mil+ búsquedas (+1.000%, 16 h)
+- **clint eastwood** — 100 mil+ búsquedas (+1.000%, 23 h)
+- **herencia** — 50 mil+ búsquedas (+1.000%, ayer)
+- **casamiento de tini y de paul** — 50 mil+ búsquedas (+1.000%, 3 d)
+- **gelatina** — 20 mil+ búsquedas (+1.000%, 5 h)
+- **taller** — 20 mil+ búsquedas (+1.000%, ayer)
+- **ley** — 20 mil+ búsquedas (+1.000%, 11 h)
+- **al-ahli saudi - al-nassr** — 20 mil+ búsquedas (+1.000%, 4 h)
+- **jorge bocacci** — 10 mil+ búsquedas (+1.000%, 8 h)
+- **ballena** — 10 mil+ búsquedas (+1.000%, ayer)
+- **corte de luz** — 10 mil+ búsquedas (+1.000%, 1 h)
+- **entradas river inter miami** — 10 mil+ búsquedas (+700%, ayer)
+- **christmas 2026** — 5 mil+ búsquedas (+1.000%, 15 h)
+- **josé luis rodríguez** — 5 mil+ búsquedas (+1.000%, 18 h)
+- **los puentes de madison** — 5 mil+ búsquedas (+500%, 17 h)
+- **playstation store** — 2 mil+ búsquedas (+700%, 20 h)
+- **estado de inundación cerca de río gualeguay** — 2 mil+ búsquedas (+1.000%, 1 h)
+- **imputabilidad** — 2 mil+ búsquedas (+600%, 4 h)
+- **riesgo de inundación repentina** — 2 mil+ búsquedas (+300%, ayer)
+- **la niña** — 2 mil+ búsquedas (+500%, 20 h)
+- **martín marinucci** — 2 mil+ búsquedas (+400%, 19 h)
+- **galatasaray - muş 1984 muşspor** — 1 mil+ búsquedas (+1.000%, 2 h)
+- **gobierno** — 1 mil+ búsquedas (+1.000%, 1 h)
+- **carlos rotondi** — 1 mil+ búsquedas (+500%, 6 h)
+- **esperanza** — 500+ búsquedas (+1.000%, 2 h)
+
 ## 2026-12-03
 
 - **boca juniors - platense** — 1 M+ búsquedas (+1.000%, 17 h)
