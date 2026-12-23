@@ -7,6 +7,15 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-23
+
+- 🟢 VOLVIO EL STOCK — **MLA65327878** Yogurtera Daewoo Yoggy Pro Dym672t Con Timer Digital Griego Blanco
+  - ML: https://www.mercadolibre.com.ar/p/MLA65327878
+  - Sitio: https://productosvirales.com.ar/producto/MLA65327878
+- 🟢 VOLVIO EL STOCK — **MLA75732137** Compresor De Aire 24 Litros 2.5 hp Greenpark + Accesorios
+  - ML: https://www.mercadolibre.com.ar/compresor-de-aire-24-litros-25-hp-greenpark-accesorios/p/MLA75732137
+  - Sitio: https://productosvirales.com.ar/producto/MLA75732137
+
 ## 2026-12-21
 
 - 🟢 VOLVIO EL STOCK — **MLA57256006** Cochecito Mega Baby Travel System — Con Huevito, 0 a 36 Meses
