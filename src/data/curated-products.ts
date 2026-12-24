@@ -91798,6 +91798,12 @@ Es el más caro de los tres y, a la vez, el más bajo: 22 cm contra los 25 del I
   },
 
   // ─── Silo de verano: sombrillas (sourcing Bright Data 2026-08-13) ───
+  // MTL MR1001 (MLA54103750) sin stock catálogo-wide, verificado en vivo 2026-12-23
+  // ("Este producto no está disponible. Elige otra variante.", sin opción de otro vendedor
+  // para este mismo modelo en la propia página de catálogo). Reemplazada en la guía
+  // "sombrilla-de-playa" por Kaimon SK200 (MLA3958842206): aluminio también confirmado,
+  // pero reforzada, con accesorios de anclaje y mejor calificada (4,5 vs 4,4). Cuesta
+  // bastante más: se mantiene la ficha vieja visible pero fuera de la comparativa.
   {
     id: "MLA54103750",
     title: "Sombrilla Playa Mtl Azul Ajustable Protección Uv Aluminio Resistente Viento",
@@ -91811,16 +91817,16 @@ Es el más caro de los tres y, a la vez, el más bajo: 22 cm contra los 25 del I
     affiliateUrl: "https://meli.la/1AdcbjQ",
     condition: "new", freeShipping: true,
     rating: 4.4, reviewCount: 57,
-    pastelColor: "var(--pastel-green)", visibility: "normal",
+    pastelColor: "var(--pastel-green)", visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "MTL" }, { label: "Modelo", value: "MR1001" },
       { label: "Diámetro", value: "1,34 m" }, { label: "Altura total", value: "1,8 m" },
       { label: "Peso", value: "2 kg" }, { label: "Estructura", value: "Aluminio" },
       { label: "Reclinable", value: "No" }, { label: "Protección UV", value: "Sí" },
     ],
-    relatedProducts: ["MLA59668073", "MLA44069333", "MLA62981988"],
-    priceUpdated: "2026-12-18", priceLastChecked: "2026-08-13", priceVerifiedAt: "2026-08-13",
-    priceStatus: "fresh", reviewsSampledAt: "2026-08-13",
+    relatedProducts: ["MLA3958842206", "MLA44069333", "MLA62981988"],
+    priceUpdated: "2026-12-18", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-08-13",
+    priceStatus: "out_of_stock", reviewsSampledAt: "2026-08-13",
     description: "Sombrilla MTL de 1,34 metros con estructura de aluminio y protección UV. La mejor calificada de esta comparativa.",
     seoTitle: "MTL MR1001: la sombrilla mejor calificada del ranking",
     metaDescription: "Sombrilla MTL de 1,34 m en aluminio: la mejor calificada de la comparativa. Qué dicen sus reseñas reales y para qué sirve de verdad.",
@@ -91872,6 +91878,82 @@ Es la mejor calificada de esta comparativa y la estructura de aluminio es la raz
     ],
   },
   {
+    id: "MLA3958842206",
+    title: "Sombrilla Playera Reforzada 2m Kaimon Aluminizada Deflector",
+    canonicalName: "Kaimon SK200 (2 m, reforzada)",
+    brand: "Kaimon",
+    price: 72820,
+    originalPrice: 116854,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_766933-MLA118004502211_092026-O.webp",
+    category: "Hogar y Jardín",
+    categorySlug: "hogar-jardin",
+    permalink: "https://www.mercadolibre.com.ar/sombrilla-playera-reforzada-2m-kaimon-aluminizada-deflector/up/MLAU5183209301",
+    affiliateUrl: "https://meli.la/1PQDGRk",
+    condition: "new", freeShipping: true,
+    rating: 4.5, reviewCount: 24,
+    pastelColor: "var(--pastel-amber)", visibility: "normal",
+    specs: [
+      { label: "Marca", value: "Kaimon" }, { label: "Modelo", value: "SK200" },
+      { label: "Diámetro", value: "2 m" }, { label: "Altura total", value: "1,14 m" },
+      { label: "Peso", value: "2,4 kg" },
+      { label: "Estructura", value: "Aluminio" }, { label: "Protección UV", value: "Sí" },
+      { label: "Altura regulable", value: "Sí" }, { label: "Incluye base", value: "Sí" },
+      { label: "Accesorios incluidos", value: "Estaca tirabuzón, saca arena, funda de transporte" },
+      { label: "Vendedor", value: "Tienda oficial Kaimon, +1.000 ventas" },
+      { label: "Garantía", value: "6 meses de fábrica" },
+    ],
+    relatedProducts: ["MLA59668073", "MLA44069333", "MLA62981988"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceVerifiedAt: "2026-12-23",
+    priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
+    description: "Sombrilla Kaimon SK200 de 2 metros, reforzada, con estructura de aluminio confirmada y estaca tirabuzón + saca arena incluidos. La mejor calificada de esta comparativa.",
+    seoTitle: "Kaimon SK200: la sombrilla mejor calificada, reforzada",
+    metaDescription: "Sombrilla Kaimon SK200 de 2 m, aluminio reforzado con anclaje incluido. La mejor calificada de la comparativa, aunque cuesta más que el resto.",
+    verdict: "Es la mejor calificada de esta comparativa ({{rating:MLA3958842206}} estrellas) y la única que viene con los accesorios de anclaje que de verdad hacen falta en la playa: estaca tirabuzón y saca arena, además de la base. La estructura es de aluminio confirmado en su propia ficha técnica, sin contradicciones. La contra es el precio: cuesta más del doble que cualquier otra de esta comparativa, y aunque una reseña real destaca que resiste bien el viento, todavía tiene pocas opiniones ({{reviews:MLA3958842206}}) y dos de las que hay todavía no la probaron en la playa. Si el presupuesto no es problema y el viento sí, es la opción más sólida; si buscás gastar poco y el día está tranquilo, la Virke o la Proline cumplen igual a una fracción del precio.",
+    pros: [
+      "La mejor calificada de esta comparativa ({{rating:MLA3958842206}} estrellas)",
+      "Estructura de aluminio confirmada en la ficha técnica, sin contradicciones",
+      "Reforzada y con estaca tirabuzón + saca arena incluidos: lo que la guía recomienda para plantarla bien",
+      "Tienda oficial Kaimon, +1.000 ventas y 6 meses de garantía de fábrica",
+    ],
+    cons: [
+      "Cuesta más del doble que cualquier otra de esta comparativa",
+      "Solo {{reviews:MLA3958842206}} opiniones, menos respaldo que la Freewind ({{reviews:MLA63613007}}) o la Virke ({{reviews:MLA44069333}})",
+      "Dos de las reseñas visibles todavía no la probaron en la playa, así que el aviso sobre el viento se apoya en una sola reseña real",
+    ],
+    articleBody: `## Qué es la Kaimon SK200
+
+Es la sombrilla mejor calificada de [nuestra comparativa de sombrillas de playa en Argentina](/guias/hogar-jardin/sombrilla-de-playa). Cuesta {{precio:MLA3958842206}} y tiene {{reviews:MLA3958842206}} calificaciones con {{rating:MLA3958842206}} estrellas en MercadoLibre Argentina.
+
+## Aluminio confirmado, sin contradicciones
+
+Su ficha técnica declara estructura de aluminio sin ambigüedad: no es un caso de "aluminizada" en la tela con estructura de acero, como pasa en otras publicaciones de la categoría. En la playa, donde hay sal y arena, eso es lo que hace que una sombrilla dure.
+
+## Reforzada, con los accesorios que la guía recomienda
+
+Viene con estaca tirabuzón, saca arena y base incluidos. Es justo el combo que hace falta para plantarla bien en la arena, en vez de depender solo del peso de la sombrilla.
+
+## La contra real: precio y respaldo de reseñas todavía chico
+
+Cuesta más del doble que cualquier otra de esta comparativa, una diferencia que no es menor. Y aunque es la mejor calificada, todavía tiene pocas opiniones ({{reviews:MLA3958842206}}) comparada con la Freewind ({{reviews:MLA63613007}}) o la Virke ({{reviews:MLA44069333}}): dos de las reseñas visibles ni siquiera llegaron a probarla en la playa todavía, así que el aviso sobre el viento se apoya en una sola reseña real, no en el conjunto.
+
+## Para quién es, y para quién no
+
+Es para vos si el viento es tu problema real y estás dispuesto a pagar bastante más por una estructura reforzada con anclaje incluido. No es para vos si buscás gastar poco: para un día de playa tranquila, la Virke o la Proline cumplen igual a una fracción del precio.
+
+## El veredicto
+
+Es la mejor calificada de esta comparativa y la única con aluminio confirmado más refuerzo y anclaje incluido. La contra es clara: cuesta más del doble que el resto, y su respaldo de reseñas todavía es chico.`,
+    faq: [
+      { question: "¿Por qué es tan cara comparada con las otras de esta comparativa?", answer: "Es una sombrilla reforzada, con estructura de aluminio confirmada y accesorios de anclaje (estaca tirabuzón y saca arena) que las demás no traen. Esa diferencia de materiales y accesorios es lo que explica el precio, más del doble que el resto." },
+      { question: "¿Aguanta el viento?", answer: "Una reseña real dice que sí, que resiste bien el viento de las playas argentinas. Es la única señal positiva sobre viento de toda esta comparativa, pero viene de una sola reseña: no alcanza para prometerlo en cualquier condición." },
+      { question: "¿De qué es la estructura?", answer: "Aluminio, confirmado en su ficha técnica sin contradicciones con el título de la publicación." },
+      { question: "¿Trae accesorios para plantarla?", answer: "Sí: estaca tirabuzón, saca arena y base, todo incluido." },
+      { question: "¿Es fácil de llevar?", answer: "Pesa 2,4 kg, más que la Virke o la Proline, aunque menos que la Groen (2,5 kg) o la Freewind (3 kg). Sigue siendo manejable para cargar a la playa." },
+      { question: "¿Tiene garantía?", answer: "Sí, 6 meses de fábrica, y la vende la tienda oficial de Kaimon con más de 1.000 ventas." },
+    ],
+  },
+  {
     id: "MLA59668073",
     title: "Sombrilla Resforzada Reclinable De Playa 200cm Proline",
     canonicalName: "Proline GBBECH200 (200 cm)",
@@ -91891,7 +91973,7 @@ Es la mejor calificada de esta comparativa y la estructura de aluminio es la raz
       { label: "Estructura", value: "Acero" }, { label: "Reclinable", value: "Sí" },
       { label: "Altura regulable", value: "Sí" }, { label: "Protección UV", value: "Sí" },
     ],
-    relatedProducts: ["MLA54103750", "MLA44069333", "MLA62981988"],
+    relatedProducts: ["MLA3958842206", "MLA44069333", "MLA62981988"],
     priceUpdated: "2026-12-23", priceLastChecked: "2026-08-13", priceVerifiedAt: "2026-08-13",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-13",
     description: "Sombrilla Proline de 200 cm, reclinable y con altura regulable. Pesa 1,14 kg: la más liviana de su tamaño en esta comparativa.",
@@ -91940,7 +92022,7 @@ Dos metros de diámetro por 1,14 kg es la mejor relación tamaño-peso de esta c
       { question: "¿Es reclinable?", answer: "Sí, se reclina para seguir el sol a lo largo del día, y también tiene altura regulable." },
       { question: "¿Es liviana?", answer: "Sí, con 1,14 kg para 2 metros de diámetro es la mejor relación tamaño-peso de esta comparativa." },
       { question: "¿Puedo elegir el color?", answer: "No con certeza: se entrega de forma aleatoria según la disponibilidad del vendedor." },
-      { question: "¿Se oxida?", answer: "Su estructura es de acero, más expuesta a la oxidación que las opciones de aluminio de esta comparativa." },
+      { question: "¿Se oxida?", answer: "Su estructura es de acero, más expuesta a la oxidación que la Kaimon, la única con aluminio confirmado sin contradicciones de esta comparativa." },
       { question: "¿Para qué uso rinde mejor?", answer: "Para patio o playa sin mucho viento, según confirman sus propios compradores. No es la opción para condiciones de viento fuerte." },
     ],
   },
@@ -91961,25 +92043,25 @@ Dos metros de diámetro por 1,14 kg es la mejor relación tamaño-peso de esta c
     specs: [
       { label: "Marca", value: "Virke" }, { label: "Modelo", value: "Ibiza" },
       { label: "Diámetro", value: "1,5 m" }, { label: "Altura total", value: "1,8 m" },
-      { label: "Peso", value: "900 g" }, { label: "Estructura", value: "Aluminio" },
+      { label: "Peso", value: "900 g" }, { label: "Estructura", value: "Aluminio (declarado en la ficha; el título dice acero)" },
       { label: "Forma", value: "Hexagonal" }, { label: "Tela", value: "Impermeable" },
     ],
-    relatedProducts: ["MLA54103750", "MLA59668073", "MLA62981988"],
+    relatedProducts: ["MLA3958842206", "MLA59668073", "MLA62981988"],
     priceUpdated: "2026-11-27", priceLastChecked: "2026-08-13", priceVerifiedAt: "2026-08-13",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-13",
-    description: "Sombrilla Virke Ibiza de 1,5 metros con estructura de aluminio y tela impermeable. La más barata y la más liviana de esta comparativa.",
+    description: "Sombrilla Virke Ibiza de 1,5 metros con estructura de aluminio declarada y tela impermeable. La más barata y la más liviana de esta comparativa.",
     seoTitle: "Virke Ibiza: la sombrilla más barata y liviana",
-    metaDescription: "Sombrilla Virke Ibiza de 1,5 m: la más barata de la comparativa, 900 g y estructura de aluminio. Para qué alcanza a este precio.",
-    verdict: "Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de agua, así que llevarla no es un tema. Suma dos cosas que a este precio no se dan por descontadas: estructura de aluminio, que no se oxida, y tela declarada impermeable. Con 1,5 metros da sombra para dos personas sentadas. Es la que menos reseñas tiene de las que superan el 4, así que hay menos experiencia acumulada para contrastar.",
+    metaDescription: "Sombrilla Virke Ibiza de 1,5 m: la más barata de la comparativa, 900 g y aluminio declarado (su título dice acero). Para qué alcanza a este precio.",
+    verdict: "Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de agua, así que llevarla no es un tema. Suma tela declarada impermeable a un precio de entrada. Con 1,5 metros da sombra para dos personas sentadas. La salvedad real: su propia publicación se contradice sobre el material, porque la ficha técnica dice aluminio pero el título dice acero.",
     pros: [
       "La más barata de esta comparativa",
       "900 gramos: la más liviana por lejos",
-      "Aluminio y tela impermeable a precio de entrada",
+      "Tela impermeable a precio de entrada",
     ],
     cons: [
       "1,5 m de diámetro: alcanza para dos personas sentadas",
       "No es reclinable",
-      "Menos reseñas acumuladas que las otras opciones de 4 estrellas",
+      "Su propia publicación se contradice: la ficha técnica dice aluminio, pero el título dice acero",
     ],
     articleBody: `## Qué es la Virke Ibiza
 
@@ -91989,17 +92071,17 @@ Es la sombrilla más barata y más liviana de [nuestra comparativa de sombrillas
 
 Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de agua, así que llevarla no es un tema.
 
-## Aluminio y tela impermeable, sin bajar de precio
+## Tela impermeable, sin bajar de precio
 
-Suma dos cosas que a este precio no se dan por descontadas: estructura de aluminio, que no se oxida, y tela declarada impermeable.
+Suma tela declarada impermeable a un precio de entrada, algo que no se da por descontado en la gama más barata. Sobre el material de la estructura, hay una salvedad que conviene leer antes de comprar (más abajo).
 
 ## 1,5 metros: sombra para dos personas sentadas
 
 Con 1,5 metros da sombra para dos personas sentadas, un tamaño intermedio dentro de esta comparativa.
 
-## Lo honesto: menos reseñas que las otras de 4 estrellas
+## Lo honesto: su propia publicación se contradice sobre el material
 
-Esta es la advertencia antes de comprar. Es la que menos reseñas tiene de las opciones que superan las 4 estrellas en esta comparativa, así que hay menos experiencia acumulada para contrastar contra lo que promete la ficha.
+Esta es la advertencia antes de comprar. La ficha técnica declara estructura de aluminio, pero el título de la misma publicación dice acero: son dos datos del mismo vendedor que no pueden ser ciertos a la vez, y conviene preguntarle al vendedor cuál es el real si este punto te importa.
 
 ## No es reclinable
 
@@ -92007,14 +92089,14 @@ A diferencia de otras opciones de esta comparativa, no se inclina para seguir el
 
 ## El veredicto
 
-Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de agua. Suma estructura de aluminio y tela impermeable, dos cosas que a este precio no se dan por descontadas. Es la que menos reseñas tiene de las que superan el 4, así que hay menos experiencia acumulada para contrastar.`,
+Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de agua. Suma tela declarada impermeable a un precio de entrada. Antes de comprarla por el aluminio, conviene saber que su propia publicación se contradice sobre ese punto.`,
     faq: [
-      { question: "¿Por qué es tan barata?", answer: "No sacrifica lo esencial: estructura de aluminio (no se oxida) y tela impermeable, a un precio de entrada. Lo que sí tiene menos es historial de reseñas comparado con otras opciones de la misma calificación." },
+      { question: "¿Por qué es tan barata?", answer: "No sacrifica lo esencial: tela impermeable declarada a un precio de entrada. Lo que sí hay que saber antes de pagarla por el aluminio es que su propia publicación se contradice sobre ese punto (ficha vs. título)." },
       { question: "¿Es liviana?", answer: "Sí, con 900 gramos es la más liviana por lejos de esta comparativa, menos que un litro de agua." },
       { question: "¿Para cuántas personas alcanza?", answer: "Con 1,5 metros de diámetro, da sombra para dos personas sentadas." },
       { question: "¿Es reclinable?", answer: "No, a diferencia de otras opciones de esta comparativa que sí se inclinan para seguir el sol." },
-      { question: "¿Se oxida con la arena y la humedad?", answer: "No, su estructura es de aluminio, el mismo material que usa la sombrilla mejor calificada de esta comparativa." },
-      { question: "¿Tiene suficientes reseñas para confiar?", answer: "Es la que menos reseñas tiene de las opciones que superan las 4 estrellas en esta comparativa, así que conviene sopesarlo si preferís más historial acumulado." },
+      { question: "¿Se oxida con la arena y la humedad?", answer: "No lo podemos asegurar: su ficha técnica declara estructura de aluminio (que no se oxidaría), pero el título de la misma publicación dice acero. Son dos datos del mismo vendedor que se contradicen, y conviene preguntarle cuál es el real antes de comprar si te importa este punto." },
+      { question: "¿Tiene suficientes reseñas para confiar?", answer: "Sí, con {{reviews:MLA44069333}} opiniones tiene uno de los respaldos más grandes de esta comparativa. La salvedad real no es la cantidad de reseñas, sino que su propia publicación se contradice sobre el material." },
     ],
   },
   {
@@ -92037,13 +92119,13 @@ Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de a
       { label: "Peso", value: "2,5 kg" }, { label: "Estructura", value: "Acero" },
       { label: "Tipo", value: "Articulada" }, { label: "Reclinable", value: "Sí" },
     ],
-    relatedProducts: ["MLA54103750", "MLA59668073", "MLA44069333"],
+    relatedProducts: ["MLA3958842206", "MLA59668073", "MLA44069333"],
     priceUpdated: "2026-12-08", priceLastChecked: "2026-08-13", priceVerifiedAt: "2026-08-13",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-13",
     description: "Sombrilla Groen Ibiza articulada de 1,5 metros: el brazo se dobla para inclinar la sombra sin mover el poste.",
     seoTitle: "Groen Ibiza: la única articulada de la comparativa",
     metaDescription: "Sombrilla Groen Ibiza articulada de 1,5 m: se inclina sin mover el poste. Qué dicen sus reseñas y cuál es su punto flojo.",
-    verdict: "Es la única articulada de esta comparativa: el brazo se dobla, así que se inclina la sombra sin desclavar el poste. En un patio, donde la sombrilla queda fija en una base, esa diferencia se nota a lo largo del día. Es también la de rating más bajo de las que recomendamos, con la muestra más chica de reseñas. Las opiniones reales la ubican en su lugar sin vueltas: buena por el precio, para casa.",
+    verdict: "Es la única articulada de esta comparativa: el brazo se dobla, así que se inclina la sombra sin desclavar el poste. En un patio, donde la sombrilla queda fija en una base, esa diferencia se nota a lo largo del día. Es también la de rating más bajo de las que recomendamos, con la muestra más chica de reseñas entre las cuatro de precio accesible. Las opiniones reales la ubican en su lugar sin vueltas: buena por el precio, para casa.",
     pros: [
       "La única articulada: inclina la sombra sin mover el poste",
       "Útil en patio, donde el poste queda fijo en una base",
@@ -92051,7 +92133,7 @@ Es la más barata de esta comparativa y pesa 900 gramos, menos que un litro de a
     ],
     cons: [
       "El rating más bajo de las opciones recomendadas",
-      "La muestra de reseñas más chica de la comparativa",
+      "La muestra de reseñas más chica entre las cuatro de precio accesible",
       "2,5 kg y estructura de acero: la más pesada de las chicas",
     ],
     articleBody: `## Qué es la Groen Ibiza articulada
@@ -92066,9 +92148,9 @@ Es la única articulada de esta comparativa: el brazo se dobla, así que se incl
 
 A diferencia de una sombrilla de playa que se reclava según el sol, esta está pensada para quedar fija y seguir dando sombra igual gracias al brazo articulado.
 
-## Lo honesto: el rating y la muestra más chicos del grupo
+## Lo honesto: el rating más bajo de las recomendadas, y la muestra más chica entre las accesibles
 
-Esta es la advertencia antes de comprar. Es también la de rating más bajo de las que recomendamos en esta comparativa, con la muestra más chica de reseñas.
+Esta es la advertencia antes de comprar. Es también la de rating más bajo de las que recomendamos en esta comparativa, con la muestra más chica de reseñas entre las cuatro de precio accesible.
 
 ## Las opiniones la ubican en su lugar: buena por el precio, para casa
 
@@ -92080,10 +92162,10 @@ Con 2,5 kg y estructura de acero, es la más pesada de las sombrillas chicas de 
 
 ## El veredicto
 
-Es la única articulada de esta comparativa: el brazo se dobla, así que se inclina la sombra sin desclavar el poste. Es también la de rating más bajo de las que recomendamos, con la muestra más chica de reseñas. Las opiniones reales la ubican en su lugar: buena por el precio, para casa.`,
+Es la única articulada de esta comparativa: el brazo se dobla, así que se inclina la sombra sin desclavar el poste. Es también la de rating más bajo de las que recomendamos, con la muestra más chica de reseñas entre las cuatro de precio accesible. Las opiniones reales la ubican en su lugar: buena por el precio, para casa.`,
     faq: [
       { question: "¿Qué significa que sea articulada?", answer: "El brazo se dobla, así que podés inclinar la sombra sin desclavar el poste de su base. Es la única de esta comparativa con esa función." },
-      { question: "¿Es la mejor calificada de la comparativa?", answer: "No, es la de rating más bajo de las que recomendamos, con la muestra de reseñas más chica del grupo. Las opiniones la ubican como buena por el precio, para casa." },
+      { question: "¿Es la mejor calificada de la comparativa?", answer: "No, es la de rating más bajo de las que recomendamos, con la muestra de reseñas más chica entre las cuatro de precio accesible. Las opiniones la ubican como buena por el precio, para casa." },
       { question: "¿Sirve para la playa con viento?", answer: "Las opiniones la posicionan más para uso en patio, donde queda fija en una base, que para exigirle condiciones de viento fuerte en la playa." },
       { question: "¿Es pesada?", answer: "Con 2,5 kg y estructura de acero, es la más pesada de las sombrillas chicas de esta comparativa." },
       { question: "¿Es reclinable?", answer: "Sí, además de articulada, se reclina y tiene 1,8 m de altura." },
@@ -92110,13 +92192,13 @@ Es la única articulada de esta comparativa: el brazo se dobla, así que se incl
       { label: "Estructura", value: "Acero" }, { label: "Tela", value: "Poliéster aluminizado" },
       { label: "Reclinable", value: "No" },
     ],
-    relatedProducts: ["MLA54103750", "MLA59668073", "MLA44069333"],
+    relatedProducts: ["MLA3958842206", "MLA59668073", "MLA44069333"],
     priceUpdated: "2026-09-02", priceLastChecked: "2026-08-13", priceVerifiedAt: "2026-08-13",
     priceStatus: "fresh", reviewsSampledAt: "2026-08-13",
     description: "Sombrilla Freewind de 2,4 metros, la más grande de esta comparativa. Sus reseñas advierten que la estructura no aguanta viento.",
     seoTitle: "Freewind 2,4 m: la más grande, con una contra seria",
     metaDescription: "Sombrilla Freewind de 2,4 m: la más grande de la comparativa y la peor calificada. Qué advierten sus reseñas antes de comprarla.",
-    verdict: "Es la más grande de esta comparativa con 2,4 metros y también la más cara, pero es la peor calificada y sus reseñas explican por qué: varios compradores coinciden en que la estructura es débil y que se da vuelta con viento. Textualmente, uno dice que no sirve para la playa. Con ese antecedente no la recomendamos para la costa. Si la querés por el tamaño, que sea para un patio protegido, sabiendo lo que dicen quienes la compraron.",
+    verdict: "Es la más grande de esta comparativa con 2,4 metros y también la más cara entre las cuatro de precio accesible, pero es la peor calificada y sus reseñas explican por qué: varios compradores coinciden en que la estructura es débil y que se da vuelta con viento. Textualmente, uno dice que no sirve para la playa. Con ese antecedente no la recomendamos para la costa. Si la querés por el tamaño, que sea para un patio protegido, sabiendo lo que dicen quienes la compraron.",
     pros: [
       "2,4 metros: la más grande de esta comparativa",
       "Tela de poliéster aluminizado, que refleja mejor el sol",
@@ -92126,15 +92208,15 @@ Es la única articulada de esta comparativa: el brazo se dobla, así que se incl
       "La peor calificada de la comparativa",
       "Varias reseñas coinciden en que la estructura es débil y se da vuelta con viento",
       "Una opinión verificada dice directamente que no sirve para la playa",
-      "La más cara y no es reclinable",
+      "La más cara entre las cuatro de precio accesible, y no es reclinable",
     ],
     articleBody: `## Qué es la Freewind 2,4 m
 
 Es la sombrilla más grande de [nuestra comparativa de sombrillas de playa en Argentina](/guias/hogar-jardin/sombrilla-de-playa). Cuesta {{precio:MLA63613007}} y tiene {{reviews:MLA63613007}} calificaciones con {{rating:MLA63613007}} estrellas en MercadoLibre Argentina.
 
-## La más grande, y también la más cara
+## La más grande, y también la más cara entre las accesibles
 
-Es la más grande de esta comparativa con 2,4 metros y también la más cara del grupo.
+Es la más grande de esta comparativa con 2,4 metros y también la más cara entre las cuatro de precio accesible.
 
 ## El dato que hay que decir de frente: es la peor calificada
 
@@ -92146,7 +92228,7 @@ Una opinión verificada dice directamente que no sirve para la playa. Con ese an
 
 ## Tela de poliéster aluminizado y buena altura
 
-Suma tela de poliéster aluminizado, que refleja mejor el sol, y 2,28 metros de altura, la más alta de esta comparativa: te pasás por debajo sin agacharte.
+Suma tela de poliéster aluminizado, que refleja mejor el sol, y 2,28 metros de altura, la más alta publicada de esta comparativa (la Proline no declara la suya): te pasás por debajo sin agacharte.
 
 ## Si la querés por el tamaño, que sea para un patio protegido
 
@@ -92154,13 +92236,13 @@ Si la querés específicamente por el tamaño de 2,4 metros, que sea para un pat
 
 ## El veredicto
 
-Es la más grande de esta comparativa con 2,4 metros y también la más cara, pero es la peor calificada y sus reseñas explican por qué: varios compradores coinciden en que la estructura es débil y se da vuelta con viento. Una opinión verificada dice directamente que no sirve para la playa. Con ese antecedente, no la recomendamos para la costa; si la querés por el tamaño, que sea para un patio protegido.`,
+Es la más grande de esta comparativa con 2,4 metros y también la más cara entre las cuatro de precio accesible, pero es la peor calificada y sus reseñas explican por qué: varios compradores coinciden en que la estructura es débil y se da vuelta con viento. Una opinión verificada dice directamente que no sirve para la playa. Con ese antecedente, no la recomendamos para la costa; si la querés por el tamaño, que sea para un patio protegido.`,
     faq: [
       { question: "¿Sirve para la playa?", answer: "No la recomendamos: una opinión verificada dice directamente que no sirve para la playa, y varios compradores coinciden en que la estructura es débil y se da vuelta con viento." },
       { question: "¿Por qué es la peor calificada de la comparativa?", answer: "Por reportes consistentes de compradores sobre la debilidad de su estructura frente al viento, el uso principal para el que se compra una sombrilla de playa." },
       { question: "¿Para qué uso sí puede servir?", answer: "Si la querés por su tamaño (la más grande de esta comparativa), mejor para un patio protegido del viento, no para la costa." },
-      { question: "¿Es la más grande de la comparativa?", answer: "Sí, con 2,4 metros de diámetro y 2,28 metros de altura, la más alta del grupo también." },
-      { question: "¿Es reclinable?", answer: "No, y encima es la más cara de esta comparativa." },
+      { question: "¿Es la más grande de la comparativa?", answer: "Sí, con 2,4 metros de diámetro y 2,28 metros de altura, la más alta publicada del grupo (la Proline no declara la suya)." },
+      { question: "¿Es reclinable?", answer: "No, y encima es la más cara entre las cuatro de precio accesible de esta comparativa." },
       { question: "¿Qué tela tiene?", answer: "Poliéster aluminizado, que refleja mejor el sol que una tela común, aunque eso no compensa la debilidad estructural reportada." },
     ],
   },
