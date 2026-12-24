@@ -31653,9 +31653,10 @@ Robot Gadnic AC800, base autolimpiante con bolsa de 3,2 L, cepillos laterales (c
     id: 'MLA61420449',
     title: 'Aspiradora Robot Xiaomi Vacuum S40c E101 Blanco',
     brand: "Xiaomi",
-    price: 331740,
-    priceUpdated: "2026-12-16",
-    priceLastChecked: "2026-12-21",
+    price: 298728,
+    priceUpdated: "2026-12-24",
+    priceLastChecked: "2026-12-24",
+    priceVerifiedAt: "2026-12-24",
     priceStatus: "fresh",
     originalPrice: undefined,
     currency: 'ARS',
@@ -31669,23 +31670,20 @@ Robot Gadnic AC800, base autolimpiante con bolsa de 3,2 L, cepillos laterales (c
     ],
     category: 'Electrodomésticos y Aires Ac.',
     categorySlug: 'hogar',
-    // Publicación original (MLA61420449) se quedó sin stock, verificado en
-    // vivo el 2026-10-31 ("no está disponible. Elige otra variante", única
-    // variante). Swap de vendedor: mismo modelo exacto (Xiaomi S40C,
-    // BHR9664EU), catálogo MLAU4130920870 / item MLA1845384655, vendedor
-    // KVORTEX (MercadoLíder Platinum, +5mil ventas, devolución 30 días).
-    // Volver a la publicación original si recupera stock — permalink viejo
-    // comentado abajo. rating/reviewCount siguen siendo los de la publicación
-    // original (reviewCount guardado: 2453) — pendiente de revisión editorial.
-    // permalink viejo: "https://www.mercadolibre.com.ar/aspiradora-robot-xiaomi-vacuum-s40c-e101-blanco/p/MLA61420449"
-    permalink: 'https://www.mercadolibre.com.ar/aspiradora-robot-xiaomi-vacuum-s40c-e101-blanco/up/MLAU4130920870',
-    affiliateUrl: 'https://meli.la/1eGBJox',
+    // Historia de vendedores: la publicación original (/p/MLA61420449) se quedó
+    // sin stock el 2026-10-31 y la de reemplazo (/up/MLAU4130920870, KVORTEX) el
+    // 2026-12-24. Desde el 2026-12-24 apunta al catálogo MLA51669529 (Vacuum S40c,
+    // vendedor destacado Mado Continental, MercadoLíder), verificado en vivo
+    // (precio, stock y envío gratis). El id de la ficha se mantiene para no
+    // cambiar el slug ni los tokens de precio.
+    permalink: 'https://www.mercadolibre.com.ar/aspiradora-robot-xiaomi-vacuum-s40c/p/MLA51669529',
+    affiliateUrl: 'https://meli.la/16WtjsG',
     condition: 'new',
-    freeShipping: false,
-    rating: 4.9,
-    reviewCount: 2453,
+    freeShipping: true,
+    rating: 4.8,
+    reviewCount: 5525,
     reviewsWithPhotos: 4,
-    soldQuantity: 1000,
+    soldQuantity: 10000,
     line: 'Vacuum',
     color: 'Blanco',
     badge: 'viral',
@@ -31710,7 +31708,7 @@ Robot Gadnic AC800, base autolimpiante con bolsa de 3,2 L, cepillos laterales (c
       'La torre del sensor LDS lo deja en unos 10 cm de alto: no entra bajo muebles muy bajos',
       'Depósito con divisiones internas, algo incómodo de limpiar; repuestos difíciles de conseguir',
     ],
-    verdict: 'El Xiaomi con mapeo láser más accesible y el mejor precio/calidad de la línea: mapea preciso, aspira fuerte y se maneja todo por app. El trapeado es de mantenimiento y la batería queda justa para casas grandes, pero para departamentos y mantenimiento diario con mascotas es una de las compras más recomendables del catálogo. Lo honesto: el vendedor original se quedó sin stock el 31/10/2026 y pasamos a otra publicación del mismo modelo exacto; estas {{reviews:MLA61420449}} calificaciones son heredadas de la publicación original, no de la vigente hoy.',
+    verdict: 'El Xiaomi con mapeo láser más accesible y el mejor precio/calidad de la línea: mapea preciso, aspira fuerte y se maneja todo por app. El trapeado es de mantenimiento y la batería queda justa para casas grandes, pero para departamentos y mantenimiento diario con mascotas es una de las compras más recomendables del catálogo.',
     articleBody: `## Mapeo láser LDS: la función que lo cambia todo
 
 A diferencia de los robots económicos que andan al azar, el S40c usa navegación **láser LDS con escaneo 360°**. En unos 15 minutos arma un mapa preciso de la casa en la app Xiaomi Home, y a partir de ahí recorre ordenado, sin repetir ni dejar huecos, y vuelve solo a la base.

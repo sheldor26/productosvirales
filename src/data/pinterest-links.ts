@@ -14,7 +14,7 @@ export const PINTEREST_LINKS: Record<string, string> = {
   "https://meli.la/2aD2P7V": "https://meli.la/2BTpgtq", // MLA44740757
   "https://meli.la/1qrqLzC": "https://meli.la/2hUAnkz", // MLA25883660
   "https://meli.la/1kwTmSn": "https://meli.la/18MjUsL", // MLA40521028
-  "https://meli.la/1eGBJox": "https://meli.la/2tBCAr2", // MLA61420449
+  "https://meli.la/16WtjsG": "https://meli.la/2eZrU7N", // MLA61420449
   "https://meli.la/1p8BsZA": "https://meli.la/1fjuXw6", // MLA20664028
   "https://meli.la/2TnKuGC": "https://meli.la/2am4AfE", // MLA22234109
   "https://meli.la/139RJXC": "https://meli.la/2TLLQBZ", // MLA53013853
