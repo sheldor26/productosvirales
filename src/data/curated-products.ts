@@ -89291,8 +89291,8 @@ Es para vos si buscás la opción con más respaldo de opiniones reales y prefer
       { label: "Envío", value: "Gratis (FULL)" },
       { label: "Vendedor", value: "La Balanza Shop, tienda oficial, +100 mil ventas" },
     ],
-    relatedProducts: ["MLA2428696150", "MLA1444103177", "MLA3840899430"],
-    priceUpdated: "2026-12-23", priceLastChecked: "2026-09-26", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
+    relatedProducts: ["MLA2428696150", "MLA1444103177", "MLA792161704"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
     description: "Reposera plegable LBS, gravedad cero, estructura de acero y plástico, 2,5 kg. Es la que más unidades vendió de esta comparativa (+10 mil) y la más barata: {{reviews:MLA1537164525}} opiniones a {{rating:MLA1537164525}} estrellas.",
     seoTitle: "Reposera LBS Gravedad Cero: +10 mil vendidas",
     metaDescription: "Reposera plegable LBS gravedad cero, 2,5 kg, acero y plástico. {{reviews:MLA1537164525}} opiniones a {{rating:MLA1537164525}} estrellas, +10 mil vendidas.",
@@ -89390,8 +89390,8 @@ La reposera con más unidades vendidas y el precio más bajo de esta comparativa
       { label: "Condición", value: "Nuevo" },
       { label: "Vendedor", value: "Tienda oficial HOMEWORLD, +100 mil ventas" },
     ],
-    relatedProducts: ["MLA1537164525", "MLA1444103177", "MLA3840899430"],
-    priceUpdated: "2026-12-23", priceLastChecked: "2026-09-26", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
+    relatedProducts: ["MLA1537164525", "MLA1444103177", "MLA792161704"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
     description: "Reposera alta plegable Mor, estructura de hierro, capacidad declarada de 110 kg. Es la más calificada de esta comparativa: {{reviews:MLA2428696150}} opiniones a {{rating:MLA2428696150}} estrellas, 15° en el ranking propio de MercadoLibre de Reposeras y Camastros.",
     seoTitle: "Reposera Mor: la más calificada de esta comparativa",
     metaDescription: "Reposera alta plegable Mor, acero, capacidad 110 kg. {{reviews:MLA2428696150}} opiniones a {{rating:MLA2428696150}} estrellas, 15° en Reposeras y Camastros.",
@@ -89493,8 +89493,8 @@ La reposera con más respaldo de reseñas de esta comparativa y una marca recono
       { label: "Envío", value: "Gratis" },
       { label: "Vendedor", value: "Tienda oficial Rubenjuve, +100 mil ventas" },
     ],
-    relatedProducts: ["MLA1537164525", "MLA2428696150", "MLA3840899430"],
-    priceUpdated: "2026-12-18", priceLastChecked: "2026-09-26", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
+    relatedProducts: ["MLA1537164525", "MLA2428696150", "MLA792161704"],
+    priceUpdated: "2026-12-18", priceLastChecked: "2026-12-23", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
     description: "Reposera Exahome de aluminio, 8 posiciones ajustables, en varios colores. 3° en el ranking propio de MercadoLibre de Reposeras y Camastros, con {{reviews:MLA1444103177}} opiniones a {{rating:MLA1444103177}} estrellas.",
     seoTitle: "Reposera Exahome: 8 posiciones y varios colores",
     metaDescription: "Reposera Exahome de aluminio, 8 posiciones, varios colores. {{reviews:MLA1444103177}} opiniones a {{rating:MLA1444103177}} estrellas, 3° en Reposeras y Camastros.",
@@ -89561,6 +89561,13 @@ La reposera con más posiciones ajustables y variedad de colores de esta compara
     },
   },
   {
+    // DISCONTINUADO (verificado en vivo 2026-12-23): la marca Netpur ya no tiene
+    // ninguna publicación activa en MercadoLibre Argentina (0 resultados buscando
+    // "netpur" y "netpur reposera cama"). No es un caso de "mismo producto, otro
+    // vendedor": la marca entera desapareció del catálogo. Reemplazada en la guía
+    // `reposera` por la Mor "Reposera Playa Pileta Cama Reclinable Aluminio
+    // Reforzada" (MLA792161704), que ocupa el mismo rol de "único formato de cama".
+    // Esta ficha queda deprioritized, no se borra.
     id: "MLA3840899430",
     title: "Reposera Cama Plegable 5 Posiciones Pileta Resistente Color Gris",
     canonicalName: "Netpur Reposera Cama (5 posiciones)",
@@ -89577,6 +89584,7 @@ La reposera con más posiciones ajustables y variedad de colores de esta compara
     permalink: "https://www.mercadolibre.com.ar/reposera-cama-plegable-5-posiciones-pileta-resistente-color-gris/p/MLA77983497",
     affiliateUrl: "https://meli.la/32aFgkx",
     condition: "new",
+    visibility: "deprioritized",
     freeShipping: true,
     rating: 4.7,
     reviewCount: 77,
@@ -89597,7 +89605,7 @@ La reposera con más posiciones ajustables y variedad de colores de esta compara
       { label: "Vendedor", value: "Tienda oficial Netpur, +10 mil ventas" },
     ],
     relatedProducts: ["MLA1537164525", "MLA2428696150", "MLA1444103177"],
-    priceUpdated: "2026-11-18", priceLastChecked: "2026-09-26", priceStatus: "fresh", reviewsSampledAt: "2026-09-26",
+    priceUpdated: "2026-11-18", priceLastChecked: "2026-12-23", priceStatus: "out_of_stock", reviewsSampledAt: "2026-09-26",
     description: "Reposera cama plegable Netpur, 1,9 metros, apta para pileta. Es la única con formato de cama de esta comparativa: {{reviews:MLA3840899430}} opiniones a {{rating:MLA3840899430}} estrellas, 8° en el ranking propio de MercadoLibre de Reposeras y Camastros.",
     seoTitle: "Reposera cama Netpur: para tomar sol acostado",
     metaDescription: "Reposera cama plegable Netpur, 1,9 m, apta para pileta. {{reviews:MLA3840899430}} opiniones a {{rating:MLA3840899430}} estrellas, 8° en Reposeras y Camastros.",
@@ -89654,12 +89662,129 @@ La única opción con formato de cama de esta comparativa, ideal para tomar sol 
         url: "https://www.mercadolibre.com.ar/reposera-cama-plegable-5-posiciones-pileta-resistente-color-gris/p/MLA77983497",
         priceCurrency: "ARS",
         price: "119500",
-        availability: "https://schema.org/InStock",
+        availability: "https://schema.org/OutOfStock",
       },
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.8",
         reviewCount: "131",
+      },
+    },
+  },
+  {
+    // Reemplazo de la Netpur Reposera Cama (MLA3840899430, deprioritized arriba:
+    // la marca Netpur desapareció del catálogo de ML). Sourcing en vivo 2026-12-23
+    // (Chrome de Juan, ML bloquea el navegador interno). Ocupa el mismo rol en la
+    // guía `reposera`: único formato de cama de la comparativa de 4.
+    id: "MLA792161704",
+    title: "Reposera Playa Pileta Cama Reclinable Aluminio Reforzada",
+    canonicalName: "Mor Reposera Cama (aluminio, 4 posiciones)",
+    brand: "Mor",
+    price: 143359,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_765695-MLA50168768854_062022-O.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_765695-MLA50168768854_062022-O.webp",
+    ],
+    category: "Hogar, Muebles y Jardín",
+    categorySlug: "hogar-jardin",
+    permalink: "https://articulo.mercadolibre.com.ar/MLA-792161704-reposera-playa-pileta-cama-reclinable-aluminio-reforzada-_JM",
+    affiliateUrl: "https://meli.la/1AFuYpJ",
+    condition: "new",
+    freeShipping: true,
+    rating: 4.6,
+    reviewCount: 247,
+    badge: "bestseller",
+    pastelColor: "var(--pastel-purple)",
+    specs: [
+      { label: "Marca", value: "Mor" },
+      { label: "Modelo", value: "2701-2702-2703-2704" },
+      { label: "Tipo", value: "Reposera cama, 4 posiciones" },
+      { label: "Materiales de la estructura", value: "Aluminio (caño 7/8\", 2 mm de espesor)" },
+      { label: "Material del asiento", value: "Tela coversol, secado rápido" },
+      { label: "Con apoyabrazos", value: "No" },
+      { label: "Dimensiones (posición más extendida)", value: "2,2 m x 56,5 cm x 31,5 cm" },
+      { label: "Peso", value: "3 kg" },
+      { label: "Peso máximo soportado", value: "100 kg (declarado por el fabricante)" },
+      { label: "Color", value: "Varios estampados según stock" },
+      { label: "Es portátil", value: "Sí (con asa, se pliega en tres)" },
+      { label: "Es plegable", value: "Sí" },
+      { label: "Origen", value: "Brasil" },
+      { label: "Condición", value: "Nuevo" },
+      { label: "Vendedor", value: "Tienda oficial, +1.000 ventas de esta publicación" },
+    ],
+    relatedProducts: ["MLA1537164525", "MLA2428696150", "MLA1444103177"],
+    priceUpdated: "2026-12-23", priceLastChecked: "2026-12-23", priceStatus: "fresh", reviewsSampledAt: "2026-12-23",
+    description: "Reposera cama plegable Mor, aluminio, hasta 2,2 metros extendida, apta para pileta. Es la única con formato de cama de esta comparativa: {{reviews:MLA792161704}} opiniones a {{rating:MLA792161704}} estrellas, de la misma marca brasileña que la Mor 110 kg de esta comparativa, pero un producto distinto.",
+    seoTitle: "Reposera cama Mor de aluminio: para tomar sol acostado",
+    metaDescription: "Reposera cama plegable Mor, aluminio, hasta 2,2 m extendida, apta para pileta. {{reviews:MLA792161704}} opiniones a {{rating:MLA792161704}} estrellas.",
+    verdict: "Es la única opción con formato de cama de esta comparativa: hasta 2,2 metros extendida, pensada para tomar sol acostado en vez de sentado, con estructura de aluminio que no se oxida cerca de la pileta ni en zonas costeras. {{reviews:MLA792161704}} calificaciones reales a {{rating:MLA792161704}} estrellas, vendida por una tienda oficial con más de 1.000 ventas de esta publicación. Es de la misma marca brasileña (Mor) que la silla alta de esta comparativa, pero un producto completamente distinto. La salvedad honesta de las reseñas reales: una reseña avisa que el mecanismo para cambiar de posición es duro de mover, y pese a declarar 100 kg de capacidad, otra reseña avisa que el tejido no es tan resistente para una persona de contextura muy grande. Es también la más cara de esta comparativa por lejos: a {{precio:MLA792161704}}, unas 4-5 veces el precio de la LBS. No tiene apoyabrazos, a diferencia de las otras 3 fichas.",
+    pros: [
+      "La única opción con formato de cama de esta comparativa: hasta 2,2 metros para tomar sol acostado",
+      "Estructura de aluminio: no se oxida con la arena, la humedad o el cloro de la pileta",
+      "Liviana (3 kg) y plegable en tres, con asa para transportar como un bolso",
+      `{{reviews:MLA792161704}} calificaciones a {{rating:MLA792161704}} estrellas, vendida por tienda oficial`,
+    ],
+    cons: [
+      "El mecanismo para cambiar de posición es duro de mover, según una reseña real",
+      "Pese a declarar 100 kg de capacidad, una reseña avisa que el tejido no es ideal para una persona de contextura muy grande",
+      "La más cara de esta comparativa por lejos: unas 4-5 veces el precio de la LBS",
+      "No tiene apoyabrazos, a diferencia de las otras 3 fichas",
+    ],
+    customerReviews: [
+      { rating: 5, country: "Argentina", date: "hace más de 1 año", useful: 1, text: "La reposera cama, es mas liviana q las reposeras de aluminio y practica para trasladar, se pliega en tres y tiene manijas como un bolso. Entra perfectamente una persona de 1,90 de altura y el ancho ideal." },
+      { rating: 4, country: "Argentina", date: "hace más de 1 año", useful: 7, text: "La reposera es linda y cómoda pero, el sistema que tiene para cambiar la posición del respaldo es una pieza que es durísima para moverla y te rompes las manos para que calce adentro de la ranura." },
+      { rating: 4, country: "Argentina", date: "hace más de 1 año", useful: 1, text: "Muy buen tamaño, super liviana y transportable. Lo llevo cómodamente caminando a la playa o pileta. Pero no lo recomiendo para una persona muy pesada ya que el tejido no es muy resistente, pero si se limpia fácilmente." },
+    ],
+    articleBody: `## Qué es la reposera cama Mor
+
+Es una reposera con formato de cama (camastro), con estructura de aluminio, 4 posiciones y hasta 2,2 metros en su posición más extendida. Cuesta {{precio:MLA792161704}} y es la única opción con este formato de esta comparativa: {{reviews:MLA792161704}} calificaciones reales a {{rating:MLA792161704}} estrellas.
+
+## Aluminio, no hierro: la diferencia real cerca del agua
+
+A diferencia de una estructura de hierro, el aluminio no se oxida con la arena, la humedad ni el cloro de la pileta, y además la hace más liviana (3 kg). Una reseña real lo confirma: "entra perfectamente una persona de 1,90 de altura y el ancho ideal", justo el uso que busca quien quiere tirarse a dormir la siesta en la playa o junto a la pileta.
+
+## La contra real: el mecanismo de reclinado
+
+Una reseña real avisa que el sistema para cambiar de posición es duro de mover: "el sistema que tiene para cambiar la posición del respaldo es una pieza que es durísima para moverla y te rompes las manos". Y pese a que el fabricante declara 100 kg de capacidad, otra reseña aclara que "no lo recomiendo para una persona muy pesada ya que el tejido no es muy resistente". Dos datos a tener en cuenta antes de comprar si el peso o la fuerza en las manos son un problema.
+
+## El precio, la otra contra real
+
+A {{precio:MLA792161704}}, es la más cara de esta comparativa por lejos, unas 4-5 veces el precio de la [LBS](/producto/reposera-silla-camping-playa-tela-premium-reforzada-gravedad-cero-mla1537164525). Tampoco tiene apoyabrazos, a diferencia de las otras 3 fichas. Es de la misma marca (Mor, brasileña) que la [silla alta de 110 kg](/producto/silla-alta-plegable-de-acero-mor-capacidad-110kg-color-negro-mla2428696150) de esta comparativa, pero un producto completamente distinto: una es una silla alta de acero, esta es un camastro de aluminio.
+
+## Para quién es, y para quién no
+
+Es para vos si buscás específicamente el formato de cama para tomar sol acostado cerca de la pileta, y no te molesta pagar más por eso. Si necesitás una silla para sentarte a comer o jugar a las cartas, o si el mecanismo de reclinado duro te preocupa, cualquiera de las otras 3 fichas de esta comparativa cumple mejor y cuesta menos.
+
+## El veredicto
+
+La única opción con formato de cama de esta comparativa, en aluminio (no se oxida cerca del agua), con el precio más alto de las 4 fichas y un mecanismo de reclinado que una reseña real marca como duro de mover.`,
+    faq: [
+      { question: "¿Es una silla o una cama?", answer: "Es un camastro: se reclina en 4 posiciones hasta quedar prácticamente horizontal, a diferencia de una reposera tradicional." },
+      { question: "¿Es apta para estar cerca de la pileta?", answer: "Sí: su estructura de aluminio no se oxida con la humedad, el cloro ni la arena, a diferencia de una estructura de hierro." },
+      { question: "¿Tiene apoyabrazos?", answer: "No, a diferencia de las otras 3 fichas de esta comparativa." },
+      { question: "¿Por qué es tan cara?", answer: "Por el formato y el material: es un camastro completo de aluminio, no una silla plegable simple, y eso se refleja en el precio, unas 4-5 veces el de la opción más económica de esta comparativa." },
+      { question: "¿El mecanismo para cambiar de posición es difícil de usar?", answer: "Según una reseña real, sí: el sistema para calzar la pieza que fija el respaldo es duro de mover y puede costar fuerza en las manos." },
+      { question: "¿Aguanta el peso de una persona grande?", answer: "El fabricante declara 100 kg de capacidad, pero una reseña real avisa que el tejido del asiento no es ideal para una persona de contextura muy grande. Tenerlo en cuenta antes de comprar." },
+    ],
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Mor Reposera Cama (aluminio, 4 posiciones)",
+      image: ["https://http2.mlstatic.com/D_NQ_NP_765695-MLA50168768854_062022-O.webp"],
+      description: "Reposera cama plegable Mor, aluminio, hasta 2,2 metros extendida, apta para pileta.",
+      brand: { "@type": "Brand", name: "Mor" },
+      offers: {
+        "@type": "Offer",
+        url: "https://articulo.mercadolibre.com.ar/MLA-792161704-reposera-playa-pileta-cama-reclinable-aluminio-reforzada-_JM",
+        priceCurrency: "ARS",
+        price: "143359",
+        availability: "https://schema.org/InStock",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.6",
+        reviewCount: "247",
       },
     },
   },
