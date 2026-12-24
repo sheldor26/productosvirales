@@ -1,5 +1,25 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-23 — `cafetera-express`, `licuadora`, `smartwatch`: gap de contenido de la auditoría integral del 23/12
+
+Tercera y última tanda del hallazgo "mejores marcas de X" de la auditoría integral (`docs/seo-reports/auditoria-integral-2026-12-23.md`, confirmado por 2 agentes independientes en 5 guías). Las primeras 2 (`heladera-no-frost`, `lavarropas-automatico`) se registraron en el commit `29b3bbb8`. Baseline GSC (snapshot 2026-12-21):
+
+| Guía | Clicks | Impresiones | CTR | Posición |
+|---|---|---|---|---|
+| `licuadora` | 218 | 9.395 | 2,32% | 4,90 |
+| `cafetera-express` | 102 | 6.457 | 1,58% | 6,77 |
+| `tech/smartwatch` | 52 | 8.998 | 0,58% | 7,05 |
+
+**`cafetera-express`:** no se aplicó el bloque genérico de tabla de marcas (la guía ya tenía una FAQ cualitativa de marcas, hubiera sido redundante). En cambio se usó el hallazgo específico del content-gap agent para esta guía puntual (ítem #13): 2 H3 nuevos bajo "Cómo elegir" — "Termobloque o caldera: lo que no dice la publicación" y "Mantenimiento: lo que nadie te cuenta al comprar" — con datos de termobloque/caldera verificados por WebSearch, sin atribuirle ningún mecanismo específico a los 6 SKU de la guía (ninguna ficha propia lo documenta, y verificar 6 publicaciones de ML quedaba fuera de alcance de esta pasada).
+
+**`licuadora`:** tabla nueva "Marca / Origen / Garantía declarada / Dato que suma" (Oster, Atma, Philips, Ninja) debajo del diferenciador cualitativo que ya existía. Datos verificados por WebSearch: Oster es EE.UU. (1924, hoy Newell Brands), Atma es argentina (grupo Newsan, fabricación local en Campana), Philips fabrica localmente varios modelos con 2 años de garantía declarada, Ninja/SharkNinja recién llegó a Argentina a fines de 2025 de la mano de Newsan. Ninguna garantía oficial de Oster/Atma/Ninja para pequeños electrodomésticos en Argentina está confirmada por fuente oficial, así que se declaró explícitamente "sin plazo oficial confirmado" en vez de inventar un número.
+
+**`tech/smartwatch`:** tabla nueva "Marca / Origen / Compatibilidad / Dato que suma" (Xiaomi, JD Venecia, Amazfit, Haylou, Samsung) + 1 FAQ nueva. El hallazgo no obvio: Amazfit (hoy Zepp Health, antes Huami) ya NO es lo mismo que Xiaomi pese a haber nacido como socio de su ecosistema de financiamiento — en 2026 Zepp no le factura nada a Xiaomi. Se corrigió esa confusión explícitamente en el cuerpo y en la FAQ. De paso se verificó el claim existente de "Samsung Galaxy Watch7 único con NFC para pagos" contra una búsqueda web (resultado mixto/desactualizado sobre Samsung Wallet en Argentina) pero se decidió NO tocarlo: la ficha del producto ya cita una reseña real de un comprador confirmando el pago con tarjeta desde el reloj, evidencia más fuerte que la búsqueda genérica.
+
+Ninguna de las 3 tocó `title`/`h1`/`slug` (todas en zona de impresiones alta pero no en freeze top 2-5, así que el riesgo era bajo igual). `tsc`, los 5 checkers de `guides:check` y `npm run build` en verde; verificado visualmente en el navegador las 3. Commiteado en `24cacef7`, pusheado junto con `f2f2f87b` y `29b3bbb8` que venían pendientes.
+
+Re-medir junto con `heladera-no-frost`/`lavarropas-automatico` (~3-4 semanas, misma ventana que la cola de la semana 1).
+
 ## 2026-12-23 — `conservadora` (OPTIMIZAR): refresco de precios/stock + reemplazo de la Vöhler
 
 Baseline GSC (2026-12-19): clicks 41, impresiones 3.292, posición 5.6. Primera de la cola priorizada semana 1 (22-28/12), motivo: precios sin chequear desde 2026-08-15 y demanda subiendo camino a enero (Keyword Planner: 12.100 prom. anual, pico 33.100 en enero).
