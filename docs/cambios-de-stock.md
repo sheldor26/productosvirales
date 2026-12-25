@@ -7,6 +7,12 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-25
+
+- 🟢 VOLVIO EL STOCK — **MLA40161710** Freidora De Aire Atma Pro Doble Canasta 8.5 Litros 2200w Frd248a
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-atma-pro-doble-canasta-85-litros-2200w-frd248a/p/MLA40161710
+  - Sitio: https://productosvirales.com.ar/producto/MLA40161710
+
 ## 2026-12-23
 
 - 🟢 VOLVIO EL STOCK — **MLA65327878** Yogurtera Daewoo Yoggy Pro Dym672t Con Timer Digital Griego Blanco
