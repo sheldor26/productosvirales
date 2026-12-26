@@ -1,5 +1,17 @@
 # Tracking de optimizaciones de guías (SEO)
 
+## 2026-12-24 — `ventilador-techo-control-remoto` (CREAR): satélite rescatada del backup, recortada a 3 productos
+
+Baseline: guía nueva, 0 impresiones/clicks (publicada hoy). Última de la cola priorizada de la semana 1 (22-28/12), después de `conservadora`, `reposera` y `sombrilla-de-playa`. Keyword principal "ventilador de techo con control remoto" validada en Keyword Planner: 1.300 búsquedas/mes, competencia alta.
+
+Rescatada de `docs/backups/guides.ts.stash1-67f9a017-82-guias-extra.bak` (borrador original con 4 productos: Etheos, Novohome, Peabody PE-VTRDC410B, Iluma). Al verificar el catálogo hoy se confirmó que Peabody PE-VTRDC410B (MLA45342519) sigue `deprioritized`/`out_of_stock` desde el 2026-12-17 (ver `docs/productos-sin-stock.md`), sin reemplazo de motor DC equivalente activo en el catálogo (solo existen 3 ventiladores retráctiles con control remoto en todo el sitio: Etheos, Novohome e Iluma). La guía se reescribió con 3 productos en vez de 4, dejando el motor DC como diferenciador exclusivo del Iluma.
+
+Corrección de datos frente al borrador viejo: el motor del Etheos se reclasificó de "no declara tipo" a "bobinado de cobre, no declara DC" (su ficha sí declara el tipo, solo que no es DC), consistente con el fraseo ya usado en el pilar `ventilador-de-techo`. Se agregó el link recíproco desde el pilar hacia esta satélite nueva.
+
+4 rondas de trío auditor (Codex + Gemini + Grok) hasta GO unánime: rondas 1-3 corrigieron superlativos de "más vendidos" sin respaldo (3 lugares distintos), un rango de precio que renderizaba duplicado ($130.000 a $130.000 por redondeo `:k` de dos precios casi iguales), la frase "la diferencia es de centavos" (la diferencia real entre Novohome e Iluma es $90, no centavos), y un claim de dimmer del Novohome afirmado como negación confirmada cuando la ficha simplemente no lo menciona. `tsc`, los 8 checks de `guides:check` y `npm run build` en verde.
+
+De paso, verificando los precios de Novohome/Iluma para esta guía, se encontró que la guía hermana `ventilador-de-techo-precio` (ya publicada) tiene varios porcentajes de precio hardcodeados en prosa que el drift de precios volvió falsos (el más grave: dice que Iluma cuesta 29,2% más que Novohome, cuando hoy están prácticamente empatados). Quedó como tarea separada (`task_5c2bc823`), no se tocó en esta sesión.
+
 ## 2026-12-23 — `cafetera-express`, `licuadora`, `smartwatch`: gap de contenido de la auditoría integral del 23/12
 
 Tercera y última tanda del hallazgo "mejores marcas de X" de la auditoría integral (`docs/seo-reports/auditoria-integral-2026-12-23.md`, confirmado por 2 agentes independientes en 5 guías). Las primeras 2 (`heladera-no-frost`, `lavarropas-automatico`) se registraron en el commit `29b3bbb8`. Baseline GSC (snapshot 2026-12-21):

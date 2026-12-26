@@ -24694,6 +24694,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     ],
     internalLinks: [
       { label: "Ventilador de techo: precio en Argentina", href: "/guias/climatizacion/ventilador-de-techo-precio" },
+      { label: "Ventilador de techo con control remoto: cuál conviene", href: "/guias/climatizacion/ventilador-techo-control-remoto" },
       { label: "Ventilador de pie: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-pie" },
       { label: "Aire acondicionado portátil: cuál comprar", href: "/guias/climatizacion/aire-acondicionado-portatil" },
       { label: "Estufas eléctricas: cuál comprar (guía completa)", href: "/guias/climatizacion/estufas-electricas" },
@@ -24818,6 +24819,114 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
   },
 
   // SATÉLITE ventilador-techo-control-remoto (silo climatizacion, pilar: ventilador-de-techo)
+  {
+    slug: "ventilador-techo-control-remoto",
+    category: "ventiladores-de-techo",
+    silo: "climatizacion",
+    title: `Ventilador de techo con luz y control remoto: cuál conviene [2026]`,
+    seoTitle: `Ventilador de Techo con Control Remoto: Cuál Conviene [2026]`,
+    metaDescription: `Comparamos ventiladores de techo con control remoto y luz LED, con más opiniones en MercadoLibre: qué hace cada control, cuál tiene motor DC y cuál conviene.`,
+    ogTitle: `Ventilador de techo con control remoto: cuál conviene`,
+    ogDescription: `Etheos, Novohome e Iluma: qué maneja cada control remoto (luz, dimmer, temporizador, modo invierno), cuál tiene motor DC y cuál conviene según tu caso.`,
+    ogImage: `https://http2.mlstatic.com/D_NQ_NP_2X_910148-MLA91031369072_092025-F.webp`,
+    h1: `Ventilador de techo con luz y control remoto: cuál conviene comprar [2026]`,
+    directAnswer: `Para la mayoría conviene el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)** (alrededor de {{precio:MLA44033885:k}}): su control maneja velocidades, dimmer, tono de luz, modo nocturno, temporizador y modo invierno con botones separados. Si querés **más respaldo de compradores pagando bastante menos**, el [Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759). Y si priorizás **motor DC confirmado por escrito**, al mismo precio que el Novohome, el [Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614).`,
+    publishedDate: "2026-12-24",
+    updatedDate: "2026-12-24",
+    sitemapLastmod: "2026-12-24",
+    hasDisclosure: true,
+    readingTime: 8,
+    standfirst: `Los tres ventiladores de techo con control remoto de esta guía traen luz LED y aspas retráctiles, pero el control no hace lo mismo en todos: uno declara dimmer para regular la intensidad de la luz y otro no lo menciona, y solo uno declara motor DC por escrito. Te mostramos qué maneja cada uno, con precios reales de MercadoLibre, para que elijas por lo que vas a usar desde la cama.`,
+    quickPicks: [
+      { productMlaId: "MLA44033885", label: "El control más completo", labelColor: "green", tagline: "Etheos retráctil: dimmer, tono de luz, modo nocturno, temporizador y modo invierno con botones separados" },
+      { productMlaId: "MLA54423759", label: "Más respaldo, pagando menos", labelColor: "blue", tagline: "Novohome NH-VTR: 20 dB declarados y la base de opiniones más grande de las tres" },
+      { productMlaId: "MLA66266614", label: "Motor DC confirmado", labelColor: "purple", tagline: "Iluma Zenith: el único de los tres con motor DC declarado por escrito, al mismo precio que el Novohome" },
+    ],
+    intro: [
+      `Un ventilador de techo con control remoto se maneja desde la cama o el sillón: velocidad, luz, temporizador y, en los mejores, la intensidad y el tono de la luz. En Argentina, cuando se habla de ventilador de techo con control remoto, el formato típico es el **retráctil con luz LED**, y comparamos los tres modelos de ese tipo con control remoto incluido y más opiniones reales en MercadoLibre.`,
+      `La diferencia está en los botones. Comparamos qué hace de verdad cada control (y qué dice la ficha técnica sin que las reseñas lo desmientan) para que no pagues por funciones que no vas a tener. Si todavía no decidiste el formato, empezá por nuestra guía de [ventilador de techo: cuál comprar en Argentina](/guias/climatizacion/ventilador-de-techo), que compara también los clásicos de palas y los industriales.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_NQ_NP_2X_910148-MLA91031369072_092025-F.webp", alt: `Ventilador de techo retráctil Novohome con luz LED manejado con su control remoto`, imageSize: "hero" },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo comparamos:** tomamos los ventiladores de techo con control remoto incluido que más opiniones reales tienen en MercadoLibre Argentina, y revisamos botón por botón qué maneja cada control según la ficha técnica, las fotos del control y las reseñas de compradores. Los precios de las fichas y tablas se revisan contra MercadoLibre de forma periódica.` },
+
+      { type: "h2", title: `Qué maneja el control remoto de un ventilador de techo`, id: "que-maneja" },
+      { type: "p", content: `El control remoto de un ventilador de techo maneja como mínimo el encendido, las velocidades y la luz por separado. Los más completos suman temporizador de apagado, cambio de giro para invierno, tono de luz, dimmer y modo noche. Lo que conviene revisar antes de comprar es cuáles de esas funciones trae cada modelo, porque varían bastante entre marcas.` },
+      { type: "list", items: [
+        `**Velocidades:** los tres tienen 6, y todas se eligen desde el control.`,
+        `**Luz independiente:** prendés la luz sin el ventilador o al revés. La traen los tres.`,
+        `**Tono de luz:** fría, neutra o cálida. Confirmado en Etheos, Novohome e Iluma.`,
+        `**Dimmer (intensidad):** el Etheos y el Iluma lo tienen. El Novohome no lo declara.`,
+        `**Temporizador:** apaga solo después de un rato, clave para dormir. Etheos (1 y 2 horas) e Iluma (2 y 4 horas, con el matiz de que la descripción menciona 1 hora que no aparece en el control). El Novohome no declara duración, pero apaga luz y ventilación juntas.`,
+        `**Modo invierno:** invierte el giro para bajar el aire caliente del techo. Se activa desde el control en los tres: el Etheos con dos botones separados (F/R), los otros dos con un botón que alterna.`,
+      ] },
+      { type: "p", content: `Un detalle práctico que pocas publicaciones explican: con control remoto, la luz y el motor se manejan desde el receptor del propio ventilador. En general no hace falta el tercer cable hasta la llave de pared que sí piden los clásicos con luz para prenderla por separado, y la llave queda como corte general.` },
+
+      { type: "h2", title: `Los 3 mejores ventiladores de techo con control remoto`, id: "ranking" },
+
+      { type: "h3", title: `1. Etheos retráctil 100W: el control más completo` },
+      { type: "product-card", productMlaId: "MLA44033885", label: "El control más completo", labelColor: "green", ranking: 1, description: `Control con 6 velocidades, dimmer, tono de luz, modo nocturno, temporizador de 1 y 2 horas y botones separados para verano e invierno. 1,2 m de diámetro, el mayor de los tres. {{rating:MLA44033885}} estrellas en {{reviews:MLA44033885}} opiniones.` },
+      { type: "p", content: `Es el control con más funciones documentadas de la guía (el único con ajuste fino del tono, botón STOP y botones separados para verano e invierno), y su publicación muestra un diagrama rotulado botón por botón: velocidades del 1 al 6, STOP, botones separados para modo verano (F) y modo invierno (R), luz independiente, **dimmer** para subir y bajar el brillo, ajuste de tono de luz, **modo nocturno** con luz tenue y temporizador de 1 o 2 horas. Para quien lo usa de noche, es todo lo que hace falta sin levantarse. Sale alrededor de {{precio:MLA44033885:k}}.` },
+      { type: "p", content: `Además es el de mayor diámetro de los tres (1,2 metros contra 1,07 del resto), así que cubre ambientes más grandes, y viene en negro, algo raro en un segmento donde casi todo es blanco. Su motor es bobinado de cobre, pero no declara motor DC. La contra honesta: su ficha dice "0 dB" de ruido, un error de carga (ningún ventilador andando puede medir eso), así que no hay un dato real de ruido para comparar.` },
+
+      { type: "h3", title: `2. Novohome NH-VTR: más respaldo, pagando menos` },
+      { type: "product-card", productMlaId: "MLA54423759", label: "Más respaldo, pagando menos", labelColor: "blue", ranking: 2, description: `Control con 6 velocidades, luz en 3 tonos, cambio de giro para invierno y temporizador para luz y ventilación. 20 dB declarados en velocidad mínima. {{rating:MLA54423759}} estrellas en {{reviews:MLA54423759}} opiniones, la base más grande de los tres.` },
+      { type: "p", content: `A alrededor de {{precio:MLA54423759:k}}, prácticamente al mismo precio que el Iluma, es el que más opiniones acumula por lejos. Su control resuelve lo que se usa todos los días: encendido, las 6 velocidades, los 3 tonos de luz (fría, neutra y cálida), el cambio de giro para invierno y un **temporizador que apaga tanto la luz como el ventilador**, útil para dormirse sin dejarlo prendido toda la noche.` },
+      { type: "p", content: `Lo que resignás contra el Etheos: no tiene dimmer declarado ni modo nocturno, y mide 1,07 metros de diámetro, pensado para ambientes de hasta unos 25 m² según su propia ficha. Tampoco declara el tipo de motor. A cambio, el Etheos sale {{preciodif:MLA44033885:MLA54423759}} más, una diferencia que para un dormitorio común cuesta justificar.` },
+
+      { type: "h3", title: `3. Iluma Zenith: motor DC confirmado` },
+      { type: "product-card", productMlaId: "MLA66266614", label: "Motor DC confirmado", labelColor: "purple", ranking: 3, description: `Motor DC declarado en su ficha, control con 6 velocidades, dimmer, modo noche, cambio de giro y temporizador de 2 y 4 horas. {{rating:MLA66266614}} estrellas en {{reviews:MLA66266614}} opiniones, la base más chica del grupo.` },
+      { type: "p", content: `Si querés motor DC confirmado por escrito, además de un control con **dimmer y modo noche**, cuesta prácticamente lo mismo que el Novohome, a alrededor de {{precio:MLA66266614:k}}. Su control suma botón de cambio de giro para invierno, apagado general y un **temporizador de hasta 4 horas**, el más largo entre los que declaran duración. Es compatible con redes de 50 y 60 Hz y declara eficiencia energética A+.` },
+      { type: "p", content: `Lo honesto: su base de opiniones es la más chica del grupo, así que hay menos historial de compradores detrás. La publicación menciona también un temporizador de 1 hora que no aparece en la foto del control, así que si ese botón te importa, consultalo antes. No tiene Wi-Fi ni aplicación: todo se maneja con el control físico.` },
+
+      { type: "h2", title: `Tabla comparativa: qué hace cada control`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Modelo`, `Precio`, `Motor`, `Luz desde el control`, `Temporizador`, `Ideal para`], rows: [
+        [`[Etheos retráctil](https://meli.la/2qxbftx)`, `{{precio:MLA44033885}}`, `Bobinado de cobre (no declara DC)`, `3 tonos, dimmer y modo nocturno`, `1 y 2 horas`, `El control más completo, ambientes grandes`],
+        [`[Novohome NH-VTR](https://meli.la/1sBAiap)`, `{{precio:MLA54423759}}`, `No declara tipo`, `3 tonos`, `Sí, luz y ventilación`, `Más respaldo, pagando menos`],
+        [`[Iluma Zenith](https://meli.la/2j5EPn1)`, `{{precio:MLA66266614}}`, `DC`, `3 tonos, dimmer y modo noche`, `2 y 4 horas`, `Motor DC confirmado al mismo precio que el Novohome`],
+      ] },
+
+      { type: "h2", title: `Cómo elegir un ventilador de techo con control remoto`, id: "como-elegir" },
+      { type: "h3", title: `1. El dimmer no es estándar` },
+      { type: "p", content: `El dimmer está confirmado en el [Etheos](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885) (botones de brillo en el control) y en el [Iluma](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614). El [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) no lo declara en su ficha: solo confirma los 3 tonos de luz, sin mencionar regulación de intensidad. Si vas a usar la luz del ventilador como luz de noche, este punto define la compra.` },
+      { type: "h3", title: `2. El temporizador, si lo vas a usar para dormir` },
+      { type: "p", content: `Un temporizador evita que el ventilador quede andando toda la noche. Mirá la duración: el Iluma llega a 4 horas (aunque la descripción menciona también 1 hora que no aparece en el control), el Etheos a 2, y el [Novohome](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759) apaga luz y ventilación pero no declara la duración. Para dormirse con el ventilador andando y que se apague solo, 2 horas suele alcanzar.` },
+      { type: "h3", title: `3. El modo invierno desde el control` },
+      { type: "p", content: `El cambio de giro hace que el ventilador sirva todo el año: en velocidad baja y girando al revés, baja el aire caliente que se junta en el techo y reparte mejor la calefacción. En el Etheos son dos botones separados (F y R), y en el Novohome y el Iluma es un botón que alterna. Es gratis y se usa desde la cama.` },
+      { type: "h3", title: `4. Motor DC, bobinado de cobre o sin declarar` },
+      { type: "p", content: `En esta guía, el Iluma declara por escrito motor DC. El Etheos declara motor bobinado de cobre, pero no declara motor DC pese a su potencia. El Novohome no especifica el tipo de motor, aunque sí declara 20 dB en velocidad mínima, que es lo que en la práctica importa para dormir.` },
+      { type: "h3", title: `5. El tamaño del ambiente` },
+      { type: "p", content: `El control remoto no cambia cuánto aire mueve el ventilador: eso depende del diámetro, las aspas y el motor, y el diámetro es el dato que todas las fichas declaran. Dos de los tres (Novohome e Iluma) miden 1,07 metros, pensados para dormitorios y livings medianos; el Etheos llega a 1,2 metros. Para un ambiente muy grande o un techo alto, la guía principal de [ventilador de techo](/guias/climatizacion/ventilador-de-techo) compara clásicos de palas metálicas de hasta 1,4 metros, aunque esos se manejan con llave de pared, sin control.` },
+
+      { type: "h2", title: `Cuánto cuesta un ventilador de techo con control remoto [diciembre 2026]`, id: "precios" },
+      { type: "p", content: `Un ventilador de techo con luz y control remoto cuesta hoy entre {{precio:MLA66266614:k}} y {{precio:MLA44033885:k}} en MercadoLibre, según el modelo.` },
+      { type: "list", items: [
+        `**Alrededor de {{precio:MLA66266614:k}}:** el [Iluma Zenith](https://meli.la/2j5EPn1) y el [Novohome NH-VTR](https://meli.la/1sBAiap), prácticamente al mismo precio los dos. Elegís según si priorizás motor DC confirmado (Iluma) o más respaldo de opiniones (Novohome).`,
+        `**Alrededor de {{precio:MLA44033885:k}}:** el [Etheos](https://meli.la/2qxbftx), con el control más completo y el mayor diámetro de los tres.`,
+        `**Sumá al presupuesto:** la instalación si no la hacés vos, y revisá que la caja del techo aguante el peso del equipo.`,
+      ] },
+
+      { type: "h2", title: `Veredicto: qué ventilador de techo con control remoto comprar`, id: "veredicto" },
+      { type: "verdict", content: `Para la mayoría, el **[Etheos retráctil](/producto/ventilador-de-techo-retractil-etheos-100w-luz-led-control-mla44033885)**: es el control más completo (dimmer, tono de luz, modo nocturno, temporizador y modo invierno) y el de mayor diámetro. Si querés **más respaldo de compradores pagando bastante menos**, el **[Novohome NH-VTR](/producto/ventilador-retractil-de-techo-novohome-luz-calida-fria-neutra-6-velocidades-4-as-mla54423759)**, con la base de opiniones más grande de los tres. Y si priorizás **motor DC confirmado por escrito**, al mismo precio que el Novohome, el **[Iluma Zenith](/producto/ventilador-de-techo-retractil-iluma-blanco-control-remoto-4-aspas-6-velocidades-mla66266614)**, con la contra de tener muchas menos opiniones detrás. El error a evitar: asumir que el ventilador más caro trae motor DC solo porque es el más completo — en esta guía es justamente al revés.` },
+    ],
+    faq: [
+      { question: `¿Cuál es el mejor ventilador de techo con control remoto?`, answer: `Para la mayoría, el [Etheos retráctil](https://meli.la/2qxbftx): su control maneja 6 velocidades, dimmer, tono de luz, modo nocturno, temporizador y modo invierno. Si querés más respaldo de compradores pagando menos, el [Novohome NH-VTR](https://meli.la/1sBAiap); si priorizás motor DC confirmado, el [Iluma Zenith](https://meli.la/2j5EPn1).` },
+      { question: `¿Qué ventilador de techo con control remoto tiene motor DC?`, answer: `En esta guía, solo el [Iluma Zenith](https://meli.la/2j5EPn1) declara motor DC por escrito. El [Etheos](https://meli.la/2qxbftx) declara motor bobinado de cobre, pero no declara motor DC, y el [Novohome](https://meli.la/1sBAiap) no especifica el tipo de motor.` },
+      { question: `¿Cuánto cuesta un ventilador de techo con control remoto?`, answer: `Entre los tres que comparamos, va de {{precio:MLA66266614:k}} (el Iluma Zenith, prácticamente empatado con el Novohome) a {{precio:MLA44033885:k}} (el Etheos retráctil, con el control más completo).` },
+      { question: `¿Qué ventilador de techo con control remoto tiene dimmer?`, answer: `En esta guía, el [Etheos](https://meli.la/2qxbftx) y el [Iluma Zenith](https://meli.la/2j5EPn1) tienen dimmer confirmado en el control. El [Novohome](https://meli.la/1sBAiap) no lo declara en su ficha: solo confirma los 3 tonos de luz, sin mencionar regulación de intensidad.` },
+      { question: `¿Un ventilador de techo con control remoto necesita 3 cables?`, answer: `En general no: la luz y el motor se manejan desde el receptor del propio ventilador, así que alcanza con la alimentación de siempre y la llave de pared queda como corte general. Los 3 cables hacen falta en los clásicos con luz que se manejan con llave, para prender la luz por separado.` },
+      { question: `¿Qué pasa si pierdo el control remoto?`, answer: `Sin el control perdés el manejo de velocidades, luz y temporizador: la llave de pared solo corta o da corriente al equipo. Conviene guardar la caja y anotar marca y modelo exactos para buscar un repuesto, aunque para algunas marcas no siempre es fácil de conseguir.` },
+      { question: `¿Ventilador de techo con control remoto o de palas con llave?`, answer: `El de control remoto (retráctil con luz LED) gana en comodidad, temporizador y estética de lámpara. El clásico de palas con llave de pared mueve más aire si es de gran diámetro y no depende de un control. Los comparamos en nuestra guía de [ventilador de techo: cuál comprar](/guias/climatizacion/ventilador-de-techo).` },
+    ],
+    internalLinks: [
+      { label: "Ventilador de techo: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-techo" },
+      { label: "Ventilador de techo: precio en Argentina", href: "/guias/climatizacion/ventilador-de-techo-precio" },
+      { label: "Ventilador de pie: cuál comprar en Argentina", href: "/guias/climatizacion/ventilador-de-pie" },
+      { label: "Aire acondicionado portátil: cuál comprar", href: "/guias/climatizacion/aire-acondicionado-portatil" },
+    ],
+    internalLinksTitle: "Más sobre ventiladores y climatización",
+  },
 
   // SATÉLITE ventilador-techo-silencioso (silo climatizacion, pilar: ventilador-de-techo)
 
