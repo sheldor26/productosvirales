@@ -7,6 +7,12 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2026-12-28
+
+- 🟢 VOLVIO EL STOCK — **MLA45342519** Ventilador De Techo Peabody PE-VTRDC410B 42
+  - ML: https://www.mercadolibre.com.ar/ventilador-de-techo-peabody-pe-vtrdc410b-42-retractil-cantidad-de-aspas-4-estructura-blanco-aspas-blanco-diametro-1067-m-frecuencia-wats-material-de-las-aspas-acrilico/p/MLA45342519
+  - Sitio: https://productosvirales.com.ar/producto/MLA45342519
+
 ## 2026-12-25
 
 - 🟢 VOLVIO EL STOCK — **MLA40161710** Freidora De Aire Atma Pro Doble Canasta 8.5 Litros 2200w Frd248a

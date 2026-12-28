@@ -6,6 +6,66 @@
 > chequearlos en MercadoLibre. Si son reales, avisar para aplicarlos a mano.
 > Entradas nuevas arriba.
 
+## 2026-12-28
+
+- **MLA23305108** — Guitarra Eléctrica Fender Squier Stratocaster Sonic HSS: $609.899 → $1.612.599 (+164%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA23305108
+  - Sitio: https://productosvirales.com.ar/producto/MLA23305108
+- **MLA16132352** — Cámara Deportiva Akaso V50X: $176.899 → $599.999 (+239%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA16132352
+  - Sitio: https://productosvirales.com.ar/producto/MLA16132352
+- **MLA55886611** — Parlante Portátil 2 En 1 Stromberg Twin 2 Bluetooth Fm Ipx5 Celeste: $96.000 → $371.998 (+287%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA55886611
+  - Sitio: https://productosvirales.com.ar/producto/MLA55886611
+- **MLA14259153** — Horno Eléctrico Smartlife Conveccion Spiedo 50L 6 Funciones: $599.999 → $187.135 (-69%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA14259153
+  - Sitio: https://productosvirales.com.ar/producto/MLA14259153
+- **MLA54267098** — Proyector Portátil Gadnic FHD ATV 9000 Lúmenes Screen Mirroring Enfoque Automático Rotación 270: $387.861 → $189.499 (-51%)
+  - ML: https://www.mercadolibre.com.ar/proyector-portatil-gadnic-fhd-atv-9000-lumenes-screen-mirroring-200-ansi-enfoque-automatico-rotacion-270/p/MLA54267098
+  - Sitio: https://productosvirales.com.ar/producto/MLA54267098
+- **MLA42113760** — Freidora De Aire Kanji Home 8 Litros +10 Funciones Canasta Antiadherente Kjh-1700dc 1700w Lh Color Negro: $299.999 → $114.136 (-62%)
+  - ML: https://www.mercadolibre.com.ar/freidora-de-aire-kanji-home-8-litros-10-funciones-canasta-antiadherente-kjh-1700dc-1700w-lh-color-negro/p/MLA42113760
+  - Sitio: https://productosvirales.com.ar/producto/MLA42113760
+- **MLA24518712** — Kit Masajeador Facial Jade Rodillo +piedra Guasha-natural Color Verde: $19.990 → $7.789 (-61%)
+  - ML: https://www.mercadolibre.com.ar/kit-masajeador-facial-jade-rodillo-piedra-guasha-natural-color-verde/p/MLA24518712
+  - Sitio: https://productosvirales.com.ar/producto/MLA24518712
+- **MLA18562154** — Cafetera express Smartlife SL-EC8501 20 bares con espumador: $199.999 → $799.999 (+300%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA22761858
+  - Sitio: https://productosvirales.com.ar/producto/MLA18562154
+- **MLA20657750** — Aspiradora Robot Roomba 692: $385.999 → $158.399 (-59%)
+  - ML: https://www.mercadolibre.com.ar/aspiradora-robot-roomba-692/p/MLA20657750
+  - Sitio: https://productosvirales.com.ar/producto/MLA20657750
+- **MLA38252447** — Balanza Xiaomi Mi Body Composition Scale S400 Bluetooth Medición de doble frecuencia 25 indicadores de salud hasta 150kg: $72.000 → $228.800 (+218%)
+  - ML: https://www.mercadolibre.com.ar/xiaomi-mi-body-composition-scale-s400-pantalla-led-bluetooth-50-150-kg-escala-de-composicion-corporal-inteligente-para-el-hogar-funciona-con-la-aplicacion-mi-home/p/MLA45283782
+  - Sitio: https://productosvirales.com.ar/producto/MLA38252447
+- **MLA15244160** — Multiprocesadora Ultracomb 600w Pc-6800 Negro Bold de Vidrio Capacidad 1,2Lts: $299.999 → $58.999 (-80%)
+  - ML: https://www.mercadolibre.com.ar/multiprocesadora-ultracomb-600w-pc-6800-negro-bold-de-vidrio-capacidad-12lts/p/MLA15244160
+  - Sitio: https://productosvirales.com.ar/producto/MLA15244160
+- **MLA29597823** — Bombilla Mate El Santo Mate Hexagonal Acero Inoxidable Bronce Filtro Plano: $3.883 → $50.491 (+1200%)
+  - ML: https://www.mercadolibre.com.ar/bombilla-mate-el-santo-mate-hexagonal-acero-inoxidable-bronce-filtro-plano/p/MLA29597823
+  - Sitio: https://productosvirales.com.ar/producto/MLA29597823
+- **MLA59668073** — Sombrilla Resforzada Reclinable De Playa 200cm Proline: $24.907 → $49.886 (+100%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA59668073
+  - Sitio: https://productosvirales.com.ar/producto/MLA59668073
+- **MLA69809119** — Zapateros Mueble Zapatos Organizador Zapatero De Metal Plateado De 8 Pisos: $59.999 → $22.999 (-62%)
+  - ML: https://www.mercadolibre.com.ar/zapateros-mueble-zapatos-organizador-zapatero-de-metal-plateado-de-8-pisos/p/MLA69809119
+  - Sitio: https://productosvirales.com.ar/producto/MLA69809119
+- **MLA57802650** — Smartwatch Amazfit Bip 6 GPS Integrado Alexa Amoled 1.97 Color Negro: $417.098 → $173.400 (-58%)
+  - ML: https://www.mercadolibre.com.ar/smartwatch-amazfit-bip-6-gps-integrado-alexa-amoled-197-color-negro/p/MLA57802650
+  - Sitio: https://productosvirales.com.ar/producto/MLA57802650
+- **MLA41479634** — Freidora de Aire Westinghouse AFR-1802 — 10 Litros, 1,8 kW, 12 Funciones: $377.820 → $172.551 (-54%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA41479634
+  - Sitio: https://productosvirales.com.ar/producto/MLA41479634
+- **MLA35325059** — Balanza De Cocina Gadnic De Alta Precisión 0,1g Capacidad Máxima 3000 g Pantalla Digital Táctil Carga USB: $82.214 → $32.999 (-60%)
+  - ML: https://www.mercadolibre.com.ar/balanza-de-cocina-gadnic-de-alta-precision-01g-capacidad-maxima-3000-g-pantalla-digital-tactil-carga-usb/p/MLA35325059
+  - Sitio: https://productosvirales.com.ar/producto/MLA35325059
+- **MLA24519483** — Jbl Tune 720bt Negro: $169.000 → $350.000 (+107%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA24519483
+  - Sitio: https://productosvirales.com.ar/producto/MLA24519483
+- **MLA46031096** — Freidora de Aire Kanji Home KJHAF1003 — 2,7 Litros, 1 kW, Analógica: $77.999 → $299.999 (+285%)
+  - ML: https://www.mercadolibre.com.ar/p/MLA46031096
+  - Sitio: https://productosvirales.com.ar/producto/MLA46031096
+
 ## 2026-12-25
 
 - **MLA23305108** — Guitarra Eléctrica Fender Squier Stratocaster Sonic HSS: $609.899 → $1.612.599 (+164%)
