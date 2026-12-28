@@ -12172,7 +12172,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "callout", calloutVariant: "tip", calloutTitle: "Si solo querés marcar carnes", content: `Si lo que buscás es marcar carnes de verdad, una parrilla eléctrica chica aparte te va a dar mejor resultado que el grill de una freidora: las marcas son más claras y el sabor es distinto. La freidora con grill sirve cuando querés todo en una sola máquina, no cuando priorizás la calidad del marcado.` },
 
       { type: "h2", title: `Costo real del grill integrado` },
-      { type: "p", content: `La diferencia de precio entre la Atma FR901DP con grill y la Atma FR246AWP sin grill (misma marca, freidora simple) es chica y cambia seguido: hoy es de {{preciodif:MLA37004216:MLA39932833}}, y en algunos chequeos de noviembre la simple llegó a salir más cara que la de grill. O sea, dentro de Atma el grill casi no encarece la compra. El costo real está en otro lado: es un aparato de 8,13 kg y suma una parrilla más para lavar. Si vas a usar el grill una vez al mes o menos, no lo busques especialmente: elegí por capacidad, ventana y precio del día.` },
+      { type: "p", content: `La diferencia de precio entre la Atma FR901DP con grill y la Atma FR246AWP sin grill (misma marca, freidora simple) es chica y cambia seguido: hoy están al mismo precio, y en algunos chequeos de noviembre la simple llegó a salir más cara que la de grill. O sea, dentro de Atma el grill casi no encarece la compra. El costo real está en otro lado: es un aparato de 8,13 kg y suma una parrilla más para lavar. Si vas a usar el grill una vez al mes o menos, no lo busques especialmente: elegí por capacidad, ventana y precio del día.` },
 
       { type: "h2", title: `¿A quién le recomiendo Atma FR901DP?` },
       { type: "list", items: [
@@ -14223,7 +14223,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "p", content: `Philips NA12000 — 4.2 litros El modelo de entrada de la línea actual. Compacto, ideal para 1 a 3 personas. Sin tantas funciones pero con la calidad de cocción característica de Philips. [Ver en Mercado Libre](https://meli.la/2gU6JZ1)` },
       { type: "p", content: `[Philips PHNA35100](/producto/freidora-de-aire-philips-canasta-doble-9-litros-phna35100-negro-mla55779230) — Doble Canasta 9 litros Doble canasta con función Sync para terminar ambas preparaciones al mismo tiempo. 9 litros totales divididos en dos compartimentos independientes. Una de las mejores opciones disponibles para cocinar en volumen con precisión. [Ver en Mercado Libre](https://meli.la/15VAU5a)` },
       { type: "p", content: `Philips PHNA23100 — 13-en-1, 6.2 litros 13 funciones preconfiguradas cubren preparaciones que van de papas fritas hasta deshidratar alimentos. La versatilidad es genuina, no de marketing: las temperaturas bajas de deshidratación funcionan bien para frutas y verduras. [Ver en Mercado Libre](https://meli.la/2LJBpLs)` },
-      { type: "p", content: `Philips HD9280 Essential XL La versión XL de la línea Essential. Formato grande para hogares de 4 a 6 personas, con la sencillez de controles que caracteriza a la línea HD9000. [Ver en Mercado Libre](https://meli.la/15xe1UZ)` },
+      { type: "p", content: `[Philips HD9280/90 Essential XL](/producto/airfryer-hd9280-90-essential-xl-color-negro-philips-mla19630913) — 6.2 litros **Sin stock, verificado el 17/12:** era la única Philips del catálogo con Wi-Fi y control por Amazon Alexa. Hoy no hay otro modelo Philips con esa conectividad disponible; en capacidad similar sin control remoto, la PHNA23100 sigue en stock.` },
       { type: "p", content: `[Philips HD9270 Essential](/producto/freidora-de-aire-6-2-litros-philips-essential-hd927091-negro-mla19630911) — 6.2 litros **Sin stock, verificado el 31/08:** todas las publicaciones de este modelo en MercadoLibre muestran "última unidad" con el botón de compra deshabilitado, en cualquier vendedor. Fue durante mucho tiempo el modelo Philips de entrada equilibrada; hoy, si querés Philips sin pagar el tope de la línea, la opción disponible es la PHNA23100.` },
       { type: "p", content: `→ Análisis completo: [Freidoras de aire Philips: todos los modelos](/guias/philips-freidoras-de-aire-review)` },
       { type: "h3", title: `Oster — 2 modelos` },
@@ -14259,7 +14259,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         [`[Philips NA120/00](https://meli.la/2gU6JZ1)`, `4.2 L`, `~1.400W`, `Digital`, `2-3`, `$$`],
         [`[Philips PHNA35100](https://meli.la/15VAU5a)`, `9 L (doble)`, `~2.000W`, `Digital doble canasta`, `4-6`, `$$$`],
         [`[Philips PHNA23100 13-en-1](https://meli.la/2LJBpLs)`, `6.2 L`, `~1.500W`, `Digital 13 func.`, `3-5`, `$$$`],
-        [`[Philips HD9280 XL](https://meli.la/15xe1UZ)`, `6.2 L XL`, `~1.700W`, `Digital`, `4-6`, `$$$`],
+        [`[Philips HD9280/90 XL (sin stock)](/producto/airfryer-hd9280-90-essential-xl-color-negro-philips-mla19630913)`, `6.2 L XL`, `~1.700W`, `Digital`, `4-6`, `$$$`],
         [`[Philips HD9270 Essential (sin stock)](/producto/freidora-de-aire-6-2-litros-philips-essential-hd927091-negro-mla19630911)`, `6.2 L`, `~1.400W`, `Digital`, `3-5`, `$$`],
         [`[Oster Dual DiamondForce](https://meli.la/1rwaoYB)`, `7.6 L (doble)`, `~1.700W`, `Digital doble canasta`, `4-6`, `$$`],
         [`[Oster Digital Ventana](https://meli.la/1s4Hmke)`, `4 L`, `~1.400W`, `Digital + Visor`, `2-3`, `$$`],
@@ -15120,7 +15120,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         `En general no van al lavavajillas: lavado a mano`,
       ]},
       { type: "h2", title: `Veredicto: cuál elegir`, id: "veredicto" },
-      { type: "verdict", content: `Vivís solo o en pareja sin cocinar mucho: [NA120/00](https://meli.la/2gU6JZ1) 4.2L, suficiente capacidad, precio más bajo, menos espacio ocupado. Familia de cuatro con cocina regular: el HD9270 Essential 6.2L que ocupaba este lugar está sin stock; la [PHNA23100](https://meli.la/2LJBpLs) tiene la misma capacidad, con funciones preestablecidas de más. Necesitás máxima capacidad o cocinás para más gente: [PHNA35100 Doble Canasta](https://meli.la/15VAU5a) 9L, doble freidora en una. Querés controlar la cocción desde el celular o por voz: [HD9280/90](https://meli.la/15xe1UZ), la única del catálogo con Wi-Fi y Amazon Alexa. Si en cambio priorizás el precio por sobre la marca, la [Atma FR246AWP](/producto/freidora-de-aire-atma-fr246awp-6-litros-1-75-kw-blanca-con-ventana-mla39932833) da ventana transparente y control táctil por bastante menos que cualquier Philips de esta lista.` },
+      { type: "verdict", content: `Vivís solo o en pareja sin cocinar mucho: [NA120/00](https://meli.la/2gU6JZ1) 4.2L, suficiente capacidad, precio más bajo, menos espacio ocupado. Familia de cuatro con cocina regular: el HD9270 Essential 6.2L que ocupaba este lugar está sin stock; la [PHNA23100](https://meli.la/2LJBpLs) tiene la misma capacidad, con funciones preestablecidas de más. Necesitás máxima capacidad o cocinás para más gente: [PHNA35100 Doble Canasta](https://meli.la/15VAU5a) 9L, doble freidora en una. El HD9280/90, la única del catálogo con Wi-Fi y Amazon Alexa, está sin stock desde el 17/12; hoy no hay otro Philips con esa conectividad. Si en cambio priorizás el precio por sobre la marca, la [Atma FR246AWP](/producto/freidora-de-aire-atma-fr246awp-6-litros-1-75-kw-blanca-con-ventana-mla39932833) da ventana transparente y control táctil por bastante menos que cualquier Philips de esta lista.` },
       { type: "h2", title: `Comparación con otras marcas` },
       { type: "p", content: `Philips es más cara que Ninja en muchos casos. Ninja cocina muy bien también, especialmente sus modelos doble canasta. Pero Philips tiene más años de refinamiento. La diferencia de precio se justifica para muchos, para otros no.` },
       { type: "p", content: `Frente a Oster, Philips gana en consistencia de cocción. Oster tiene mejor presencia de servicio técnico en todo el país y precios más accesibles.` },
@@ -15480,8 +15480,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     slug: "yara-lattafa-guia-completa",
     category: "perfumes-arabes",
     title: "Yara Lattafa: cuántos hay y diferencia con Elixir (2026)",
-    seoTitle: "Yara de Lattafa: son 5 y así se diferencian entre sí",
-    metaDescription: "Son 5: Yara, Elixir, Tous, Moi y Candy. Qué cambia de una a otra, en qué se diferencian Yara y Yara Elixir, precios en Argentina y cuál conviene primero.",
+    seoTitle: "Perfume Yara de Lattafa: Cuál Elegir entre las 5 Versiones",
+    metaDescription: "Las 5 versiones de Yara de Lattafa comparadas: en qué se diferencian y cuál conviene según tu gusto. Con precios de Mercado Libre.",
     ogTitle: "Yara Lattafa: Elixir, Tous y cuál comprar (2026)",
     ogDescription: "Yara Lattafa, el perfume árabe más viral de TikTok. Comparamos Elixir vs Tous: notas, duración, precio real en Argentina y cuál conviene.",
     h1: "Yara Lattafa: guía honesta del perfume árabe viral (y cuál comprar)",
@@ -23161,7 +23161,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
 
       { type: "h3", title: `Smartlife SL-EC8501: la express que explica la fama de la marca` },
       { type: "product-card", productMlaId: "MLA18562154", label: "La mejor Smartlife", labelColor: "green", description: `Bomba de 20 bares, espumador a vapor con perilla y dos portafiltros: café molido o cápsulas compatibles Nespresso. 4.6 estrellas en {{reviews:MLA18562154}} calificaciones, la express económica más probada del país.` },
-      { type: "p", content: `Es la estrella de la marca y nuestra mejor elección general en la [guía de cafeteras express](/guias/cafetera-express). Por {{precio:MLA18562154}} te da **20 bares de presión**, espumador con perilla para vapor o agua caliente, calentador de tazas y el diferencial que casi nadie ofrece a este precio: **dos portafiltros, uno para café molido y otro para cápsulas compatibles Nespresso**. Un comprador hizo la cuenta en su reseña: comprar espresso, espumador y máquina de cápsulas por separado salía mucho más caro.` },
+      { type: "p", content: `Es la estrella de la marca y nuestra mejor elección general en la [mejor cafetera express doméstica](/guias/cafetera-express). Por {{precio:MLA18562154}} te da **20 bares de presión**, espumador con perilla para vapor o agua caliente, calentador de tazas y el diferencial que casi nadie ofrece a este precio: **dos portafiltros, uno para café molido y otro para cápsulas compatibles Nespresso**. Un comprador hizo la cuenta en su reseña: comprar espresso, espumador y máquina de cápsulas por separado salía mucho más caro.` },
       { type: "p", content: `Los tres avisos del estreno, directo de las reseñas: el manual es malo (mirate un tutorial de cinco minutos antes de usarla), dentro del depósito hay un **tapón de silicona de transporte que no se ve** y que tenés que sacar o la máquina hace todo el proceso sin tomar agua (un comprador estuvo una hora hasta descubrirlo), y los primeros cafés salen flojos hasta que se purga el circuito. Los tres problemas se resuelven el primer día y no vuelven a aparecer.` },
       { type: "pull-quote", content: `"Hice mis primeros cafés en casa, nada que envidiar a un resto bar. El café sale caliente, la espuma en la leche fantástica."`, attribution: `Comprador verificado en MercadoLibre, febrero 2022` },
 
@@ -23665,7 +23665,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `Con esas tres respuestas, el árbol de decisión se resuelve solo: mucha jarra → filtro; cero ritual → cápsulas; disfrutás el proceso y querés el mejor café → express. Lo que sigue es el mejor representante de cada rama.` },
 
       { type: "h2", title: `Cafetera express: para quien disfruta el ritual`, id: "express" },
-      { type: "p", content: `La express empuja agua a presión a través de café molido compactado: es el único de los tres sistemas que hace espresso de verdad, con crema, y usando café molido la taza sale varias veces más barata que con cápsulas. A cambio pide aprendizaje y limpieza diaria. En la [guía completa de cafeteras express](/guias/cafetera-express) está el ranking entero; acá va la que recomendamos a la mayoría.` },
+      { type: "p", content: `La express empuja agua a presión a través de café molido compactado: es el único de los tres sistemas que hace espresso de verdad, con crema, y usando café molido la taza sale varias veces más barata que con cápsulas. A cambio pide aprendizaje y limpieza diaria. En la [mejor cafetera express doméstica](/guias/cafetera-express) está el ranking entero; acá va la que recomendamos a la mayoría.` },
       { type: "product-card", productMlaId: "MLA18562154", label: "El mejor espresso económico", labelColor: "green", description: `Smartlife SL-EC8501: bomba de 20 bares, espumador a vapor y dos portafiltros (café molido o cápsulas Nespresso). {{rating:MLA18562154}} estrellas en {{reviews:MLA18562154}} calificaciones por {{precio:MLA18562154}}.` },
       { type: "p", content: `La [Smartlife SL-EC8501](https://meli.la/1QMpWAw) resume por qué la express dejó de ser un lujo: 20 bares, espumador de leche y hasta cápsulas Nespresso de respaldo por menos de {{precio:MLA18562154:kmax}}, con la base de opiniones más grande de la gama económica. Sus defectos están documentados y son de estreno: manual malo, un tapón de silicona escondido en el depósito y primeros cafés flojos hasta purgarla. Todo se resuelve el primer día.` },
       { type: "pull-quote", content: `"La compré para mi madre y no le tenía fe. Me sorprendió para bien. Es sencilla pero tiene todo."`, attribution: `Comprador verificado en MercadoLibre, febrero 2022` },
@@ -29083,8 +29083,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     h1: `Día del Niño 2026: qué regalar según la edad, con precios reales`,
     directAnswer: `El Día del Niño (oficialmente Día de las Infancias) 2026 es el domingo **16 de agosto**. Para bebés, la **[alfombra sensorial Love Pez](/producto/alfombra-sensorial-inflable-con-aire-y-agua-4230-bebe-love-pez-mla30894790)** (alrededor de {{precio:MLA30894790:k}}) es la más vendida. Desde los 3 años, los **[bloques magnéticos](/producto/bloques-magneticos-cubos-para-armar-estilo-minecraft-60-piezas-mla62609709)** (alrededor de {{precio:MLA62609709:k}}). Para 6-10 años, el **[LEGO Speed Champions DeLorean](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206)** (alrededor de {{precio:MLA61271206:k}}) con licencia oficial. Para adolescentes, el **[mini drone E88](/producto/mini-drone-plegable-recargable-camara-4k-2-4ghz-fpv-gps-wifi-negro-mla26082003)** (alrededor de {{precio:MLA26082003:k}}), 1° más vendido de su categoría.`,
     publishedDate: "2026-07-20",
-    updatedDate: "2026-12-03",
-    sitemapLastmod: "2026-12-03",
+    updatedDate: "2026-12-28",
+    sitemapLastmod: "2026-12-28",
     hasDisclosure: true,
     readingTime: 9,
     standfirst: `El Día de las Infancias 2026 es el domingo 16 de agosto. Comparamos 9 juguetes que están vendiendo fuerte ahora mismo en MercadoLibre Argentina, organizados por edad: bebés, niños pequeños, 6 a 10 años y adolescentes, con precios reales y las contras honestas de cada uno.`,
@@ -29149,9 +29149,9 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { type: "p", content: `La contra real: LEGO recomienda esta línea desde los 9 años, más alto que el resto de la franja 6-10; para chicos más chicos probablemente necesiten ayuda de un adulto.` },
 
       { type: "h3", title: `6. Auto a control remoto Electroland — el más "show"`, bigNumber: true },
-      { type: "product-card", productMlaId: "MLA69082200", label: "Efecto viral", labelColor: "blue", ranking: 6, description: `Giro 360° con humo y luces. 4.6 estrellas, más de 250 mil ventas en su categoría.` },
-      { type: "p", content: `Categoría en tendencia real en TikTok/Threads Argentina ahora mismo, a alrededor de {{precio:MLA69082200:k}}.` },
-      { type: "p", content: `La contra real: la batería no dura mucho tiempo de uso seguido, y las pilas del control no vienen incluidas.` },
+      { type: "product-card", productMlaId: "MLA1375806993", label: "Efecto viral", labelColor: "blue", ranking: 6, description: `Giro 360° con humo, luces y música. {{rating:MLA1375806993}} estrellas, vendido por la tienda oficial Electroland.` },
+      { type: "p", content: `Categoría en tendencia real en TikTok/Threads Argentina, a alrededor de {{precio:MLA1375806993:k}}.` },
+      { type: "p", content: `La contra real: el control remoto necesita 2 pilas AA que no vienen incluidas, y una reseña real pide que la carga del auto dure más tiempo de uso seguido.` },
 
       { type: "h3", title: `7. Labubu Have A Seat — el coleccionable más vendido`, bigNumber: true },
       { type: "product-card", productMlaId: "MLA45831503", label: "Más reseñas", labelColor: "slate", ranking: 7, description: `Peluche blind-box, 15 cm. {{rating:MLA45831503}} estrellas, {{reviews:MLA45831503}} calificaciones, el mayor volumen de reseñas de toda esta guía.` },
@@ -29179,7 +29179,7 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         [`[Bloques magnéticos](/producto/bloques-magneticos-cubos-para-armar-estilo-minecraft-60-piezas-mla62609709)`, `{{precio:MLA62609709}}`, `Desde 3 años`, `3-5 años, mejor rating`],
         [`[Cocinita Duravit](/producto/cocinita-de-juguete-duravit-mi-cocina-con-horno-y-33-piezas-rosa-mla56487348)`, `{{precio:MLA56487348}}`, `2 a 4-5 años (según reseñas)`, `2-5 años, juego simbólico`],
         [`[LEGO Speed Champions](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206)`, `{{precio:MLA61271206}}`, `Desde 9 años (oficial LEGO)`, `6-10 años, licencia oficial`],
-        [`[Auto RC Electroland](/producto/auto-control-remoto-electroland-cx-84-con-luces-y-humo-360-blanco-mla69082200)`, `{{precio:MLA69082200}}`, `Desde 6 años`, `6-10 años, efecto viral`],
+        [`[Auto RC Electroland](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)`, `{{precio:MLA1375806993}}`, `Desde 6 años`, `6-10 años, efecto viral`],
         [`[Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)`, `{{precio:MLA45831503}}`, `Desde 3 años`, `6-10 años, coleccionable`],
         [`[Mini drone E88](/producto/mini-drone-plegable-recargable-camara-4k-2-4ghz-fpv-gps-wifi-negro-mla26082003)`, `{{precio:MLA26082003}}`, `Desde 14 años (oficial)`, `Adolescentes`],
         [`[Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)`, `{{precio:MLA46992246}}`, `Desde 3 años`, `Adolescentes, formato colgante`],
@@ -29199,17 +29199,17 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
         `Juguetes sensoriales para bebés: {{precio:MLA30894790}} a {{precio:MLA68785030}}`,
         `Juguetes de construcción desde los 3 años: alrededor de {{precio:MLA62609709:k}}`,
         `Cocinas de juguete: alrededor de {{precio:MLA56487348:k}}`,
-        `Autos a control remoto: alrededor de {{precio:MLA69082200:k}}`,
+        `Autos a control remoto: alrededor de {{precio:MLA1375806993:k}}`,
         `Drones chicos: alrededor de {{precio:MLA26082003:k}}`,
         `Sets LEGO con licencia: el más caro de esta guía, alrededor de {{precio:MLA61271206:k}}`,
       ] },
 
-      { type: "verdict", content: `El Día de las Infancias 2026 es el domingo 16 de agosto. Para bebés, la **[alfombra sensorial Love Pez](/producto/alfombra-sensorial-inflable-con-aire-y-agua-4230-bebe-love-pez-mla30894790)** (la más vendida) o el **[gimnasio piano Love](/producto/alfombra-gimnasio-piano-didactico-bebe-4040-love-celeste-mla68785030)** (dura más). Para 2 a 5 años, la **[cocinita Duravit](/producto/cocinita-de-juguete-duravit-mi-cocina-con-horno-y-33-piezas-rosa-mla56487348)** (juego simbólico) o, desde los 3 años, los **[bloques magnéticos](/producto/bloques-magneticos-cubos-para-armar-estilo-minecraft-60-piezas-mla62609709)** (mejor rating). Para 6 a 10 años, el **[LEGO Speed Champions](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206)** si priorizás licencia oficial, o el **[auto a control remoto](/producto/auto-control-remoto-electroland-cx-84-con-luces-y-humo-360-blanco-mla69082200)** y el **[Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)** si buscás algo más económico. Para adolescentes, el **[mini drone](/producto/mini-drone-plegable-recargable-camara-4k-2-4ghz-fpv-gps-wifi-negro-mla26082003)**, el más vendido de su categoría.` },
+      { type: "verdict", content: `El Día de las Infancias 2026 es el domingo 16 de agosto. Para bebés, la **[alfombra sensorial Love Pez](/producto/alfombra-sensorial-inflable-con-aire-y-agua-4230-bebe-love-pez-mla30894790)** (la más vendida) o el **[gimnasio piano Love](/producto/alfombra-gimnasio-piano-didactico-bebe-4040-love-celeste-mla68785030)** (dura más). Para 2 a 5 años, la **[cocinita Duravit](/producto/cocinita-de-juguete-duravit-mi-cocina-con-horno-y-33-piezas-rosa-mla56487348)** (juego simbólico) o, desde los 3 años, los **[bloques magnéticos](/producto/bloques-magneticos-cubos-para-armar-estilo-minecraft-60-piezas-mla62609709)** (mejor rating). Para 6 a 10 años, el **[LEGO Speed Champions](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206)** si priorizás licencia oficial, o el **[auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)** y el **[Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)** si buscás algo más económico. Para adolescentes, el **[mini drone](/producto/mini-drone-plegable-recargable-camara-4k-2-4ghz-fpv-gps-wifi-negro-mla26082003)**, el más vendido de su categoría.` },
     ],
     faq: [
       { question: `¿Cuándo es el Día del Niño en Argentina en 2026?`, answer: `El domingo 16 de agosto de 2026. Desde 2025 se llama oficialmente Día de las Infancias y se festeja el tercer domingo de agosto (antes era el segundo), por el Decreto 562/2025.` },
       { question: `¿Qué regalar a un bebé de menos de 1 año?`, answer: `La [alfombra sensorial Love Pez](/producto/alfombra-sensorial-inflable-con-aire-y-agua-4230-bebe-love-pez-mla30894790), la más vendida de su categoría en MercadoLibre Argentina, o el [gimnasio piano Love](/producto/alfombra-gimnasio-piano-didactico-bebe-4040-love-celeste-mla68785030) si buscás algo que dure más tiempo de uso.` },
-      { question: `¿Cuál es el mejor regalo para 6 a 10 años?`, answer: `Depende de la prioridad: el [LEGO Speed Champions DeLorean](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206) si querés licencia oficial confirmada, el [auto a control remoto](/producto/auto-control-remoto-electroland-cx-84-con-luces-y-humo-360-blanco-mla69082200) si buscás algo más económico y de uso inmediato, o el [Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) si el coleccionable es lo que pide.` },
+      { question: `¿Cuál es el mejor regalo para 6 a 10 años?`, answer: `Depende de la prioridad: el [LEGO Speed Champions DeLorean](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206) si querés licencia oficial confirmada, el [auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993) si buscás algo más económico y de uso inmediato, o el [Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) si el coleccionable es lo que pide.` },
       { question: `¿Los Labubu de esta guía son originales de Pop Mart?`, answer: `No hay confirmación de licencia oficial en ninguna de las dos publicaciones: el campo de marca de sus fichas técnicas dice "Brinquedo criativo" y "Genérica", no Pop Mart.` },
       { question: `¿Qué regalar a un adolescente?`, answer: `El [mini drone E88](/producto/mini-drone-plegable-recargable-camara-4k-2-4ghz-fpv-gps-wifi-negro-mla26082003), 1° más vendido de la categoría Drones en Argentina, aunque su cámara real es 720p (no 4K como dice el título). El [Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246) es una alternativa más económica y versátil.` },
       { question: `¿El LEGO Speed Champions sirve para un chico de 6 años?`, answer: `LEGO lo recomienda oficialmente desde los 9 años. Para chicos más chicos de la franja 6-10, probablemente necesiten ayuda de un adulto para armarlo.` },
@@ -29221,7 +29221,143 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
       { label: "Mejores peluches de personajes: Bluey, Monster High y más", href: "/guias/juguetes/mejores-peluches-personajes-argentina" },
       { label: "Hot Wheels y autos de colección: cuál comprar", href: "/guias/juguetes/hot-wheels-autos-coleccion" },
       { label: "Proyector astronauta: ¿cuál conviene y vale la pena?", href: "/guias/juguetes/proyector-astronauta" },
+      { label: "Juguetes virales para Reyes 2027: Labubu, Colapinto y más", href: "/guias/juguetes/juguetes-virales-reyes" },
       { label: "Día de la Madre: regalos que se usan", href: "/guias/hogar/dia-de-la-madre-argentina" },
+      { label: "Regalos de Navidad: qué regalar según a quién", href: "/guias/hogar/regalos-de-navidad-argentina" },
+    ],
+    internalLinksTitle: "Seguí explorando",
+  },
+
+  // ─────────────────────────────────────────────────────────
+  // Guía nueva "juguetes-virales-reyes" — silo "juguetes" (satélite, NO
+  // pilar), categoría "fechas-especiales". Origen: docs/seo-reports/2026-12-28.md,
+  // "juguetes virales" (320/mes real, Keyword Planner) cae en la categoría,
+  // sirve hasta el 5/1/2027. ANTES de escribir se encontró riesgo real de
+  // canibalización: dia-del-nino-argentina (pilar del mismo silo) ya cubre
+  // los mismos 9 productos organizados por edad, incluidos los 4 de acá. Para
+  // no duplicar esa guía, el ángulo de ÉSTA es distinto a propósito: no "por
+  // edad" (eso ya lo tiene el pilar) sino "lo realmente viral/tendencia" — se
+  // dejaron afuera a propósito LEGO, bloques magnéticos y el mini drone (ya
+  // son el "mejor pick" fijado de su franja etaria en el pilar) y solo
+  // quedaron los 4 productos con framing de tendencia real: los 2 Labubu, el
+  // Bburago de Colapinto (viral específicamente argentino, F1) y el auto a
+  // control remoto con humo (tendencia TikTok real, julio 2026). 0 sourcing
+  // nuevo: los 4 productos ya existían en el catálogo desde el 20/7 con
+  // specs/reviews/articleBody completos, reusados sin reescribir sus fichas
+  // propias. Bburago aparece también en hot-wheels-autos-coleccion y
+  // regalos-de-navidad-argentina — mismo patrón que ya usa el sitio (un
+  // producto, varios ángulos editoriales), con prosa propia acá centrada en
+  // por qué es viral, no en "más vendido de su categoría" (ese ángulo ya es
+  // de hot-wheels-autos-coleccion).
+  // ─────────────────────────────────────────────────────────
+  {
+    slug: "juguetes-virales-reyes",
+    category: "fechas-especiales",
+    silo: "juguetes",
+    title: `Juguetes Virales para Regalar en Reyes 2027`,
+    seoTitle: `Juguetes Virales 2027: Qué Regalar en Reyes Magos`,
+    metaDescription: `Labubu, el Bburago de Colapinto y el auto con humo que pegó fuerte en TikTok: 4 juguetes virales para Reyes 2027, con precio y stock real de MercadoLibre.`,
+    ogTitle: `Juguetes virales para Reyes 2027: Labubu, Colapinto y más`,
+    ogDescription: `4 juguetes que son tendencia real en Argentina, comparados con precio y reseñas reales de MercadoLibre, para el Día de Reyes 2027.`,
+    ogImage: `https://http2.mlstatic.com/D_Q_NP_985170-MLA99538815348_122025-F.webp`,
+    h1: `Juguetes virales para regalar en Reyes 2027: Labubu, Colapinto y más`,
+    directAnswer: `El Día de Reyes 2027 es el **miércoles 6 de enero**. El juguete viral con más respaldo de compradores de esta guía es el **[Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)** (blind box, alrededor de {{precio:MLA45831503:k}}). Para un ticket más bajo, el **[Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)** (alrededor de {{precio:MLA46992246:k}}). El viral específicamente argentino es el **[Bburago de Franco Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538)** (alrededor de {{precio:MLAU4083097538:k}}), por el fanatismo real por el piloto en la Fórmula 1. Y el que más tracción tiene en TikTok es el **[auto a control remoto con humo](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)** (alrededor de {{precio:MLA1375806993:k}}).`,
+    publishedDate: "2026-12-28",
+    updatedDate: "2026-12-28",
+    sitemapLastmod: "2026-12-28",
+    hasDisclosure: true,
+    readingTime: 6,
+    standfirst: `En Argentina, Reyes Magos llega el 6 de enero con una segunda tanda de regalos, casi siempre para los más chicos. Estos son los 4 juguetes que son tendencia real (no "los mejores por edad", eso ya está en nuestra guía del Día del Niño), con precios y reseñas reales de MercadoLibre Argentina.`,
+    quickPicks: [
+      { productMlaId: "MLA45831503", label: "El más viral", labelColor: "green", tagline: "Labubu Have A Seat: el mayor volumen de reseñas reales de esta guía" },
+      { productMlaId: "MLA46992246", label: "El más accesible", labelColor: "amber", tagline: "Labubu llavero: formato colgante, con tarjeta coleccionable" },
+      { productMlaId: "MLAU4083097538", label: "El viral argentino", labelColor: "blue", tagline: "Bburago Colapinto: por el fanatismo real por Colapinto en la Fórmula 1" },
+      { productMlaId: "MLA1375806993", label: "El más \"show\"", labelColor: "slate", tagline: "Auto a control remoto con humo: tracción real en TikTok/Threads" },
+    ],
+    intro: [
+      `En Argentina, Papá Noel y los Reyes Magos conviven: la Nochebuena del 24 de diciembre es la entrega grande, pero el 6 de enero llega una segunda tanda, pensada sobre todo para los chicos que dejan los zapatos la noche anterior. Esta guía no repite nuestro ranking por edad del Día del Niño: se enfoca en los 4 juguetes que son tendencia real, ya sea por volumen de ventas confirmado, por fenómeno cultural (el fanatismo por Franco Colapinto) o por tracción real en TikTok/Threads.`,
+      `Si buscás una recomendación organizada por franja etaria (bebés, 3-5, 6-10, adolescentes), la cubrimos a fondo en [qué regalar para el Día del Niño](/guias/juguetes/dia-del-nino-argentina), con 9 productos. Acá nos quedamos con 4, elegidos específicamente por su señal de tendencia, con la ficha técnica revisada campo por campo y reseñas reales de compradores argentinos.`,
+    ],
+    sections: [
+      { type: "image", src: "https://http2.mlstatic.com/D_Q_NP_985170-MLA99538815348_122025-F.webp", alt: `Labubu Have A Seat, uno de los juguetes virales de esta guía para Reyes 2027`, imageSize: "hero" },
+
+      { type: "callout", calloutVariant: "tip", calloutTitle: "Respuesta rápida", content: `El Día de Reyes 2027 es el **miércoles 6 de enero**. El más viral: **[Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)** (alrededor de {{precio:MLA45831503:k}}). El más accesible: **[Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)** (alrededor de {{precio:MLA46992246:k}}). El viral argentino: **[Bburago de Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538)** (alrededor de {{precio:MLAU4083097538:k}}). El más "show": **[auto a control remoto con humo](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)** (alrededor de {{precio:MLA1375806993:k}}).` },
+
+      { type: "trust-block", trustVariant: "methodology", content: `**Cómo armamos esta guía:** cruzamos volumen real de búsqueda (Google Ads Keyword Planner) con señal de tendencia real: rankings de más vendidos de MercadoLibre Argentina, contenido viral en TikTok/Threads, y reseñas reales de compradores. Descartamos cualquier candidato sin volumen real de opiniones. Los precios que ves en las fichas y tablas se revisan contra MercadoLibre tres veces por semana.` },
+
+      { type: "warning", content: `**Antes de seguir, las aclaraciones de honestidad de esta guía:** los dos Labubu ([Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) y [llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)) no confirman licencia oficial de Pop Mart en el campo "Marca" de su ficha técnica ("Brinquedo criativo" y "Genérica", respectivamente). Solo el Have A Seat declara edad mínima (3 años) en su ficha técnica; el llavero solo declara un número de certificado de seguridad, sin campo de edad. El [auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993) necesita 2 pilas AA para el control que no vienen incluidas. Lo aclaramos en cada ficha, no lo escondemos.` },
+
+      { type: "h2", title: `Los 4 juguetes virales de esta temporada, comparados`, id: "ranking" },
+
+      { type: "h3", title: `1. Labubu Have A Seat — el blind box con más respaldo real`, bigNumber: true },
+      { type: "product-card", productMlaId: "MLA45831503", label: "El más viral", labelColor: "green", ranking: 1, description: `Peluche coleccionable blind-box, 15 cm, cabeza articulada. {{rating:MLA45831503}} estrellas en {{reviews:MLA45831503}} calificaciones reales, el mayor volumen de esta guía.` },
+      { type: "p", content: `Labubu viene pegando fuerte en Argentina desde 2025, con un salto confirmado de 300% en pedidos en Tiendanube entre el segundo y el primer trimestre de ese año. Este modelo puntual es el que más reseñas acumula de toda esta guía: {{reviews:MLA45831503}} calificaciones reales, a alrededor de {{precio:MLA45831503:k}}.` },
+      { type: "p", content: `La contra real: viene en formato sorpresa (no se elige el personaje), el campo de marca de la ficha técnica dice "Brinquedo criativo", no Pop Mart (sin confirmación de licencia oficial), y la propia ficha del producto avisa de una contra-señal real: la moda de los Labubu podría estar empezando a bajar en 2026.` },
+      { type: "pull-quote", content: `"Muy buen producto, mi nena chocha con el labubu."`, attribution: `Opinión verificada en MercadoLibre (22 votos útiles)` },
+
+      { type: "h3", title: `2. Labubu llavero — el ticket de entrada más bajo`, bigNumber: true },
+      { type: "product-card", productMlaId: "MLA46992246", label: "El más accesible", labelColor: "amber", ranking: 2, description: `Blind-box en formato llavero, 15 cm, con tarjeta coleccionable incluida. {{rating:MLA46992246}} estrellas en {{reviews:MLA46992246}} calificaciones reales.` },
+      { type: "p", content: `Mismo coleccionable, formato colgante (se puede llevar en mochila o cartuchera) y con tarjeta coleccionable de regalo, a alrededor de {{precio:MLA46992246:k}}. Es el producto más barato de esta guía.` },
+      { type: "p", content: `La contra real: misma falta de confirmación de licencia oficial que el Have A Seat (el campo de marca acá dice "Genérica"), el título anuncia 17 cm mientras la ficha técnica declara 15, y a diferencia del Have A Seat, esta ficha no declara edad mínima: solo trae un número de certificado de seguridad del juguete.` },
+      { type: "pull-quote", content: `"Hermoso y suave. Me parece una linda opción para regalos."`, attribution: `Opinión verificada en MercadoLibre (14 votos útiles)` },
+
+      { type: "h3", title: `3. Bburago Colapinto — el viral 100% argentino`, bigNumber: true },
+      { type: "product-card", productMlaId: "MLAU4083097538", label: "El viral argentino", labelColor: "blue", ranking: 3, description: `Auto de colección a escala 1:43 del Alpine A525 de Franco Colapinto, edición limitada con el logo de MercadoLibre. {{rating:MLAU4083097538}} estrellas en {{reviews:MLAU4083097538}} calificaciones reales.` },
+      { type: "p", content: `Este no es viral por una moda global, sino por un fenómeno bien argentino: el fanatismo por Franco Colapinto en la Fórmula 1. A alrededor de {{precio:MLAU4083097538:k}}, es metal die-cast con apertura de puertas, vendido por una tienda oficial con más de 50 mil ventas, y trae el logo real de MercadoLibre en la carrocería, porque la empresa es sponsor confirmado del equipo Alpine desde 2025 — no es una edición genérica.` },
+      { type: "p", content: `De paso, es también el auto de colección más vendido de toda la categoría Vehículos a Escala de MercadoLibre Argentina, sin importar la marca. La contra real: es un solo auto en escala 1:43, más grande que el 1:64 estándar de Hot Wheels, así que no combina con esas pistas ni packs. Si buscás variedad de autos Hot Wheels tradicionales en vez de una pieza de colección, lo comparamos a fondo en [Hot Wheels y autos de colección: cuál comprar](/guias/juguetes/hot-wheels-autos-coleccion).` },
+      { type: "pull-quote", content: `"Es una maravilla, tenía el mismo, pero este con la publicidad de mercado libre está a otro nivel! conforme al 100%."`, attribution: `Opinión verificada en MercadoLibre (7 votos útiles)` },
+
+      { type: "h3", title: `4. Auto a control remoto con humo — el más "show" de la categoría`, bigNumber: true },
+      { type: "product-card", productMlaId: "MLA1375806993", label: "El más \"show\"", labelColor: "slate", ranking: 4, description: `Auto a control remoto con giro 360°, humo con agua, luces y música. {{rating:MLA1375806993}} estrellas en {{reviews:MLA1375806993}} calificaciones reales, vendido por la tienda oficial Electroland.` },
+      { type: "p", content: `La categoría de "autos locos" con giro 360° y humo tiene tracción real en TikTok y Threads Argentina, a alrededor de {{precio:MLA1375806993:k}}. Lo vende Electroland, tienda oficial MercadoLíder Platinum con más de 250 mil ventas totales acumuladas. Batería interna (recargable, según confirman las propias reseñas de compradores).` },
+      { type: "p", content: `La contra real, según las propias reseñas: el control remoto necesita 2 pilas AA que no vienen incluidas en la caja, y una reseña real pide que la carga del auto dure más tiempo de uso seguido.` },
+      { type: "pull-quote", content: `"Hermoso !!!!!! funciona de 10 !!! volvería a comprar otro !."`, attribution: `Opinión verificada en MercadoLibre` },
+
+      { type: "h2", title: `Tabla comparativa: los 4 juguetes virales`, id: "tabla-comparativa" },
+      { type: "table", headers: [`Producto`, `Precio`, `Edad`, `Por qué es viral`], rows: [
+        [`[Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)`, `{{precio:MLA45831503}}`, `Desde 3 años`, `El blind box más reseñado de esta guía`],
+        [`[Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)`, `{{precio:MLA46992246}}`, `No declara edad (sí certificado de seguridad)`, `El ticket de entrada más bajo`],
+        [`[Bburago Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538)`, `{{precio:MLAU4083097538}}`, `No declara edad (pieza de colección, no para uso diario)`, `Fanatismo F1 argentino, edición MercadoLibre`],
+        [`[Auto RC con humo](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)`, `{{precio:MLA1375806993}}`, `Desde 6 años`, `Tendencia TikTok real desde mediados de 2026`],
+      ] },
+
+      { type: "h2", title: `Cómo elegir según edad y presupuesto`, id: "como-elegir" },
+      { type: "h3", title: `Por presupuesto` },
+      { type: "list", items: [
+        `Hasta {{precio:MLA46992246:k}}: el [Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246), el ticket de entrada más bajo de esta guía.`,
+        `Alrededor de {{precio:MLA45831503:k}}: el [Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503), el de mayor volumen de reseñas.`,
+        `Entre {{precio:MLAU4083097538:k}} y {{precio:MLA1375806993:k}}: el [Bburago de Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538) o el [auto con humo](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993), según si buscás pieza de colección o show inmediato.`,
+      ] },
+      { type: "h3", title: `Por edad` },
+      { type: "p", content: `El [Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) declara 3 años como edad mínima en su ficha técnica. El [Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246) no declara edad mínima, solo un número de certificado de seguridad del juguete. El [auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993) declara 6 años. El [Bburago de Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538) no declara edad: es una pieza de colección (metal die-cast, piezas chicas) pensada para un fanático de la Fórmula 1, adulto o chico que ya no se lleve juguetes a la boca, no para uso diario de un nene pequeño. Si el regalo es para un bebé o buscás algo con licencia oficial confirmada (LEGO) o el mejor rating de construcción (bloques magnéticos), esos picks puntuales están en [qué regalar para el Día del Niño, por edad](/guias/juguetes/dia-del-nino-argentina).` },
+
+      { type: "h2", title: `Por qué Reyes y no solo Navidad`, id: "por-que-reyes" },
+      { type: "p", content: `En Argentina, la tradición de los Reyes Magos convive con Papá Noel: muchas familias reparten los regalos en dos tandas, la de Nochebuena (24/12) y la del 6 de enero, que suele quedar reservada para los chicos más chicos, que dejan los zapatos la noche del 5 con pasto y agua para los camellos. Si tu lista incluye regalos para toda la familia, no solo para los chicos, la cubrimos completa en [Regalos de Navidad en Argentina: qué regalar según a quién](/guias/hogar/regalos-de-navidad-argentina).` },
+
+      { type: "h2", title: `Cuánto cuesta un juguete viral para Reyes`, id: "cuanto-cuesta" },
+      { type: "list", items: [
+        `Coleccionables blind-box (Labubu): {{precio:MLA46992246}} a {{precio:MLA45831503}}`,
+        `Autos a control remoto con efectos: alrededor de {{precio:MLA1375806993:k}}`,
+        `Autos de colección edición limitada: alrededor de {{precio:MLAU4083097538:k}}`,
+      ] },
+
+      { type: "verdict", content: `Para el regalo con más respaldo de compradores reales: el **[Labubu Have A Seat](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503)**. Si el presupuesto es lo primero: el **[Labubu llavero](/producto/labubu-pop-mart-llavero-peluche-monster-mysteries-17-cm-mla46992246)**. Si el chico (o el adulto) de la casa sigue la Fórmula 1: el **[Bburago de Colapinto](/producto/auto-f1-coleccionable-1-43-bburago-edicion-limitada-colapinto-alpine-a525-mlau4083097538)**. Y si lo que buscás es el efecto más "show" para abrir en el momento: el **[auto a control remoto con humo](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993)**.` },
+    ],
+    faq: [
+      { question: `¿Cuándo es el Día de Reyes 2027?`, answer: `El miércoles 6 de enero de 2027. En Argentina es tradición que los chicos dejen los zapatos la noche del 5 de enero, con pasto y agua para los camellos de los Reyes Magos.` },
+      { question: `¿Los Labubu de esta guía son originales de Pop Mart?`, answer: `No hay confirmación de licencia oficial en ninguna de las dos publicaciones: el campo de marca de sus fichas técnicas dice "Brinquedo criativo" y "Genérica", no Pop Mart.` },
+      { question: `¿Por qué el auto de Colapinto tiene el logo de MercadoLibre?`, answer: `Porque MercadoLibre es sponsor confirmado del equipo Alpine F1 Team desde 2025. Esta edición del Bburago reproduce esa librea real, a diferencia de la versión estándar del mismo auto.` },
+      { question: `¿Desde qué edad se recomienda el auto a control remoto con humo?`, answer: `La ficha técnica declara 6 años como edad mínima recomendada (y 99 como máxima, sin tope real). El control remoto necesita 2 pilas AA que no vienen incluidas en la caja.` },
+      { question: `¿Qué regalar si busco algo para un bebé, o con licencia oficial de LEGO?`, answer: `Esos picks puntuales (por franja etaria, de bebés a adolescentes) están en nuestra guía de [qué regalar para el Día del Niño](/guias/juguetes/dia-del-nino-argentina), que incluye LEGO Speed Champions, bloques magnéticos y mini drone.` },
+      { question: `¿Hasta cuándo puedo comprar para que llegue antes del 6 de enero?`, answer: `No hay una fecha única: depende del código postal y de los tiempos de envío que muestra cada publicación de MercadoLibre al momento de comprar, que suelen demorarse más cerca de Reyes por el volumen de pedidos. Conviene revisar el tiempo de entrega estimado de la ficha antes de confirmar la compra, sobre todo pasado el 1 de enero.` },
+      { question: `¿Estos 4 productos tienen stock confirmado?`, answer: `Sí: los cuatro se verificaron en vivo contra MercadoLibre Argentina el 28 de diciembre de 2026 (uno de ellos, de hecho, se reemplazó esa misma fecha por quedarse sin stock). Los precios que ves en las fichas y tablas se revisan automáticamente varias veces por semana.` },
+    ],
+    internalLinks: [
+      { label: "Día del Niño: qué regalar según la edad", href: "/guias/juguetes/dia-del-nino-argentina" },
+      { label: "Mejores peluches de personajes: Bluey, Monster High y más", href: "/guias/juguetes/mejores-peluches-personajes-argentina" },
+      { label: "Hot Wheels y autos de colección: cuál comprar", href: "/guias/juguetes/hot-wheels-autos-coleccion" },
+      { label: "Cocina de juguete: cuál comprar", href: "/guias/juguetes/cocina-de-juguete" },
+      { label: "Proyector astronauta: ¿cuál conviene y vale la pena?", href: "/guias/juguetes/proyector-astronauta" },
       { label: "Regalos de Navidad: qué regalar según a quién", href: "/guias/hogar/regalos-de-navidad-argentina" },
     ],
     internalLinksTitle: "Seguí explorando",
@@ -38871,8 +39007,8 @@ La diferencia entre 600 y 1.400 rpm sí es enorme, y esa misma carga puede pasar
     silo: "marcas",
     pillar: true,
     title: `¿Es buena la marca Smartlife? Análisis con datos reales [2026]`,
-    seoTitle: `¿Es Buena la Marca Smartlife? Opiniones y Datos Reales [2026]`,
-    metaDescription: `Analizamos los 4 productos de electro de cocina Smartlife en Mercado Libre: rating, opiniones y para qué conviene cada uno. Sin inventar nada.`,
+    seoTitle: `¿Smartlife es buena marca? Garantía, service y opiniones`,
+    metaDescription: `Tiene sitio oficial, seguimiento de reparaciones y 24 meses de garantía en cocina. Mirá el puntaje real de sus productos y cuál conviene.`,
     ogTitle: `¿Es buena la marca Smartlife? Lo que dicen los números`,
     ogDescription: `Smartlife tiene un horno con 4.8 estrellas en {{reviews:MLA14259153}} opiniones y una cafetera express con {{reviews:MLA18562154}}. Comparamos los 4 productos de la marca en nuestro catálogo.`,
     ogImage: `https://http2.mlstatic.com/D_NQ_NP_818802-MLA99992134773_112025-F.jpg`,

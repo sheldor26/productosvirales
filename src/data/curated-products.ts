@@ -82492,7 +82492,7 @@ Si llega a reponerse stock, era para quien buscaba la opción más completa y te
       { label: "Origen del producto", value: "Sin importación (venta doméstica, sin impuestos de aduana aparte)" },
       { label: "Ranking en MercadoLibre Argentina", value: "4.º en Bloques y Figuras para Armar LEGO (julio 2026)" },
     ],
-    relatedProducts: ["MLA69082200", "MLA45831503", "MLA62609709"],
+    relatedProducts: ["MLA1375806993", "MLA45831503", "MLA62609709"],
     priceUpdated: "2026-12-25",
     priceLastChecked: "2026-12-25",
     priceStatus: "fresh",
@@ -82530,11 +82530,11 @@ Una reseña de Argentina de hace 3 meses confirma la logística: "Que decir? lle
 
 ## Cómo se compara con el resto de esta guía
 
-Frente al [auto a control remoto](/producto/auto-control-remoto-electroland-cx-84-con-luces-y-humo-360-blanco-mla69082200), este LEGO es más caro y requiere más tiempo de armado, pero es licencia oficial confirmada (a diferencia del [Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) de esta guía, que no confirma licencia).
+Frente al [auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993), este LEGO es más caro y requiere más tiempo de armado, pero es licencia oficial confirmada (a diferencia del [Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) de esta guía, que no confirma licencia).
 
 ## Para quién sí y para quién no
 
-Comprá este LEGO si buscás un regalo con licencia oficial confirmada y no te importa que el chico necesite ayuda para armarlo si tiene menos de 9 años. No es para vos si buscás algo de uso inmediato sin armado, o un ticket más bajo: para eso, el [auto a control remoto](/producto/auto-control-remoto-electroland-cx-84-con-luces-y-humo-360-blanco-mla69082200) o el [Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) de esta misma guía.`,
+Comprá este LEGO si buscás un regalo con licencia oficial confirmada y no te importa que el chico necesite ayuda para armarlo si tiene menos de 9 años. No es para vos si buscás algo de uso inmediato sin armado, o un ticket más bajo: para eso, el [auto a control remoto](/producto/auto-con-control-remoto-360-ninos-tira-humo-luces-musica-mla1375806993) o el [Labubu](/producto/labubu-have-a-seat-pop-mart-1-pieza-color-sorpresa-mla45831503) de esta misma guía.`,
     faq: [
       {
         question: "¿Desde qué edad recomienda LEGO este set?",
@@ -82583,6 +82583,13 @@ Comprá este LEGO si buscás un regalo con licencia oficial confirmada y no te i
     },
   },
   {
+    // 2026-12-28: la variante "Color Blanco" quedó SIN STOCK (verificado en vivo,
+    // Chrome de Juan: "Este producto no está disponible. Elegí otra variante.",
+    // sin selector de otra variante en la misma ficha). Reemplazada en
+    // dia-del-nino-argentina y en la guía nueva juguetes-virales-reyes por
+    // MLA1375806993 (mismo Electroland, misma categoría "autos locos 360 con
+    // humo", color verde, en stock confirmado, banner propio "LLEGA ANTES DEL
+    // DÍA DE REYES"). Ver docs/productos-sin-stock.md.
     id: "MLA69082200",
     title: "Auto Control Remoto Electroland CX 84 Con Luces Y Humo 360 Blanco",
     canonicalName: "Auto a Control Remoto Electroland CX 84",
@@ -82604,7 +82611,7 @@ Comprá este LEGO si buscás un regalo con licencia oficial confirmada y no te i
     reviewCount: 154,
     soldQuantity: 10000,
     pastelColor: "var(--pastel-blue)",
-    visibility: "normal",
+    visibility: "deprioritized",
     specs: [
       { label: "Marca", value: "Electroland" },
       { label: "Modelo", value: "CX 84" },
@@ -82618,8 +82625,8 @@ Comprá este LEGO si buscás un regalo con licencia oficial confirmada y no te i
     ],
     relatedProducts: ["MLA61271206", "MLA45831503"],
     priceUpdated: "2026-07-20",
-    priceLastChecked: "2026-12-18",
-    priceStatus: "fresh",
+    priceLastChecked: "2026-12-28",
+    priceStatus: "out_of_stock",
     reviewsSampledAt: "2026-07-20",
     description: "Auto a control remoto Electroland CX 84, giro 360° con humo y luces. Más de 250 mil ventas en su categoría en MercadoLibre Argentina, 300 opiniones reales.",
     seoTitle: "Auto RC Electroland CX 84: giro 360° con humo",
@@ -82695,12 +82702,130 @@ Comprá este auto si buscás el juguete más "show" y de uso inmediato de esta g
         url: "https://www.mercadolibre.com.ar/auto-control-remoto-electroland-cx-84-con-luces-humo-360-color-blanco/p/MLA69082200",
         priceCurrency: "ARS",
         price: "28799",
-        availability: "https://schema.org/InStock",
+        availability: "https://schema.org/OutOfStock",
       },
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.6",
         reviewCount: "300",
+      },
+    },
+  },
+  {
+    // Ficha nueva 2026-12-28: reemplazo del Electroland CX 84 blanco
+    // (MLA69082200, sin stock) para dia-del-nino-argentina y
+    // juguetes-virales-reyes. Mismo Electroland, misma categoría "autos
+    // locos 360 con humo", color verde, tienda oficial, en stock confirmado
+    // en vivo (Chrome de Juan, 2026-12-28).
+    id: "MLA1375806993",
+    title: "Auto Con Control Remoto 360° Niños Tira Humo Luces Música",
+    canonicalName: "Auto a Control Remoto Electroland 360° con Humo",
+    brand: "Electroland",
+    price: 44876,
+    originalPrice: 47740,
+    currency: "ARS",
+    image: "https://http2.mlstatic.com/D_NQ_NP_986204-MLA116824778869_082026-O.webp",
+    images: [
+      "https://http2.mlstatic.com/D_NQ_NP_986204-MLA116824778869_082026-O.webp",
+    ],
+    category: "Juguetes",
+    categorySlug: "juguetes",
+    permalink: "https://articulo.mercadolibre.com.ar/MLA-1375806993-auto-con-control-remoto-360-ninos-tira-humo-luces-musica-_JM",
+    affiliateUrl: "https://meli.la/1Yozxto", // Link meli.la aplicado 2026-12-28.
+    condition: "new",
+    freeShipping: true,
+    rating: 4.8,
+    reviewCount: 11,
+    soldQuantity: 25,
+    pastelColor: "var(--pastel-blue)",
+    visibility: "normal",
+    specs: [
+      { label: "Marca", value: "Electroland" },
+      { label: "Modelo", value: "Auto control RKC04" },
+      { label: "Función especial", value: "Giro 360°, humo con agua, luces, música" },
+      { label: "Batería del vehículo", value: "Interna (recargable, según reseñas reales)" },
+      { label: "Pilas del control", value: "2 pilas AA, no incluidas" },
+      { label: "Edad mínima recomendada", value: "6 años (máxima recomendada: 99 años)" },
+      { label: "Clasificación del vehículo", value: "Auto/Camioneta" },
+      { label: "Vendedor", value: "Electroland, tienda oficial MercadoLíder Platinum, +250 mil ventas totales de la tienda" },
+    ],
+    relatedProducts: ["MLA61271206", "MLA45831503"],
+    priceUpdated: "2026-12-28",
+    priceLastChecked: "2026-12-28",
+    priceStatus: "fresh",
+    reviewsSampledAt: "2026-12-28",
+    description: "Auto a control remoto Electroland con giro 360°, humo, luces y música. Tienda oficial, con {{reviews:MLA1375806993}} calificaciones reales en MercadoLibre Argentina.",
+    seoTitle: "Auto RC Electroland 360°: humo, luces y música",
+    metaDescription: "Auto a control remoto Electroland, giro 360° con humo, luces y música. Tienda oficial, precio y opiniones reales de MercadoLibre Argentina.",
+    verdict: "Sirve si buscás el juguete más \"show\" de esta guía: gira 360°, larga humo con agua, tiene luces y música, de la tienda oficial Electroland (MercadoLíder Platinum). La contra real: el control remoto necesita 2 pilas AA que no vienen incluidas, y la ficha no detalla cuánto dura la carga del auto; una reseña real pide que el control tuviera el mismo sistema recargable que el auto. No es para vos si buscás algo con licencia de marca conocida (LEGO, por ejemplo): para eso, el LEGO Speed Champions de esta misma guía.",
+    pros: [
+      "Función de giro 360° con humo, luces y música, de la categoría que más está pegando en TikTok Argentina en autos de juguete",
+      "Vendido por Electroland, tienda oficial MercadoLíder Platinum con más de 250 mil ventas totales",
+      "{{rating:MLA1375806993}} estrellas en {{reviews:MLA1375806993}} calificaciones reales",
+      "\"Hermoso! funciona de 10! volvería a comprar otro\", según una reseña real de 5 estrellas",
+    ],
+    cons: [
+      "Las pilas del control remoto no vienen incluidas (2 pilas AA)",
+      "Según una reseña real, la carga del auto podría durar más tiempo de uso seguido",
+      "Volumen de reseñas más chico que otros productos de esta guía ({{reviews:MLA1375806993}} calificaciones)",
+    ],
+    articleBody: `## Qué es y para quién
+
+Es un auto a control remoto con giro 360°, humo (con agua), luces y música, de la categoría "autos locos" que viene pegando en TikTok y Threads Argentina. Lo vende Electroland, tienda oficial de MercadoLibre con clasificación MercadoLíder Platinum y más de 250 mil ventas totales acumuladas.
+
+## Cómo funciona
+
+El auto tiene batería interna (recargable, según confirman las propias reseñas de compradores) y el control remoto necesita 2 pilas AA que no vienen incluidas. Edad mínima recomendada: 6 años, sin tope superior declarado en la ficha (99 años).
+
+## La contra real
+
+Una reseña real pide que la carga del auto dure más tiempo de uso seguido, y que el control remoto tuviera el mismo sistema recargable que el auto en vez de pilas sueltas. Es, además, el producto con menos volumen de reseñas de esta guía ({{reviews:MLA1375806993}} calificaciones), aunque todas con puntaje alto.
+
+## Lo que dicen los compradores reales
+
+"Hermoso! funciona de 10! volvería a comprar otro" y "Funciona perfecto" son las reseñas de 5 estrellas más directas. Otra, de 4 estrellas, resume la única objeción real: "me pareció bueno en relación al precio, lo único que se le podría mejorar es que dure más la carga del auto".
+
+## Para quién sí y para quién no
+
+Comprá este auto si buscás el juguete más "show" y de uso inmediato de esta guía, de una tienda oficial con historial real. No es para vos si preferís licencia de marca reconocida: para eso, el [LEGO Speed Champions](/producto/set-de-construccion-lego-speed-champions-back-to-the-future-delorean-357-piezas-mla61271206) de esta misma guía.`,
+    faq: [
+      {
+        question: "¿Trae pilas incluidas?",
+        answer: "El auto tiene batería interna recargable, pero el control remoto necesita 2 pilas AA que no vienen incluidas.",
+      },
+      {
+        question: "¿Desde qué edad se puede usar?",
+        answer: "La ficha técnica declara 6 años como edad mínima recomendada.",
+      },
+      {
+        question: "¿El humo es real o solo un efecto de luces?",
+        answer: "Es humo real, generado con agua que se le carga al auto.",
+      },
+    ],
+    customerReviews: [
+      { rating: 5, country: "Argentina", date: "hace 1 año", text: "Funciona perfecto." },
+      { rating: 4, country: "Argentina", date: "hace 1 año", text: "Muy lindo!." },
+      { rating: 5, country: "Argentina", date: "hace 1 año", text: "Hermoso !!!!!! funciona de 10 !!! volvería a comprar otro !." },
+      { rating: 4, country: "Argentina", date: "hace 1 año", text: "Me pareció bueno en relación al precio, lo único que se le podría mejorar es que dure más la carga del auto, y ya que viene el auto con batería interna, podría venir el control remoto también con el mismo sistema." },
+    ],
+    structuredData: {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: "Auto a Control Remoto Electroland 360° con Humo",
+      image: ["https://http2.mlstatic.com/D_NQ_NP_986204-MLA116824778869_082026-O.webp"],
+      description: "Auto a control remoto Electroland con giro 360°, humo, luces y música.",
+      brand: { "@type": "Brand", name: "Electroland" },
+      offers: {
+        "@type": "Offer",
+        url: "https://articulo.mercadolibre.com.ar/MLA-1375806993-auto-con-control-remoto-360-ninos-tira-humo-luces-musica-_JM",
+        priceCurrency: "ARS",
+        price: "44876",
+        availability: "https://schema.org/InStock",
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.8",
+        reviewCount: "11",
       },
     },
   },
