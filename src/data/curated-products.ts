@@ -34198,15 +34198,21 @@ La garantía es de 2 años, que Philips cubre a través de su red de service ofi
     relatedProducts: ['MLA49747515', 'MLA11145436', 'MLA47275624', 'MLA47183370'],
   },
   {
+    // Sin stock confirmado en vivo el 2026-12-29 ("Este producto no está disponible.
+    // Elegí otra variante."). Reemplazada en la guía pava-electrica por la Unnic
+    // UC-KETTLE03 (MLA47631092). Queda deprioritized; sigue referenciada en otras
+    // 8 guías (pava-electrica-control-temperatura, pava-electrica-precio,
+    // pava-electrica-peabody y comparativas) que no se tocaron en este pase.
     id: 'MLA47275624',
     title: 'Pava Eléctrica Peabody Digital — 40–100°C y Función Mate',
     brand: "Peabody",
     badge: 'viral',
+    visibility: "deprioritized",
     price: 78699,
     priceUpdated: "2026-11-02",
-    priceLastChecked: "2026-11-02",
+    priceLastChecked: "2026-12-29",
     priceVerifiedAt: "2026-11-02",
-    priceStatus: "fresh",
+    priceStatus: "out_of_stock",
     originalPrice: 99999,
     currency: 'ARS',
     image: 'https://http2.mlstatic.com/D_NQ_NP_2X_739806-MLA99584711790_122025-F.webp',
@@ -34360,13 +34366,145 @@ Dos cosas que vale la pena tener en cuenta. El cable mide 0.75 metros — si el 
         url: 'https://meli.la/2cyQgD2',
         priceCurrency: 'ARS',
         price: 78699,
-        availability: 'https://schema.org/InStock',
+        availability: 'https://schema.org/OutOfStock',
         seller: { '@type': 'Organization', name: 'MercadoLibre' },
       },
       aggregateRating: {
         '@type': 'AggregateRating',
         ratingValue: '4.9',
         reviewCount: '1466',
+      },
+    },
+    relatedProducts: ['MLA49747515', 'MLA11145436', 'MLA24601443', 'MLA47183370'],
+  },
+  {
+    id: 'MLA47631092',
+    title: 'Pava Eléctrica Unnic Digital — Temperaturas Preestablecidas y Función Mate',
+    brand: "Unnic",
+    badge: 'bestseller',
+    price: 61999,
+    priceUpdated: "2026-12-29",
+    priceLastChecked: "2026-12-29",
+    priceStatus: "fresh",
+    originalPrice: 84999,
+    currency: 'ARS',
+    image: 'https://http2.mlstatic.com/D_NQ_NP_811707-MLA99483714102_112025-O.webp',
+    images: [
+      'https://http2.mlstatic.com/D_NQ_NP_811707-MLA99483714102_112025-O.webp',
+    ],
+    category: 'Cocina',
+    categorySlug: 'cocina',
+    permalink: 'https://www.mercadolibre.com.ar/pava-electrica-unnic-pantalla-digital-color-tactil-acero-inoxidable-17-l-temperatura-prestablecidas-ideal-para-mate-cafe-te-color-negro/p/MLA47631092',
+    affiliateUrl: 'https://meli.la/2UZB5BW',
+    condition: 'new',
+    freeShipping: true,
+    rating: 4.8,
+    reviewCount: 12927,
+    soldQuantity: 10000,
+    pastelColor: 'var(--pastel-coral)',
+    visibility: "normal",
+    description: 'Pava eléctrica Unnic modelo UC-KETTLE03, pantalla LED táctil con 4 temperaturas preestablecidas (40°C, 80°C para mate, 90°C para café, 100°C para hervir), interior de acero inoxidable, capacidad 1.7L, corte automático, base giratoria 360°, 2200W. "Más Vendido — 1° en Jarras Eléctricas" de MercadoLibre, con {{reviews:MLA47631092}} calificaciones.',
+    pros: [
+      '4.8⭐ con {{reviews:MLA47631092}} calificaciones — la base de opiniones más grande de esta comparativa, por lejos',
+      '"Más Vendido — 1° en Jarras Eléctricas" de todo MercadoLibre Argentina',
+      'Pantalla LED táctil con 4 temperaturas preestablecidas: 40°C, 80°C (mate), 90°C (café), 100°C (hervir)',
+      'Función mate explícita en la ficha técnica, con ícono propio en el panel',
+      'Interior de acero inoxidable',
+      '2.200W de potencia y corte automático',
+      'Vendida por tienda oficial (AJAXGOLD), con +10.000 ventas',
+    ],
+    cons: [
+      'Las temperaturas son 4 presets fijos (40/80/90/100°C), no continuas de a 5° como la Peabody Digital que reemplaza en el ranking',
+      'No hay forma de ver el nivel de agua desde afuera — hay que calcular por sonido o abrir la tapa (queja real repetida en las reseñas)',
+      'La tapa abre con poco ángulo al principio; hay que empujar para que se abra del todo',
+      'El cuerpo exterior es plástico (el interior sí es acero inoxidable)',
+    ],
+    verdict: 'Reemplaza a la Peabody Digital 40-100° en este ranking porque esa quedó sin stock en MercadoLibre. La Unnic no iguala el rango continuo de temperatura de la Peabody, pero compensa con 4 presets claros (incluido uno específico para mate a 80°C) y, sobre todo, con una base de opiniones enorme: {{reviews:MLA47631092}} calificaciones a 4.8⭐, muy por encima de cualquier otra pava de esta comparativa. Es la "Más Vendida" de toda la categoría Jarras Eléctricas en MercadoLibre. El punto flojo real, según varias reseñas: no se ve el agua desde afuera.',
+    seoTitle: 'Pava Unnic UC-KETTLE03 digital: precio y review 2026',
+    metaDescription: 'Review de la pava eléctrica Unnic digital con 4 temperaturas preestablecidas y función mate: precio actualizado, specs reales y contras de compradores.',
+    ogTitle: 'Pava Eléctrica Unnic Digital — 4 Temperaturas Preestablecidas, Función Mate',
+    ogDescription: 'Pantalla LED táctil, 4 temperaturas preestablecidas (incluida mate a 80°C), interior de acero. 4.8⭐ / {{reviews:MLA47631092}} cal., la "Más Vendida" de Jarras Eléctricas en MercadoLibre.',
+    h1: 'Pava eléctrica Unnic digital: 4 temperaturas preestablecidas y función mate',
+    articleBody: `La Peabody Digital 40-100°, que durante meses fue nuestra recomendación para quien se toma el mate en serio, se quedó sin stock en MercadoLibre. La Unnic UC-KETTLE03 ocupa ese lugar en el ranking: no tiene el mismo rango continuo de temperatura, pero tiene algo que ninguna otra pava de esta comparativa tiene: {{reviews:MLA47631092}} calificaciones, la base de opiniones más grande por lejos, con 4.8 estrellas de promedio. Es la "Más Vendida — 1° en Jarras Eléctricas" de todo MercadoLibre Argentina.
+
+## El panel y las 4 temperaturas
+
+A diferencia de la Peabody, que dejaba elegir cualquier grado entre 40 y 100°C de a 5, la Unnic trabaja con 4 botones fijos en su pantalla táctil: 40°C, 80°C (con el ícono del mate), 90°C (ícono de café) y 100°C (ícono de pava hirviendo). No hay ajuste fino entre esos puntos, pero cubre los usos reales: agua tibia para bebés a 40°, mate a 80°, café e infusiones a 90°, y hervir a 100°.
+
+Varios compradores destacan que el modo mate viene calibrado en 80°C de fábrica, pero que se puede elegir otro de los 4 presets (40°, 90° o 100°C) si alguien prefiere otro punto.
+
+## Lo que dicen las reseñas, lo bueno y lo honesto
+
+Con {{reviews:MLA47631092}} calificaciones es, sin comparación, la pava con más respaldo de compradores de esta comparativa. Las reseñas describen un calentamiento rápido, un pitido de aviso que no resulta molesto, y un exterior que "no se calienta un montón" pese a ser plástico (el interior sí es acero inoxidable).
+
+El punto en contra que se repite: no hay forma de ver el nivel de agua desde afuera del cuerpo, así que hay que calcular por sonido o abrir la tapa para chequear. Varios compradores también señalan que la tapa abre con poco ángulo al principio, y que hace falta empujarla un poco más para que se abra del todo (tiene dos posiciones).
+
+## Por qué reemplaza a la Peabody en este ranking
+
+La Peabody Digital tenía mejor rating puntual (4.9 contra 4.8) y rango continuo de temperatura, pero dejó de estar disponible. La Unnic tiene la mayor cantidad de calificaciones de este ranking, por un margen enorme, y sigue vendiéndose activamente con stock confirmado.
+
+## Calificaciones
+
+4.8⭐ sobre {{reviews:MLA47631092}} calificaciones, "Más Vendido — 1° en Jarras Eléctricas" de MercadoLibre Argentina.`,
+    specs: [
+      { label: 'Marca', value: 'Unnic' },
+      { label: 'Modelo', value: 'UC-KETTLE03' },
+      { label: 'Color', value: 'Negro' },
+      { label: 'Potencia', value: '2.200W' },
+      { label: 'Capacidad', value: '1.7L' },
+      { label: 'Material interior', value: 'Acero inoxidable' },
+      { label: 'Material exterior', value: 'Plástico' },
+      { label: 'Control de temperatura', value: 'Digital — 4 presets (40°, 80°, 90°, 100°C)' },
+      { label: 'Panel', value: 'Pantalla LED táctil' },
+      { label: 'Función mate', value: 'Sí (preset a 80°C)' },
+      { label: 'Visor de nivel de agua', value: 'No — no es visible desde afuera' },
+      { label: 'Base giratoria', value: 'Sí — 360°' },
+      { label: 'Corte automático', value: 'Sí' },
+      { label: 'Rating', value: '4.8 ⭐ ({{reviews:MLA47631092}} calificaciones)' },
+    ],
+    faq: [
+      {
+        question: '¿La pava Unnic tiene función mate?',
+        answer:
+          'Sí. Tiene un preset específico a 80°C con su propio ícono en el panel táctil, pensado para no quemar la yerba. Si preferís otra temperatura, podés elegir uno de los otros 3 presets (40°, 90° o 100°C), aunque no hay ajuste fino grado por grado.',
+      },
+      {
+        question: '¿Se puede ver cuánta agua tiene cargada desde afuera?',
+        answer:
+          'No. A diferencia de las pavas de vidrio, el cuerpo es opaco y no hay visor de nivel exterior. Es la queja más repetida en las reseñas de compradores.',
+      },
+      {
+        question: '¿Permite elegir cualquier temperatura grado por grado?',
+        answer:
+          'No. La pava que reemplaza en el ranking (Peabody Digital) sí dejaba elegir cualquier grado entre 40 y 100°C de a 5. La Unnic tiene 4 presets fijos: 40°, 80° (mate), 90° (café) y 100°C (hervir), sin puntos intermedios.',
+      },
+      {
+        question: '¿Por qué es la pava con más reseñas de esta comparativa?',
+        answer:
+          'Es la "Más Vendida — 1° en Jarras Eléctricas" de todo MercadoLibre Argentina, con {{reviews:MLA47631092}} calificaciones acumuladas. Ninguna otra pava de esta comparativa se le acerca en volumen de opiniones.',
+      },
+    ],
+    structuredData: {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: 'Pava Eléctrica Unnic Digital UC-KETTLE03',
+      description:
+        'Pava eléctrica Unnic con pantalla LED táctil, 4 temperaturas preestablecidas (40°, 80° mate, 90° café, 100°C hervir), interior de acero inoxidable, 1.7L, 2200W, base 360°.',
+      brand: { '@type': 'Brand', name: 'Unnic' },
+      model: 'UC-KETTLE03',
+      color: 'Negro',
+      offers: {
+        '@type': 'Offer',
+        url: 'https://meli.la/2UZB5BW',
+        priceCurrency: 'ARS',
+        price: 61999,
+        availability: 'https://schema.org/InStock',
+        seller: { '@type': 'Organization', name: 'MercadoLibre' },
+      },
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: '4.8',
+        reviewCount: '12927',
       },
     },
     relatedProducts: ['MLA49747515', 'MLA11145436', 'MLA24601443', 'MLA47183370'],
