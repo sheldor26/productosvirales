@@ -5,6 +5,52 @@
 > toca el catálogo. Entradas nuevas arriba.
 
 
+## 2026-12-29
+
+### Freidora de aire (ML) [ml] (15 productos)
+
+- Freidora Eléctrica De Aceite 3 Lts Novohome 2000w Acero Inox Plateado — $89.990
+- Freidora Eléc Aceite 6 Ltrs Novohome 2500w Acero Inoxidable Plateado — $106.302
+- Freidora Horno Novohome 10 Programas 11 Lts 1500w Digital — $207.570
+- Freidora Eléctrica De Aceite Doble Canasto 12 Lts Novohome Plateado — $169.990
+- Freidora De Aire Doble Canasto 10 Lts 2200 W 8 Funciones — $320.090
+- Freidora Eléc. De Aceite 10 Litros Novohome 2500w Acero Inox Plateado — $123.739
+- | +1000 vendidos — $242.490
+- | +5000 vendidos — $150.899
+- OFERTA IMPERDIBLE — $23.829
+- China Internacional China Enviado por FULL — $239.999
+- ![Freidora eléctrica AFON-12L-BG Horno Mondial negro de 12 litros](https://http2.mlstatic.com/D_Q_NP_2X_629513-MLA99946514763_112025-E.webp) — $189.999
+- ![Molde Silicona Cuadrado Para Freidora De Aire](https://http2.mlstatic.com/D_Q_NP_2X_749601-CBT123929450309_122026-E.webp) — $16.209
+- ![Ultracomb Fr 8619 Freidora De Aire 9l Digital 1800w](https://http2.mlstatic.com/D_Q_NP_2X_657599-MLA99508014894_112025-E.webp) — $199.999
+- ![Freidora De Aire 8 L Pastalinda Cucina Air Fryer Crema 220 V](https://http2.mlstatic.com/D_Q_NP_2X_956918-MLA99478394178_112025-E.webp) — $249.999
+- ![Freidora De Aire Horno Dual Multifuncion 28lts Zego 1900w](https://http2.mlstatic.com/D_Q_NP_2X_680103-MLA112640359754_062026-E.webp) — $520.000
+
+### Aspiradora robot (ML) [ml] (15 productos)
+
+- Accesorio Prefiltro Smartlife De Aspiradora Rvc010 — $21.999
+- Aspiradora Smartlife Stick Vsco010 2 En 1 600w Azul Oscuro — $74.999
+- Aspiradora Vertical Inalambrica Smartlife Sl-vscl035 160w Negro — $199.999
+- Accesorio Cepillo Lateral Smartlife Rvc010 — $24.999
+- Accesorio Cepillo De Aspiracion Aspiradora Sl-vc16bag / Sl-v Negro — $53.287
+- Accesorio Cepillo Rinconero Aspiradora Smartlife Sl-vc16bag Negro — $33.511
+- Aspiradora Vertical Inalambrica Smartlife Sl-vscl025 125w Negro — $169.999
+- Accesorio Deposito Aspiradora Smartlife Sl-vc18blb Azul — $65.063
+- Base De Carga Aspiradora Robot Smartlife Sl-rvc240 Negro — $47.044
+- Accesorio Tubo Extensor Aspiradora Smartlife Sl-vc16bag Negro — $30.636
+- ![Juego X8 Raspadores De Carne Y Hueso Manuales Blanco](https://http2.mlstatic.com/D_Q_NP_2X_750247-CBT120343135188_112026-E.webp) — $62.488
+- China Internacional China Enviado por FULL — $977.149
+- ![Aspiradora Robot Xiaomi Vacuum H40](https://http2.mlstatic.com/D_Q_NP_2X_686132-MLA99453318576_112025-E.webp) — $557.734
+- ](https://www.mercadolibre.com.ar/aspiradora-robot-xiaomi-vacuum-h40/p/MLA59149674?offer_type=BEST_INSTALLMENTS#wid=MLA3091002928&sid=search) — $139.999
+- ![Aspiradora Robot Xiaomi Vacuum S40c](https://http2.mlstatic.com/D_Q_NP_2X_909803-MLA99499787742_112025-E.webp) — $323.014
+
+### Amazon Kitchen & Dining bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
+### Amazon Home & Kitchen bestsellers [amazon] (0 productos)
+
+_No se pudo extraer nada esta vez — revisar el parser._
+
 ## 2026-10-13
 
 ### Freidora de aire (ML) [ml] (15 productos)
