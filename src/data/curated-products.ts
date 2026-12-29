@@ -41360,6 +41360,7 @@ Un kit de descubrimiento bien armado: cuatro aromas árabes frescos, con atomiza
   {
     id: "MLAU3671070084",
     title: "Perfume Erba Pura Árabe Masculino 100ml Generico",
+    canonicalName: "Erba Pura (dupe de Xerjoff) 100 ml",
     // seoTitle/metaDescription/h1 propios: esta ficha estaba compitiéndole a
     // la guía de perfumes árabes hombre por sus mismas queries genéricas
     // ("perfume arabe hombre" pasó de 510 a 13.343 impresiones mientras la
@@ -41404,12 +41405,12 @@ Un kit de descubrimiento bien armado: cuatro aromas árabes frescos, con atomiza
       "La duración divide: a algunos no les dura tanto en piel",
       "Rinde más en la ropa que en la piel, según varios compradores",
     ],
-    verdict: "Un perfume árabe hombre frutal y dulce con una presentación que parece de boutique, ideal para regalar o para salir. La duración en piel no es pareja para todos, pero el aroma y el frasco enamoran.",
+    verdict: "El Erba Pura, dupe de Xerjoff, es frutal y dulce con una presentación que parece de boutique, ideal para regalar o para salir. La duración en piel no es pareja para todos, pero el aroma y el frasco enamoran.",
     articleBody: `El Erba Pura árabe es un perfume que entra primero por los ojos y después por la nariz. La botella con terminación de terciopelo le da un aire de boutique que pocos genéricos tienen, y el aroma frutal dulzón acompaña. Con {{reviews:MLAU3671070084}} calificaciones y un promedio de 4.2, es de los más elegidos para regalar de este grupo.
 
 ## A qué huele
 
-Es un perfume árabe hombre del lado frutal y dulce. Los compradores lo describen como una fragancia riquísima, intensa pero delicada al mismo tiempo, frutal dulzón sin caer en lo pesado. Esa combinación de dulzura con suavidad es lo que lo hace fácil de llevar y, según varias reseñas, muy bien recibido por las mujeres.
+El Erba Pura es del lado frutal y dulce. Los compradores lo describen como una fragancia riquísima, intensa pero delicada al mismo tiempo, frutal dulzón sin caer en lo pesado. Esa combinación de dulzura con suavidad es lo que lo hace fácil de llevar y, según varias reseñas, muy bien recibido por las mujeres.
 
 ## Cuánto dura y cuándo usarlo
 

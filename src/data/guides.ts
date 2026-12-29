@@ -14294,7 +14294,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         question: `¿Cuál es la mejor freidora de aire?`,
-        answer: `Depende del tamaño del hogar y de cuánto cocinás, pero para la mayoría de 2 a 4 personas conviene una de 6 a 8 litros con control táctil y buen soporte técnico. En Argentina, la Atma FR248ABP de 8 litros es la que mejor balancea capacidad, precio y service hoy; si cocinás todos los días y priorizás cocción pareja, la Philips HD9270 rinde más pero cuesta más.`,
+        answer: `Depende del tamaño del hogar y de cuánto cocinás, pero para la mayoría de 2 a 4 personas conviene una de 6 a 8 litros con control táctil y buen soporte técnico. En Argentina, la Atma FR246AWP de 6 litros es la que mejor balancea capacidad, precio y service hoy (la versión de 8L está sin stock desde octubre de 2026); si cocinás todos los días y priorizás cocción pareja, la Ninja Crispi rinde más pero cuesta más (la Philips HD9270 daba ese mismo resultado, pero también está sin stock).`,
       },
       {
         question: `¿Vale la pena pagar más por Philips o Ninja?`,
