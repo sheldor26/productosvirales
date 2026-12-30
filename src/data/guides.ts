@@ -15487,8 +15487,8 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
     h1: "Yara Lattafa: guía honesta del perfume árabe viral (y cuál comprar)",
     directAnswer: "Yara, de Lattafa, tiene 5 versiones. La original (rosa, ámbar-vainilla con mandarina y orquídea) es el punto de entrada clásico, a **{{precio:MLAU2983186467:k}}**. Yara Elixir (fucsia) es la más intensa y concentrada, pensada para la noche, a **{{precio:MLA60836327:k}}**. Yara Tous (amarillo) es la versión tropical y liviana para el calor, a **{{precio:MLA40521028:k}}**. Yara Moi (blanco con dorado) es más floral y menos fácil de conseguir en Argentina. Y Yara Candy (rosa fucsia) es la más dulce y polarizante de la familia, a **{{precio:MLA39865991:k}}**. Si es tu primer Yara, arrancá por el original o el Elixir; si lo vas a usar de día o en verano, el Tous rinde mejor.",
     publishedDate: "2026-04-17",
-    updatedDate: "2026-11-21",
-    sitemapLastmod: "2026-11-21",
+    updatedDate: "2026-12-30",
+    sitemapLastmod: "2026-12-30",
     hasDisclosure: true,
     intro: [
       "Si abrís TikTok con cierta frecuencia, es casi seguro que te cruzaste con Yara. Lattafa lo lanzó en 2020 como una fragancia femenina dulce y accesible, y en los últimos dos años se convirtió en el perfume árabe más buscado de Argentina. No es exageración: las búsquedas mensuales en Google vienen creciendo mes a mes.",
@@ -15541,6 +15541,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         content: "La base. Dulce, cremoso, dominado por orquídea y vainilla. Es la versión más \"segura\" si nunca probaste un perfume árabe. Si lo oliste y te resultó empalagoso, probá otra de la familia antes de descartarlo."
       },
       {
+        type: "list",
+        items: [
+          "**Salida:** mandarina, heliotropo y orquídea",
+          "**Corazón:** acorde gourmand con frutas tropicales",
+          "**Fondo:** vainilla, sándalo y almizcle",
+        ]
+      },
+      {
         type: "product-card",
         productMlaId: "MLAU2983186467",
         label: "El clásico, punto de entrada",
@@ -15562,6 +15570,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         content: "La versión más intensa de toda la familia. Apertura frutal con mandarina y durazno que deriva en un corazón gourmand con flor de naranjo y caramelo. El fondo es donde se diferencia del Yara original: vainilla cremosa, almizcle blanco y ámbar construyen una base oriental envolvente. Proyecta alto y dura 8 horas según Lattafa, aunque muchas usuarias reportan más. Lanzado en 2025."
       },
       {
+        type: "list",
+        items: [
+          "**Salida:** mandarina y durazno",
+          "**Corazón:** flor de naranjo y caramelo",
+          "**Fondo:** vainilla cremosa, almizcle blanco y ámbar",
+        ]
+      },
+      {
         type: "p",
         content: "[Ver Lattafa Yara Elixir EDP 100ml](https://meli.la/2NrY6fF)"
       },
@@ -15575,6 +15591,14 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         label: "La Yara para verano",
         labelColor: "amber",
         description: "La versión tropical-frutal de la familia. Apertura con mango, coco y maracuyá; corazón floral blanco con jazmín y flor de azahar; fondo cremoso de vainilla y almizcle. Frasco amarillo-dorado distintivo, incluye estuche. Ideal para primavera-verano y uso diurno. Lanzada en 2023, dos años antes que el Yara Elixir."
+      },
+      {
+        type: "list",
+        items: [
+          "**Salida:** mango, coco y maracuyá",
+          "**Corazón:** jazmín y flor de azahar",
+          "**Fondo:** vainilla y almizcle",
+        ]
       },
       {
         type: "h3",

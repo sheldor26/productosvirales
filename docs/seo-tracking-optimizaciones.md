@@ -4945,3 +4945,17 @@ El 23/12 se sumaron `seoTitle`/`h1` propios a la ficha ("Erba Pura, el dupe de X
 **Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 checks) en verde. Sin trío auditor — ambos cambios son correcciones puntuales de 1-3 frases cada una, no reescritura sustancial. Sin commitear todavía.
 
 **Re-medición:** esperar a la semana del 2027-01-04 al 2027-01-13 antes de juzgar el efecto del fix de canibalización (el snapshot de 28 días recién va a estar limpio de los ~22 días pre-fix a partir de mediados de enero), y cruzando con el core update de Google del 2 al 18/12 ya asentado.
+
+## yara-lattafa-guia-completa — GEO: bloques "Perfil olfativo" estructurados — 2026-12-30
+
+**Por qué:** continuación del plan priorizado de la investigación del 29/12. Baseline (snapshot #106 GSC, 28 días al 2026-12-27): la query "yara" sola tiene **7.438 impr, 16 clicks, pos 4.20 (CTR 0.21%)**, pero es una query ambigua — confirmado en vivo (Google AR sin sesión, 30/12): el AI Overview para "yara" se divide entre la línea de perfumes Lattafa Yara y **Yara International**, la multinacional noruega de fertilizantes, mucho más grande en el agro argentino. Esa ambigüedad no se arregla con contenido y no es la oportunidad real.
+
+La oportunidad real está en las queries sin ambigüedad: "yara lattafa" (76 impr, pos 6.80, **0 clicks**) y "yara perfume" (28 impr, pos 4.40, **0 clicks**). Verificado en vivo: el AI Overview de "yara perfume" responde con un bloque de "Perfil olfativo" explícito en formato de lista (Salida / Corazón / Fondo), citando Farmalife, Mercado Libre, Parfumerie y Soy Lola — ninguna cita a productosvirales. La guía tenía esta misma información, pero en prosa narrativa, no en el formato de lista que el AIO ya premia y calca de sus fuentes citadas.
+
+**Cambio:** se agregó un bloque de lista "Salida / Corazón / Fondo" para las 3 variantes de mayor volumen (Yara original, Yara Elixir, Yara Tous), inmediatamente después de la prosa existente de cada una (no se borró la prosa, se sumó el resumen estructurado). No se tocó `title`/`seoTitle`/`h1`/slug ni el `directAnswer` — la keyword principal "yara" está en posición 4.20 (zona freeze 2-5 de la skill), así que el cambio se limitó a sumar estructura citable sin riesgo de mover esa posición. `updatedDate`/`sitemapLastmod` → 2026-12-30.
+
+**No tocar:** la query "yara" bare no es accionable vía contenido (ambigüedad de marca/categoría, no de SEO on-page); no se intentó "ganar" esa AIO.
+
+**Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 checks) en verde, `npm run build` exitoso. Sin trío auditor — cambio acotado a 3 bloques de lista cortos, reafirmando datos ya verificados en la prosa existente, sin dato nuevo ni reescritura sustancial.
+
+**Re-medición:** 2-3 semanas, mirando específicamente el CTR de "yara lattafa" y "yara perfume" vía `gsc.py query-pages` (no el agregado de la página, que está dominado por la query ambigua "yara").
