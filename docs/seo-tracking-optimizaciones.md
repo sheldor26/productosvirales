@@ -4959,3 +4959,24 @@ La oportunidad real está en las queries sin ambigüedad: "yara lattafa" (76 imp
 **Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 checks) en verde, `npm run build` exitoso. Sin trío auditor — cambio acotado a 3 bloques de lista cortos, reafirmando datos ya verificados en la prosa existente, sin dato nuevo ni reescritura sustancial.
 
 **Re-medición:** 2-3 semanas, mirando específicamente el CTR de "yara lattafa" y "yara perfume" vía `gsc.py query-pages` (no el agregado de la página, que está dominado por la query ambigua "yara").
+
+## 4 seoTitle corregidos por hallazgo de Ahrefs "Page and SERP titles do not match" — 2026-12-31
+
+**Por qué:** barrido completo de Site Audit de Ahrefs pedido por Juan ("revisá todo lo que está mal o se podría optimizar"). El issue "Page and SERP titles do not match" (33 URLs) mostró que Google viene reescribiendo nuestro `seoTitle` en el SERP en varios casos. Antes de tocar nada se chequeó la posición real en GSC (snapshot #107) para aplicar la regla de freeze (no tocar título en posiciones 2-5): `mejor-aspiradora-robot` (pos 4,20) y `marcas/peabody` (pos 3,70) quedaron **frizados, sin tocar**. Los 4 de abajo están fuera de esa zona o tienen evidencia propia que justifica el cambio.
+
+**`lavarropas-automatico` y `heladera-no-frost` (ambas `pillar: true`):** revertido el experimento de ángulo "Marcas de X: Cuál Comprar y Cuál Evitar" iniciado el 2026-11-09 con ventana de observación hasta ~7/12 (ya documentado en este archivo, entrada del 9/11). La ventana cerró hace 3+ semanas sin que nadie revisara el resultado. Evidencia de que el experimento perdió:
+- `lavarropas-automatico`: la query "mejor lavarropas argentina 2026" convierte a pos 2,9 / CTR 5,4%, muy por encima de las variantes "marca/marcas" (pos 6-8 / CTR 0,4-2,2%), que es justo el ángulo que tenía el `seoTitle`.
+- `heladera-no-frost`: la query objetivo del experimento, "mejores marcas de heladeras en argentina", quedó en pos 7,0 con CTR 0,3% (2 clicks / 647 impr).
+- En ambos casos Google ya ignoraba el `seoTitle` "Marcas de..." y mostraba en el SERP el mismo texto del campo `title` (sin el "[2026]"), confirmado en el crawl de Ahrefs del 30/12.
+
+Se revirtió `seoTitle` al ángulo "Cuál comprar" (mismo que `title`, con mayúsculas tipo título y el "[2026]"): `Lavarropas Automático: Cuál Comprar en Argentina [2026]` (55 car.) y `Heladera No Frost: Cuál Comprar en Argentina [2026]` (51 car.). `metaDescription` sin tocar (sigue hablando de "marcas", podría revisarse en otra pasada). `title`/`h1`/`directAnswer`/contenido sin cambios.
+
+**`cortadora-de-fiambre`:** el `seoTitle` tenía 76 caracteres (Ahrefs: "Title too long", techo de la casa es 60) y terminaba en "Casera o Profesional | 2026", parte que Google ya recortaba en el SERP. Acortado a `Cortadora de Fiambre: Cuál Comprar en Argentina [2026]` (54 car.). Posición GSC 6,10 (fuera de la zona de freeze 2-5, aunque con cobertura de datos baja del 6% — no es un "no tocar" automático, pero amerita más cautela en la próxima pasada).
+
+**`cocina/tostadora`:** el `seoTitle` de 68 caracteres se cortaba en el SERP a mitad de palabra ("...Según Cuántas Rodajas ..."). Acortado a 60 car. sacando "Hacés": `Tostadora de Pan: Cuál Conviene Según Cuántas Rodajas [2026]`. Esta guía no corre riesgo de freeze: su query principal, "tostadora de pan", está en posición 20,8 (página 3), muy lejos del top 5 — el título truncado no es la causa de esa posición floja, pero corregirlo no tiene downside.
+
+**No tocado (freeze, posición 2-5 en GSC):** `mejor-aspiradora-robot` (pos 4,20) y `marcas/peabody` (pos 3,70) — ambos también aparecen en el hallazgo de Ahrefs, pero cambiar el título ahí arriesga una posición que ya es buena. Si se quiere actuar sobre el CTR de estos dos, la vía más segura es `metaDescription`, no `seoTitle`.
+
+**Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 checks) en verde, `npm run build` exitoso. Sin trío auditor — son 4 cambios de un solo campo (`seoTitle`), con la justificación de datos ya documentada acá, no reescritura de contenido.
+
+**Re-medición:** ~2-3 semanas (`gsc.py query-pages` sobre las queries citadas arriba) para ver si el CTR/posición de estas 4 guías se mueve, y volver a correr el crawl de Ahrefs para confirmar que el SERP title ya coincide con el `seoTitle` nuevo.
