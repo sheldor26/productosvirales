@@ -7,6 +7,15 @@
 > 🔴 = se quedo sin stock (el link de afiliado apunta a una pagina pausada).
 > Entradas nuevas arriba.
 
+## 2027-01-01
+
+- 🟢 VOLVIO EL STOCK — **MLA44945188** Sillón Masajeador Melfit Maui Rodillos Calor Bluetooth Color Negro Maui
+  - ML: https://www.mercadolibre.com.ar/p/MLA44945188
+  - Sitio: https://productosvirales.com.ar/producto/MLA44945188
+- 🟢 VOLVIO EL STOCK — **MLA1835535491** Masajeador Facial Energy Golden Bar Electroestimulante (publicación vieja, descontinuada)
+  - ML: https://articulo.mercadolibre.com.ar/MLA-1835535491-masajeador-anti-age-facial-reafirmante-con-vibracion-_JM
+  - Sitio: https://productosvirales.com.ar/producto/MLA1835535491
+
 ## 2026-12-28
 
 - 🟢 VOLVIO EL STOCK — **MLA45342519** Ventilador De Techo Peabody PE-VTRDC410B 42
