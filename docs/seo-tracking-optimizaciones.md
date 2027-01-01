@@ -4980,3 +4980,17 @@ Se revirtió `seoTitle` al ángulo "Cuál comprar" (mismo que `title`, con mayú
 **Verificación:** `npx tsc --noEmit` limpio, `npm run guides:check` (8 checks) en verde, `npm run build` exitoso. Sin trío auditor — son 4 cambios de un solo campo (`seoTitle`), con la justificación de datos ya documentada acá, no reescritura de contenido.
 
 **Re-medición:** ~2-3 semanas (`gsc.py query-pages` sobre las queries citadas arriba) para ver si el CTR/posición de estas 4 guías se mueve, y volver a correr el crawl de Ahrefs para confirmar que el SERP title ya coincide con el `seoTitle` nuevo.
+
+## kit-gamer — desindexada desde publicación, diferenciada del pilar setup-gamer — 2027-01-01
+
+**Hallazgo (chequeo de páginas "desindexadas", pedido de Juan):** `/guias/gaming/kit-gamer` nunca se indexó. La URL Inspection API mostró `coverageState: "Crawled - currently not indexed"`, último rastreo 2026-07-22 (el mismo día que se publicó, hace 5+ meses, sin volver a pasar pese al update del 4/12). robots.txt permite, no hay noindex, tiene 9-10 links internos entrantes — no es un problema técnico.
+
+**Causa probable:** canibalización de contenido con el pilar `/guias/gaming/setup-gamer` (sí indexado, `PASS`, rastreado 23/12). Las dos comparten protagonista (Gadnic K4 Move) con descripción casi calcada ("teclado de membrana RGB" + "mouse óptico" en ambas) y la misma pregunta de FAQ sobre kit vs. piezas sueltas.
+
+**Cambio aplicado:** sin tocar título/H1/slug (esta guía no está en zona de freeze, nunca rankeó nada). Se reescribió el párrafo del Gadnic K4 Move con un ángulo nuevo (RGB sincronizado de fábrica entre las dos piezas del kit, vs. combinarlas uno mismo) y se agregó un párrafo nuevo, ausente en el pilar, sobre la ventaja logística de comprar como kit (un solo pedido/vendedor/seguimiento vs. dos compras separadas), linkeando de vuelta a `setup-gamer`. El resto del contenido (FAQ, tabla, ranking, verdict) no se tocó por ya ser suficientemente distinto del pilar.
+
+**Verificación:** `npx tsc --noEmit`, `npm run guides:check` (8 checks) y `npm run build` en verde. Sin trío auditor — es una reescritura acotada de 2 párrafos, no una guía nueva ni una reescritura sustancial.
+
+**Reindexación:** Google no tiene API pública de "solicitar indexación" para páginas de contenido normal (solo Job Posting/BroadcastEvent vía Indexing API). IndexNow (Bing/Yandex) se dispara solo vía GitHub Action al pushear. Para Google, la única vía es manual desde GSC — URL pasada a Juan para que la pida a mano.
+
+**Re-chequeo:** correr `check_indexing.py` sobre esta URL en ~2 semanas para confirmar que pasó a `PASS`/`Submitted and indexed`.
