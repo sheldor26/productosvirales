@@ -4994,3 +4994,19 @@ Se revirtió `seoTitle` al ángulo "Cuál comprar" (mismo que `title`, con mayú
 **Reindexación:** Google no tiene API pública de "solicitar indexación" para páginas de contenido normal (solo Job Posting/BroadcastEvent vía Indexing API). IndexNow (Bing/Yandex) se dispara solo vía GitHub Action al pushear. Para Google, la única vía es manual desde GSC — URL pasada a Juan para que la pida a mano.
 
 **Re-chequeo:** correr `check_indexing.py` sobre esta URL en ~2 semanas para confirmar que pasó a `PASS`/`Submitted and indexed`.
+
+## Clúster "perfume árabe hombre": bare query inganable (shopping), reforzar ancla "mejores" — 2027-01-01
+
+**Hallazgo (seguimiento de la caída de tráfico, pedido de Juan):** la auditoría de CTR mostró ~10 variantes de "perfume árabe [de] hombre" con posición excelente (1,4 a 6,4) pero clicks casi nulos, sumando >1.500 clicks/mes perdidos — el ítem más grande de todo el audit, mayor que "yara".
+
+**Investigación en vivo (Google, sin sesión, AR):**
+- `perfume arabe hombre` (query genérica, sin "mejores"/"cuál comprar"): el SERP es 100% shopping — IA de Google citando Mercado Libre, carruseles de Shopping, Imágenes y "También preguntan" ocupan las primeras 3-4 pantallas. Ningún resultado orgánico de productosvirales visible en ese tramo. Mismo mecanismo que "yara": no arreglable con contenido, es intención de compra, no informativa.
+- `mejores perfumes arabes de hombre` (la keyword real de la guía): sí aparecemos como resultado orgánico con sitelinks, después de una IA (que tampoco nos cita, pero el resultado orgánico existe y es clickeable).
+
+**Conclusión:** dejar de perseguir la query genérica (igual que "yara"). Reforzar la señal hacia la variante ganable.
+
+**Cambio aplicado:** el ancla interna "perfumes árabes de hombre" que apuntaba a `/guias/mejores-perfumes-arabes-hombre` en 5 lugares (ficha Erba Pura + 4 menciones en guides.ts: perfumes-arabes-mujer, perfumes-arabes, perfumes-arabes-amaderados x2) se cambió a "mejores perfumes árabes de hombre" para que coincida exacto con la query donde sí hay resultado orgánico real. Sin tocar título/H1/slug de ninguna guía.
+
+**Verificación:** `npx tsc --noEmit`, `npm run guides:check` (8 checks) y `npm run build` en verde.
+
+**Re-medición:** ~3-4 semanas, `gsc.py query-pages "mejores perfumes arabes de hombre"` para ver si sube el CTR/clicks de esa variante específica.

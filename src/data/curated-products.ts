@@ -41394,7 +41394,7 @@ Un kit de descubrimiento bien armado: cuatro aromas árabes frescos, con atomiza
     reviewCount: 349,
     soldQuantity: 500,
     pastelColor: "var(--pastel-pink)",
-    description: "Erba Pura, el dupe del Xerjoff original: frutal dulce, botella terminación terciopelo. 4.2★ en {{reviews:MLAU3671070084}} calificaciones. Parte de nuestra comparativa de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre).",
+    description: "Erba Pura, el dupe del Xerjoff original: frutal dulce, botella terminación terciopelo. 4.2★ en {{reviews:MLAU3671070084}} calificaciones. Parte de nuestra comparativa de [mejores perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre).",
     pros: [
       "Aroma frutal dulzón, intenso y agradable",
       "Presentación lujosa: la botella tiene terminación de terciopelo",

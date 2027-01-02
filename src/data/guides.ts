@@ -16917,7 +16917,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
         type: "list",
         items: [
           "[Perfumes árabes para mujer](/guias/perfumes-arabes-mujer) si buscás las opciones más femeninas del nicho",
-          "Nuestra guía de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) cubre más opciones masculinas",
+          "Nuestra guía de [mejores perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) cubre más opciones masculinas",
           "[Lattafa: guía de la marca](/guias/lattafa-guia-marca) porque la mayoría de los amaderados top vienen de acá",
           "[Perfumes árabes y sus dupes](/guias/perfumes-arabes-dupes) si querés saber qué europeo caro imita cada uno"
         ]
@@ -17236,7 +17236,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "¿Viste un frasco y no te acordás el nombre? Tenemos [perfumes árabes por color del frasco](/guias/perfumes-arabes-por-color) para identificarlo rápido. Y si sos nueva en el nicho, arrancá por [nuestra guía para empezar con perfumes árabes](/guias/perfumes-arabes). ¿Elegís para él? Tenemos el ranking de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) aparte."
+        content: "¿Viste un frasco y no te acordás el nombre? Tenemos [perfumes árabes por color del frasco](/guias/perfumes-arabes-por-color) para identificarlo rápido. Y si sos nueva en el nicho, arrancá por [nuestra guía para empezar con perfumes árabes](/guias/perfumes-arabes). ¿Elegís para él? Tenemos el ranking de [mejores perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) aparte."
       },
       {
         type: "h2",
@@ -17413,7 +17413,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       { type: "product-card", productMlaId: "MLA19053146", label: "El americano de inspiración árabe", labelColor: "amber", description: "{{reviews:MLA19053146}} calificaciones con rating {{rating:MLA19053146}} — uno de los más validados del catálogo. Marca americana de inspiración árabe-niche. Apertura cítrica con base de vainilla y ámbar. Comparado con YSL Y EDP." },
 
       { type: "h2", title: "Cómo elegir tu primer perfume árabe" },
-      { type: "p", content: "La mayoría de las guías te tiran 'los 10 mejores' y te dejan más confundido que antes. Voy a hacerlo distinto. Tres preguntas en orden, para llegar al perfume correcto. Y si venís con la decisión tomada, andá directo al ranking de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre): te ahorra todo el camino." },
+      { type: "p", content: "La mayoría de las guías te tiran 'los 10 mejores' y te dejan más confundido que antes. Voy a hacerlo distinto. Tres preguntas en orden, para llegar al perfume correcto. Y si venís con la decisión tomada, andá directo al ranking de [mejores perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre): te ahorra todo el camino." },
 
       { type: "h3", title: "Pregunta 1: ¿Para qué uso?" },
       { type: "p", content: "**Daily driver.** Algo que te puedas poner sin pensar a las 8 de la mañana sin invadir el ascensor ni quedar pegado en la oficina. Perfiles versátiles, proyección moderada, base limpia. Acá entran los frescos-aromáticos y los amaderados ligeros." },
@@ -18988,7 +18988,7 @@ La contra a saber antes de comprar: los apoyabrazos son fijos, y **la ficha de M
       },
       {
         type: "p",
-        content: "Estos cuatro cubren los clones masculinos más pedidos. Si querés el panorama completo de la categoría de [perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) más allá de los dupes, el ranking general ordena todo el segmento."
+        content: "Estos cuatro cubren los clones masculinos más pedidos. Si querés el panorama completo de la categoría de [mejores perfumes árabes de hombre](/guias/mejores-perfumes-arabes-hombre) más allá de los dupes, el ranking general ordena todo el segmento."
       },
       {
         type: "h2",
