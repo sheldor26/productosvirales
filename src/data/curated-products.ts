@@ -3573,7 +3573,7 @@ No es para vos si priorizás la calidad de la madera por sobre los accesorios in
       "Es tamaño 1/4 de verdad, o sea pensada para un chico y no una guitarra de adulto vendida como infantil",
       "Cuerdas de nylon: es lo que menos lastima los dedos, que en un chico pesa todavía más que en un adulto",
       "Viene con funda incluida",
-      "Es la más barata de las criollas del catálogo, {{preciodif:MLA40485883:MLA25482706}} menos que la Femmto CG001",
+      "Es la única guitarra de tamaño 1/4 de toda la comparativa: no hay otra opción en esta medida para comparar precio",
     ],
     cons: [
       "Al ser 1/4 no le sirve a un adulto ni a un adolescente: es una compra que se queda chica cuando el chico crece",
@@ -3621,9 +3621,9 @@ La tapa, los laterales y el fondo son de tilo, madera de entrada, aunque el más
 
 ## Contra las otras guitarras de la comparativa
 
-Es la más barata de todo el catálogo: cuesta {{preciodif:MLA40485883:MLA25482706}} menos que la Femmto CG001, que es la 4/4 más económica. Pero la comparación de precio importa poco acá: son tamaños distintos para usos distintos, no compiten por el mismo comprador.
+Es, en realidad, la más cara de las tres criollas acústicas de esta comparativa: cuesta {{preciodif:MLA40485883:MLA25482706}} más que la Femmto CG001, que es la 4/4 más económica. Pero la comparación de precio importa poco acá: son tamaños distintos para usos distintos, no compiten por el mismo comprador.
 
-La [Gadnic con estuche y afinador](/producto/guitarra-criolla-de-estudio-gadnic-con-estuche-y-afinador-mla35245846) cuesta {{preciodif:MLA35245846:MLA25482706}} más, en tamaño de adulto, con afinador y cuerdas de repuesto incluidos.
+La [Gadnic con estuche y afinador](/producto/guitarra-criolla-de-estudio-gadnic-con-estuche-y-afinador-mla35245846) cuesta {{preciodif:MLA35245846:MLA25482706}} menos, aunque en tamaño de adulto, con afinador y cuerdas de repuesto incluidos.
 
 La [Parquer Custom electrocriolla](/producto/guitarra-electrocriolla-parquer-custom-con-ecualizador-y-funda-mla47118056), de la misma marca, cuesta {{preciodif:MLA47118056:MLA25482706}} más y es justamente el ejemplo de ficha con contradicciones sobre el tamaño que esta Parquer 1/4 no tiene.
 
@@ -3638,7 +3638,7 @@ No es para vos si buscás una guitarra para un adolescente o un adulto: 1/4 es d
       { question: "¿Trae funda?", answer: "Sí, funda incluida, confirmada en la ficha técnica de la publicación." },
       { question: "¿Incluye afinador o cuerdas de repuesto?", answer: "No, su ficha técnica no los lista entre los accesorios incluidos. Si buscás ese combo completo, la Gadnic de esta comparativa lo trae, aunque en tamaño de adulto." },
       { question: "¿De qué madera está hecha?", answer: "La tapa, los laterales y el fondo son de tilo, una madera de entrada. El mástil es de palo de rosa, un detalle mejor de lo esperado para este precio." },
-      { question: "¿Es la guitarra más barata del catálogo?", answer: "Sí, cuesta {{preciodif:MLA40485883:MLA25482706}} menos que la Femmto CG001, que es la más barata entre las guitarras de tamaño completo. Pero al ser tamaños distintos para usos distintos, no compiten realmente por el mismo comprador." },
+      { question: "¿Es la guitarra criolla más cara o más barata del catálogo?", answer: "Es la más cara de las tres criollas acústicas de esta comparativa: cuesta {{preciodif:MLA40485883:MLA25482706}} más que la Femmto CG001, que es la 4/4 más económica. Pero al ser tamaños distintos para usos distintos, no compiten realmente por el mismo comprador." },
       { question: "¿Cuántas cuerdas tiene y de qué material?", answer: "6 cuerdas de nylon, igual que toda guitarra criolla, y son justamente las que menos lastiman los dedos, algo que pesa más en un chico que recién empieza." },
       { question: "¿Cuánto respaldo de opiniones tiene?", answer: "Tiene {{reviews:MLA25482706}} calificaciones, una base más chica que la de las criollas de tamaño completo más vendidas del catálogo, pero suficiente para no ser un caso aislado." },
     ],
